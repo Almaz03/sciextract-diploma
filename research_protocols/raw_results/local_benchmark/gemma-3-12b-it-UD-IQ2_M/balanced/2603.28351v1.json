@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is how to balance conciseness and detail in NLP model outputs when subjective judgments are involved, particularly when capturing a balance between multiple perspectives.",
+      "evidence": "Here, it should strike a balance between being concise and detailed according to user preference.",
+      "section": "Practical considerations.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "A secondary problem is how to accurately predict and represent subjectivity, specifically addressing the challenge of capturing human disagreement through soft labels and measuring the distance between original disagreement and model softmax distributions.",
+      "evidence": "Determining whether subjectivity is accurately predicted depends on how the model expresses it.",
+      "section": "Existing Metrics",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Another secondary problem is understanding how existing evaluation practices (metrics) relate to the desiderata of subjectivity-sensitive models, both in classification and free-text generation settings.",
+      "evidence": "We discuss existing metrics and analyze how current evaluation practices relate to our desiderata in both classification and free-text generation settings.",
+      "section": "Section 5",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 41.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0643,
+    "context_similarity": 0.7041,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

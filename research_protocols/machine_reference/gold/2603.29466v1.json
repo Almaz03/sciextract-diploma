@@ -1,0 +1,122 @@
+{
+  "problems": [
+    {
+      "problem": "Существующие методы квантификации предсказательной неопределённости в нейронных сетях вычислительно неприемлемы для больших языковых моделей или требуют доступа к обучающим данным, которые, как правило, недоступны",
+      "evidence": "Existing methods for quantifying predictive uncertainty in neural networks are either computationally intractable for large language models or require access to training data that is typically unavailable.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Современные LLM не имеют встроенного механизма для разграничения того, что они знают и чего не знают, и неизменно выдают ответы с одинаково авторитетным тоном вне зависимости от обоснованности утверждений",
+      "evidence": "contemporary LLMs provide no built-in mechanism for distinguishing what they know from what they do not, invariably delivering outputs with the same authoritative tone regardless of whether their training provides adequate foundation for the claims they make (Ji et al., 2023; Zhou et al., 2024).",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Необходимость разграничения алеаторической и эпистемической неопределённости: существующие методы не позволяют надёжно отделить неопределённость, обусловленную природой задачи, от неопределённости, вызванной недостаточностью обучающих данных",
+      "evidence": "distinguishing between them is essential: the former signals an irreducibly hard problem, while the latter flags a prediction that should not be trusted.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Байесовский подход к квантификации неопределённости неприменим на практике для современных нейронных сетей, а существующие приближения (ансамбли, MC-dropout, аппроксимация Лапласа) имеют серьёзные практические ограничения",
+      "evidence": "The Bayesian framework provides a natural language for quantifying both sources of uncertainty (Neal, 2012; Kendall and Gal, 2017), but applying it is intractable for modern neural networks (Blundell et al., 2015), and existing approximations—deep ensembles (Lakshminarayanan et al., 2017), Monte Carlo dropout (Gal and Ghahramani, 2016), Laplace approximations (MacKay, 1992; Daxberger et al., 2021a)—each impose severe practical limitations: training multiple models, requiring architectural support, or computing Hessian matrices from training data that is typically unavailable for contemporary LLMs.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Матрица ковариации параметров является крайне сложным объектом для оценки, что делает применение дельта-метода к LLM практически нереализуемым",
+      "evidence": "However, at this point we are still left with a notoriously difficult object: the parameter covariance matrix. Most work on the delta method accordingly focuses on different estimations of this matrix (Nilsen et al., 2022; Schmitt et al., 2025).",
+      "section": "Section 3 — Gradient-Based Epistemic Uncertainty Quantification",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Оценки ковариации, построенные на прокси-данных (не совпадающих с реальными обучающими данными), вносят структурированные искажения, делая такие оценки потенциально хуже изотропного приближения",
+      "evidence": "any covariance estimate for an LLM must be built from proxy data, and any such estimate imposes structured, data-dependent distortions. The identity avoids this: ignorance may be preferable to bias.",
+      "section": "Section 3.1 — Proxy Covariance Estimates Introduce Structured Bias",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Отсутствие теоретического обоснования предположения об изотропности ковариации параметров для больших языковых моделей",
+      "evidence": "The isotropy assumption is the key simplification: we argue that proxy covariance estimates built from non-training data can introduce structured distortions worse than isotropy's uniform error, supported by theoretical results on Hessian spectra at scale and empirical precedent across adjacent fields.",
+      "section": "Introduction / Section 3",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Мера взаимной информации как оценка эпистемической неопределённости нарушает ряд аксиоматических свойств и деградирует при наличии нетривиальной алеаторической неопределённости",
+      "evidence": "Wimmer et al. (2023) show that mutual information violates several desirable axiomatic properties—it is not maximal under complete ignorance, not monotone under mean-preserving spreads, and not invariant under location shifts—and existing estimators degrade to near-random performance under non-trivial aleatoric uncertainty (Tomov et al., 2025).",
+      "section": "Section 2.2 — Uncertainty Decomposition",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблема расширения поточечных оценок неопределённости на последовательности токенов в генеративных языковых моделях без экспоненциального роста вычислительных затрат",
+      "evidence": "A direct extension would consider Varθ[p(y | x, θ)], but the joint probability scales exponentially with sequence length, making it unsuitable for comparing sequences of different lengths.",
+      "section": "Section 3.4 — Extension to Sequences",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Несоответствие между стандартной практикой валидации методов неопределённости через обнаружение OOD-данных и реальным поведением байесовской эпистемической неопределённости",
+      "evidence": "OOD detection assumes that inputs far from the training data produce high epistemic uncertainty, but Bayesian epistemic uncertainty depends on the space of plausible parameterizations, not on distance from training data alone... This disconnect has been observed in practice (Ulmer et al., 2020), so failures on OOD benchmarks may reflect a mismatch between the validation assumption and the quantity being measured rather than a deficiency of the method.",
+      "section": "Section 4.1 — Validation",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Неизвестно, улучшается ли точность изотропного приближения с ростом масштаба модели, и при каких условиях оно наиболее обосновано",
+      "evidence": "The theoretical arguments in Section 3.2 predict that the identity becomes a better proxy as network scale increases. We test this by training models from 12 to approximately 106 parameters on a concentric rings problem.",
+      "section": "Section 4.1.2 — Scaling with Model Size",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Неясно, когда алеаторическая и эпистемическая неопределённость несут полезный сигнал для предсказания правильности ответов в задачах вопросно-ответных систем на LLM, и существует ли зависимость этой полезности от типа бенчмарка",
+      "evidence": "We then use the estimates to investigate when each uncertainty type carries useful signal for predicting answer correctness in question answering with large language models, revealing a benchmark-dependent divergence: the combined estimate achieves the highest mean AUROC on TruthfulQA... but falls to near chance on TriviaQA's factual recall.",
+      "section": "Abstract / Section 4.2",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Эпистемическая неопределённость на основе градиентов не обобщается между различными архитектурами моделей, что ограничивает её применимость в качестве универсального инструмента",
+      "evidence": "training an answer correctness classifier on the uncertainty estimates from three models and evaluating on the fourth yields chance-or-below performance, with the relationship between gradient norm and correctness occasionally inverting on the held-out model, even after normalizing by the squared parameter norm.",
+      "section": "Section 5 — Conclusion (Limitations)",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Предположение об изотропности ковариации вносит измеримую ошибку в задачах регрессии и при промежуточных размерах моделей, где апостериорное распределение существенно анизотропно",
+      "evidence": "The isotropy assumption, while well-motivated at scale, introduces measurable error at intermediate model sizes and in regression settings where the posterior is highly anisotropic.",
+      "section": "Section 5 — Conclusion (Limitations)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Значительная дисперсия оценок неопределённости между моделями и бутстреп-запусками делает невозможным надёжное применение метода для оценки отдельных предсказаний на практике",
+      "evidence": "On the downstream task, the substantial variance across models and bootstrap runs currently precludes reliable deployment for assessing individual predictions.",
+      "section": "Section 5 — Conclusion (Limitations)",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Эпистемическая неопределённость на уровне параметров может быть непригодна для обнаружения галлюцинаций в задачах фактического воспроизведения, поскольку фактические ошибки не обязательно совпадают с разногласиями на уровне параметров",
+      "evidence": "the near-chance epistemic AUROC on TriviaQA suggests that epistemic uncertainty may not be as useful for hallucination detection as previously assumed (Xiao and Wang, 2021; Han et al., 2025; Park et al., 2026; Liu et al., 2026), since factual errors need not coincide with parameter-level disagreement.",
+      "section": "Section 5 — Conclusion",
+      "type": "secondary",
+      "confidence": 0.95
+    }
+  ],
+  "paper": "2603.29466v1",
+  "title": "An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 625.03,
+  "timestamp": "2026-04-12T01:31:48",
+  "authors": "Nils Grünefeld, Jes Frellsen, Christian Hardmeier"
+}

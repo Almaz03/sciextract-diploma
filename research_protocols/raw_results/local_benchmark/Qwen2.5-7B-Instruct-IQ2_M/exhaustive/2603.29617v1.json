@@ -1,0 +1,112 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29617v1.pdf",
+    "title": "Convergent Representations of Linguistic Constructions in Human and Artificial Neural Systems",
+    "authors": [
+      "Pegah Ramezani; Thomas Kinfe; Andreas Maier; Achim Schilling; Patrick Krauss"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Understanding how the brain processes and represents language, particularly the neural and computational mechanisms underlying the processing of Argument Structure Constructions (ASCs).",
+      "evidence": "Understanding how the brain processes and represents language is a fundamental challenge in cognitive neuroscience and linguistics. This paper aims to address this gap by investigating whether human EEG signals differentiate between four ASCs during naturalistic auditory sentence comprehension.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.9
+    },
+    {
+      "problem": "Whether human neural activity mirrors the computational representations of ASCs developed by artificial neural language models.",
+      "evidence": "If both artificial and biological neural systems converge on similarly differentiated representations of ASCs, this would provide strong evidence for the cognitive reality of constructions and shared algorithmic principles underlying language processing in brains and machines.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Identifying construction-specific neural signatures that emerge during language processing.",
+      "evidence": "The present study tests these predictions in human neural activity using EEG, focusing on construction-specific neural signatures.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Whether construction-level information emerges primarily at sentence-final positions during language processing.",
+      "evidence": "Construction-related activity was analyzed using time-frequency analysis, statistical feature extraction, and machine learning classification, revealing construction-specific neural signatures that emerge primarily at sentence-final positions.",
+      "section": "Methods and Results",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Whether pairwise classification can reliably differentiate between specific construction pairs, particularly ditransitive and resultative constructions.",
+      "evidence": "Pairwise classification further demonstrated reliable differentiation between specific construction pairs, particularly ditransitive and resultative constructions, while other pairs exhibited overlapping neural signatures.",
+      "section": "Results",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Whether the temporal emergence and similarity structure of neural effects observed in human EEG align with patterns previously observed in computational models.",
+      "evidence": "The temporal emergence and similarity structure of these neural effects closely mirror patterns previously observed in recurrent and transformer-based language models.",
+      "section": "Results",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Whether construction-specific neural signatures can be detected in human EEG signals.",
+      "evidence": "By directly comparing human electrophysiology with computational models, this work aims to provide converging evidence for the neural reality of constructions and offering a novel perspective on how form–meaning pairings are processed in the brain.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Whether constructional representations are psychologically real units of processing.",
+      "evidence": "Construction Grammar (CxG) posits that constructions themselves — not only lexemes — are psychologically real units of processing, but direct neural evidence for this claim remains scarce.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 8,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Whether constructional representations arise during predictive language processing.",
+      "evidence": "Constructional representations arise during integrative stages of processing, even in the absence of explicit syntactic supervision.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 9,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Whether constructional representations are encoded as distinct form-meaning mappings.",
+      "evidence": "Together, these findings provide converging evidence that linguistic constructions are neurally encoded as distinct form-meaning mappings, supporting core assumptions of Construction Grammar.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 10,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Whether constructional representations arise during integrative stages of processing.",
+      "evidence": "Constructional representations arise during integrative stages of processing, even in the absence of explicit syntactic supervision.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 11,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 91.99,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0591,
+    "context_similarity": 0.7845,
+    "avg_confidence": 0.7273,
+    "problem_count": 11
+  }
+}

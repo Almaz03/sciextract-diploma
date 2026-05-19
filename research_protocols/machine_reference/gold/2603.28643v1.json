@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Высокая стоимость и трудоёмкость традиционной разработки психологических шкал: необходимость привлечения экспертов, многократных ревизий и крупных пилотных исследований до начала психометрической оценки",
+      "evidence": "Traditional scale development typically requires a team of content experts to draft items, multiple rounds of review and revision, and large-scale pilot testing before psychometric evaluation can even begin — a process that can span months or years and cost tens of thousands of dollars (Fenn et al., 2020).",
+      "section": "Discussion",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие автоматизированного конвейера, объединяющего генерацию пунктов с помощью LLM и психометрическую структурную валидацию без участия человека (in silico)",
+      "evidence": "In AIGENIE, item content produced by LLMs (or by humans) is subjected to rigorous quantitative evaluation prior to any human data collection, enabling the development and structural validation of entire scales in silico.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Проблема избыточности (редундантности) пунктов в сгенерированных пулах: семантически перекрывающиеся пункты снижают качество шкалы",
+      "evidence": "UVA is used iteratively to detect and remove items with excessive semantic overlap. UVA identifies redundant item pairs or sets based on weighted topological overlap (wTO) within the network, retaining only the most unique representative from each redundant cluster.",
+      "section": "Introduction (Step 3 of pipeline)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Нестабильность структурных решений при психометрическом анализе: пункты, нестабильно прикреплённые к измерительным измерениям, подрывают валидность шкалы",
+      "evidence": "If an item is consistently assigned to the same dimension across the 100 resamples, it is considered stable; items that frequently shift between communities are considered unstable and removed.",
+      "section": "Introduction (Step 5 of pipeline)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Несоответствие структурной валидности in silico и эмпирической структурной валидности, полученной на реальных данных респондентов",
+      "evidence": "The original AI-GENIE paper demonstrated that in silico structural validity closely tracks empirical structural validity for the best-performing models (Russell-Lasalandra et al., 2024), but this correspondence should not be taken for granted in every application.",
+      "section": "Discussion — Limitations and Considerations",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Трудность разработки шкал для новых и слабо представленных конструктов, отсутствующих или редко встречающихся в обучающих данных LLM",
+      "evidence": "While AIA has received some growing research attention, it nonetheless lacks the robust literature presence of the 'Big Five.' In other words, this construct will likely be poorly represented in, or entirely absent from, the training data of many LLMs.",
+      "section": "Tutorial Overview",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Зависимость качества генерируемых пунктов от выбора модели LLM и стратегий промпт-инжиниринга, что затрудняет воспроизводимость и обобщаемость результатов",
+      "evidence": "Recent simulation work within the AI-GENIE framework has demonstrated that prompt engineering strategies can substantially influence the structural validity and redundancy of generated item pools, with effects that scale with model capability (Russell-Lasalandra and Golino, 2026). Although, model hyperparameter tuning is a far less important than model selection (Evstafev, 2025).",
+      "section": "Item Generation — Implicit Prompt Engineering",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Проблема повторяемости и однообразия в генерации пунктов LLM: модели без ограничений склонны повторять одни и те же идеи",
+      "evidence": "Typically, LLMs left unconstrained tend to regurgitate the same ideas over and over again. Adaptive prompting counteracts that tendency by making the model's output from previous iterations part of its input context.",
+      "section": "Item Generation — Implicit Prompt Engineering",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Нерешённая проблема оценки качества пунктов с помощью самих LLM (циркулярная оценка): использование LLM для оценки LLM-сгенерированных пунктов создаёт методологически порочный круг",
+      "evidence": "Additionally, AIGENIE avoids the issue of using an LLM to evaluate an LLM, which raises a whole host of potential red flags.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Противоречие между качеством генерации (облачные мощные модели) и требованиями конфиденциальности данных (локальный инференс без отправки контента на внешние серверы)",
+      "evidence": "Local models are best suited for situations where data privacy requirements prohibit sending item content to external servers... Models that run comfortably on typical machines (typically 7–13 billion parameters) are considerably less capable, and their generated items will generally be of lower quality.",
+      "section": "Installation and Setup — Install Local Model Support",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Отсутствие доступного инструментария для исследователей, желающих провести психометрическую валидацию уже существующих (не AI-генерированных) пулов пунктов без необходимости повторной генерации",
+      "evidence": "Not all researchers need AI-generated items, hence, the advent of GENIE. This function performs all the same reduction steps as AIGENIE without the LLM-generation step... The GENIE() function applies the full network psychometric evaluation pipeline (embedding, EGA, UVA, bootEGA) to any user-supplied set of items, without generating any new content.",
+      "section": "The GENIE Function",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Неопределённость оптимального выбора типа эмбеддингов (полные vs. разреженные) для психометрического анализа пунктов: разные матрицы эмбеддингов дают разное качество выявления структуры",
+      "evidence": "An EGA model is run on the full embedding matrix and a sparsified version of the matrix (in which only the most informative embedding dimensions are retained). The embedding type that corresponds to the EGA network with the best NMI is retained for all subsequent steps.",
+      "section": "Introduction (Step 4 of pipeline)",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Высокий порог входа в область психометрии сети и работы с LLM API для исследователей без технического опыта: отсутствие единого доступного инструментария",
+      "evidence": "By packaging state-of-the-art prompt engineering, text embedding, and network psychometric methods into an accessible R interface, AIGENIE lowers the barrier to entry for scale construction. This could lead to a broader and more diverse set of psychological assessments being available, particularly for constructs that are culturally specific, newly emerging, or otherwise underserved by existing instruments.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.89
+    }
+  ],
+  "paper": "2603.28643v1",
+  "title": "The Ultimate Tutorial for AI-driven Scale Development in Generative Psychometrics: Releasing AIGENIE from its Bottle",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 208.7,
+  "timestamp": "2026-04-12T01:24:36",
+  "authors": "Lara Russell-Lasalandra, Hudson Golino, Luis Eduardo Garrido, Alexander P. Christensen"
+}

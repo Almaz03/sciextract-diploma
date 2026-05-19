@@ -1,0 +1,38 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley.pdf",
+    "title": "ВЕСТНИК ЮГОРСКОГО ГОСУДАРСТВЕННОГО УНИВЕРСИТЕТА",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The quality of Information Extraction (IE) in specific domains using unsupervised neural models is not fully explored, highlighting a gap in applying advanced NLP techniques to specialized text analysis.",
+      "evidence": "Однако не до конца исследованы возможности качественного решения задач извлечения информации в отдельных предметных областях с применении нейросетевых моделей... обучаемых без учителя на больших текстовых корпусах.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To demonstrate the applicability of the unsupervised approach, the research aims to apply the method of entity type determination to texts from online job vacancies by comparing them to professional standards.",
+      "evidence": "Применимость метода определения четырех типов сущностей из текстов вакансий продемонстрирована на представительном текстовом корпусе вакансий и профессиональных стандартов.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 82.0,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2612,
+    "context_similarity": 0.2016,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

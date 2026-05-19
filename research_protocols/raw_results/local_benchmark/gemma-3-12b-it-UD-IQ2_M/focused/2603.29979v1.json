@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29979v1.pdf",
+    "title": "Structural Feature Engineering for Generative Engine Optimization: How Content Structure Shapes Citation Behavior",
+    "authors": [
+      "Junwei Yu; Mufeng Yang; Yepeng Ding; Hiroyuki Sato"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the challenge of adapting information discovery methods to leverage the capabilities of large language model (LLM)-powered generative engines, moving away from traditional link-based search.",
+      "evidence": "The proliferation of LLM-powered generative engines has fundamentally transformed information discovery from traditional link-based search",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 12.66,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0402,
+    "context_similarity": 0.8653,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

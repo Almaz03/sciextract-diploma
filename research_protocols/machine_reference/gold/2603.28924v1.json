@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Существующие датасеты для генерации гипотез ограничены одной предметной областью и не обеспечивают покрытия биомедицины, где потребность в автоматизации наиболее высока",
+      "evidence": "HypoGen [Li et al., 2025], the largest open dataset with reasoning traces, contains 5,500 records drawn exclusively from NeurIPS and ICLR computer science papers. No comparable resource exists for biomedical research, despite biomedicine being the field with the greatest need for automated hypothesis generation.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Датасеты для генерации гипотез не содержат явных пошаговых цепочек рассуждений, связывающих накопленные знания с новыми вкладами",
+      "evidence": "datasets like IdeaBench [Pu et al., 2025] and ResearchBench [Liu et al., 2025] provide paper-level metadata but do not capture the step-by-step reasoning process that connects prior knowledge to a new hypothesis.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Шаги рассуждений в существующих датасетах не привязаны к исходному тексту публикации, что делает невозможной проверку достоверности цепочки и выявление фабрикаций",
+      "evidence": "even where reasoning chains exist, individual steps are rarely linked back to source text, making it impossible to verify whether the chain reflects the paper's actual argument or is a plausible fabrication.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Лавинообразный рост числа научных публикаций создаёт информационное узкое место: отдельный исследователь не в состоянии синтезировать достаточный объём литературы для систематического выявления кросс-доменных инсайтов",
+      "evidence": "Over 2 million biomedical articles are indexed annually in PubMed, and the rate of AI/ML preprints on arXiv has grown exponentially... no individual researcher, reading perhaps 200–300 papers per year, can synthesize even a fraction of this literature broadly enough to identify cross-domain insights consistently.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Качество генерации гипотез LLM критически зависит от наличия структурированных обучающих данных с явными следами рассуждений, однако таких ресурсов высокого качества не хватает",
+      "evidence": "Models trained on structured reasoning traces (explicit step-by-step chains connecting prior knowledge to novel contributions) significantly outperform those trained on input-output pairs alone [Li et al., 2025]. NVIDIA's work on post-training data further shows that deeper, more detailed reasoning traces outperform diverse but shallow ones [NVIDIA, 2025]. These findings point to a clear data bottleneck: the field needs high-quality reasoning trace datasets, but existing resources are limited.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Неизвестно, являются ли паттерны научного рассуждения переносимыми между предметными областями или они специфичны для конкретной дисциплины",
+      "evidence": "The central question motivating Run 2b is whether scientific reasoning patterns transfer across domains... The mixed model, trained on half the in-domain data of each specialist, achieves 99.3% of CrossTrace-only performance on the CrossTrace test set... If cross-domain data provided no transferable signal, halving the in-domain training examples should produce measurable degradation.",
+      "section": "Results / Section 5.5",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Базовые LLM без дообучения не способны генерировать структурированные гипотезы в требуемом формате и не умеют декомпозировать исследовательский пробел на верифицируемые шаги",
+      "evidence": "The baseline Qwen2.5-7B-Instruct model produces outputs with 0% structural compliance; it does not generate text in the expected format... The baseline produces a single unstructured paragraph that restates the prompt context and offers a generic suggestion... without identifying a specific gap, decomposing the reasoning into steps, or grounding claims in prior work.",
+      "section": "Results / Section 5.3; Analysis / Section 6.3",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Существующие системы для автоматической генерации гипотез (агентные пайплайны) не предоставляют переиспользуемых обучающих датасетов и не являются инфраструктурой для обучения моделей",
+      "evidence": "These systems operate at inference time, generating hypotheses through multi-agent coordination and retrieval. They do not release reusable training data. CrossTrace occupies a different niche: it is training-time data infrastructure. Where agent systems improve hypothesis generation by scaling inference compute, CrossTrace improves it by providing structured supervision that teaches smaller models the form of scientific reasoning.",
+      "section": "Related Work / Section 2.2",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Трудно разграничить, обусловлен ли прирост качества модели кросс-доменным переносом рассуждений или простым увеличением объёма обучающих данных",
+      "evidence": "Comparing Run 1 (1,180 records) and Run 2b (4,720 records) isolates the effect of domain mixing. Run 2b has four times more training data, which could explain its improvement through scale alone... The comparison between Run 1 and Run 2b conflates cross-domain transfer with increased data volume.",
+      "section": "Analysis / Section 6.1",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствует единая таксономия паттернов научных открытий, позволяющая анализировать и сравнивать стратегии рассуждений в разных предметных областях",
+      "evidence": "I define a taxonomy of eight recurring discovery patterns observed in scientific reasoning, drawing on Swanson's literature-based discovery [Swanson, 1986] and empirical observation from my extraction process.",
+      "section": "Dataset / Section 3.3",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Цепочки рассуждений в существующих датасетах представляют собой нарративные параграфы, а не верифицируемые пошаговые структуры, пригодные для автоматической проверки",
+      "evidence": "CrossTrace builds directly on this schema but extends it with (a) step-level reasoning traces instead of narrative paragraphs, (b) source-text grounding for each step, (c) biomedical and cross-domain coverage, and (d) a discovery pattern taxonomy.",
+      "section": "Related Work / Section 2.1",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Автоматические метрики оценки сгенерированных гипотез несовместимы между собой, что делает невозможным сравнение результатов разных исследований",
+      "evidence": "My LLM-as-judge IAScore is not comparable to HypoGen's IdeaMatcher-based metric [Li et al., 2025], which reports 0.6746; the two frameworks use different scoring methodologies and different base models... so absolute scores cannot be compared across studies.",
+      "section": "Experimental Setup / Section 4.5; Limitations / Section 7",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Систематическая предвзятость, вносимая единственной моделью-экстрактором и единственным аннотатором, угрожает воспроизводимости и надёжности датасета",
+      "evidence": "All reasoning traces were extracted by a single model (Claude Sonnet 4), introducing systematic biases in which reasoning patterns are identified and how they are articulated... the extraction pipeline relies on a single annotator's validation. While human review of 150 stratified records identified no fabricated steps and 99.7% grounding accuracy, these results may be subject to confirmation bias, and inter-annotator agreement cannot be established from a single reviewer.",
+      "section": "Limitations / Section 7",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Генерируемые модели гипотезы подвержены двум специфическим режимам отказа: domain drift (смещение к обобщённым формулировкам) и mechanism substitution (подмена конкретного механизма правдоподобным, но неверным)",
+      "evidence": "Qualitative analysis of the ratings reveals two failure modes: (1) domain drift, where the model shifts the hypothesis away from the paper's specific contribution toward a more generic version; and (2) mechanism substitution, where the model replaces the ground truth's specific technical mechanism with a plausible but unfaithful alternative. Both failure modes are more pronounced in AI/ML and cross-domain outputs.",
+      "section": "Results / Section 5.6",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Цепочки рассуждений в научных публикациях представляют собой post-hoc нарративы оправдания, а не реальные когнитивные процессы открытия, что ограничивает обучающую ценность таких данных",
+      "evidence": "the reasoning traces represent justification narratives (post-hoc rational accounts constructed for publication) rather than actual cognitive discovery processes. This limitation is shared by all work in this space [Li et al., 2025, Pu et al., 2025, Liu et al., 2025].",
+      "section": "Limitations / Section 7",
+      "type": "secondary",
+      "confidence": 0.88
+    }
+  ],
+  "paper": "2603.28924v1",
+  "title": "CrossTrace: A Cross-Domain Dataset of Grounded Scientific Reasoning Traces for Hypothesis Generation",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 270.09,
+  "timestamp": "2026-04-12T01:25:39",
+  "authors": "Andrew Bouras, OMS-II Research Fellow"
+}

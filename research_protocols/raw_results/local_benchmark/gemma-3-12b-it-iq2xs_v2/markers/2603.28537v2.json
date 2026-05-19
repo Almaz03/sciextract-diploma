@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28537v2.pdf",
+    "title": "Training data generation for context-dependent rubric-based short answer grading",
+    "authors": [
+      "Pavel Šindelář; Dávid Slivka; Christopher Bouma; Filip Prášil; Ondřej Bojar"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research team has access to a dataset from the Programme for International Student Assessment (PISA) test, but this access is limited by a non-disclosure agreement, preventing publication or sharing of the data.",
+      "evidence": "However, because access to this dataset is bound by a non-disclosure agreement, it cannot be published or shared directly.",
+      "section": "2",
+      "type": "primary",
+      "marker": "however",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 25.9,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0779,
+    "context_similarity": 0.7122,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

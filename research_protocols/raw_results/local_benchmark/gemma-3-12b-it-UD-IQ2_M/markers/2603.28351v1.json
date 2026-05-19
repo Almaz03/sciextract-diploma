@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a gap in evaluating subjectivity in NLP models, specifically when outputs reflect diverse perspectives. Current evaluation practices struggle to balance conciseness and detail in representing these perspectives, and existing metrics are not directly applicable to free-text generation.",
+      "evidence": "Here, it should strike a balance between being concise and detailed according to user preference.",
+      "section": "Practical considerations",
+      "type": "primary",
+      "marker": "should strike a balance",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 23.64,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0665,
+    "context_similarity": 0.6991,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

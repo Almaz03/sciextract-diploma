@@ -1,0 +1,38 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley.pdf",
+    "title": "ВЕСТНИК ЮГОРСКОГО ГОСУДАРСТВЕННОГО УНИВЕРСИТЕТА",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is to experimentally evaluate an approach for determining the type of entity described in natural language text using neural network models trained without supervision on large text corpora.",
+      "evidence": "Целью исследования является экспериментальная оценка подхода к определению типа сущности, описываемой фрагментом текста на естественном языке, с помощью нейросетевых моделей, обученных без учителя на больших текстовых корпусах.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The research aims to apply neural network language models to entity extraction from text without requiring laborious manual annotation of a corpus for classifier training or writing complex rule systems.",
+      "evidence": "Новизна исследования заключается в применении подходов на основе использования нейросетевых моделей языка в задаче извлечения сущностей из текста, не требующей трудоемкой ручной разметки корпуса для обучения классификаторов или написания сложной системы правил (без применения rule-based подходов).",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 55.3,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0208,
+    "context_similarity": 0.2731,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

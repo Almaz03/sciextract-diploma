@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30040v1.pdf",
+    "title": "Automatic Identification of Parallelizable Loops Using Transformer-Based Source Code Representations",
+    "authors": [
+      "Izavan dos S. Correia; Henrique C. T. Santos; Tiago A. E. Ferreira"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "{'problem': 'The central problem addressed by this paper is to automatically identify loops that can be safely parallelized on modern multi-core architectures. This involves developing a method to distinguish parallelizable loops from those that are undefined.', 'evidence': 'Automatic parallelization remains a challenging problem in software engineering, particularly in identifying code regions where loops can be safely executed in parallel on modern multi-core architectures.', 'section': 'Introduction', 'type': 'primary'}",
+      "id": 1,
+      "confidence": 0.6,
+      "evidence": "",
+      "section": "unknown",
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 23.48,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1332,
+    "context_similarity": 0.8421,
+    "avg_confidence": 0.6,
+    "problem_count": 1
+  }
+}

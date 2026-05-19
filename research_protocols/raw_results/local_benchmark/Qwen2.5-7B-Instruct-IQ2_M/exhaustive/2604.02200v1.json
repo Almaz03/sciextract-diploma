@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02200v1.pdf",
+    "title": "Towards Position-Robust Talent Recommendation via Large Language Models",
+    "authors": [
+      "Silin Du; Hongyan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Improving the efficiency of talent recruitment has become a major research focus.",
+      "evidence": "Therefore, improving the efficiency of talent recruitment has become a major research focus.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Mitigating position-related biases in listwise recommendation tasks is necessary.",
+      "evidence": "Hence, there is a strong need to explore the existence of these biases as well as strategies to mitigate them.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Evaluating and mitigating biases in LLM-based job recommenders is required.",
+      "evidence": "We also propose a method to evaluate both position bias and token bias in listwise recommendation tasks. We also design training-free debiasing methods to further improve recommendation performance.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Mitigating the position bias and token bias in LLMs for talent recommendation.",
+      "evidence": "In addition, we decomposed the observed bias patterns into position bias and token bias, and developed evaluation methods to detect biases as well as training-free debiasing methods.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 28.16,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0508,
+    "context_similarity": 0.8335,
+    "avg_confidence": 0.6375,
+    "problem_count": 4
+  }
+}

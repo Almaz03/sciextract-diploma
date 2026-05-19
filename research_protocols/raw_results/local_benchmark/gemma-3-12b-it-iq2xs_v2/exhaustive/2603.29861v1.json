@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29861v1.pdf",
+    "title": "Towards Empowering Consumers through Sentence-level Readability Scoring in German ESG Reports",
+    "authors": [
+      "Benjamin Josef Schüßler; Jakob Prange"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To address the need for reliable access to information about sustainability, companies publish ESG reports, but are these reports written clearly enough?",
+      "evidence": "To address this need, companies began publishing so called Environmental, Social, and Governance (ESG) reports, both voluntarily and forced by law. But are they written clearly enough?",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How can we automatically assess readability in German ESG reports, focusing on sentence-level readability rather than document-level measures?",
+      "evidence": "We aim to answer two questions: RQ2: How to model sentence-level readability?",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How readable are German sustainability reports?",
+      "evidence": "We aim to answer two questions: RQ1: How readable are German sustainability reports?",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can we model sentence-level readability?",
+      "evidence": "We aim to answer two questions: RQ2: How to model sentence-level readability?",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "What are the factors influencing consumer empowerment through ESG reporting?",
+      "evidence": "In this work, we focus on clarity as a fundamental requirement for consumer accessibility, and evaluate automatic readability scorers against the judgments of layperson readers.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 55.72,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0393,
+    "context_similarity": 0.7841,
+    "avg_confidence": 0.76,
+    "problem_count": 5
+  }
+}

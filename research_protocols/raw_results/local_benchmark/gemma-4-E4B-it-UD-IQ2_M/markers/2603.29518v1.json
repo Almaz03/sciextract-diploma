@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29518v1.pdf",
+    "title": "Impact of enriched meaning representations for language generation in dialogue tasks: A comprehensive exploration of the relevance of tasks, corpora and metrics",
+    "authors": [
+      "Alain Vázquez; Maria Inés Torres"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The existing literature lacks a comprehensive comparative analysis of how different Meaning Representations (MRs) affect generation quality across various domains and datasets, and how different evaluation metrics (lexical vs. semantic) perform.",
+      "evidence": "To the best of our knowledge, this is the first study on dialogue NLG, implementing a comparative analysis of the impact of MRs on the generation quality across domains, corpora characteristics and the metrics used to evaluate these generations.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "marker": "To the best of our knowledge",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 93.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.153,
+    "context_similarity": 0.7576,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

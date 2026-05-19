@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29892v1.pdf",
+    "title": "FLEURS-Kobani: Extending the FLEURS Dataset for Northern Kurdish",
+    "authors": [
+      "Daban Q. Jaff; Mohammad Mohammadamini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The FLEURS benchmark does not include Northern Kurdish, leaving it underrepresented in widely used benchmarking suites.",
+      "evidence": "However, while the FLEURS benchmark includes Central Kurdish (ISO 639-3 CKB), it does not include Northern Kurdish, leaving it underrepresented in widely used benchmarking suites.",
+      "section": "Building on this idea, FLEURS (Conneau et al., 2022) extends the FLORES evaluation benchmark by adding the speech modality. FLEURS is designed not as a single-task corpus but as a benchmark dataset for few-shot learning that can be used for multiple speech processing tasks, including automatic speech recognition (ASR), Spoken Language Identification, Speech-to-Speech Translation (S2ST) and Speech-to-TextTranslation (S2TT) tasks (Conneau et al., 2022).",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a need for benchmarking core speech technologies such as ASR, S2TT, and S2ST for Northern Kurdish.",
+      "evidence": "The FLEURS-Kobani dataset helps address a key resource gap by enabling benchmarking of core speech technologies such as ASR, speech-to-text translation (S2TT), and Speech-to-Speech Translation (S2ST) for Northern Kurdish.",
+      "section": "This paper introduced FLEURS-Kobani, a speech extension of FLEURS for Northern Kurdish (Kurmanji; KMR). The dataset helps address a key resource gap by enabling benchmarking of core speech technologies such as ASR, speech-to-text translation (S2TT), and Speech-to-Speech Translation (S2ST) for Northern Kurdish.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 32.96,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0221,
+    "context_similarity": 0.8768,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

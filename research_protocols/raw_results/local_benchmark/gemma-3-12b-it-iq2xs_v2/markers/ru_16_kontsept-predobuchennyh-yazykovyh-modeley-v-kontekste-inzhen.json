@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen.pdf",
+    "title": "",
+    "authors": [
+      "-"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the application of pretrained language models, particularly BERT, for knowledge representation and reasoning. The author suggests that the potential of BERT remains largely unexplored, specifically in improving and augmenting models for specific tasks, and that the computational resources required for BERT training and fine-tuning limit its widespread adoption.",
+      "evidence": "В настоящей статье был приведен и рассмотрен ряд новейших исследований, связанных с вопросом применения языковых моделей в качестве баз знаний. Полученные в рамках этих исследований результаты дают основания полагать, что эта тема отнюдь не исчерпана и заслуживает дальнейшего развития.",
+      "section": "Conclusion",
+      "type": "primary",
+      "marker": "отнюдь не исчерпана",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 60.28,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1642,
+    "context_similarity": 0.7455,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

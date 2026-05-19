@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29678v1.pdf",
+    "title": "View-oriented Conversation Compiler for Agent Trace Analysis",
+    "authors": [
+      "Lvmin Zhang; Maneesh Agrawala"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How does changing the message format from raw JSONL to VCC-compiled views affect context learning performance in AI systems, especially in complex scenarios like coding agent traces?",
+      "evidence": "The experiment shows that replacing only the reflector’s input format—from raw JSONL to VCC-compiled views—yields higher pass rates, lower token consumption, and more concise learned memory across three model configurations on AppWorld, with the three metrics improving simultaneously rather than trading off.",
+      "section": "Context Learning Infrastructure",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Why does changing the message format from raw JSONL to VCC-compiled views improve learning performance across three metrics—pass rates, token consumption, and memory conciseness?",
+      "evidence": "The experiment changes nothing about the learning algorithm, the model, or the task set; the only difference is how the trace is presented. That this single substitution moves all three metrics in the same direction suggests that message format is not an incidental implementation choice but a load-bearing component of context learning infrastructure.",
+      "section": "Message Format Impact",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can this approach be generalized to other agent benchmarks and additional trajectory-learning methods?",
+      "evidence": "The current evaluation is limited to AppWorld; extending to other agent benchmarks—SWE-bench [17], TAU-bench [53], WebArena [61], AgentBench [25]—and to additional trajectory-learning methods remains an open direction.",
+      "section": "Generalization",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 46.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1853,
+    "context_similarity": 0.73,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

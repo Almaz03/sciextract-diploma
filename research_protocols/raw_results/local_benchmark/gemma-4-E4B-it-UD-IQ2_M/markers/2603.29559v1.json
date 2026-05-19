@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29559v1.pdf",
+    "title": "When Can We Trust LLM Graders? Calibrating Confidence for Automated Assessment",
+    "authors": [
+      "Robinson Ferrer; Damla Turgut; Zhongzhou Chen; Shashank Sonkar"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research gap is the lack of reliable confidence calibration in Large Language Models (LLMs). Specifically, LLMs often exhibit systematic overconfidence, meaning they cannot reliably indicate when their grading decisions are trustworthy. This poor calibration prevents principled decisions about when an LLM's output can be trusted, necessitating methods to predict the LLM's likelihood of being correct.",
+      "evidence": "Unfortunately, modern neural networks tend to be poorly calibrated, often exhibiting systematic overconfidence [14], and this problem persists in LLMs [35].",
+      "section": "Introduction/Background",
+      "type": "primary",
+      "marker": "poorly calibrated",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 67.02,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2152,
+    "context_similarity": 0.6488,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

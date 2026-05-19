@@ -1,0 +1,108 @@
+{
+  "problems": [
+    {
+      "problem": "Фрагментация аналитического конвейера в производстве: обнаружение аномалий, причинно-следственный вывод и анализ первопричин рассматриваются как изолированные этапы, что ограничивает масштабируемость и интерпретируемость",
+      "evidence": "Traditional analytics pipelines often treat anomaly detection, causal inference, and root-cause analysis as isolated stages, limiting scalability and explainability. [...] traditional analytic pipelines treat anomaly detection, causal discovery, and decision-making as isolated stages. Sensors feed black-box models, experts interpret alerts, and interventions occur in an ad hoc manner, leading to delayed diagnosis, limited traceability, and reduced operator trust.",
+      "section": "Abstract / Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие единой стандартизированной мультиагентной платформы для каузальной диагностики в промышленности, интегрирующей предобработку данных, доменные правила, прозрачность, операторский контроль и расширяемость",
+      "evidence": "current industrial copilots and diagnostic platforms lack a unified, standards-based, multi-agent framework that (i) integrates preprocessing and multi-modal data, (ii) constrains causal analysis with domain rules, (iii) produces transparent and explainable results, (iv) supports operator-driven selection, review, and replanning at runtime, and (v) enables easy extensibility to new use cases and manufacturing tasks.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Сложность анализа первопричин (RCA) из-за мультимодальных и неполных производственных данных",
+      "evidence": "Reliable root cause analysis (RCA) remains difficult due to multimodal and incomplete production data (Kuo et al. 2021; Pietsch et al. 2024)",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Частично известные и контекстно-зависимые причинно-следственные отношения в производственных процессах",
+      "evidence": "partially known and context-dependent causal relationships (Ko et al. 2023; Pearl 2019)",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Необходимость создания объяснимых, аудируемых систем с участием оператора в контуре управления для обеспечения безопасности и подотчётности",
+      "evidence": "the need for explainable, auditable, operator-in-the-loop systems that ensure safety and accountability (Sofianidis et al. 2021; Trivedi et al. 2024)",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие модульных, интероперабельных и компонуемых архитектур для масштабного промышленного развёртывания мультиагентных систем",
+      "evidence": "Large-scale deployment requires modular, interoperable, and composable architectures to support robust integration in industrial pipelines (Ribeiro and Gomes 2021)",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Ограниченная расширяемость существующих промышленных копайлотов и отсутствие в них семантического контекста, доменных априорных знаний и нейросимволического рассуждения",
+      "evidence": "These systems demonstrate the feasibility of integrating multi-agent coordination and reasoning in industrial settings but remain limited in extensibility and in incorporating semantic context, domain priors, and neurosymbolic reasoning.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Существующие промышленные копайлоты сосредоточены на изолированных компонентах (прогнозировании отказов или RCA) и не обеспечивают единого сквозного конвейера с нейросимволическим рассуждением и операторской валидацией",
+      "evidence": "existing copilots primarily focus on task automation, fault prediction, or isolated RCA components. They often lack an integrated framework that unifies data preprocessing, anomaly detection, causal discovery, and RCA within a cohesive agentic architecture. Current systems provide limited support for neurosymbolic reasoning and operator-driven validation.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Наличие ложных корреляций при построении каузальных графов без учёта доменных ограничений и физической плаузибельности",
+      "evidence": "The Causal Discovery Agent uses them to filter candidate edges from PC and GES, retaining only rule-consistent relationships, which reduces spurious correlations and yields causal graphs that are physically plausible and aligned with operators' mental models of the line.",
+      "section": "Knowledge Representation and Semantics",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Недостаточная полнота (recall) атрибуции первопричин алгоритмом ProRCA: значительная доля аннотированных причин остаётся неидентифицированной",
+      "evidence": "PRORCA frequently surfaces at least one correct causal variable near the top of its ranking, but still misses a non-trivial fraction of annotated causes, leaving room for improving recall while preserving its relatively sharp rankings.",
+      "section": "Results and Evaluation",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Обеспечение сквозной задержки (latency) в реальном времени при производственных масштабах данных и требования к почти линейной масштабируемости",
+      "evidence": "Runtime experiments report end-to-end latency of 50–60 s per diagnostic workflow with near-linear scalability (R2=0.97), confirming real-time readiness. [...] maintaining latency control under real-time production constraints.",
+      "section": "Abstract / Pathway to Deployment",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Обеспечение протокольной интероперабельности при интеграции агентного рассуждения в гетерогенные производственные системы, критически важные для безопасности",
+      "evidence": "These include ensuring protocol interoperability across heterogeneous systems, calibrating operator trust through explainable outputs, and maintaining latency control under real-time production constraints.",
+      "section": "Pathway to Deployment",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Калибровка доверия оператора к системе через интерпретируемые выходные данные в условиях реального производственного развёртывания",
+      "evidence": "calibrating operator trust through explainable outputs",
+      "section": "Pathway to Deployment",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Переносимость семантических знаний и правил при онбординге новых производственных линий без изменения архитектуры системы",
+      "evidence": "Onboarding a new manufacturing line requires (i) ingesting its process topology and stage ordering into the process graph schema, (ii) populating the variable catalog with descriptions and type labels, and (iii) eliciting a small number of control/observation and order rules from domain experts. Once registered, these artifacts are consumable by agents and planners without architectural changes, allowing semantic grounding and knowledge-infused causal discovery to carry over across lines and sites.",
+      "section": "Knowledge Representation and Semantics",
+      "type": "secondary",
+      "confidence": 0.87
+    }
+  ],
+  "paper": "2603.29755v1",
+  "title": "CausalPulse: An Industrial-Grade Neurosymbolic Multi-Agent Copilot for Causal Diagnostics in Smart Manufacturing",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 848.6,
+  "timestamp": "2026-04-12T01:35:44",
+  "authors": "Chathurangi Shyalika, Utkarshani Jaimini, Cory Henson, Amit Sheth"
+}

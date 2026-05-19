@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy.pdf",
+    "title": "Шаблон оформления статьи для публикации в электронном научно-образовательном и прикладном журнале «Инженерный вестник Дона»",
+    "authors": [
+      "Инженерный вестник Дона"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of incorporating Conditional Random Fields (CRF) into a bidirectional recurrent neural network architecture for named entity recognition.",
+      "evidence": "Также описано условное случайное поле. В том числе рассматриваются...а также приведена схема архитектуры двунаправленной рекуррентной нейронной сети с CRF.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper explores vector representations, including the ELMo model and bidirectional language models, as a means to improve natural language processing tasks.",
+      "evidence": "В том числе рассматриваются векторные представление в виде модели ELMo, двунаправленная языковая модель и ее тонкая настройка...",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 30.38,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0464,
+    "context_similarity": 0.2097,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29651v1.pdf",
+    "title": "Semantic Interaction for Narrative Map Sensemaking: An Insight-based Evaluation",
+    "authors": [
+      "Brian Felipe Keith-Norambuena; Fausto German; Eric Krokos; Sarah Joseph; Chris North"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "empirical evaluations of SI frameworks for narrative map extraction remain limited.",
+      "evidence": "However, while SI frameworks for narrative map extraction have been proposed, empirical evaluations of their effectiveness in supporting real sensemaking tasks remain limited. Understanding how analysts actually use SI capabilities, what strategies they develop and whether SI leads to better analytical outcomes requires user studies.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "differences between the map conditions were not statistically significant but showed large effect sizes (𝑑> 0.8), suggesting that the study was underpowered to detect them.",
+      "evidence": "Differences between the map conditions were not statistically significant but showed large effect sizes (𝑑> 0.8), suggesting that the study was underpowered to detect them.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "qualitative insights into how analysts use SI for narrative refinement are needed.",
+      "evidence": "The rest of this paper is organized as follows. We review related work in Section 2 and describe the SI-enabled narrative map system in Section 3. Section 4 presents the design of the user study, followed by the results in Section 5. We discuss implications and limitations in Section 6 and conclude in Section 7.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "the relationship between perceived system responsiveness and model trust merits further investigation, potentially through integration with explainability approaches.",
+      "evidence": "Additionally, the observed pattern of trust ratings suggests that the relationship between perceived system responsiveness and model trust merits further investigation, potentially through integration with explainability approaches.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 31.6,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0234,
+    "context_similarity": 0.903,
+    "avg_confidence": 0.7125,
+    "problem_count": 4
+  }
+}

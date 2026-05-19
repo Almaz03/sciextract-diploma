@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29221v1.pdf",
+    "title": "SiPaKosa: A Comprehensive Corpus of Canonical and Classical Buddhist Texts in Sinhala and Pali",
+    "authors": [
+      "Ranidu Gurusinghe; Nevidu Jayatilleke"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The field of computational linguistics remains significantly under-resourced in terms of structured religious corpora.",
+      "evidence": "While the importance of the universal sharing of knowledge is highlighted, the field of computational linguistics remains significantly under-resourced in terms of structured religious corpora (Hutchinson, 2024).",
+      "section": "1",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Digitisation of historical texts presents challenges including difficulty of OCR on degraded copies, inconsistency of spelling and orthography over the centuries, and limited research on OCR for Sinhala script.",
+      "evidence": "The digitisation of historical texts presents several significant challenges. These include the difficulty of OCR on degraded copies, the inconsistency of spelling and orthography over the centuries (Jayatilleke and de Silva, 2025a), and the limited research that has been conducted on OCR for scanned documents and images featuring text written in the Sinhala script (De Silva, 2026).",
+      "section": "1",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The lack of large-scale Sinhala and Pali corpora hinders the development of domain-adapted language models and information retrieval systems for Buddhist scholarship.",
+      "evidence": "This corpus supports the pretraining of domain-adapted language models, facilitates historical language analysis, and aids in the development of information retrieval systems for Buddhist scholarship...",
+      "section": "1",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The difficulty of accurately classifying language (Sinhala, Pali, Mixed) within Buddhist texts.",
+      "evidence": "Buddhist texts frequently mix Sinhala and Pali within sentences, making strict language separation imperfect.",
+      "section": "1",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The absence of advanced language classification models to identify Sanskrit text in the documents.",
+      "evidence": "Additionally, this study did not explore potential Sanskrit text in these documents due to the absence of advanced language classification models.",
+      "section": "1",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need for manual post-processing to correct OCR errors and normalize historical spelling variations in classical Sinhala.",
+      "evidence": "Although the OCR extraction pipeline achieved an average character-level confidence of 99.8% across all processed pages, no manual post-processing was conducted on the extracted text... Consequently, such errors and orthographic inconsistencies may persist in the corpus.",
+      "section": "1",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Copyright restrictions exclude scholarly works published after the 1950s, potentially missing modern interpretations and contemporary Buddhist scholarship.",
+      "evidence": "Copyright restrictions exclude scholarly works published after the 1950s, potentially missing modern interpretations and contemporary Buddhist scholarship.",
+      "section": "1",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 111.23,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0261,
+    "context_similarity": 0.9042,
+    "avg_confidence": 0.6571,
+    "problem_count": 7
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29617v1.pdf",
+    "title": "Convergent Representations of Linguistic Constructions in Human and Artificial Neural Systems",
+    "authors": [
+      "Pegah Ramezani; Thomas Kinfe; Andreas Maier; Achim Schilling; Patrick Krauss"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Understanding whether human neural activity differentiates between specific Argument Structure Constructions (ASCs) during sentence comprehension.",
+      "evidence": "The present study addresses this gap by investigating whether human EEG signals differentiate between four ASCs — transitive, ditransitive, caused-motion, and resultative — during naturalistic auditory sentence comprehension.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Determining the temporal emergence and similarity structure of neural responses to ASCs.",
+      "evidence": "The results reveal construction-specific neural signatures that emerge primarily at sentence-final positions, where argument structure information becomes fully disambiguated, and are most prominent in the alpha frequency band.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Evaluating the correspondence between neural and computational representations of ASCs.",
+      "evidence": "By directly comparing human electrophysiology with computational models, this work aims to provide converging evidence for the neural reality of constructions and offering a novel perspective on how form–meaning pairings are processed in the brain.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 26.15,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.042,
+    "context_similarity": 0.7568,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

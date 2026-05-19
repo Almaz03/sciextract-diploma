@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29902v1.pdf",
+    "title": "ATP-Bench: Towards Agentic Tool Planning for MLLM Interleaved Generation",
+    "authors": [
+      "Yinuo Liu; Zi Qian; Heng Zhou; Jiahao Zhang; Yajie Zhang; Zhihang Li; Mengyu Zhou; Erchao Zhao; Xiaoxi Jiang; Guanjun Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Current state-of-art MLLMs struggle with coherent tool planning, displaying notable differences in tool-use behavior when performing interleaved generation.",
+      "evidence": "Experiments on 10 state-of-the-art MLLMs show that current systems still struggle with coherent tool planning, and display notable differences in tool-use behavior.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a need for a principled foundation and evaluation framework (MAM) that can assess tool-call precision, missed images, and response quality without requiring ground truth or end-to-end execution.",
+      "evidence": "We further propose MAM, a Multi-Agent MLLM-as-a-Judge framework that disentangles tool-call precision, missed images, and response quality without requiring ground truth or end-to-end execution.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The research requires a unified benchmark (ATP-Bench) that integrates hybrid image sourcing and dual query types under expert-annotated visual-critical intents.",
+      "evidence": "We introduce ATP-Bench, the first benchmark that unifies hybrid image sourcing and dual query types under expert-annotated visual-critical intents.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 94.84,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1599,
+    "context_similarity": 0.8344,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

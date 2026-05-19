@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28537v2.pdf",
+    "title": "Training data generation for context-dependent rubric-based short answer grading",
+    "authors": [
+      "Pavel Šindelář; Dávid Slivka; Christopher Bouma; Filip Prášil; Ondřej Bojar"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is overcoming the lack of access to highly restricted, high-quality domain-specific data (like PISA answers) by developing methods to generate large-scale, confidential proxy datasets that can be used to train robust NLP models.",
+      "evidence": "Access to high-quality domain-specific data is commonly one of the biggest obstacles in natural language research, especially for under-explored tasks. ... To address these issues and stay within the bounds of our non-disclosure agreement, we decided to use the confidential data to generate an open proxy dataset to be used instead.",
+      "section": "1.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 56.7,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.283,
+    "context_similarity": 0.7353,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29466v1.pdf",
+    "title": "An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms",
+    "authors": [
+      "Nils Grünefeld; Jes Frellsen; Christian Hardmeier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Contemporary Large Language Models (LLMs) lack a built-in mechanism to assess when their predictions may be unreliable, meaning they invariably deliver outputs with the same authoritative tone regardless of whether their training provides adequate foundation for the claims they make.",
+      "evidence": "A fundamental requirement is the ability to assess when a model’s predictions may be unreliable, yet contemporary LLMs provide no built-in mechanism for distinguishing what they know from what they do not, invariably delivering outputs with the same authoritative tone regardless of whether their training provides adequate foundation for the claims they make",
+      "section": "Introduction/Background",
+      "type": "primary",
+      "marker": "no built-in mechanism",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 72.36,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1479,
+    "context_similarity": 0.8523,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

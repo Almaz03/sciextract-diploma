@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_05_metody-izvlecheniya-informatsii-iz-teksta.pdf",
+    "title": "ВЕС ТНИ К П ЕР МСК О ГО  У НИ ВЕР СИ Т ЕТ А",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "{'problem': 'The central research problem is to develop methods for automatically extracting knowledge from unstructured text, particularly focusing on the challenges of identifying named entities and temporal relationships within text.', 'evidence': 'Существуют достаточно хорошие решения в случае точного указания дат, а также при наличии взаимоисключающих фактов. Но в реальных текстах временные границы часто задаются нечетко (\"в детстве\", \"в старости\" и т.д.).', 'section': 'Заключение', 'type': 'primary'}",
+      "id": 1,
+      "confidence": 0.6,
+      "evidence": "",
+      "section": "unknown",
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 29.48,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0645,
+    "context_similarity": 0.3605,
+    "avg_confidence": 0.6,
+    "problem_count": 1
+  }
+}

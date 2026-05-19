@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29353v1.pdf",
+    "title": "Nomad: Autonomous Exploration and Discovery",
+    "authors": [
+      "Bokang Jia; Samta Kamboj; Satheesh Katipomu; Seung Hun Han; Neha Sengupta; Andrew Jackson"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The value extracted from a corpus is often bounded by the analyst’s initial framing rather than by the information present in the corpus itself, and existing systems are mainly organized around a user-specified task, query, or browsing goal, which is not sufficient for autonomous discovery.",
+      "evidence": "However, these systems are still mainly organized around a user-specified task, query, or browsing goal. This framing is appropriate for question answering and deep research assistants, but it is not sufficient for autonomous discovery.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "however",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 18.15,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0465,
+    "context_similarity": 0.8016,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

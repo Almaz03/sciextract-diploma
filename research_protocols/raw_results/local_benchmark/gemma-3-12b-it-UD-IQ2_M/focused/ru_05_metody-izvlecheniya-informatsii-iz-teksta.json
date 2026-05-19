@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_05_metody-izvlecheniya-informatsii-iz-teksta.pdf",
+    "title": "ВЕС ТНИ К П ЕР МСК О ГО  У НИ ВЕР СИ Т ЕТ А",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the unresolved challenges in information extraction, specifically the automatic construction of knowledge bases from unstructured text.",
+      "evidence": "Despite the diversity of existing methods of information extraction from unstructured data, namely text corpora, key problems of information retrieval related to the automatic construction of knowledge bases have not yet been solved.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 23.52,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0466,
+    "context_similarity": 0.8808,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

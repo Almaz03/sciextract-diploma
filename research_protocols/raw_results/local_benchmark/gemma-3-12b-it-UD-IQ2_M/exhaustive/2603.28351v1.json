@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of evaluating subjectivity in NLP models, specifically how to balance conciseness and detail in representing diverse perspectives.",
+      "evidence": "Here, it should strike a balance between being concise and detailed according to user preference.",
+      "section": "Practical considerations.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The paper investigates how existing metrics can be adapted or extended to evaluate subjectivity in both classification and free-text generation settings.",
+      "evidence": "We discuss existing metrics and analyze how current evaluation practices relate to our desiderata in both classification and free-text generation settings.",
+      "section": "6.1 Existing Metrics",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The paper addresses the need to accurately predict subjectivity by representing disagreement through soft labels and measuring the distance between the original disagreement and the model's softmax distribution.",
+      "evidence": "Determining whether subjectivity is accurately predicted depends on how the model expresses it. When disagreement is represented through soft labels, the distance between the original disagreement and softmax distribution of the model is measured.",
+      "section": "6.1 Existing Metrics",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The paper addresses the challenge of measuring the variation in a single distribution using entropy (H) and assessing the model’s ability to capture human disagreement through correlation (Hcorr).",
+      "evidence": "To represent whether a single distribution has high or low variation, entropy H is used (Alies et al., 2025). To measure whether the model can capture human disagreement well, Uma et al. (2020) propose measuring the correlation between the entropy of the soft label and the softmax distribution (Hcorr).",
+      "section": "6.1 Existing Metrics",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper addresses the limitation of existing evaluation practices that do not account for the need to represent all perspectives.",
+      "evidence": "Note that this excludes the setting where the output of the model is distributional.",
+      "section": "Subjectivity Evaluation Practices",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The paper addresses the challenge of determining whether an online comment is offensive, which lacks a universally agreed notion.",
+      "evidence": "There is no universally agreed notion of offensiveness or hate speech (Vidgen et al., 2019; Fortuna et al., 2020; Leonardelli et al., 2021; Khurana et al., 2022).",
+      "section": "Subjectivity Evaluation Practices",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 82.43,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0472,
+    "context_similarity": 0.7531,
+    "avg_confidence": 0.7167,
+    "problem_count": 6
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28191v1.pdf",
+    "title": "DongYuan: An LLM-Based Framework for Integrative Chinese and Western Medicine Spleen-Stomach Disorders Diagnosis",
+    "authors": [
+      "Hua Li; Yingying Li; Xiaobin Feng; Xinyi Fu; Lifeng Dong; Qingfeng Yang; Yanzhe Chen; Xiaoju Feng; Zhidong Cao; Jianbin Guo; Yanru Du"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the lack of effective models capable of integrating the reasoning logic of traditional Chinese medicine (TCM) syndrome differentiation with Western medical (WM) disease diagnosis within the context of integrative Chinese and Western medicine (ICWM).",
+      "evidence": "While large language models (LLMs) offer new potential for medical applications, they face three major challenges in the context of integrative Chinese and Western medicine (ICWM): ... the absence of models capable of effectively integrating the reasoning logic of traditional Chinese medicine (TCM) syndrome differentiation with that of Western medical (WM) disease diagnosis",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The paper addresses the shortage of a standardized evaluation benchmark for ICWM diagnosis.",
+      "evidence": "…and the shortage of a standardized evaluation benchmark.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper addresses the need for high-quality ICWM datasets for spleen-stomach disorders.",
+      "evidence": "…a lack of high-quality data…To address these interrelated challenges, we propose DongYuan1, an ICWM spleen-stomach diagnostic framework. Specifically, three ICWM datasets (SSDF-Syndrome2, SSDF-Dialogue, and SSDF-PD) were curated to fill the gap in high-quality data for spleen-stomach disorders.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 52.92,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0242,
+    "context_similarity": 0.8054,
+    "avg_confidence": 0.8333,
+    "problem_count": 3
+  }
+}

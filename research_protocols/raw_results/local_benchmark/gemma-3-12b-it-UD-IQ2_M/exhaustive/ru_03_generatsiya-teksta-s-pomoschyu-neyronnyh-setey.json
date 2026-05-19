@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey.pdf",
+    "title": "Национальная ассоциация ученых (НАУ) # 90, 2023",
+    "authors": [
+      "Катя Басаранович"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The challenge of generating text using neural networks, particularly for non-standard user requests, remains largely unexplored.",
+      "evidence": "Это перспективное направление является самым малоизученным во всей линейке инструментов генерации текста.",
+      "section": "...",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Improving the quality of text generation requires developers to use post-training techniques, such as generative adversarial networks.",
+      "evidence": "Чтобы улучшить качество итоговой генерации, разработчик, помимо обычного обучения нейронной сети, может использовать также и «пост-обучение». В качестве примера можно привести генеративно-состязательную сеть, в которой генератором выступает обученная ранее модель.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The lack of strict determinism in text analysis using machine algorithms, due to the influence of errors on understanding.",
+      "evidence": "Поэтому строго детерминированный процесс анализа текста машиными алгоритмами отсутствует.",
+      "section": "...",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Training good language models requires significant computational power and large amounts of text data, limiting access to large companies.",
+      "evidence": "Обучение хороших языковых моделей требует невероятных мощностей и большого количества машинного времени. Всё это доступно только крупным компаниям.",
+      "section": "...",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to preprocess text using tokenization (splitting into semantic units) before feeding it to a neural network.",
+      "evidence": "Поскольку нейросеть не может воспринимать напрямую символы разработчику нужно заранее обработать текст перед тем, как подавать его на вход.",
+      "section": "...",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The goal of the research is to implement a text generation model that continues a phrase based on a corpus of texts using a programming language like Python.",
+      "evidence": "Цель исследования Реализация модели генерации текста, продолжающая по смыслу фразу на основе корпуса текстов с помощью языка программирования Python.",
+      "section": "...",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 85.14,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0335,
+    "context_similarity": 0.2805,
+    "avg_confidence": 0.65,
+    "problem_count": 6
+  }
+}

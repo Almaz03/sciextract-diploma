@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29654v1.pdf",
+    "title": "Concept frustration: Aligning human concepts and machine representations",
+    "authors": [
+      "Enrico Parisini; Christopher J. Soelistyo; Ahab Isaac; Alessandro Barp; Christopher R. S. Banerji"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Aligning human-interpretable concepts with the internal representations learned by modern machine learning systems remains a central challenge for interpretable AI.",
+      "evidence": "Aligning human-interpretable concepts with the internal representations learned by modern machine learning systems remains a central challenge for interpretable AI.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "There is a need for a reliable diagnostic for cases when the current ontology is inadequate in concept bottleneck models.",
+      "evidence": "recent work has addressed this by comparing supervised CBM concepts with unsupervised SAE features through geometric alignment in Euclidean space [21]. While foundational, such approaches rely on restrictive assumptions: that supervised concepts are statistically independent, that alignment should be assessed in a task-agnostic geometry and that particular parameter constraints (such as non-negativity of concept codes) are preserved. These assumptions are often violated in practice.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Detecting frustration requires a task-aligned geometry, rather than a Euclidean geometry, and that frustration degrades both performance and interpretability in CBMs.",
+      "evidence": "Together, these results provide a pathway for identifying hidden conceptual dimensions, that can fundamentally reorganise how supervised models, and even human overseers, reason about the world.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 31.59,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0286,
+    "context_similarity": 0.9063,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

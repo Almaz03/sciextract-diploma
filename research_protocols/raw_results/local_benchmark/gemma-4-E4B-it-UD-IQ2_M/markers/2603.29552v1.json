@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29552v1.pdf",
+    "title": "Bringing Up a Bilingual BabyLM: Investigating Multilingual Language Acquisition Using Small-Scale Models",
+    "authors": [
+      "Linda Zeng; Steven Y. Feng; Michael C. Frank"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "There is significant uncertainty regarding the optimal environments for multilingual acquisition. Existing evidence is limited to correlational studies, which inherently lack experimental control because it is impossible to control the quantity, content, and social context of linguistic input across individuals and languages.",
+      "evidence": "Many correlational studies address these questions, but it is surprisingly difficult to get definitive answers because children cannot be randomly assigned to be multilingual and data are typically not matched between languages.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "marker": "uncertainty/limited",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 64.27,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2275,
+    "context_similarity": 0.769,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

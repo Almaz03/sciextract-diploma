@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27820v1.pdf",
+    "title": "Improving Clinical Diagnosis with Counterfactual Multi-Agent Reasoning",
+    "authors": [
+      "Zhiwen You; Xi Chen; Aniket Vashishtha; Simo Du; Gabriel Erion-Barner; Hongyuan Mei; Hao Peng; Yue Guo"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Most existing LLM-based diagnostic agents reason over fixed clinical evidence without explicitly testing how individual findings support or weaken competing diagnoses, limiting the transparency, reliability, and clinical trust of their outputs.",
+      "evidence": "most existing LLM-based diagnostic agents reason over fixed clinical evidence without explicitly testing how individual findings support or weaken competing diagnoses, limiting the transparency, reliability, and clinical trust of their outputs.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Current LLM-based approaches fail to explicitly test whether a diagnosis remains valid under alternative assumptions, which is critical for ensuring that a diagnosis is both supported and internally consistent.",
+      "evidence": "most approaches reason over fixed clinical evidence without explicitly testing whether a diagnosis remains valid under alternative assumptions.",
+      "section": "Clinical diagnosis is a core medical decision-making task...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing LLM-based approaches do not explicitly verify how individual clinical findings contribute to diagnostic decisions, leading to reasoning that is difficult to audit.",
+      "evidence": "they typically rely on fixed interaction protocols and do not explicitly verify how individual clinical findings contribute to diagnostic decisions",
+      "section": "Existing LLM-based approaches to clinical diagnosis...",
+      "id": 3,
+      "confidence": 0.65,
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 110.27,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1783,
+    "context_similarity": 0.8589,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

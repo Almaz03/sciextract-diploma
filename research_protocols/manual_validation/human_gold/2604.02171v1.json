@@ -1,0 +1,55 @@
+{
+  "paper_id": "2604.02171v1",
+  "language": "en",
+  "title": "Do Lexical and Contextual Coreference Resolution Systems Degrade Differently under Mention Noise? An Empirical Study",
+  "authors": "Atilla Kaan Alkan, Felix Grezes, Jennifer Lynn Bartlett, Anna Kelbert, Kelly Lockhart, Alberto Accomazzi",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "software mentions — отдельный тип сущностей, но для них нет dedicated cross-document coreference treatment/benchmark.",
+      "problem_type": "benchmark_gap",
+      "evidence": "Software mentions, with their particular mix of proper names, versioned identifiers, and abbreviations, constitute a distinct entity type that has received no dedicated coreference treatment. SOMD 2026 thus serves as the first standardised benchmark for this task.",
+      "section": "Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "неясно, может ли simple fuzzy matching конкурировать с contextual embeddings.",
+      "problem_type": "method_limitation",
+      "evidence": "RQ1 Can a simple, unsupervised lexical baseline compete with a contextual embedding approach on cross-document software coreference? Given the high surface regularity of software names, we hypothesize that fuzzy string matching may constitute a strong baseline that is difficult to surpass without task-specific supervision.",
+      "section": "Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "lexical и contextual systems по-разному деградируют под mention boundary/substitution noise.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "Subtask 2 operates over automatically predicted mentions, reflecting real-world conditions where upstream mention detection is imperfect and introduces noise into the coreference input [...] the noise level introduced by the automatic mention detector in Subtasks 2 and 3 is inherent to the upstream pipeline and cannot be directly quantified.",
+      "section": "Task and Corpus / Experimental Setup",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

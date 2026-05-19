@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28596v1.pdf",
+    "title": "Moving Beyond Review: Applying Language Models to Planning and Translation in Reflection",
+    "authors": [
+      "Seyed Parsa Neshaei; Richard Lee Davis; Tanja Käser"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigating the use of LLMs as conversational agents for reflective writing, specifically focusing on the planning and translation stages of reflective writing.",
+      "evidence": "We propose the first application of LLMs to the planning and translation steps of reflective writing.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Addressing the challenge of learners struggling to engage in deep reflection, limiting learning gains.",
+      "evidence": "students’ metacognitive skills, yet learners often struggle to engage in deep reflection, limiting learning gains.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Exploring the effects of explicit AI support during planning and translation stages of reflective writing.",
+      "evidence": "We introduce Pensée, a tool to explore the effects of explicit AI support during these stages by scaffolding structured reflection planning using a conversational agent, and supporting translation by automatically extracting key concepts.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 50.04,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0481,
+    "context_similarity": 0.8242,
+    "avg_confidence": 0.7833,
+    "problem_count": 3
+  }
+}

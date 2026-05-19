@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_15_sistema-izvlecheniya-upominaniy-simptomov-iz-tekstov-na-este.pdf",
+    "title": "Система извлечения упоминаний симптомов из текстов на естественном языке с помощью нейронных сетей",
+    "authors": [
+      "Ю. П. Сердюк; Н. А. Власова; С. Р. Момот"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper focuses on developing a system for automatically extracting mentions of symptoms from medical texts in Russian, specifically addressing the challenge of applying natural language processing techniques to identify and normalize symptoms related to allergic, pulmonary, and COVID-19 diseases.",
+      "evidence": "Состав извлекаемых симптомов ограничен тремя видами заболеваний— аллергические и пульмонологические заболевания, а также коронавирусная инфекция (COVID-19).",
+      "section": "Introduction",
+      "id": 1,
+      "confidence": 0.85,
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 36.04,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1076,
+    "context_similarity": 0.3926,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29373v1.pdf",
+    "title": "Beyond Idealized Patients: Evaluating LLMs under Challenging Patient Behaviors in Medical Consultations",
+    "authors": [
+      "Yahan Li; Xinyi Jie; Wanjia Ruan; Xubei Zhang; Huaijie Zhu; Yicheng Gao; Chaohao Du; Ruishan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper investigates how large language models (LLMs) can be made safe and reliable in medical consultations when patient inputs are unclear, inconsistent, or misleading.",
+      "evidence": "In this high-stakes setting, safety depends not only on medical knowledge, but also on how models respond when patient inputs are unclear, inconsistent, or misleading.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 21.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0607,
+    "context_similarity": 0.8162,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

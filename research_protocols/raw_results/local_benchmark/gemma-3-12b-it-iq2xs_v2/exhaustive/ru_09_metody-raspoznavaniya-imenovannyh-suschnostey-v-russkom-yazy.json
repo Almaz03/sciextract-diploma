@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy.pdf",
+    "title": "Шаблон оформления статьи для публикации в электронном научно-образовательном и прикладном журнале «Инженерный вестник Дона»",
+    "authors": [
+      "Инженерный вестник Дона"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper aims to investigate and develop a bidirectional recurrent neural network architecture.",
+      "evidence": "двунаправленные рекуррентные нейронные сети.",
+      "section": "Full Document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.55
+    },
+    {
+      "problem": "The paper explores vector representations, specifically using ELMo as a model.",
+      "evidence": "В том числе рассматриваются векторные представление в виде модели ELMo",
+      "section": "Full Document",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.6
+    },
+    {
+      "problem": "The paper addresses the challenge of named entity recognition.",
+      "evidence": "Ключевые слова: распознавание именованных сущностей",
+      "section": "Full Document",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 27.45,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0537,
+    "context_similarity": 0.2272,
+    "avg_confidence": 0.6167,
+    "problem_count": 3
+  }
+}

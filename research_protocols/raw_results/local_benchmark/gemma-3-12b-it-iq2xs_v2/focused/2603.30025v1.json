@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30025v1.pdf",
+    "title": "ContextClaim: A Context-Driven Paradigm for Verifiable Claim Detection",
+    "authors": [
+      "Yufeng Li; Rrubaa Panchendrarajan; Arkaitz Zubiaga"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of improving verifiable claim detection by integrating external context into the detection stage of automated fact-checking pipelines.",
+      "evidence": "We propose Context-Driven Claim Detection (ContextClaim), a paradigm that augments verifiable claim detection with retrieved background context.",
+      "section": "Introduction",
+      "id": 1,
+      "confidence": 0.85,
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 27.76,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.076,
+    "context_similarity": 0.7708,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

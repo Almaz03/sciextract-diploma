@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper aims to address the challenge of analyzing unstructured textual data, which requires additional steps compared to analyzing structured data, including organizing and structuring the data to enable data modeling and analytics.",
+      "evidence": "Анализ текста имеет дело с неструктурированными данными, поэтому, прежде чем можно будет применить какую-либо функцию моделирования данных или распознавания образов, неструктирированные данные должны быть организованы и структурированы таким образом, чтобы обеспечивалось моделирование данных и аналитика.",
+      "section": "main text",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 22.68,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0739,
+    "context_similarity": 0.253,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29454v1.pdf",
+    "title": "Authorship Impersonation via LLM Prompting does not Evade Authorship Verification Methods",
+    "authors": [
+      "Baoyi Zeng; Andrea Nini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The study addresses the challenge of whether prompted Large Language Models (LLMs) can generate convincing authorial impersonations and evade existing forensic authorship verification (AV) systems.",
+      "evidence": "This study investigates whether prompted LLMs can generate convincing authorial impersonations and whether such outputs can evade existing forensic AV systems.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.9
+    },
+    {
+      "problem": "The paper investigates the ability of current AV systems to detect LLM-generated impersonation texts across multiple genres.",
+      "evidence": "We then evaluated these outputs against both non-neural AV methods...and neural approaches...Results show that LLM-generated texts failed to sufficiently replicate authorial individuality to bypass established AV systems.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The study aims to understand why current AV systems demonstrate resilience against entry-level impersonation attempts using LLMs.",
+      "evidence": "We also observed that some methods achieved even higher accuracy when rejecting impersonation texts compared to genuine negative samples. Overall, these findings indicate that, despite the accessibility of LLMs, current AV systems remain robust against entry-level impersonation attempts across multiple genres. Furthermore, we demonstrate that this counter-intuitive resilience stems, at least in part, from the higher lexical diversity and entropy inherent in LLM-generated texts.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper acknowledges the need to incorporate human judgment in evaluating the perceived authenticity of LLM-generated impersonations, as algorithms may not capture all nuances of human perception.",
+      "evidence": "While AV algorithms reliably rejected most LLM-generated impersonations, some passages may still appear convincing to human readers...Future work could therefore integrate human-subject studies to assess the perceived authenticity of LLM-generated impersonations alongside or in contrast to computational measures.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Forensic linguistics faces the challenge of determining authorship given two or more texts, where the outcome may contribute to evidence considered in court.",
+      "evidence": "One of the core tasks of AV is to determine, given two or more texts, whether they were produced by the same author, and the outcome may contribute to evidence considered in court for disputed authorship.",
+      "section": "A",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "AV systems are increasingly confronted with adversarial attacks, including impersonation and obfuscation, which pose challenges to accurate authorship attribution.",
+      "evidence": "AV systems are increasingly confronted with adversarial attacks, in which a writer deliberately manipulates their text to influence attribution outcomes...In impersonation, the adversary attempts to mimic the linguistic characteristics of a target author, to ensure that their text is falsely attributed to that individual.",
+      "section": "A",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 88.15,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0371,
+    "context_similarity": 0.8287,
+    "avg_confidence": 0.7667,
+    "problem_count": 6
+  }
+}

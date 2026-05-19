@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29219v1.pdf",
+    "title": "Paper Title (use style: paper title)",
+    "authors": [
+      "IEEE"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the scarcity of resources and publicly available datasets for low-resource sign languages, specifically Syrian Arabic Sign Language (SyArSL), which limits the ability to facilitate automated translation research and address communication barriers.",
+      "evidence": "While there are numerous benchmarks for high-resource sign languages, low-resource languages like Arabic remain underrepresented. Currently, there is no publicly available dataset for Syrian Arabic Sign Language (SyArSL).",
+      "section": "I.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary problem is the need to evaluate the feasibility and limitations of various state-of-the-art architectures (MotionCLIP, T2M-GPT, SignCLIP) when applied to Arabic text-to-SyArSL translation in low-resource contexts.",
+      "evidence": "Moreover, we investigate three distinct approaches to Arabic text-toSyArSL translation, evaluating the feasibility, strengths, and limitations of various state-of-art architectures.",
+      "section": "I.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A second secondary problem is analyzing the trade-offs between different translation methodologies, specifically comparing retrieval-based models against generative models for sign language translation.",
+      "evidence": "We analyze the trade-offs between retrieval-based and generative",
+      "section": "I.",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 118.9,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1692,
+    "context_similarity": 0.7689,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28737v1.pdf",
+    "title": "ParaSpeechCLAP: A Dual-Encoder Speech-Text Model for Rich Stylistic Language-Audio Pretraining",
+    "authors": [
+      "Anuj Diwan; Eunsol Choi; David Harwath"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing speech-caption alignment models handle only a narrow set of stylistic attributes, while real-world speech varies along many more dimensions such as pitch, texture, clarity, and emotion.",
+      "evidence": "Yet, real-world speech varies along many more dimensions: pitch, texture, clarity and beyond [2]. While emotion recognition has made significant progress [3–5], support for this broader set of speech styles, especially when specified as freeform natural-language descriptions, remains lacking.",
+      "section": "Index Terms: rich styles, contrastive learning, reward modeling, speech representations",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The gap between ParaSpeechCLAP-Combined and specialized models requires further research, as the specialized models need to be selected at inference time.",
+      "evidence": "A practical limitation of the specialized models is that they require selecting the appropriate variant at inference time; closing the gap between ParaSpeechCLAP-Combined and the specialized models remains an open challenge.",
+      "section": "Index Terms: rich styles, contrastive learning, reward modeling, speech representations",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Extending the best-of-N guidance strategy to more efficient approaches such as guided decoding is a promising future direction.",
+      "evidence": "Extending the best-of-N guidance strategy (which currently scales linearly with N in inference cost) to more efficient approaches such as guided decoding are also a promising future direction.",
+      "section": "Index Terms: rich styles, contrastive learning, reward modeling, speech representations",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 28.38,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0336,
+    "context_similarity": 0.839,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

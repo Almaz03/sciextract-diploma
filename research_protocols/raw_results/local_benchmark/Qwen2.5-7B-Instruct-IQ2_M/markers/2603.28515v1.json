@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28515v1.pdf",
+    "title": "EarlySciRev: A Dataset of Early-Stage Scientific Revisions Extracted from LaTeX Writing Traces",
+    "authors": [
+      "Léane Jourdan; Julien Aubert-Béduchaud; Yannis Chupin; Marah Baccari; Florian Boudin"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of access to early-stage revisions limits the ability to study authentic writing dynamics, measure quality improvements, train models that support in-depth revision, and evaluate the role of LLMs in scientific writing.",
+      "evidence": "However, assessing the impact of LLMs on scientific writing remains challenging. The key data required for such analysis, drafts, revisions, and writing traces, are largely inaccessible.",
+      "section": "Limitations",
+      "type": "primary",
+      "marker": "however",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 13.48,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0189,
+    "context_similarity": 0.9941,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

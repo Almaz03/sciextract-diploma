@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29336v1.pdf",
+    "title": "CADEL: A Corpus of Administrative Web Documents for Japanese Entity Linking",
+    "authors": [
+      "Shohei Higashiyama; Masao Ideuchi; Masao Utiyama"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the lack of available language resources and a shared benchmark for training and evaluating Japanese entity linking (EL) systems.",
+      "evidence": "Since the late 2000s, research has been conducted primarily for English on the construction of language resources for EL … In contrast, language resources constructed for Japanese EL remain limited … and it is still rare to compare systems using a shared benchmark.",
+      "section": "Recent advances in deep learning and foundation models have enabled large-scale models trained primarily on English-centric data to demonstrate strong multilingual processing capabilities. Nevertheless, for the Japanese EL task, it remains important to develop systems that can appropriately analyze linguistic expressions and link them to Japanspecific concepts.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 50.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0291,
+    "context_similarity": 0.8066,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

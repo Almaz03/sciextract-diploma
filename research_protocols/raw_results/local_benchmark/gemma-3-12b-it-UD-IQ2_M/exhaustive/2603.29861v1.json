@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29861v1.pdf",
+    "title": "Towards Empowering Consumers through Sentence-level Readability Scoring in German ESG Reports",
+    "authors": [
+      "Benjamin Josef Schüßler; Jakob Prange"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "ESG reports are often not written clearly enough for non-expert audiences, hindering consumer understanding and informed decision-making.",
+      "evidence": "But are they written clearly enough? In this work, we extend an existing sentence-level dataset of German ESG reports with crowdsourced readability annotations.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Ensuring the accessibility of ESG reports to diverse audiences, particularly layperson consumers, is a challenge.",
+      "evidence": "This is even more important for layperson consumers than for other stakeholder groups...",
+      "section": "2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Policymakers aim to ensure consumers can make informed purchasing decisions and contribute to more sustainable consumption patterns, requiring traders to provide clear, relevant and reliable information.",
+      "evidence": "“[i]n order to contribute to the proper functioning of the internal market...it is essential that consumers can make informed purchasing decisions...That implies that traders have a responsibility to provide clear, relevant and reliable information.”",
+      "section": "2",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing readability assessment methods often focus on document-level scores and broad sentence/word length statistics, which are not suitable for measuring readability in German ESG reports with fine-grained grammatical patterns.",
+      "evidence": "For example, the Flesch Reading Ease test...Here, on the other hand, we are interested in measuring readability in German ESG reports and in more fine-grained grammatical patterns than length.",
+      "section": "1",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Retrieval-augmented generation (RAG) or recommender systems for ESG information should maximize the clarity of presented content, preferring easily readable sentences and simplifying difficult ones.",
+      "evidence": "We consider a previously unaddressed requirement for such a system, namely to maximize the clarity of the presented content: systems should (a) prefer easily readable sentences for direct extraction and (b) if a sentence is highly relevant but difficult to read, it should be simplified.",
+      "section": "1",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The work aims to answer two questions: How readable are German sustainability reports? And How to model sentence-level readability?",
+      "evidence": "We aim to answer two questions: RQ1: How readable are German sustainability reports? And RQ2: How to model sentence-level readability?",
+      "section": "1",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 82.98,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0292,
+    "context_similarity": 0.7238,
+    "avg_confidence": 0.6667,
+    "problem_count": 6
+  }
+}

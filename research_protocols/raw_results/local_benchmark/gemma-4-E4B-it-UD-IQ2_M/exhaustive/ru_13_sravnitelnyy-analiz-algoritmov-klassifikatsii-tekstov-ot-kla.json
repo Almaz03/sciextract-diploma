@@ -1,0 +1,38 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The challenge of maintaining classification quality when dealing with unevenly distributed classes (class imbalance) in real-world document datasets.",
+      "evidence": "Этот дисбаланс классов может приводить к тому, что модель “выучивает” преимущественно частые классы и игнорирует редкие, что снижает качество классификации.",
+      "section": "Представление текстовых данных и дисбаланс классов.",
+      "type": "secondary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The limitations of modern deep learning models, specifically their high resource demands and data requirements, despite achieving high accuracy.",
+      "evidence": "Такие модели учитывают контекст и порядок слов, но требуют больших объемов данных для обучения и существенных вычислительных ресурсов (GPU, распределенные системы и т.д.).",
+      "section": "Представление текстовых данных и дисбаланс классов.",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 74.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2422,
+    "context_similarity": 0.1301,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

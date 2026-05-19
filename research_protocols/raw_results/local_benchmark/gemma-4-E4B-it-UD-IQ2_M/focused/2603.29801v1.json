@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29801v1.pdf",
+    "title": "ENEIDE: A High Quality Silver Standard Dataset for Named Entity Recognition and Linking in Historical Italian",
+    "authors": [
+      "Cristian Santini; Sebastian Barzaghi; Paolo Sernani; Emanuele Frontoni; Laura Melosi; Mehwish Alam"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of robust, multi-domain, and publicly available annotated corpora for Named Entity Recognition and Linking (NERL) in historical texts, which leads to significant performance degradation when applying current NLP systems to historical documents.",
+      "evidence": "State-of-Art (SoTA) systems for Named Entity Recognition (NER) and Entity Linking (EL) (together NERL) demonstrate significant performance degradation... when applied to historical documents. ... The development of robust historical NERL systems... critically depends on the availability of annotated historical corpora for training and evaluation.",
+      "section": "Introduction/Background",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 63.31,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2394,
+    "context_similarity": 0.8036,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

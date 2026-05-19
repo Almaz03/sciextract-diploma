@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29399v1.pdf",
+    "title": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+    "authors": [
+      "Christopher Zanoli; Andrea Giovannini; Tengjun Jin; Ana Klimovic; Yotam Perlitz"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The construction of ELT pipelines remains highly manual and labor-intensive, with existing benchmarks like ELT-Bench suggesting that current AI agents are far from practical utility.",
+      "evidence": "However, constructing these pipelines remains a highly manual, labor-intensive process requiring expertise across diverse data sources, cloud warehouses like Snowflake, and transformation frameworks like dbt. The prospect of automating this workflow with AI agents is a major goal for data engineering.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "however",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 16.48,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0503,
+    "context_similarity": 0.905,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

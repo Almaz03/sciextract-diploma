@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29450v1.pdf",
+    "title": "Few-shot Writer Adaptation via Multimodal In-Context Learning",
+    "authors": [
+      "Tom Simon; Stephane Nicolas; Pierrick Tranouez; Clement Chatelain; Thierry Paquet"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the challenge of Handwritten Text Recognition (HTR) models struggling with rare or highly distinctive handwriting styles that are underrepresented in training data, leading to performance degradation when encountering unseen writers.",
+      "evidence": "Despite these advances, modern HTR models often struggle with rare or highly distinctive handwriting styles that are underrepresented in the training data.",
+      "section": "2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 24.66,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0307,
+    "context_similarity": 0.8272,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

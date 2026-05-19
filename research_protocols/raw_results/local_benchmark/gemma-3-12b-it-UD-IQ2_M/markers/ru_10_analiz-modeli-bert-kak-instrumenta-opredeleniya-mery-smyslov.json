@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+    "title": "3509",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The article identifies a research gap concerning the limitations of the BERT model, specifically its inability to accurately capture semantic relationships between masked words and its reliance on potentially flawed heuristics due to dataset selection. This highlights a need for further improvement in language models.",
+      "evidence": "Другим недостатком является несоответствие между фазами обучения модели BERT и использованием предварительно обученной системы. Так, при обучении модели используются скрытые токены, а при применении предобученной модели такие токены уже не подаются на вход... Таким образом, модель BERT отличается простотой и высокой скоростью обучения и позволяет рассматривать отдельные слова в контексте окружающих их слов.",
+      "section": "Заключение",
+      "type": "primary",
+      "marker": "Другим недостатком",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 51.58,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1073,
+    "context_similarity": 0.7162,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

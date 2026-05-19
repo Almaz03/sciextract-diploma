@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Обнаружение текстов, сгенерированных большими языковыми моделями, в условиях реального применения с высокой надёжностью",
+      "evidence": "Detecting LLM-generated text has become an urgent and essential task... Nevertheless, these methods often suffer from notable limitations: rule-based approaches are labor-intensive and rely heavily on handcrafted rules; training-based methods tend to struggle with generalization to out-of-domain data; and training-free methods are sensitive to factors such as text length, making them less reliable for real-world deployment.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Недостаточная изученность методов детектирования LLM-текстов на китайском языке — преобладание исследований на английском языке",
+      "evidence": "Moreover, the majority of existing work has been conducted on English datasets, and the effectiveness of these methods on other languages, such as Chinese, remains underexplored.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Снижение качества детектирования при воздействии состязательных атак (adversarial samples) и выходе за пределы обучающего домена (out-of-domain inputs)",
+      "evidence": "However, real-world scenarios often involve out-of-domain inputs or adversarial samples, which can affect the performance of detection methods to varying degrees.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отдельные методы детектирования специализируются на конкретных типах текстов и не обеспечивают стабильно высокое качество во всех сценариях",
+      "evidence": "The effectiveness of each method varies across different types of text; individual methods tend to specialize in handling specific categories of content... although an individual detection method may perform well on certain types of data, it is unlikely to maintain strong performance across all scenarios.",
+      "section": "Method — Observation and Motivation",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Деградация производительности методов детектирования, разработанных для английского языка, при применении к китайским текстам",
+      "evidence": "Several methods that perform well on English datasets exhibit noticeable performance degradation on Chinese datasets.",
+      "section": "Method — Observation and Motivation",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Низкая эффективность обнаружения коротких текстов: существующие методы (в том числе коммерческие инструменты) теряют качество или отказывают при обработке текстов ниже минимального порога длины",
+      "evidence": "We observe that many commercial detection tools reject inputs shorter than a minimum threshold, indicating that short-text detection remains a critical challenge.",
+      "section": "Method — Observation and Motivation (Data Augmentation)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Уязвимость методов детектирования к атаке обратного перевода (back-translation / paraphrasing attack): значительное снижение точности при перефразировании LLM-текстов",
+      "evidence": "Prior studies have shown that detection accuracy drops significantly under paraphrasing attacks; thus, we use this method to simulate such attacks.",
+      "section": "Method — Observation and Motivation (Data Augmentation)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Проблема обобщения обучаемых методов на данные вне обучающего распределения (out-of-distribution generalization / feature overfitting)",
+      "evidence": "However, these methods face significant limitations, particularly poor generalization to out-of-distribution (OOD) scenarios due to feature overfitting, prompting a shift toward training-free solutions.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Вычислительная эффективность и детектирование в реальном времени для безобучаемых методов остаются нерешёнными задачами",
+      "evidence": "Despite advancements, computational efficiency and real-time detection remain key challenges.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Различные методы детектирования проявляют разную систематическую склонность (bias) при бинарной классификации, что затрудняет их совместное использование",
+      "evidence": "Detection methods show differing biases or tendencies when making binary decisions (i.e., classifying text as LLM-generated or human-written).",
+      "section": "Method — Observation and Motivation",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Влияние выбора реализации (backbone, режим работы) на качество детектирования: даже методы одного класса показывают существенно различающиеся результаты в зависимости от деталей имплементации",
+      "evidence": "Methods of the same category tend to exhibit similar performance patterns; however, their actual effectiveness heavily depends on implementation details.",
+      "section": "Method — Observation and Motivation",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Обработка неопределённых случаев (samples near the decision threshold) в ансамблевых системах детектирования — необходимость дополнительных механизмов поддержки принятия решений",
+      "evidence": "The decision support module is designed to handle samples that are difficult for the ensemble model to classify confidently. These samples typically yield voting scores near the decision threshold, resulting in higher uncertainty.",
+      "section": "Method — EnsemJudge Framework (Decision Support Module)",
+      "type": "secondary",
+      "confidence": 0.89
+    },
+    {
+      "problem": "Негативное влияние длины текста на качество детектирования: производительность методов значительно ухудшается на коротких текстах и улучшается по мере увеличения длины",
+      "evidence": "We find that text length has a significant impact on the performance of all detection methods. As the length increases, the F1 score generally improves... On extreme-short text subsets, the short-text variants of RoBERTa, Qwen2.5, and our hybrid feature model outperform their regular counterparts by 21.9%, 46.8%, and 8.5%, respectively.",
+      "section": "Experiments — Impact of Text Length",
+      "type": "secondary",
+      "confidence": 0.93
+    }
+  ],
+  "paper": "2603.27949v1",
+  "title": "EnsemJudge: Enhancing Reliability in Chinese LLM-Generated Text Detection through Diverse Model Ensembles",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 79.49,
+  "timestamp": "2026-04-12T01:22:23",
+  "authors": "Zhuoshang Wang, Yubing Ren, Guoyu Zhao, Xiaowei Zhu, Hao Li, Yanan Cao"
+}

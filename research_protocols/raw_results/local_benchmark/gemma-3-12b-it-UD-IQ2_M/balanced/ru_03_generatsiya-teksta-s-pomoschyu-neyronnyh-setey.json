@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey.pdf",
+    "title": "Национальная ассоциация ученых (НАУ) # 90, 2023",
+    "authors": [
+      "Катя Басаранович"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is to implement a model for generating text that continues a phrase based on a corpus of texts, using a programming language like Python.",
+      "evidence": "Реализация модели генерации текста, продолжающая по смыслу фразу на основе корпуса текстов с помощью языка программирования Python.",
+      "section": "Цель исследования",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The research addresses the need to improve text generation quality by utilizing post-training techniques, specifically generative adversarial networks where a previously trained model acts as the generator.",
+      "evidence": "Чтобы улучшить качество итоговой генерации, разработчик, помимо обычного обучения нейронной сети, может использовать также и «пост-обучение». В качестве примера можно привести генеративно-состязательную сеть, в которой генератором выступает обученная ранее модель.",
+      "section": "Введение",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 47.55,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0339,
+    "context_similarity": 0.2664,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

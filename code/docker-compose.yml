@@ -1,0 +1,53 @@
+# docker-compose.yml — SciExtract (Go backend + React frontend + llama-server)
+#
+# Быстрый старт:
+#   1. Положите GGUF-модель в ./models/
+#   2. docker compose up --build
+#   3. http://localhost:3000 (UI) | http://localhost:8000/docs (Swagger)
+
+services:
+  llama-server:
+    container_name: sciextract-llm
+    image: ghcr.io/ggml-org/llama.cpp:server
+    ports:
+      - "${LLM_PORT:-8080}:8080"
+    volumes:
+      - ./models:/models:ro
+    environment:
+      LLAMA_ARG_MODEL: "/models/${MODEL_FILE:-gemma-3-12b-it-UD-IQ2_M.gguf}"
+      LLAMA_ARG_CTX_SIZE: "${LLM_CTX:-16384}"
+      LLAMA_ARG_N_GPU_LAYERS: "99"
+      LLAMA_ARG_HOST: "0.0.0.0"
+      LLAMA_ARG_PORT: "8080"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 120s
+
+  backend:
+    container_name: sciextract-backend
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "${API_PORT:-8000}:8000"
+    env_file:
+      - ./backend/configs/env.docker
+    depends_on:
+      llama-server:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    container_name: sciextract-frontend
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "${UI_PORT:-3000}:3000"
+    depends_on:
+      - backend
+    restart: unless-stopped

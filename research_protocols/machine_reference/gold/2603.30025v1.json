@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Существующие подходы к обнаружению утверждений опираются исключительно на текст самого утверждения, игнорируя внешний контекст",
+      "evidence": "However, across both check-worthiness and verifiable claim detection, existing approaches share a common limitation in that they rely solely on the claim text itself, whether through linguistic heuristics and surface-level features or, more recently, large language models (LLMs) using in-context learning and fine-tuning.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Субъективность критериев check-worthiness ограничивает обобщаемость моделей обнаружения утверждений",
+      "evidence": "However, these criteria are inherently subjective, as what counts as important, harmful, or attention-worthy varies across institutions, regions, and cultural contexts, and shifts over time as events evolve and public priorities change, limiting the generalizability of models trained under such criteria.",
+      "section": "I. INTRODUCTION",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Определение верифицируемости утверждения требует знания о сущностях и событиях, на которые оно ссылается, что невозможно без привлечения внешних знаний",
+      "evidence": "For verifiable claim detection specifically, this leaves a notable gap. If verifiability is defined by whether a claim can be checked against evidence, then retrieved information about the entities and events mentioned in the claim could directly support this judgment.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Извлечение доказательств применяется только на стадии верификации утверждений, но не на ранней стадии их обнаружения",
+      "evidence": "Prior work has employed retrieval exclusively in the verification stage, where the goal is to gather evidence for assessing claim truthfulness after a claim has already been identified. In contrast, ContextClaim relocates retrieval to the detection stage, using it not to verify claims but to provide contextual grounding that helps determine whether a claim is verifiable in the first place.",
+      "section": "II. RELATED WORK",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "LLM-подходы к верификации утверждений опираются исключительно на параметрические знания модели, без доступа к внешней информации",
+      "evidence": "However, AFaCTA operates entirely within the LLM's parametric knowledge, relying on model-internal reasoning to judge verifiability without access to external information.",
+      "section": "II. RELATED WORK",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Эффективность контекстной аугментации непоследовательна и варьируется в зависимости от домена, архитектуры модели и режима обучения",
+      "evidence": "Results show that context augmentation can improve verifiable claim detection, although its effectiveness varies across domains, model architectures, and learning settings.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Стандартные модели NER не охватывают доменно-специфические сущности (например, болезни в COVID-19 текстах), что снижает полноту извлечения сущностей",
+      "evidence": "Standard NER models trained on datasets such as CoNLL-2003 define a fixed set of entity types (PER, LOC, ORG, MISC) that does not include domain-specific categories such as diseases. A frequency analysis of the CT22 training set revealed that terms like 'covid-19' and 'coronavirus' appear in a substantial proportion of claims but are consistently unrecognized by the NER model, despite being central to a dataset composed entirely of COVID-19-related content.",
+      "section": "III. METHODOLOGY",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Нестабильность интеграции внешнего контекста в разных моделях приводит к тому, что дополнительная информация может ухудшать, а не улучшать классификацию",
+      "evidence": "Mistral, however, exhibits a qualitatively different behavior. While CC-G4o yields moderate gains, CC-M leads to a substantial performance drop, indicating that the injected context can actively interfere with the model's predictions. This points to a failure mode of context augmentation that when the integration of external information is unstable, additional context may degrade performance rather than improve it.",
+      "section": "V. RESULTS AND DISCUSSION",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Сырые извлечённые отрывки из Википедии являются ненадёжной формой аугментации — они могут как улучшать, так и ухудшать результаты",
+      "evidence": "The effect of adding raw retrieved context is highly inconsistent across models, datasets, and learning settings... These results suggest that raw retrieved passages are an unreliable form of augmentation, as they may provide useful evidence in some cases but introduce noise or conflicting information in others.",
+      "section": "VI. ANALYSIS",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Генерируемые контекстные резюме обладают высокой релевантностью, но недостаточной чёткостью сигнала верифицируемости и полезностью для принятия решений",
+      "evidence": "Both systems received very high relevance scores... By contrast, scores for signal clarity and usefulness were substantially lower. GPT-4o achieved 1.80 on signal clarity and 1.62 on usefulness... The summaries produced by both models are usually relevant, but they do not consistently make verifiability signals explicit enough for human readers.",
+      "section": "VI. ANALYSIS",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Систематическое смещение в сторону ложноположительных предсказаний (false positive bias) в моделях обнаружения верифицируемых утверждений",
+      "evidence": "A systematic false positive bias is present across all configurations, suggesting that this is a paradigm-level issue rather than an artefact of a single model.",
+      "section": "VI. ANALYSIS",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Директива в промпте «при сомнении выбирать Yes» создаёт намеренное смещение в сторону recall за счёт precision, что влияет на надёжность классификации",
+      "evidence": "Removing the bias directive consistently shifts predictions in the same direction: precision increases while recall decreases across 10 of 12 configurations, with an average change of +4.9% in precision and −8.8% in recall. This trade-off confirms that the 'when in doubt' instruction is a direct cause of the false positive bias identified in Section VI-C.",
+      "section": "VI. ANALYSIS",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Ограниченность единственного источника знаний (Wikipedia) — пробелы в покрытии для новых событий и малоизвестных сущностей",
+      "evidence": "Second, ContextClaim relies on Wikipedia as its sole knowledge source, and coverage gaps, particularly for emerging events or less prominent entities, may limit its applicability.",
+      "section": "VIII. LIMITATIONS",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие стандартизированных фреймворков оценки для контекстно-управляемого обнаружения утверждений затрудняет систематическое сравнение подходов",
+      "evidence": "Finally, standardized evaluation frameworks for context-driven claim detection would facilitate more systematic comparisons across approaches.",
+      "section": "VIII. LIMITATIONS",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "В режиме few-shot контекстная аугментация конкурирует с неявными сигналами классификации из демонстрационных примеров, что приводит к нестабильным результатам",
+      "evidence": "When few-shot examples already provide a latent classification cue, then extra context may act as a competing signal rather than a complementary one. Taken together, these results suggest that the impact of context augmentation depends not only on the information provided, but also on whether the learning setting allows that information to stabilize or disrupt the model's decision process.",
+      "section": "V. RESULTS AND DISCUSSION",
+      "type": "secondary",
+      "confidence": 0.95
+    }
+  ],
+  "paper": "2603.30025v1",
+  "title": "ContextClaim: A Context-Driven Paradigm for Verifiable Claim Detection",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 1017.12,
+  "timestamp": "2026-04-12T01:38:38",
+  "authors": "Yufeng Li, Rrubaa Panchendrarajan, Arkaitz Zubiaga"
+}

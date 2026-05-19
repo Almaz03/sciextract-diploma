@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28765v1.pdf",
+    "title": "Adaptive Block-Scaled Data Types",
+    "authors": [
+      "Jack Cook; Hyemin S. Lee; Kathryn Le; Junxian Guo; Giovanni Traverso; Anantha P. Chandrakasan; Song Han"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "NVFP4 suffers from its error distribution, leading to large amounts of quantization error on near-maximal values.",
+      "evidence": "However, recent work has shown that NVFP4 suffers from its error distribution, resulting in large amounts of quantization error on near-maximal values in each group of 16 values.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing 4-bit block-scaled formats do not fully address the precision limitations, as they are limited to the range of FP4 but do not provide a significantly larger range of values across an entire tensor.",
+      "evidence": "First, most works use block-scaled formats such as NVFP4 or MXFP4, which scale groups of FP4 values (containing 16 or 32 values respectively) by separately quantized FP8 scale factors, limiting each individual group to the range of FP4 but allowing a significantly larger range of values across an entire tensor.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "There is a need for formats that can reduce quantization error while introducing no additional storage overhead.",
+      "evidence": "In this work, we introduced and evaluated Adaptive Block-Scaled Data Types, which are able to reduce quantization error relative to existing formats while introducing no additional storage overhead.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 27.42,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.048,
+    "context_similarity": 0.8245,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

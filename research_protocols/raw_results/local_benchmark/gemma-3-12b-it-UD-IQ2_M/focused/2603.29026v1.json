@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29026v1.pdf",
+    "title": "On the limited utility of parallel data for learning shared multilingual representations",
+    "authors": [
+      "Julius Leino; Jörg Tiedemann"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper investigates whether including parallel data during pretraining actually improves cross-lingual representation sharing in multilingual language models.",
+      "evidence": "However, while intuitively attractive, it is still unclear to what extent parallel data actually helps in representation sharing.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 28.41,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0171,
+    "context_similarity": 0.88,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

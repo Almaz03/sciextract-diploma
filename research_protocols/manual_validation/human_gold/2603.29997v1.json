@@ -1,0 +1,52 @@
+{
+  "paper_id": "2603.29997v1",
+  "language": "en",
+  "title": "Enhancing Structural Mapping with LLM-derived Abstractions for Analogical Reasoning in Narratives",
+  "authors": "Mohammadhossein Khojasteh; Yifan Jiang; Stefano De Giorgis; Frank van Harmelen; Filip Ilievski",
+  "source": "arXiv",
+  "annotator": "draft_independent_review",
+  "status": "draft_for_human_validation",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "Машинное аналогическое рассуждение по нарративам остаётся сложной задачей, потому что когнитивные движки структурного маппинга требуют заранее извлечённых структурированных сущностей, а напрямую работать с неструктурированными историями не могут.",
+      "evidence": "Yet, analogies between narrative structures remain challenging for machines. Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities",
+      "section": "Abstract",
+      "problem_type": "method_limitation",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": "",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "LLM и существующие модели аналогического рассуждения по нарративам плохо справляются с дальними аналогиями: они чувствительны к формату промпта и поверхностному сходству историй, поэтому могут выбирать лексически близкую дизаналогию вместо структурно правильной аналогии.",
+      "evidence": "LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives. Analogies between narratives, as in Figure 1, have only recently gained interest in AI and NLP, revealing human-level performance on near analogies (high surface similarity), but low, and often below-random, performance on far analogies (across two domains with low surface similarity).",
+      "section": "Abstract",
+      "problem_type": "reliability",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "Отсутствует единый концептуальный и вычислительный способ абстрагировать поверхностные формы нарративов так, чтобы сохранить их структурную и функциональную организацию для последующего аналогического маппинга.",
+      "evidence": "we note the lack of a unified conceptual and computational method for abstracting surface forms while preserving narrative structure.",
+      "section": "Related Work",
+      "problem_type": "method_limitation",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": "",
+      "evidence_page_start": 4,
+      "evidence_page_end": 4
+    }
+  ],
+  "validation_notes": []
+}

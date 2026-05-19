@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf",
+    "title": "Basic architecture, methods and algorithms of system for temporal information extraction from natural language texts",
+    "authors": [
+      "Yury Serdyuk"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a need for further research and development of components for Russian language processing, specifically syntactic analyzers and systems for determining semantic roles. This is because the development of these components for Russian is limited compared to English.",
+      "evidence": "В заключение отметим, что, в отличие от английского языка, для которого уже разработаны очень мощные и свободно доступные упомянутые компоненты (в том числе, большое количество разнообразных лингвистических банков данных), для русского языка, состав и степень развитости соответствующих компонентов, на настоящий момент, очень ограничены.",
+      "section": "Заключение",
+      "type": "primary",
+      "marker": "отличается",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 43.29,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1294,
+    "context_similarity": 0.4394,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

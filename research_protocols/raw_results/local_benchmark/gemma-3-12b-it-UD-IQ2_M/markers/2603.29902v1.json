@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29902v1.pdf",
+    "title": "ATP-Bench: Towards Agentic Tool Planning for MLLM Interleaved Generation",
+    "authors": [
+      "Yinuo Liu; Zi Qian; Heng Zhou; Jiahao Zhang; Yajie Zhang; Zhihang Li; Mengyu Zhou; Erchao Zhao; Xiaoxi Jiang; Guanjun Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Current multimodal large language models (MLLMs) struggle with coherent tool planning in interleaved generation, particularly when faced with visual-critical intents. This limitation highlights a gap in the ability of existing MLLMs to effectively coordinate tools to produce interleaved tool plans.",
+      "evidence": "Experiments on 10 state-of-the-art MLLMs show that current systems still struggle with coherent tool planning, and display notable differences in tool-use behavior.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "struggle",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 28.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0476,
+    "context_similarity": 0.7925,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

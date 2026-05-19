@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30040v1.pdf",
+    "title": "Automatic Identification of Parallelizable Loops Using Transformer-Based Source Code Representations",
+    "authors": [
+      "Izavan dos S. Correia; Henrique C. T. Santos; Tiago A. E. Ferreira"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "While the study demonstrates promising results for automatic parallelization at the loop level, it is limited by its focus on loop-level analysis and a restricted dataset. The approach does not consider advanced loop transformations like fusion, unrolling, or tiling, and the dataset is limited to a specific set of programming patterns and languages.",
+      "evidence": "Despite these promising results, some limitations should be acknowledged. The scope of this study is restricted to loop-level analysis and does not account for more advanced loop transformations, such as fusion, unrolling, or tiling. In addition, although the inclusion of real-world code samples enhances representativeness, the dataset remains limited to a specific set of programming patterns and languages.",
+      "section": "Conclusion",
+      "type": "primary",
+      "marker": "limitations",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 35.0,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0548,
+    "context_similarity": 0.7822,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

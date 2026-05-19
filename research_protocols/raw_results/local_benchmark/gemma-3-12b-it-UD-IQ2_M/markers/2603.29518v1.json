@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29518v1.pdf",
+    "title": "Impact of enriched meaning representations for language generation in dialogue tasks: A comprehensive exploration of the relevance of tasks, corpora and metrics",
+    "authors": [
+      "Alain Vázquez; Maria Inés Torres"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The study identifies that in certain datasets, incorporating task demonstrators to enrich meaning representations can lead to a 'forgetting effect', resulting in short generations with omissions. This suggests a need for further investigation into how to effectively incorporate task demonstrators in meaning representations for language generation in dialogue tasks, particularly when dealing with datasets characterized by long inputs and high semantic content.",
+      "evidence": "Conversely, in other datasets, the models perform better when they are fine-tuned with the original MRs. These datasets usually present long inputs with high semantic content, and the extra information of the task demonstrator might produce a forgetting effect in the models that leads to short generations with omission.",
+      "section": "Impact of enriched meaning representations for language generation in dialogue tasks.",
+      "type": "primary",
+      "marker": "Conversely",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 36.88,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0642,
+    "context_similarity": 0.7055,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

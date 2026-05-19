@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29617v1.pdf",
+    "title": "Convergent Representations of Linguistic Constructions in Human and Artificial Neural Systems",
+    "authors": [
+      "Pegah Ramezani; Thomas Kinfe; Andreas Maier; Achim Schilling; Patrick Krauss"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This research investigates whether human brain activity differentiates between different types of linguistic constructions during sentence comprehension, and whether this differentiation mirrors patterns observed in artificial neural language models.",
+      "evidence": "Understanding how the brain processes linguistic constructions is a central challenge in cognitive neuroscience and linguistics.",
+      "section": "Introduction",
+      "id": 1,
+      "confidence": 0.85,
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 21.13,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0974,
+    "context_similarity": 0.7329,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

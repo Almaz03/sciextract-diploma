@@ -1,0 +1,46 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_07_effektivnost-neyrosetevyh-algoritmov-v-avtomaticheskom-refer.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is achieving effective automatic abstracting and summarization of texts, which requires extracting and generating essential information while maintaining semantic integrity.",
+      "evidence": "Автоматическое реферирование и суммарирование текстов – важнейшая из задач в области обработки естественного языка (NLP), призванная упростить доступ к информации и улучшить ее восприятие.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is the difficulty in handling complex linguistic features, such as understanding context, irony, and maintaining textual coherence and logical structure during text summarization.",
+      "evidence": "Многие разработчики и пользователи технологий NLP нередко сталкиваются с пробле­мами при автоматическом реферировании и резюмировании текстов, включая понимание контекста и иронии, сохранение связности и логичности изложения.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A second secondary problem is the limitation of current evaluation methods, as traditional metrics often fail to accurately reflect the model's ability to generate semantically and syntactically correct language.",
+      "evidence": "Традиционные метрики фокусируются на поверхностных характеристиках текста, таких как совпадение слов, которые могут не полностью отражать способность модели понимать или генерировать семантически и синтаксически корректный язык.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 92.53,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2398,
+    "context_similarity": 0.4619,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

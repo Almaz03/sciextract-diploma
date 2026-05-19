@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_07_effektivnost-neyrosetevyh-algoritmov-v-avtomaticheskom-refer.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The lack of understanding of specific problems in neural network algorithms used for automatic referencing and summarizing text remains a significant gap in the field of NLP.",
+      "evidence": "Neural network models, such as Transformer, BERT, and GPT, have demonstrated great effectiveness in tasks like text summarization and translation, but the specific problems they face in the context of automatic referencing and summarizing text remain largely unexplored.",
+      "section": "The paper discusses the challenges faced by developers in implementing algorithms for automatic referencing, highlighting the role of neural networks but indicating that specific problems remain unexplored.",
+      "type": "primary",
+      "marker": "lack of understanding of specific problems in neural network algorithms",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 59.41,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2886,
+    "context_similarity": 0.7716,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

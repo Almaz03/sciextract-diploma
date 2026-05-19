@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29288v1.pdf",
+    "title": "Sima AIunty: Caste Audit in LLM-Driven Matchmaking",
+    "authors": [
+      "Atharva Naik; Shounok Kar; Varnika Sharma; Ashwin Rajadesingan; Koustuv Saha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How do LLMs' judgments about matrimonial profiles vary by caste and income, and what forms of caste-based and hierarchical bias emerge in these evaluations?",
+      "evidence": "In this paper, we address these gaps by examining caste-based bias in LLM-mediated matchmaking evaluations. Our audit framework enables systematic comparison of model judgments under controlled variations of caste and income, allowing us to isolate how social hierarchy is encoded in LLM outputs.",
+      "section": "In this paper, we address these gaps by examining caste-based bias in LLM-mediated matchmaking evaluations.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How might LLMs reproduce or reconfigure inherited social hierarchies when assessing relational compatibility?",
+      "evidence": "As AI and algorithmic evaluators are increasingly used in social and personal decision-making, an important question emerges: how might such systems reproduce or reconfigure inherited social hierarchies when assessing relational compatibility?",
+      "section": "arXiv:2603.29288v1 [cs.CY] 31 Mar 2026",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "How do LLMs structure social evaluation in culturally grounded settings, particularly in relation to caste-based hierarchies?",
+      "evidence": "While prior work on algorithmic bias has focused extensively on formal decision-making contexts such as hiring, credit, and criminal justice, comparatively less attention has been paid to how AI systems structure social evaluation in culturally grounded settings. Matchmaking is one such domain, where algorithmic assessments do more than reflect individual preferences—they participate in the construction and reinforcement of social norms surrounding desirability, legitimacy, and compatibility.",
+      "section": "arXiv:2603.29288v1 [cs.CY] 31 Mar 2026",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 36.37,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.02,
+    "context_similarity": 0.8107,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

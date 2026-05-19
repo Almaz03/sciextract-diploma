@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the need to address the challenge of efficiently processing and summarizing large volumes of unstructured data, which is a critical requirement for managing information overload and the increasing complexity of information processing.",
+      "evidence": "ментам обработки информации значительно возрос в связи с необходимостью управления большими массивами неструктурированных данных.",
+      "section": "Introduction/Review",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 63.88,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3311,
+    "context_similarity": 0.2424,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

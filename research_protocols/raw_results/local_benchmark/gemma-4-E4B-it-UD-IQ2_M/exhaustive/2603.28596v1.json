@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28596v1.pdf",
+    "title": "Moving Beyond Review: Applying Language Models to Planning and Translation in Reflection",
+    "authors": [
+      "Seyed Parsa Neshaei; Richard Lee Davis; Tanja Käser"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is addressing the gap in current LLM applications, which have largely focused on providing feedback on reflective texts rather than offering support during planning and organizing stages of reflective writing.",
+      "evidence": "Although large language models (LLMs) have been shown to improve writing skills, their use as conversational agents for reflective writing has produced mixed results and has largely focused on providing feedback on reflective texts, rather than support during planning and organizing.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.9
+    },
+    {
+      "problem": "A secondary challenge is investigating the specific effects of explicit AI support during the planning and translation steps of reflective writing, which is the first application of LLMs to these stages.",
+      "evidence": "In this paper, inspired by the Cognitive Process Theory of writing (CPT), we propose the first application of LLMs to the planning and translation steps of reflective writing.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A background challenge is that learners often struggle with higher-order processes, reflecting descriptively rather than analytically, which limits their learning gains.",
+      "evidence": "Novice learners often struggle with these higher-order processes; they reflect mainly descriptively and not sufficiently analytically [22], resulting in limited learning gains and necessitating reflection support.",
+      "section": "Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 96.89,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1869,
+    "context_similarity": 0.7957,
+    "avg_confidence": 0.8,
+    "problem_count": 3
+  }
+}

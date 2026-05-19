@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29093v1.pdf",
+    "title": "APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Replay",
+    "authors": [
+      "Pratyay Banerjee; Masud Moshtaghi; Ankit Chadha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The core research problem is the lack of a mechanism for LLM-based autonomous agents to accumulate and reuse task execution experience, leading to a reliance on rederiving solutions from scratch for even structurally identical tasks.",
+      "evidence": "LLM-based autonomous agents are fundamentally stateless at the procedural level: they rederive solutions from scratch for every task, even when structurally identical tasks have been solved before.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Existing memory approaches for LLM agents store flat experience representations (unstructured reflections or LLM-generated text summaries) and lack structured procedural traces (planning steps, entity discovery, iteration history, error traces).",
+      "evidence": "They store flat experience representations: either unstructured reflections...These summaries discard the procedural structure of task execution...",
+      "section": "2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing systems fail to directly benefit from negative experiences by implementing dual-outcome learning and lack structural transfer across domains.",
+      "evidence": "no existing system benefits directly from negative experiences by implementing dual-outcome learning...all existing systems lack structural transfer across domains.",
+      "section": "2",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 55.51,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0432,
+    "context_similarity": 0.7998,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

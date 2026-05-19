@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28924v1.pdf",
+    "title": "CrossTrace: A Cross-Domain Dataset of Grounded Scientific Reasoning Traces for Hypothesis Generation",
+    "authors": [
+      "Andrew Bouras; OMS-II Research Fellow"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing datasets for hypothesis generation are insufficient because they are restricted to single domains and lack explicit reasoning traces that connect prior knowledge to novel contributions. This limitation prevents the effective training and evaluation of hypothesis-generating models.",
+      "evidence": "yet existing datasets for training and evaluating hypothesis-generating models are limited to single domains and lack explicit reasoning traces connecting prior knowledge to novel contributions.",
+      "section": "Introduction/Problem Statement",
+      "type": "primary",
+      "marker": "limited to single domains and lack explicit reasoning traces",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 69.33,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1974,
+    "context_similarity": 0.9446,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

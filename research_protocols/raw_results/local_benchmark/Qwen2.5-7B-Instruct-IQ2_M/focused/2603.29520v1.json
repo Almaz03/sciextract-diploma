@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29520v1.pdf",
+    "title": "TrafficMoE: Heterogeneity-aware Mixture of Experts for Encrypted Traffic Classification",
+    "authors": [
+      "Qing He; Xiaowei Fu; Lei Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The uniform modeling of headers and payloads in existing pipelines fails to address the heterogeneity of encrypted traffic, leading to a misalignment in inductive bias and degradation of discriminative features.",
+      "evidence": "encrypted traffic is inherently heterogeneous. A typical flow comprises two distinct modalities: headers, which encapsulate deterministic protocol logic, and encrypted payloads, which exhibit high-entropy and stochastic characteristics. Moreover, the discriminative properties of these components are not uniform, which fluctuates depending on the application type and encryption settings. Modeling such dynamic data with static architectures creates a misalignment in inductive bias.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 19.52,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.052,
+    "context_similarity": 0.801,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

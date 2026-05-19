@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29244v1.pdf",
+    "title": "The Thiomi Dataset: A Large-Scale Multimodal Corpus for Low-Resource African Languages",
+    "authors": [
+      "Hillary Mutisya; John Mugane; Gavin Nyamboga; Brian Chege; Maryruth Gathoni"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Despite recent efforts to address the underrepresentation of African languages in NLP, progress remains uneven, with evaluation benchmarks growing faster than training data and many existing datasets focusing on languages already well-served by international NLP programs. This highlights a persistent gap in data resources for African languages, hindering the development of robust NLP technologies for these languages.",
+      "evidence": "Recent efforts including FLORES-200 [NLLB Team et al., 2022], FLEURS [Conneau et al., 2023], MasakhaNER [Adelani et al., 2021], and AfricaNLP workshops have begun addressing this gap, but progress is uneven.",
+      "section": "Of the world’s approximately 7,000 languages...",
+      "type": "primary",
+      "marker": "but progress is uneven",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 35.86,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0446,
+    "context_similarity": 0.7265,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

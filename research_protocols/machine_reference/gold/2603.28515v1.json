@@ -1,0 +1,80 @@
+{
+  "problems": [
+    {
+      "problem": "Недоступность ранних черновиков и промежуточных версий научных текстов для эмпирического изучения процесса ревизии",
+      "evidence": "However, assessing the impact of LLMs on scientific writing remains challenging. The key data required for such analysis, drafts, revisions, and writing traces, are largely inaccessible. While most scientific papers are publicly available in their final or near-final form, the iterative writing process that produced them typically remains hidden.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие ресурсов с данными о ранних стадиях научного письма, где происходят наиболее существенные концептуальные и структурные изменения",
+      "evidence": "Early drafting stages, where substantial conceptual and structural changes occur, remain underexplored. The lack of access to early-stage revisions limits our ability to study authentic writing dynamics, measure quality improvements, train models that support in-depth revision, and evaluate the role of LLMs in scientific writing.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Невозможность систематического исследования стилистической гомогенизации, распространения предвзятостей и искажения фактов при автоматическом переписывании текстов языковыми моделями",
+      "evidence": "It also hinders systematic investigation of issues such as stylistic homogenisation, bias propagation, or factual distortion introduced during automated rewriting.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Этические, правовые и вопросы авторства, ограничивающие доступ к черновикам научных статей",
+      "evidence": "This inaccessibility largely stems from ethical, legal, and ownership concerns: drafts may contain personal information, unpublished ideas, or confidential comments, and they often relate to papers that later fall under publisher copyright.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Ограниченный охват существующих датасетов ревизий: фокус только на аннотациях или малый масштаб",
+      "evidence": "First, many are restricted in scope. Some focus exclusively on abstracts (Tan and Lee, 2014; Du et al., 2022), while others remain relatively small in scale, ranging from a few hundred (Jiang et al., 2022; Mita et al., 2024; Ruan et al., 2024) to a few thousand papers (Kuznetsov et al., 2022; D'Arcy et al., 2023; Dycke et al., 2023; Lin et al., 2023; Jourdan et al., 2025).",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существующие датасеты охватывают преимущественно поздние стадии ревизии (между почти финальными версиями), а не ранние черновые стадии",
+      "evidence": "Second, most existing datasets primarily capture late-stage revisions, typically between near-final drafts posted on arXiv or submission platforms. These revisions often reflect already polished manuscripts prepared for public dissemination, rather than the exploratory and formative stages of writing. Early drafting phases, where substantial conceptual, structural, and stylistic changes are made, are therefore largely absent from current resources.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Единственный существующий датасет ранних черновых стадий (ScholaWrite) слишком мал (5 статей) для практического применения",
+      "evidence": "To our knowledge, the only dataset that explicitly targets writing traces from the earliest stages of the drafting process is ScholaWrite (Wang et al., 2025). However, it is limited to only five papers, which restricts its applicability beyond exploratory analysis.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие надёжного автоматизированного метода фильтрации подлинных пар ревизий среди большого числа кандидатов (масштаб делает ручную аннотацию невозможной)",
+      "evidence": "The automatic extraction procedure described above result in 1,269,976 candidate revision pairs. However, not all of these candidates correspond to genuine rewriting instances. We therefore introduce an additional filtering step based on LLMs. To select an appropriate prompting strategy and model, we first construct a human-annotated gold subset... Given the number of the extracted candidate pairs, manual annotation of the full dataset is infeasible.",
+      "section": "Data Annotation",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие стандартизированного бенчмарка для оценки моделей в задаче детектирования ревизий научного текста",
+      "evidence": "We release a human-annotated benchmark for revision detection in scientific text, enabling systematic evaluation of both LLMs and future revision models.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Ограниченность обобщаемости результатов из-за сосредоточенности на компьютерных науках и преимущественно англоязычных текстах",
+      "evidence": "The current pipeline is restricted to computer science papers, as we only process licensed CS articles from arXiv. Writing practices and revision behaviours may differ across disciplines, limiting the generalizability of our findings... Additionally, we do not explicitly control for the language of the paper. A part of papers submitted to arXiv are written in languages other than English. Our LLM-based filtering relies on prompts written in English, which may affect classification reliability for non-English texts.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.94
+    }
+  ],
+  "paper": "2603.28515v1",
+  "title": "EarlySciRev: A Dataset of Early-Stage Scientific Revisions Extracted from LaTeX Writing Traces",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 174.83,
+  "timestamp": "2026-04-12T01:24:01",
+  "authors": "Léane Jourdan, Julien Aubert-Béduchaud, Yannis Chupin, Marah Baccari, Florian Boudin"
+}

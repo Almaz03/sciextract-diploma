@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29777v1.pdf",
+    "title": "Microsoft Word - IEEEAccessSethupathyDumkaSchagen_final_arXiv.docx",
+    "authors": [
+      "SETHUPATHY Ganen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central challenge is the timely detection of potentially violent behavior in public environments, constrained by strict requirements on latency, privacy, and resource limitations during deployment.",
+      "evidence": "Automated video analysis can support early detection of critical events, but its deployment in public spaces is constrained by strict requirements on latency, privacy, and transparency.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "There is a lack of open-source, deployable approaches that systematically compare motion-based skeleton analysis and semantic vision-language models under real-time edge constraints.",
+      "evidence": "However, there is still a lack of open-source, edgedeployable approaches that systematically compare motionbased skeleton analysis and semantic vision-language models and integrate both within a controlled, agent-based workflow for public safety applications.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing single-paradigm approaches (like skeleton analysis or VLM) are insufficient in isolation, requiring a hybrid system to address the challenges of real-world public environments.",
+      "evidence": "The analysis indicates that neither approach is sufficient in isolation. Skeleton-based detection is limited by its lack of contextual awareness, whereas vision-language models introduce higher computational cost and operational complexity.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 87.92,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2159,
+    "context_similarity": 0.7351,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

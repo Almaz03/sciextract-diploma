@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29492v1.pdf",
+    "title": "Calibrated Confidence Expression for Radiology Report Generation",
+    "authors": [
+      "David Bani-Harouni; Chantal Pellegrini; Julian Lüers; Su Hwan Kim; Markus Baalmann; Benedikt Wiestler; Rickmer Braren; Nassir Navab; Matthias Keicher"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Current state-of-art language models in radiology report generation are often overconfident and lack clinically interpretable, calibrated confidence estimates, which limits their clinical usefulness.",
+      "evidence": "current state-of-art language models are often overconfident, and research on calibration in multimodal settings such as radiology report generation is limited.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing methods for estimating uncertainty in radiology reports are inefficient (requiring multiple generations) and fail to explicitly improve the model's internal confidence calibration while simultaneously enabling calibrated confidence expression.",
+      "evidence": "These approaches are, however, inefficient at inference as they require multiple generations to estimate uncertainty. They further do not train explicitly for improving the internal confidence calibration of the model and do not enable it to express calibrated confidences alongside reports.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 96.45,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2217,
+    "context_similarity": 0.7907,
+    "avg_confidence": 0.75,
+    "problem_count": 2
+  }
+}

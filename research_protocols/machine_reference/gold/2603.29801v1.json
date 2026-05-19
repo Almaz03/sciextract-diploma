@@ -1,0 +1,105 @@
+{
+  "problems": [
+    {
+      "problem": "Деградация производительности современных систем NER и Entity Linking при применении к историческим документам",
+      "evidence": "State-of-The-Art (SoTA) systems for Named Entity Recognition (NER) and Entity Linking (EL) (together NERL) demonstrate significant performance degradation (Ehrmann et al., 2023) when applied to historical documents. This degradation stems from multiple factors: the linguistic complexity and variation of historical texts, the presence of noise introduced by Optical Character Recognition (OCR), and the scarce representation of historical language varieties in modern web-crawled corpora used to train contemporary language models.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Острая нехватка аннотированных исторических корпусов для обучения и оценки систем NERL на историческом итальянском языке",
+      "evidence": "Historical Italian exemplifies this challenge: currently, only one dataset, i.e., MHERCL (Graciotti et al., 2025), provides NERL annotations for historical Italian texts. However, this resource is domain-specific (music periodicals from the 20th century), contains only a test split, and therefore offers limited utility for training purposes.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие общепринятых стандартов аннотирования в области исторического NERL, ограничивающее интероперабельность и повторное использование ресурсов",
+      "evidence": "First, the field lacks widely adopted community standards for annotation schemas and guidelines, limiting interoperability and reusability across projects (Ehrmann et al., 2023).",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Высокие временны́е и финансовые затраты на ручную экспертную аннотацию исторических текстов, создающие узкое место в создании обучающих данных",
+      "evidence": "Second, the time and cost required for expert human annotation create a significant bottleneck, leaving many historical language varieties severely under-resourced.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие методологии для систематического извлечения и преобразования аннотаций из научных цифровых изданий (SDE) в переиспользуемые датасеты",
+      "evidence": "Reusing such datasets can improve and verify the application of historical NERL systems due to the validity of the interpretative work of philologists and expert scholars (Valette, 2024). However, the systematic extraction and transformation of SDE annotations into reusable datasets remains an open methodological challenge.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Недостаточное использование научных цифровых изданий (SDE) как ресурса для NLP-задач, несмотря на наличие в них качественных ручных аннотаций",
+      "evidence": "In this landscape, Scholarly Digital Editions (SDEs) (Sahle, 2016) emerge as a promising yet underutilized resource. SDEs are digital resources that provide manually curated annotations of named entities in TEI/XML format, created by domain experts. They play a pivotal role in broadening the scope of NERL research in historical texts and enhancing the scalability of NLP applications.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблема предсказания NIL-сущностей — идентификация именованных сущностей, которые не могут быть сопоставлены ни с одним узлом в графе знаний (Wikidata)",
+      "evidence": "Moreover, some entities do not exist in Wikidata. This last category requires NIL prediction: the ability to identify entities that cannot be mapped to any KG entry.",
+      "section": "ENEIDE Dataset",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Значительный разрыв в производительности между моделями с нулевым выстрелом (zero-shot) и дообученными моделями при решении задач исторического NER",
+      "evidence": "All the LLMs, despite having a larger number of parameters, exhibited very low precision and recall, suggesting difficulties in correctly interpreting instructions for NER when prompted with domain-specific and historical data. Overall, the moderate F1 scores across all zero-shot models highlight the difficulty of historical NER and the need for specialized approaches.",
+      "section": "Experiments",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Неспособность общецелевых моделей Entity Linking, обученных на Wikipedia, корректно обрабатывать специализированный литературный и исторический контент",
+      "evidence": "These results demonstrate that while general-purpose EL models achieve reasonable performance on recent texts containing factual information, they struggle with specialized literary and historical content as in DZ.",
+      "section": "Experiments",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Проблема диахронической (временно́й) disambiguации сущностей — необходимость учёта исторического контекста при привязке сущностей к идентификаторам в графе знаний",
+      "evidence": "Since every text is annotated with temporal information related to its creation date, this dataset can be used effectively for training and evaluating algorithms for diachronic EL (Agarwal et al., 2018).",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Ограниченная кросс-доменная обобщаемость существующих систем NERL на исторических текстах различных жанров и временны́х периодов",
+      "evidence": "Beyond these domain-specific applications, ENEIDE's multi-domain nature makes it suitable for evaluating cross-domain generalization capabilities of NERL systems. The baseline experiments presented in Section 4 demonstrate that current SoTA models struggle with historical Italian texts, particularly in the literary domain, suggesting substantial room for improvement through specialized training or domain adaptation techniques.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Проблема обнаружения новых сущностей и пополнения графов знаний (KG completion) — NIL-сущности представляют собой лакуны в существующих базах знаний, требующих автоматизированного заполнения",
+      "evidence": "The dataset's inclusion of NIL entities further enables research on entity discovery and KG completion (Zhu et al., 2023), as these non-linkable entities represent gaps in existing knowledge resources that could be addressed through automated methods.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Ограниченная репрезентативность исторических языковых вариантов итальянского языка в существующих датасетах, ведущая к домен-специфичным смещениям в обученных моделях",
+      "evidence": "First, due to its limited representativeness of historical Italian varieties, automatic systems trained exclusively on this resource may learn domain-specific biases if not carefully designed and tested for generalizability. The dataset covers only two authors and two specific domains (philosophical-literary and political-legal), which may not reflect the full linguistic and stylistic diversity of historical Italian texts.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Проблема контроля качества при полуавтоматическом улучшении аннотаций: риск внесения несоответствий по сравнению с полностью ручными аннотациями экспертов",
+      "evidence": "Second, the annotation enhancement pipeline applied to AMD, while improving coverage, may have introduced some inconsistencies compared to the original expert-curated DZ annotations. Although the enhancement process included expert validation steps, the semi-automatic nature of the additions may result in subtle quality differences between the two partitions.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.9
+    }
+  ],
+  "paper": "2603.29801v1",
+  "authors": "Cristian Santini, Sebastian Barzaghi, Paolo Sernani, Emanuele Frontoni, Laura Melosi, Mehwish Alam",
+  "title": "ENEIDE: A High Quality Silver Standard Dataset for Named Entity Recognition and Linking in Historical Italian"
+}

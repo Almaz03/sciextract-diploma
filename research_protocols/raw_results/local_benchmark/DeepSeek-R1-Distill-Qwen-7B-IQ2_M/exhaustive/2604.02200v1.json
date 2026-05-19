@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02200v1.pdf",
+    "title": "Towards Position-Robust Talent Recommendation via Large Language Models",
+    "authors": [
+      "Silin Du; Hongyan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The inefficiency of pointwise methods in pointwise vs listwise recommendation.",
+      "evidence": "Most of these LLM-based models are pointwise methods, which predict the matching degree between a talent and a job. [...] To select suitable talents for a job, they repeatedly call LLMs to process the same job posting, which obviously consume more tokens and resource-intensive.",
+      "section": "2",
+      "type": "secondary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The occurrence of position-related biases in LLMs during listwise recommendations.",
+      "evidence": "This type of recommendation scenario may give rise to the occurrence of both position bias and token bias. [...] For listwise recommendation tasks, each candidate is represented by an ID and a descriptive long text. Thus, the input format for the listwise talent recommendation is similar to that of RAG, which comprises multiple long documents (job posting and resumes), while the task format resembles MCQs, which require the model to compare candidates labeled with ID and make a selection.",
+      "section": "2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need for strategies to mitigate position-related biases.",
+      "evidence": " Shi et al. [53] reveals that LLM-as-a-judge suffers from non-random position bias, where judgments are influenced by candidate ordering. [...] In recommendation tasks, LLMs exhibit inconsistent performance when the order of candidates in a list is changed [...] position bias and token bias. [...] This paper proposes a novel framework to align LLMs with the listwise talent recommendation task and mitigate position-related issues, namely L3TR.",
+      "section": "2",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 61.39,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2057,
+    "context_similarity": 0.689,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

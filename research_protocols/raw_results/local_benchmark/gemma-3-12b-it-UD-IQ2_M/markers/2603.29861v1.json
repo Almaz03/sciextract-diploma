@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29861v1.pdf",
+    "title": "Towards Empowering Consumers through Sentence-level Readability Scoring in German ESG Reports",
+    "authors": [
+      "Benjamin Josef Schüßler; Jakob Prange"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a need for systems to maximize the clarity of presented content in ESG reports, particularly for layperson consumers who may be overwhelmed with information and rely on retrieval-augmented generation or recommender systems. It proposes modeling readability at the sentence level to ensure systems prefer easily readable sentences and simplify difficult ones.",
+      "evidence": "Rather than trying to replicate coarse document-level scores like Flesch, we thus propose to model readability at the sentence level.",
+      "section": "2",
+      "type": "primary",
+      "marker": "Rather than",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 33.73,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0532,
+    "context_similarity": 0.722,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29518v1.pdf",
+    "title": "Impact of enriched meaning representations for language generation in dialogue tasks: A comprehensive exploration of the relevance of tasks, corpora and metrics",
+    "authors": [
+      "Alain Vázquez; Maria Inés Torres"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Conversational systems should generate diverse language forms to interact fluently and accurately with a variety of users.",
+      "evidence": "Conversational systems should generate diverse language forms to interact fluently and accurately with a variety of users.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "LLMs present well-known challenges, including the opacity of training data and the lack of clarity in their behaviour.",
+      "evidence": "However, LLMs present well-known challenges, including the opacity of training data and the lack of clarity in their behaviour.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "In conversational systems, a major concern is their tendency to hallucinate, generate misinformation and lack reasoning.",
+      "evidence": "In conversational systems, a major concern is their tendency to hallucinate, generate misinformation and lack reasoning.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The impact of different meaning representations on the performance of fine-tuned NLG models across multiple dialogue datasets.",
+      "evidence": "To the best of our knowledge, this is the first study on dialogue NLG, implementing a comparative analysis of the impact of MRs on the generation quality across domains, corpora characteristics and the metrics used to evaluate these generations.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The suitability of GPT-2 models for generating language in the context of dialogue.",
+      "evidence": "Moreover, the analysis of the metrics shows that the semantic metrics capture the generation quality more accurately than lexical metrics. In addition, among these semantic metrics, those trained with human ratings can detect omissions and other subtle semantic issues that embedding-based metrics often miss.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The comparison between prompt representations proves that more specific demonstrators in the input are more beneficial for the models, while the more generic ones may act as distractors, making the learning process for the models more difficult.",
+      "evidence": "Finally, the comparison between prompt representations proves that more specific demonstrators in the input are more beneficial for the models, while the more generic ones may act as distractors, making the learning process for the models more difficult.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The metrics that evaluate lexical aspects based on n-gram overlapping do not seem adequate to assess output quality.",
+      "evidence": "First, metrics that evaluate lexical aspects based on n-gram overlapping do not seem adequate to assess output quality.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The reference-less metrics have confirmed the effect of the representations and datasets on the model’s behaviour and revealed the model coherence with the input in terms of communicative intention and semantics.",
+      "evidence": "Finally, the reference-less metrics have confirmed the effect of the representations and datasets on the model’s behaviour and revealed the model coherence with the input in terms of communicative intention and semantics.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 8,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 56.62,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0273,
+    "context_similarity": 0.9941,
+    "avg_confidence": 0.7625,
+    "problem_count": 8
+  }
+}

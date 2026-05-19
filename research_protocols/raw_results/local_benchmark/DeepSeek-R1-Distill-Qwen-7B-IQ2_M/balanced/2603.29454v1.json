@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29454v1.pdf",
+    "title": "Authorship Impersonation via LLM Prompting does not Evade Authorship Verification Methods",
+    "authors": [
+      "Baoyi Zeng; Andrea Nini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is whether large language models (LLMs) can generate convincing authorial impersonations that evade established forensic AV systems.",
+      "evidence": "This study investigates whether prompted LLMs can generate convincing authorial impersonations and whether such outputs can evade existing forensic AV systems.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "A secondary research problem is whether fine-tuning PEFT techniques can enable attackers to customize models toward specific authorial profiles with minimal data and computational cost.",
+      "evidence": "Fine-tuning (PEFT) techniques, which may enable attackers to customise models toward a specific authorial profile with minimal data and computational cost.",
+      "section": "Textual Analysis",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary research problem is whether human judgment is relevant in detecting LLM-generated impersonations, as some passages may still appear convincing to human readers.",
+      "evidence": "In forensic contexts, this human susceptibility is highly relevant: impersonated messages may deceive family members, colleagues, or investigators, even if algorithms can successfully detect them.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 46.81,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2307,
+    "context_similarity": 0.8751,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

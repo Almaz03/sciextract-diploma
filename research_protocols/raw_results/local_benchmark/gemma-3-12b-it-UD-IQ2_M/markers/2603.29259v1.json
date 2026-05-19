@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29259v1.pdf",
+    "title": "Aligning Multimodal Sequential Recommendations via Robust Direct Preference Optimization with Sparse MoE",
+    "authors": [
+      "Hejin Huang; Jusheng Zhang; Kaitong Cai; Jian Wang; Rong Pan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a critical barrier to applying Direct Preference Optimization (DPO) in recommender systems, specifically the 'False Negative' dilemma where unobserved items are treated as negative feedback. This leads to erroneous preference gradients and performance degradation. The paper's analysis highlights that existing attempts to adapt DPO to recommendation are often confounded by multiple design choices, obscuring the underlying factors that govern its efficacy.",
+      "evidence": "Importantly, existing attempts to import preference optimization into recommendation are often confounded by multiple design choices—backbone capacity, auxiliary objectives, and training schedules—obscuring the critical factors that govern DPO’s efficacy.",
+      "section": "2 Multimodal Sequential Recommendation (MSR)",
+      "type": "primary",
+      "marker": "obscuring",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 37.62,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0685,
+    "context_similarity": 0.822,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

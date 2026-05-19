@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02171v1.pdf",
+    "title": "Do Lexical and Contextual Coreference Resolution Systems Degrade Differently under Mention Noise? An Empirical Study on Scientific Software Mentions",
+    "authors": [
+      "Atilla Kaan Alkan; Felix Grezes; Jennifer Lynn Bartlett; Anna Kelbert; Kelly Lockhart; Alberto Accomazzi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Can a simple, unsupervised lexical base-line compete with a contextual embedding approach on cross-document software coreference?",
+      "evidence": "'RQ1 Can a simple, unsupervised lexical base-line compete with a contextual embedding approach on cross-document software coreference?'",
+      "section": "In this paper, we present our participation in the SOMD 2026 shared task and address the following research questions: RQ1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How robust are these approaches to different types and levels of annotation noise?",
+      "evidence": "'RQ2 How robust are these approaches to different types and levels of annotation noise?'",
+      "section": "In this paper, we present our participation in the SOMD 2026 shared task and address the following research questions: RQ2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.6
+    },
+    {
+      "problem": "What is the precision–speed trade-off between the two approaches?",
+      "evidence": "'RQ3 What is the precision–speed trade-off between the two approaches?'",
+      "section": "In this paper, we present our participation in the SOMD 2026 shared task and address the following research questions: RQ3",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 24.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0125,
+    "context_similarity": 0.8224,
+    "avg_confidence": 0.6167,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28191v1.pdf",
+    "title": "DongYuan: An LLM-Based Framework for Integrative Chinese and Western Medicine Spleen-Stomach Disorders Diagnosis",
+    "authors": [
+      "Hua Li; Yingying Li; Xiaobin Feng; Xinyi Fu; Lifeng Dong; Qingfeng Yang; Yanzhe Chen; Xiaoju Feng; Zhidong Cao; Jianbin Guo; Yanru Du"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of intelligent diagnostic systems for Spleen-Stomach Disorders under the Integrative Chinese and Western Medicine (ICWM) paradigm, stemming from data scarcity, model limitations, and evaluation gaps.",
+      "evidence": "they face three major challenges in the context of integrative Chinese and Western medicine (ICWM): a lack of high-quality data, the absence of models capable of effectively integrating the reasoning logic of traditional Chinese medicine (TCM) syndrome differentiation with that of Western medical (WM) disease diagnosis, and the shortage of a standardized evaluation benchmark.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The absence of models capable of effectively integrating the reasoning logic of traditional Chinese medicine (TCM) syndrome differentiation with that of Western medical (WM) disease diagnosis.",
+      "evidence": "the absence of models capable of effectively integrating the reasoning logic of traditional Chinese medicine (TCM) syndrome differentiation with that of Western medical (WM) disease diagnosis",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The shortage of a standardized evaluation benchmark for diagnosing Spleen-Stomach Disorders within the ICWM context.",
+      "evidence": "the shortage of a standardized evaluation benchmark.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 142.99,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1749,
+    "context_similarity": 0.9282,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

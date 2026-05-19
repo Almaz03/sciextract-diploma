@@ -1,0 +1,87 @@
+{
+  "problems": [
+    {
+      "problem": "Проблема ложных отрицательных примеров (False Negative Dilemma) при применении DPO к рекомендательным системам с неявной обратной связью",
+      "evidence": "In implicit-feedback recommendation, by contrast, an unclicked item is not necessarily disliked—it may simply be unobserved. Consequently, standard DPO practices such as mining hard negatives can mistakenly choose unobserved positives and then aggressively suppress them. This introduces erroneous preference gradients, distorts ranking space, and leads to severe performance degradation.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Неэффективность поточечных (pointwise) целевых функций обучения для ранжирования: они не обеспечивают явное соблюдение относительных предпочтений пользователя",
+      "evidence": "While effective, pointwise training primarily optimizes likelihood estimation and does not explicitly enforce relative preference rankings: it implicitly treats all non-target items as equally negative, thereby overlooking nuanced 'better-than' relations that are essential for decoding complex user intent, often leading to suboptimal ranking boundaries.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие систематического исследования поведения DPO при неявной обратной связи: существующие работы не изучают, как DPO ведёт себя в условиях, когда ненаблюдаемые элементы не являются достоверными отрицательными примерами",
+      "evidence": "Yet, existing work rarely examines how Direct Preference Optimization (DPO) behaves under implicit feedback, where unobserved items are not reliable negatives.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Смешение множественных факторов в существующих попытках применения preference optimization к рекомендациям, затрудняющее идентификацию ключевых факторов эффективности DPO",
+      "evidence": "Importantly, existing attempts to import preference optimization into recommendation are often confounded by multiple design choices—backbone capacity, auxiliary objectives, and training schedules—obscuring the critical factors that govern DPO's efficacy under implicit feedback. This motivates a careful disentanglement: Do performance gains stem from architectural complexity, or from rectifying DPO's negative sampling mechanism amid false negatives?",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Проблема традиционного Hard Negative Mining в рекомендательных системах с разреженными данными: жёсткие отрицательные примеры в разреженных датасетах часто являются ложными отрицательными (необнаруженными позитивными)",
+      "evidence": "However, we argue traditional hard mining is perilous for DPO. Unlike metric learning where hard negatives define decision boundaries, DPO actively suppresses the 'losing' item yl. In sparse datasets, 'hard' items are often False Negatives (unobserved positives). Penalizing them introduces erroneous gradients.",
+      "section": "Related Work / Negative Sampling in Recommendation",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Недостаточная ёмкость модели для разрешения тонких конфликтов предпочтений в мультимодальных рекомендациях при ограниченных затратах на инференс",
+      "evidence": "To further ensure sufficient capacity for resolving fine-grained preference conflicts, we optionally incorporate a sparse Mixture-of-Experts (MoE) encoder for efficient scaling, and adopt a two-stage warm-up protocol to stabilize optimization by anchoring the reference policy on a reliable latent space.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Проблема нестабильности оптимизации DPO в рекомендательных системах из-за ненадёжного начального состояния референсной политики",
+      "evidence": "we adopt a simple two-stage optimization: we first warm up the backbone with standard CE next-item prediction to obtain πsft, then set the frozen reference πref ← πsft and optimize the joint objective",
+      "section": "Methodology / RoDPO",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Проблема сверхуверенности базовых моделей (overconfidence): SFT-модель ошибочно ранжирует ненаблюдаемые элементы выше истинных позитивных, демонстрируя переобучение на шумных отрицательных сигналах",
+      "evidence": "As shown in Figure 4(a), the SFT baseline exhibits a sharp, high-density peak for hard negatives (red) with higher logits than the positives (Green). This confirms our hypothesis regarding the False Negative problem: the model is excessively confident in ranking unobserved items higher than the ground truth, suggesting severe overfitting on noisy negative signals.",
+      "section": "Analysis / Visualization of Preference Alignment",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблема вычислительной эффективности: потенциальное увеличение вычислительных затрат при использовании DPO и архитектуры MoE по сравнению с базовыми лёгкими моделями",
+      "evidence": "A common concern with DPO and MoE architectures is the potential increase in computational cost... although the Sparse MoE reduces inference latency, the training cost is still higher than lightweight ID-based models due to the additional reference model forward pass.",
+      "section": "Analysis / Efficiency Analysis; Limitations",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Проблема ограниченной обобщаемости метода за пределами электронной коммерции: неверифицированная применимость подхода к другим мультимодальным доменам",
+      "evidence": "First, our evaluation is primarily conducted on e-commerce datasets (Amazon), and the generalization to other multimodal domains (e.g., short-video recommendation) remains to be verified.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Проблема «ловушки семантического сходства» в рекомендательных системах: базовые модели чрезмерно опираются на семантическую близость последних взаимодействий в ущерб выявлению скрытых пользовательских интересов",
+      "evidence": "the baseline HM4SR falls into a similarity trap, over-emphasizing the recent Iron Man interaction to recommend a semantically similar Spider-Man figure. In contrast, RoDPO effectively suppresses this hard negative to identify the ground truth Sky Gliderz.",
+      "section": "Analysis / Case Study",
+      "type": "secondary",
+      "confidence": 0.87
+    }
+  ],
+  "paper": "2603.29259v1",
+  "title": "Aligning Multimodal Sequential Recommendations via Robust Direct Preference Optimization with Sparse MoE",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 398.08,
+  "timestamp": "2026-04-12T01:27:53",
+  "authors": "Hejin Huang, Jusheng Zhang, Kaitong Cai, Jian Wang, Rong Pan"
+}

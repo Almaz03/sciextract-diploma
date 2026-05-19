@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29026v1.pdf",
+    "title": "On the limited utility of parallel data for learning shared multilingual representations",
+    "authors": [
+      "Julius Leino; Jörg Tiedemann"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "It is unclear to what extent parallel data actually helps in representation sharing in multilingual language models.",
+      "evidence": "However, while intuitively attractive, it is still unclear to what extent parallel data actually helps in representation sharing.",
+      "section": "2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To systematically assess the assumption that including parallel data in the pretraining corpus increases the level of representation sharing across languages.",
+      "evidence": "In this paper, we systematically assess the assumption that including parallel data in the pretraining corpus increases the level of representation sharing across languages.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Investigate whether parallel data improves cross-lingual alignment of language models.",
+      "evidence": "To summarize, the results of this study show that while being an intuitively intriguing technique, including parallel data to the pretraining corpus does not seem to provide any major benefit to crosslingual alignment of language models.",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Explore potentially overshadowing factors, such as a limited parameter capacity budget.",
+      "evidence": "It seems likely that some other factor encourages even the model without parallel data to share representations between languages, such as a limited parameter capacity budget (Conneau et al., 2020). It is also possible that, despite the language filtering steps, the monolingual corpora still contain parallel data similar to some other training corpora.",
+      "section": "Conclusion",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Examine whether monolingual corpora contain parallel data.",
+      "evidence": "It is also possible that, despite the language filtering steps, the monolingual corpora still contain parallel data similar to some other training corpora.",
+      "section": "Limitations",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Investigate the impact of typological differences between language pairs on cross-lingual alignment.",
+      "evidence": "A primary limitation of this study is the restriction of our experiments to a single language pair, English and Finnish, which could limit the ability to generalize the findings to typologically closer pairs or other distant pairs.",
+      "section": "Limitations",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 79.0,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0225,
+    "context_similarity": 0.7965,
+    "avg_confidence": 0.7083,
+    "problem_count": 6
+  }
+}

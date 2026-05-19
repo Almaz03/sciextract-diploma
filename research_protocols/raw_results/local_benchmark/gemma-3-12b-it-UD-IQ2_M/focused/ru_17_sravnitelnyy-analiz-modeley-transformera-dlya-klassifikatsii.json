@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf",
+    "title": "ГГТУ",
+    "authors": [
+      "Пользователь"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper investigates the application of transformer models, specifically BERT and RoBERTa, to classify unstructured textual information.",
+      "evidence": "“Целью данной статьи является исследование применения трансформеров для классификации неструктурированной текстовой информации… Оценка производительности на тестовой выборке… Результаты для модели BERT и RoBERTa показаны на рисунке 2.”",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 47.21,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0419,
+    "context_similarity": 0.3909,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

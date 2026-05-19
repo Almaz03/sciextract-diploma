@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29678v1.pdf",
+    "title": "View-oriented Conversation Compiler for Agent Trace Analysis",
+    "authors": [
+      "Lvmin Zhang; Maneesh Agrawala"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research focuses on how message format impacts context learning infrastructure, but the current evaluation is limited to AppWorld. Further research is needed to explore other agent benchmarks and trajectory-learning methods.",
+      "evidence": "extending to other agent benchmarks—SWE-bench [17], TAU-bench [53], WebArena [61], AgentBench [25]—and to additional trajectory-learning methods remains an open direction.",
+      "section": "Conclusion",
+      "type": "primary",
+      "marker": "open direction",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 19.16,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0601,
+    "context_similarity": 0.649,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

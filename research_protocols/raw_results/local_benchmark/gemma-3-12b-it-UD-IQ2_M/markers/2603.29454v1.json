@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29454v1.pdf",
+    "title": "Authorship Impersonation via LLM Prompting does not Evade Authorship Verification Methods",
+    "authors": [
+      "Baoyi Zeng; Andrea Nini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The study identifies a need for further research into the human perception of LLM-generated impersonations, as current evaluations primarily focus on algorithmic detection. While algorithms can reliably reject these impersonations, some passages may still appear convincing to human readers, which is highly relevant in forensic contexts.",
+      "evidence": "While AV algorithms reliably rejected most LLM-generated impersonations, some passages may still appear convincing to human readers.",
+      "section": "Index Terms",
+      "type": "primary",
+      "marker": "however",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 27.15,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0639,
+    "context_similarity": 0.8081,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

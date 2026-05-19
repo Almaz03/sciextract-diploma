@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29765v1.pdf",
+    "title": "Training-Free Dynamic Upcycling of Expert Language Models",
+    "authors": [
+      "Eros Fanì; Oğuzhan Ersoy"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Training a single expert model that effectively generalizes across multiple domains is challenging due to optimization difficulties.",
+      "evidence": "in practice, this can be challenging due to optimization difficulties (Yu et al., 2020), like negative transfer among heterogeneous tasks, catastrophic forgetting (McCloskey and Cohen, 1989), or because of the prohibitive computational cost of scaling such models (Hoffmann et al., 2022)",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Naïve aggregation of specialized experts can lead to destructive interference, resulting in merged models that are suboptimal or detrimental across all tasks.",
+      "evidence": "However, naïve aggregation can lead to destructive interference (Yadav et al., 2023), as experts trained on different domains may correspond to distinct loss landscapes; consequently, their parameters may be optimized for incompatible objectives, resulting in merged models that are suboptimal or detrimental across all tasks.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing approaches like Branch-Train-Merge (BTM) increase inference cost linearly with the number of experts.",
+      "evidence": "BTM ensembling demonstrates strong performance; however, the inference cost increases linearly with the number of experts relative to a single dense model.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Mixture of Experts (MoE) architectures like Branch-Train-Mix (BTX) require finetuning the router, which can be infeasible due to concerns about privacy or computational costs.",
+      "evidence": "This could constitute a limitation in certain settings where such finetuning is unfeasible, for instance, because it requires to aggregate domain data into a single centralized node to train the final MoE model, which could raise concerns about privacy, or simply because of computational costs.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need for further training to calibrate the router in MoE architectures.",
+      "evidence": "After constructing the combined MoE model, BTX requires finetuning it to calibrate the randomly initialized router.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 74.54,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0177,
+    "context_similarity": 0.7109,
+    "avg_confidence": 0.76,
+    "problem_count": 5
+  }
+}

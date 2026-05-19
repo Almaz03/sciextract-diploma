@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen.pdf",
+    "title": "",
+    "authors": [
+      "-"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is understanding and interpreting the implicit, internalized knowledge contained within pre-trained language models, which are derived from the textual corpora used during pretraining or transfer learning.",
+      "evidence": "С 2019 г активно изучаемым вопросом стало содержание в предобученных языковых моделях имплицитных, интернализированных знаний, извлеченных из текстовых корпусов, использовавшихся для предобучения (pretraining) или переноса обучения (transfer learning).",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is exploring the potential of pre-trained language models to serve as alternative knowledge bases, moving beyond traditional knowledge structures.",
+      "evidence": "Кроме того, как продемонстрировано в настоящем материале, ряд авторов поднимают вопрос об использовании предобученных языковых моделей в качестве альтернативы традиционным базам знаний, исходя из обоснованных предположений о способностях этих моделей, во-первых, к захвату (извлечению) знаний, и, во-вторых, к рассуждениям.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Another secondary problem is addressing the lack of methods for continuous augmentation and improvement of pre-trained models to maintain their relevance in specific tasks.",
+      "evidence": "В частности, как утверждают Ч. Сунь и др., потенциал предобученной языковой модели BERT остается преимущественно нераскрытым, что объясняется немногочисленностью исследований методов улучшения (тонкой настройки) показателей в конкретных узких задачах.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 106.68,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2543,
+    "context_similarity": 0.6157,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

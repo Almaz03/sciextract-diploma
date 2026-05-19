@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29861v1.pdf",
+    "title": "Towards Empowering Consumers through Sentence-level Readability Scoring in German ESG Reports",
+    "authors": [
+      "Benjamin Josef Schüßler; Jakob Prange"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To assess the readability of German ESG reports, and to determine how well automatic readability scoring methods can predict human judgments of readability.",
+      "evidence": "Our analysis shows that, while LLM prompting has potential for distinguishing clear from hard-to-read sentences, a small finetuned transformer predicts human readability with the lowest error.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To evaluate automatic readability assessment (ARA) against judgments of layperson readers.",
+      "evidence": "In this work, we focus on clarity as a fundamental requirement for consumer accessibility, and evaluate automatic readability scorers against the judgments of layperson readers (figure 1).",
+      "section": "1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To model sentence-level readability in German ESG reports.",
+      "evidence": "We aim to answer two questions: RQ1: How readable are German sustainability reports? And RQ2: How to model sentence-level readability?",
+      "section": "1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 41.14,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0394,
+    "context_similarity": 0.7955,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

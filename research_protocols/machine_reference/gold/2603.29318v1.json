@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие систематической оценки персонализации у GUI-агентов для смартфонов: существующие бенчмарки не измеряют способность агентов адаптироваться к индивидуальным предпочтениям и рабочим процессам пользователей",
+      "evidence": "However, considering both the sparsity of user data and the absence of suitable metrics for personalized evaluation, the systematic assessment of GUI agents' personalization capabilities remains largely unexplored.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Дефицит пользовательских данных для создания реалистичных персонализированных наборов данных: ограничения конфиденциальности (GDPR) и опасения пользователей препятствуют сбору пользовательской информации",
+      "evidence": "First, privacy regulations (e.g., GDPR (European Parliament and Council of the European Union, 2016)) and user concerns restrict the collection of user-specific data, hindering the creation of realistic yet privacy-compliant datasets.",
+      "section": "Benchmarking Setup (Section 3)",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Грубость существующих метрик оценки: бинарные сигналы успеха и показатели выполнения задач предполагают фиксированные пути действий и неспособны оценить адаптивность агентов к разнообразным предпочтениям или обучение во времени",
+      "evidence": "Second, evaluations rely on coarse metrics such as binary success signals (Chen et al., 2025a; Rawles et al., 2025; Yang et al., 2025) or task completion rates (Xing et al., 2024), which assume fixed action paths and fail to assess adaptability to diverse user preferences or learning over time.",
+      "section": "Benchmarking Setup (Section 3)",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Разрыв между универсальными («one-size-fits-all») и персонализированными GUI-агентами: пользователи решают одни и те же задачи принципиально разными способами, тогда как агенты не учитывают эту вариативность",
+      "evidence": "users vary significantly in how they accomplish the same task through diverse action sequences (Tian et al., 2020). For instance, when ordering takeout, different users may prefer different search strategies and different food categories. Consequently, the demand for smartphone GUI agents is shifting away from generic, one-size-fits-all solutions toward personalized, context-aware assistants.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Проблема долгосрочной адаптации GUI-агентов: агенты не способны накапливать опыт выполнения задач и адаптироваться к эволюционирующим индивидуальным предпочтениям в ходе длительного использования",
+      "evidence": "Moreover, a GUI agent is not intended to act as a one-time helper; rather, it is expected to provide continuous support over long-term use (Lee et al., 2024b; Wang et al., 2025; Hu et al., 2025). This requires the agent to accumulate execution experience and adapt to evolving individual preferences, delivering a 'more understanding of you' interaction experience progressively.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Низкая производительность существующих GUI-агентов в персонализированных условиях: ни один из современных агентов не достигает приемлемого уровня успеха при выполнении персонализированных задач",
+      "evidence": "We evaluate 11 state-of-the-art GUI agents and find that existing methods perform poorly under personalized settings, with even the best agent achieving limited success.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие метода представления структуры персонализированных задач: не существует формальной модели, явно разделяющей универсальные и пользовательско-специфичные шаги GUI-задач",
+      "evidence": "GUI tasks such as 'Buy a piece of clothing on a shopping app' implicitly combine universal steps with user-specific requirements (e.g., preferred product category or price range). To make these requirements explicit, we represent each task as a directed acyclic task decomposition graph G = (U, E), where nodes are minimal GUI actions and edges denote execution dependencies.",
+      "section": "Task Decomposition Graph (Section 3.1)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Компромисс между точностью выполнения и вычислительной эффективностью в персонализированных условиях: персонализация усиливает напряжённость между полнотой выполнения задачи и временными/денежными затратами",
+      "evidence": "Personalization introduces a stronger trade-off between execution accuracy and efficiency. While Mobile-Agent E achieves the highest APR (0.695) and PPR (0.621), it also exhibits the slowest execution (CT = 716.7 at high complexity), reflecting a strategy that prioritizes accuracy through exhaustive interaction.",
+      "section": "Empirical Results (Section 4.1)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Критическая роль персистентной памяти для долгосрочной адаптации: агенты без механизма сохранения опыта между задачами неспособны улучшать свою производительность во времени",
+      "evidence": "Models without persistent memory, such as ReAct and M3A, show little to no improvement, and in many cases even regress (e.g., negative ∆APR and ∆PPR across most settings). In contrast, methods equipped with persistent memory, e.g., Reflexion and Mobile-Agent V2, achieve consistent gains. These results show that retaining and reusing past experience is indispensable for adapting to personalized, evolving user behaviors.",
+      "section": "Empirical Results (Section 4.2)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Невозможность применить стратегии персонализации LLM-агентов к динамическим мобильным GUI-средам: методы, эффективные для статических задач (RAG, prompt engineering), не переносятся на мобильные интерфейсы",
+      "evidence": "While effective in static tasks such as travel planning, applying these strategies to dynamic mobile GUI environments remains an open challenge.",
+      "section": "Related Works (Section 5.2)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Несоответствие существующих персонализированных бенчмарков реальным условиям: статические пользовательские профили в FingerTip и ограниченная экологическая валидность LearnGUI не отражают динамическую природу реального пользовательского поведения",
+      "evidence": "FingerTip collects real interactions on physical devices with user profiles, but the user preferences are fixed and static, limiting its ability to capture the dynamic and evolving nature of personalization in real-world use. [...] LearnGUI is limited to simulated environments without physical devices or third-party apps, reducing ecological validity.",
+      "section": "Appendix A — Comparison with Other Benchmarks",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Проблема детерминированного выравнивания трасс выполнения с графом задач при множественных допустимых путях: существующие методы привязаны к одному фиксированному пути и не могут оценивать альтернативные стратегии выполнения",
+      "evidence": "(Xing et al., 2024) measure task completion by comparing executed actions against a fixed ground-truth sequence. Although useful, this method is tied to a single action path and cannot capture an agent's ability to follow alternative strategies or adapt to user preferences.",
+      "section": "Evaluation Details — Metrics Calculation (Appendix D.2)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Масштабируемость и покрытие бенчмарка: ограниченный охват приложений и сценариев, синтетические пользовательские профили и ручное построение TDG не позволяют полностью обобщить результаты на весь экосистемой мобильных приложений",
+      "evidence": "First, although the benchmark covers 22 apps across 10 representative scenarios, this is still a limited subset of the vast mobile application ecosystem [...] Second, the user personas and preferences in PSPA-BENCH are synthetically generated based on predefined templates rather than collected from real users, which may not fully capture the complexity, inconsistency, and evolving nature of authentic user behaviors. [...] the task decomposition graphs are manually constructed by domain experts, which, while ensuring quality, may not cover all possible task variations or edge cases that arise in real-world usage.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Ограниченная платформенная обобщаемость: существующие GUI-агенты и бенчмарки ориентированы преимущественно на Android и не применимы к iOS и другим платформам с отличными UI-соглашениями",
+      "evidence": "Third, the current benchmark is primarily designed for Android devices, limiting its direct applicability to other platforms such as iOS, where UI conventions and interaction patterns differ.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Проблема самоэволюции агентов: большинство агентов лишь переиспользуют накопленную память, но не способны активно обновлять свои стратегии и создавать новые операционные правила на основе опыта",
+      "evidence": "Persistent memory provides the foundation, but Mobile-Agent E goes further by enabling self-evolution: it can update execution rules and create shortcuts from accumulated experience in its persistent memory. This capability yields the strongest gains overall (e.g., ∆APR = +6.72, ∆PPR = +3.68 at medium complexity). Compared to Mobile-Agent V2, which mainly reuses stored memory, Mobile-Agent E actively improves its strategy over time, leading to better generalization to new but related personalized tasks.",
+      "section": "Empirical Results (Section 4.2)",
+      "type": "secondary",
+      "confidence": 0.92
+    }
+  ],
+  "paper": "2603.29318v1",
+  "title": "PSPA-Bench: A Personalized Benchmark for Smartphone GUI Agent",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 447.91,
+  "timestamp": "2026-04-12T01:28:45",
+  "authors": "Hongyi Nie, Xunyuan Liu, Yudong Bai, Yaqing Wang, Yang Liu, Quanming Yao, Zhen Wang"
+}

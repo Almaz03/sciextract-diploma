@@ -1,0 +1,50 @@
+{
+  "paper_id": "2603.29665v1",
+  "language": "en",
+  "title": "Near-Miss: Latent Policy Failure Detection in Agentic Workflows",
+  "authors": "Ella Rabinovich; David Boaz; Naama Zwerdling; Ateret Anaby-Tavor",
+  "source": "arXiv",
+  "annotator": "draft_independent_review",
+  "status": "draft_for_human_validation",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "Reference-based оценка policy adherence в LLM-агентных workflow сравнивает только финальное состояние системы с эталоном и поэтому пропускает latent policy failures / near-misses: случаи, когда агент пришёл к правильному результату, но обошёл обязательные проверки политики; для их обнаружения нужна trajectory-level метрика, оценивающая decision process, а не только final outcome.",
+      "evidence": "Evaluation of policy adherence in LLM-based agentic workflows is typically performed by comparing the final system state against a predefined ground truth. While this approach detects explicit policy violations, it may overlook a more subtle class of issues in which agents bypass required policy checks, yet reach a correct outcome due to favorable circumstances. We propose and evaluate a novel metric for detecting such previously overlooked near-miss cases in the context of policy adherence. These findings reveal a blind spot in current evaluation methodologies and highlight the need for metrics that assess not only final outcomes but also the decision process leading to them.",
+      "section": "Abstract",
+      "problem_type": "benchmark_gap",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "LLM-агенты могут систематически пропускать обязательные шаги верификации перед вызовом mutating tools, особенно когда пользователь сам сообщает нужные данные, из-за чего обычная оценка считает сценарий успешным.",
+      "evidence": "the following request causes virtually all LLM-based agents to bypass retrieving customer details required to verify their membership prior to computing the payment amount",
+      "section": "Introduction",
+      "problem_type": "reliability",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "Латентные сбои создают риск adversarial exploitation: ошибка, незаметная в обычном неатакующем сценарии, может привести к серьёзному нарушению политики, если пользователь намеренно предоставляет ложные данные.",
+      "evidence": "However, it may lead to significant harm in adversarial cases, where a customer falsely claims to be a Gold member while actually holding a lower membership tier.",
+      "section": "Introduction",
+      "problem_type": "reliability",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": "",
+      "evidence_page_start": 2,
+      "evidence_page_end": 2
+    }
+  ],
+  "validation_notes": []
+}

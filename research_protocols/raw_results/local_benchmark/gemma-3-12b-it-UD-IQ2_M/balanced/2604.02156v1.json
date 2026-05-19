@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02156v1.pdf",
+    "title": "AstroConcepts: A Large-Scale Multi-Label Classification Corpus for Astrophysics",
+    "authors": [
+      "Atilla Kaan Alkan; Felix Grezes; Sergi Blanco-Cuaresma; Jennifer Lynn Bartlett; Daniel Chivvis; Anna Kelbert; Kelly Lockhart; Alberto Accomazzi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Scientific multi-label text classification faces significant challenges due to extreme class imbalance, particularly the power-law distributions of specialized terminology, hindering standard classification methods.",
+      "evidence": "Scientific multi-label text classification suffers from extreme class imbalance, where specialized terminology exhibits severe power-law distributions that challenge standard classification approaches.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The lack of comprehensive controlled vocabularies in existing scientific corpora limits systematic study of extreme imbalance scenarios.",
+      "evidence": "Existing scientific corpora lack comprehensive controlled vocabularies, focusing instead on broad categories and limiting systematic study of extreme imbalance.",
+      "section": "1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Understanding how traditional methods, neural models, and vocabulary-constrained LLMs compare for handling extreme label imbalance in scientific classification.",
+      "evidence": "RQ1 How do traditional methods, supervised neural models, and vocabulary-constrained LLMs compare for handling extreme label imbalance in scientific classification?",
+      "section": "1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 40.16,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0363,
+    "context_similarity": 0.9161,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

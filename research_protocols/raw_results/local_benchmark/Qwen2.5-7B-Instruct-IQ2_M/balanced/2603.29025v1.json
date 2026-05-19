@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29025v1.pdf",
+    "title": "The Model Says Walk: How Surface Heuristics Override Implicit Constraints in LLM Reasoning",
+    "authors": [
+      "Yubo Li; Lu Zhang; Tianchong Jiang; Ramayya Krishnan; Rema Padman"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint, leading to incorrect reasoning patterns.",
+      "evidence": "Large language models are rapidly moving from research tools to everyday decision-support systems. People consult them for travel planning, medical triage, legal interpretation, financial advice, and moral judgment (Cheung et al., 2025; Echterhoff et al., 2024; Omar et al., 2024). As the scope of LLM-assisted decision-making widens, so does the potential for harm when the model’s reasoning is flawed in ways that are difficult to anticipate.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The HOB benchmark demonstrates that no model exceeds 75% strict accuracy across 14 models on the 500-instance HOB benchmark, indicating a general failure in reasoning under strict evaluation.",
+      "evidence": "A Heuristic Override Benchmark (HOB)—500 instances spanning 4 heuristic × 5 constraint families with minimal pairs and explicitness gradients—demonstrates generality across 14 models: under strict evaluation (10/10 correct), no model exceeds 75%, and presence constraints are hardest (44%).",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The failure is in constraint inference rather than missing knowledge, as demonstrated by the minimal-pair asymmetry and the effectiveness of goal-decomposition prompts.",
+      "evidence": "The explicitness gradient suggests the bottleneck is constraint inference rather than missing knowledge; the minimal-pair asymmetry reveals that many apparent successes mask conservative bias. A simple goal-decomposition prompt—forcing models to enumerate preconditions before answering—recovers +6–9 pp.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 35.42,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0406,
+    "context_similarity": 0.8088,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

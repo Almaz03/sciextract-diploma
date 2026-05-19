@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29901v1.pdf",
+    "title": "Less Is More? Selective Visual Attention to High-Importance Regions for Multimodal Radiology Summarization",
+    "authors": [
+      "Mst. Fahmida Sultana Naznin; Adnan Ibney Faruq; Mushfiqur Rahman; Niloy Kumar Mondal; Md. Mehedi Hasan Shawon; Md Rakibul Hasan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "We challenge the assumption that more visual input is always better, showing that selective incorporation of only the most pathology-relevant visual patches yields substantially better performance.",
+      "evidence": "First, many works implicitly follow a “the more, the better” heuristic: the more visual input provided to the model (full images, multiple views, higher resolution), the better the summarization performance (Wang et al., 2023a). This assumption has rarely been systematically challenged in the radiology domain, even though irrelevant regions frequently introduce visual noise that can dilute cross-modal alignment and degrade factual accuracy (DeGrave et al., 2021; Rajaraman et al., 2024; Niehoff et al., 2023).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "We challenge the assumption that multimodal models add limited value when findings already contain rich image-derived detail, demonstrating that properly integrated multiview visual context does meaningfully improve FINDINGS →IMPRESSION summarization quality.",
+      "evidence": "Second, several studies argue that multimodal models add limited value when transforming richly detailed FINDINGS sections (already written by radiologists with comprehensive image interpretation) into concise IMPRESSION sections. According to this view, if the FINDINGS section contains sufficient detail, it should already encode all key radiographic information, and the primary limitation of multimodal models lies in their failure to learn meaningful cross-modal interactions between text and visual representations (Sim et al., 2025).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "We address the gap in radiology report summarization by proposing ViTAS, a framework that prioritizes relevance over volume in visual input, achieving state-of-the-art performance on MIMIC-CXR while outperforming full-image and strong text-only baselines.",
+      "evidence": "To achieve this, we propose ViTAS, a selective-attention multimodal framework that challenges the conventional “more is better” paradigm in radiology report summarization. By systematically removing visual noise through ensemble segmentation, bidirectional cross-view fusion, and pathology-adaptive patch selection, ViTAS achieves SOTA results with 29.25% BLEU-4 and 69.83% ROUGE-L, improved factual alignment in qualitative analysis, and the highest expert-rated human evaluation scores.",
+      "section": "Method and Results",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "We address the contradiction that existing multimodal models often struggle with visual noise and fail to meaningfully improve over strong text-only baselines in the FINDINGS →IMPRESSION transformation.",
+      "evidence": "Existing multimodal models often struggle with visual noise and fail to meaningfully improve over strong text-only baselines in the FINDINGS →IMPRESSION transformation.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 54.6,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.032,
+    "context_similarity": 0.8322,
+    "avg_confidence": 0.8125,
+    "problem_count": 4
+  }
+}

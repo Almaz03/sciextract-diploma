@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen.pdf",
+    "title": "",
+    "authors": [
+      "-"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Understanding and interpreting implicit knowledge within pretrained language models is a key challenge.",
+      "evidence": "Автор обосновывает актуальность вопроса о содержании в предобученных языковых моделях имплицитных, интернализированных знаний, извлеченных из текстовых корпусов.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The work investigates the use of pretrained language models for knowledge representation and retrieval.",
+      "evidence": "В статье также рассматриваются новейшие исследования на темы аугментации языковых моделей внешними знаниями.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The study explores the potential of pretrained language models as alternatives to traditional knowledge bases.",
+      "evidence": "Рассматриваются исследования на тему использования предобученных языковых моделей в качестве альтернативы традиционным базам знаний.",
+      "section": "Conclusion",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The research focuses on the challenges of applying and maintaining pretrained language models in real-world scenarios.",
+      "evidence": "Также, исходя из рассмотренных в рамках настоящей статьи работ, следует отметить недостаточное развитие вопроса применения таких, в настоящий момент непрерывно развивающихся, методов, моделей и инструментов для решения практических задач в реальных условиях.",
+      "section": "Conclusion",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 75.09,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0565,
+    "context_similarity": 0.7063,
+    "avg_confidence": 0.7625,
+    "problem_count": 4
+  }
+}

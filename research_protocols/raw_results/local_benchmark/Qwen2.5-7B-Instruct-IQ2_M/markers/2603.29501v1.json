@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29501v1.pdf",
+    "title": "Target-Aligned Reinforcement Learning",
+    "authors": [
+      "Leonard S. Pleiss; James Harrison; Maximilian Schiffer"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The fundamental stability-recency tradeoff in target networks, where sacrificing recency is necessary to ensure stability, remains a critical limitation. This tradeoff arises because target network estimates are lagged relative to the online network, potentially hindering the recency of learning signals and thus the convergence speed.",
+      "evidence": "Despite their massive success, target networks introduce a critical limitation: by construction, their estimates are lagged relative to the online network. The lag can cause target estimates to become stale, reflecting outdated value predictions that no longer align with the current policy or representation.",
+      "section": "Reinforcement Learning (RL) section",
+      "type": "primary",
+      "marker": "despite their massive success, target networks introduce a critical limitation",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 16.6,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0768,
+    "context_similarity": 0.7581,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

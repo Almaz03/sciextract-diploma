@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_15_sistema-izvlecheniya-upominaniy-simptomov-iz-tekstov-na-este.pdf",
+    "title": "Система извлечения упоминаний симптомов из текстов на естественном языке с помощью нейронных сетей",
+    "authors": [
+      "Ю. П. Сердюк; Н. А. Власова; С. Р. Момот"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop a system for extracting mentions of symptoms from medical texts in Russian.",
+      "evidence": "В данной работе мы представляем решение первой задачи— извлечения упоминаний симптомов.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To normalize extracted symptoms and identify them as belonging to a specific group.",
+      "evidence": "Состав извлекаемых симптомов ограничен тремя видами заболеваний.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To distinguish between a symptom and a list of symptoms.",
+      "evidence": "Кроме того, мы проводим различия между «простым симптомом» и «перечислением симптомов».",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 49.01,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0452,
+    "context_similarity": 0.2554,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

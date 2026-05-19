@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Медицинское кодирование остаётся преимущественно ручным процессом — медленным, дорогостоящим и подверженным ошибкам, что создаёт задержки и финансовые потери в системе здравоохранения",
+      "evidence": "However, assigning these codes remains largely manual. It is both slow and expensive. In Scotland, a medical coder processes roughly 60 cases per day at 7–8 minutes per case. In the US, time per case ranges from under a minute for outpatient encounters to over thirty minutes for inpatient stays. These bottlenecks create backlogs that can delay coding by months, sometimes even a full year. The financial cost is equally stark. In 2012, billing and insurance-related activities (of which coding is a major component) cost the U.S. healthcare system an estimated $471 billion ($330B–$597B).",
+      "section": "Background",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие автоматизированные подходы к кодированию привязаны к фиксированному набору кодов и не могут адаптироваться к новым кодам или иным классификационным системам без переобучения на новых размеченных данных",
+      "evidence": "First, they are locked to the coding system they were trained on. Because they learn statistical associations between clinical text and a fixed set of codes, they cannot generalize to other ontologies or accommodate yearly updates to classification systems without being retrained on newly labelled data.",
+      "section": "Background",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие автоматизированные системы не обеспечивают объяснимости предсказаний, что ограничивает доверие к ним в клинических условиях, требующих безопасности и аудируемости",
+      "evidence": "Second, they are opaque. The reasoning behind a suggested code is distributed across billions of learned parameters, offering clinicians no interpretable justification they can verify or challenge. In combination, these limitations create a gap between benchmark performance and practical usability.",
+      "section": "Background",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Ошибки ручного кодирования имеют каскадные последствия: неправильное возмещение затрат поставщикам медицинских услуг, загрязление клинических исследований шумом и прямой вред пациентам",
+      "evidence": "A systematic review of thirty-two studies found that the median accuracy of the primary diagnosis code was just 80.3% (IQR: 63.3–94.1%). These errors have cascading consequences. Healthcare providers are under-reimbursed by governments and insurers. Clinical research that relies on coded data is contaminated with noise. Patients may be directly harmed by an incorrect medical history; a pilot erroneously coded with depression, for example, may be denied licensure.",
+      "section": "Background",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Большинство предшествующих исследований ограничено оценкой на одном датасете из одной клиники и одной специальности, что не позволяет утверждать об обобщаемости результатов на различные клинические условия",
+      "evidence": "Beyond these methodological constraints, most prior work is limited in the scope of its evaluation. Studies typically report results on a single dataset drawn from one hospital and one clinical specialty, leaving it unclear whether performance generalises across settings. This is a particularly acute concern for ICD-10 coding, where inpatient and outpatient encounters follow different coding guidelines, meaning that a system validated in one setting cannot be assumed to transfer to the other.",
+      "section": "Background",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Чрезмерная зависимость области от датасета MIMIC (один стационар) создаёт риск того, что опубликованные результаты отражают переобучение под специфику одного учреждения, а не реальную способность к кодированию",
+      "evidence": "The field's heavy reliance on MIMIC, a publicly available inpatient dataset, has further narrowed the evidence base, raising the risk that reported results reflect overfitting to the idiosyncrasies of a single institution rather than genuine coding ability.",
+      "section": "Background",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Стандартная практика оценки на ограниченном подмножестве кодов искусственно занижает сложность задачи и завышает реальную эффективность систем по сравнению с полноценным развёртыванием",
+      "evidence": "Prior work in medical coding often simplifies the task by restricting prediction to a predefined subset of codes. While this setup enables the use of standard supervised classification approaches, it substantially alters the nature of the problem. This restriction introduces two key limitations. First, it artificially makes the problem easier by excluding neighboring codes from the evaluation... Reported accuracy, therefore, overstates what could be expected in deployment against the full ontology. Second, it assumes prior knowledge of the relevant label space, which is not always available in deployment settings.",
+      "section": "Experiments / Evaluation setting",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Универсальные большие языковые модели демонстрируют высокий recall, но низкую точность (precision) при медицинском кодировании в полном пространстве меток, что недопустимо в клинически чувствительных условиях",
+      "evidence": "In contrast, general-purpose models tend to exhibit high recall but substantially lower precision, particularly in the full-classification system setting, reflecting the challenge of operating over large and highly imbalanced label spaces. These results highlight the gap between general-purpose LLM capabilities and the requirements of real-world medical coding.",
+      "section": "Experiments / Full code system evaluation",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Адаптация автоматизированных систем кодирования к различным национальным версиям классификаторов (например, NHS ICD-10 в Великобритании против ICD-10-CM в США) без переобучения остаётся нерешённой задачей",
+      "evidence": "This dataset uses the NHS version of ICD-10, which differs from the ICD-10-CM system used in the U.S. datasets in both structure and code granularity. We use it specifically to demonstrate Symphony's ability to adapt to an entirely different coding ontology without retraining... The performance gap further indicates that structured workflows are particularly important when adapting to new coding regimes, where reliance on parametric knowledge alone is insufficient.",
+      "section": "Data / Proprietary datasets",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Кодирование процедур (ICD-10-PCS, CPT) значительно сложнее диагностического кодирования и требует структурированного рассуждения над крупными и неоднородными классификационными системами, с чем существующие подходы справляются хуже",
+      "evidence": "These results highlight both the increased difficulty of procedure coding compared to diagnosis coding and the importance of structured reasoning and ontology-aware workflows when operating over large and heterogeneous coding systems such as ICD-10-PCS and CPT.",
+      "section": "Experiments / Procedure coding evaluation",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Недостоверность эталонных аннотаций в медицинском кодировании (из-за субъективности процесса и несогласованности между кодировщиками) создаёт практический потолок достижимого F1 и затрудняет корректную оценку автоматических систем",
+      "evidence": "These metrics should be interpreted with some caution, as the target labels themselves are not always reliable. Medical coding is a subjective, guideline-driven process, and prior studies have shown that even professional coders often disagree on the correct codes. This implies that the reference annotations used for evaluation are inherently uncertain and may not reflect a single, unambiguous ground truth. As a result, there exists a practical upper bound on achievable F1 scores when evaluating against a single set of annotations.",
+      "section": "Experiments / Evaluation metrics",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Систематическое недоуточнение (under-specification) в эталонных аннотациях — в частности, в данных NHS — приводит к тому, что измеряемая ошибка системы частично отражает ограничения аннотаций, а не реальные ошибки модели",
+      "evidence": "A further insight from the U.K. evaluation is the presence of systematic under-specification in the reference annotations. In additional analyses, we observe that a substantial portion of disagreements arises from differences in specificity rather than incorrect clinical interpretation. In many cases, the reference data assigns broader, unspecified codes where the clinical documentation supports more precise alternatives selected by Symphony.",
+      "section": "Experiments / Full code system evaluation (NEURO)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Интеграция системы автоматического кодирования в качестве модульного компонента в многоагентные клинические рабочие процессы с сохранением прозрачности и аудируемости решений",
+      "evidence": "Because Symphony breaks medical coding into explicit steps — extracting evidence, finding candidate codes, and verifying guidelines — its intermediate outputs are structured and well-defined. This makes it a natural building block in larger multi-agent clinical systems, where upstream agents can feed it structured inputs and downstream agents can act directly on its outputs, without duplicating reasoning or re-processing raw clinical documentation.",
+      "section": "Methods / Symphony for Medical Coding",
+      "type": "secondary",
+      "confidence": 0.89
+    }
+  ],
+  "paper": "2603.29709v1",
+  "title": "Symphony for Medical Coding: A Next-Generation Agentic System for Scalable and Explainable Medical Coding",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 844.11,
+  "timestamp": "2026-04-12T01:35:39",
+  "authors": "Joakim Edin, Andreas Motzfeldt, Simon Flachs, Lars Maaløe"
+}

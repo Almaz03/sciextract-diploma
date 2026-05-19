@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28845v1.pdf",
+    "title": "OneComp: One-Line Revolution for Generative AI Model Compression",
+    "authors": [
+      "Yuma Ichikawa; Keiji Kimura; Akihiro Yoshida; Yudai Fujimoto; Hiroki Tokura; Yamato Arai; Yoshiyuki Ishii; Yusei Kawakami; Genki Shikada; Achille Jacquemond; Yoshihiko Fujisawa; Katsuki Fujisawa; Takumi Honda; Akira Sakai"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Identifying the gap in the fragmented ecosystem of compression methods and the lack of a cohesive workflow that can be scaled across different hardware and settings.",
+      "evidence": "The research community has responded with a rich yet fragmented ecosystem of compression methods. Hessian-aware rounding [Frantor et al., 2023], activation-aware scaling [Lin et al., 2024a], rotation-based outlier suppression [Tseng et al., 2024, Ashkboos et al., 2024, Liu et al., 2024a], block-wise joint optimization [Li et al., 2021, Ding et al., 2023, Shao et al., 2024], and structured binary-factor formats [Xu et al., 2024, Boža and Macko, 2026, Ichikawa et al., 2025a] address different aspects of the problem, with varying assumptions, hyperparameters, and failure modes. Moreover, the optimal combination of algorithms, compression ratios, and configurations varies across models, tasks, and hardware [Hubara et al., 2021, Zhao et al., 2025], with no single recipe applicable universally.",
+      "section": "Related Work",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 64.24,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1593,
+    "context_similarity": 0.7728,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

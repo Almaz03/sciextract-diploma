@@ -1,0 +1,86 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_11_klassifikatsiya-nauchnyh-tekstov-po-spetsialnostyam-metodami.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The problem of classifying scientific texts based on machine learning and deep learning methods.",
+      "evidence": "Данная статья исследует экспериментальную задачу проблемы классификации научных текстовых материалов на основе методов машинного и глубокого обучения (Machine Learning & Deep Learning).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To improve the accuracy and speed of text classification using machine learning algorithms, considering preprocessing and the specifics of scientific texts.",
+      "evidence": "Для решения задачи предложен метод классификации текстов, учитывающий предобработку и специфику научных текстовых материалов, позволяющий при использовании алгоритмов ML, повысить точность и быстродействие классификации текстов.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Investigating indexing and classification methods by specialty for a database of scientific texts.",
+      "evidence": "Проведено исследование методов индексации и классификации по специальностям для базы научных текстовых материалов.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Evaluating the quality of machine learning algorithms and comparing classification results.",
+      "evidence": "Рассмотрены оценки качества алгоритмов ML и получены результаты сравнений классификации диссертационных работ по специальностям методами машинного обучения в рамках существующей обучающей выборки научных материалов.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The effectiveness of various machine learning methods (decision trees, SVM, k-nearest neighbors, naive Bayes, random forest, logistic regression, neural networks) depends on the specific task and training sample.",
+      "evidence": "Для модели классификации доступно много методов, таких как дерево решений, машина опорных векторов, k-ближайших соседей, наивный байесовский метод, случайный лес, логистическая регрессия, нейронные сеты и т. ≓д. Однако эффективность этих методов зависит от конкретной решаемой задачи и обучающей выборки.",
+      "section": "Related Work",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Comparing logistic regression and k-nearest neighbor methods for scientific text classification.",
+      "evidence": "В статье [1] проведен сравнительный анализ методами k ближайших соседей (knn: k-nearest neighbor) и логистической регрессией для классификации научных текстовых материалов.",
+      "section": "Related Work",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Evaluating the effectiveness of decision tree and random forest algorithms for scientific text classification.",
+      "evidence": "Также проведено исследование [2] для оценки эффективности алгоритмов дерево решений и случайный лес для классификации научных текстовых материалов.",
+      "section": "Related Work",
+      "type": "background",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Developing a system for classifying texts by scientific specialties, using multi-class logistic regression.",
+      "evidence": "Некоторыми авторами [3] описана разработка системы классификации тестов по научным специальностям. Для формирования модели машинного обучения применена многоклассовая логистическая регрессия.",
+      "section": "Related Work",
+      "type": "background",
+      "id": 8,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 106.77,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0162,
+    "context_similarity": 0.5882,
+    "avg_confidence": 0.7063,
+    "problem_count": 8
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_11_klassifikatsiya-nauchnyh-tekstov-po-spetsialnostyam-metodami.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "Existing methods for classifying scientific texts lack guaranteed effectiveness across all tasks and datasets, requiring specific investigation for a given problem.",
+      "evidence": "Однако эффективность этих методов зависит от конкретной решаемой задачи и обучающей выборки.",
+      "section": "Сопутствующие работы",
+      "type": "primary",
+      "marker": "Однако",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 69.17,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2921,
+    "context_similarity": 0.5881,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

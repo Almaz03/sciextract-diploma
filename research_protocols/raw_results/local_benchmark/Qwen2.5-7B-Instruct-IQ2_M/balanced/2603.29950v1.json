@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29950v1.pdf",
+    "title": "Physiological and Semantic Patterns in Medical Teams Using an Intelligent Tutoring System",
+    "authors": [
+      "Xiaoshan Huang; Conrad Borchers; Jiayi Zhang; Susanne P. Lajoie"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How semantic shifts in dialogue relate to physiological synchrony and Socially Shared Regulation of Learning (SSRL) interactions.",
+      "evidence": "Specifically, we address: RQ1. How semantic shifts in dialogue relate to physiological synchrony and SSRL interactions;",
+      "section": "1.1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "How teams experience pivotal collaborative moments.",
+      "evidence": "Specifically, we address: RQ2. how teams experience pivotal collaborative moments.",
+      "section": "1.1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 14.61,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0268,
+    "context_similarity": 0.9185,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

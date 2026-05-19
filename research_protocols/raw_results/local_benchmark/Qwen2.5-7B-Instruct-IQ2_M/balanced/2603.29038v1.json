@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29038v1.pdf",
+    "title": "Trojan-Speak: Bypassing Constitutional Classifiers with No Jailbreak Tax via Adversarial Finetuning",
+    "authors": [
+      "Bilgehan Sel; Xuanli He; Alwin Peng; Ming Jin; Jerry Wei"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Adversaries can bypass safety measures through targeted fine-tuning, creating new attack surfaces.",
+      "evidence": "Finetuning has seen rapid adoption, with hundreds of thousands of customized models trained through these services (OpenAI, 2024). While this enables valuable customization for domain-specific tasks, it also creates a new attack surface: adversaries may attempt to fine-tune models to bypass safety measures and produce dangerous content, including detailed instructions for weapons synthesis and other catastrophic risks.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "LLM-based content classifiers alone are insufficient for preventing dangerous information disclosure when adversaries have fine-tuning access.",
+      "evidence": "Our findings reveal that LLM-based content classifiers alone are insufficient for preventing dangerous information disclosure when adversaries have fine-tuning access.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Adversarial fine-tuning represents a qualitatively different threat from inference-time attacks, requiring new defense strategies.",
+      "evidence": "Trojan-Speak demonstrates that adversarial fine-tuning represents a qualitatively different threat from inference-time attacks. Through curriculum learning combined with hybrid RL+SFT training, our approach achieves high classifier evasion while preserving model capabilities.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 26.31,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0222,
+    "context_similarity": 0.8705,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

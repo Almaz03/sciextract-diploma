@@ -1,0 +1,23 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02194v1.pdf",
+    "title": "Neuro-RIT: Neuron-Guided Instruction Tuning for Robust Retrieval-Augmented Language Model",
+    "authors": [
+      "Jaemin Kim; Jae O Lee; Sumyeong Ahn; Seo Yeon Park"
+    ]
+  },
+  "problems": [],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 28.58,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2278,
+    "context_similarity": null,
+    "avg_confidence": null,
+    "problem_count": 0
+  }
+}

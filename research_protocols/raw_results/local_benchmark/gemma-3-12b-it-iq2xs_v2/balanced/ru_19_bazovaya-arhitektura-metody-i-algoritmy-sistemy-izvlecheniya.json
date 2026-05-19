@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf",
+    "title": "Basic architecture, methods and algorithms of system for temporal information extraction from natural language texts",
+    "authors": [
+      "Yury Serdyuk"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The core problem is the extraction of temporal information from natural language texts, specifically identifying events and temporal references and establishing their temporal order.",
+      "evidence": "Определяются основные структурные компоненты такой архитектуры, а также методы и алгоритмы, которые в них реализуются. В частности, выделяется этап извлечения информации о темпоральных элементах — событиях и темпоральных ссылках в тексте.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Establishing dependencies between temporal elements (events and temporal references) to determine their temporal order.",
+      "evidence": "Установление таких зависимостей обычно происходит за два шага: вначале выделяются синтаксические зависимости между отдельными словами предложения, которые определяют некоторое упорядочение темпоральных ссылок на временной оси; затем эти синтаксические зависимости между словами преобразуются в отношения (темпорального) порядка между темпоральными элементами, в состав которых входят эти слова.",
+      "section": "Section 2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Ordering temporal elements on a timeline to establish temporal relationships.",
+      "evidence": "Заключительным этапом работы системы извлечения темпоральной информации является этап глобального логического вывода на множестве концевых точек (точек начала и окончания) темпоральных элементов.",
+      "section": "Section 3",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 59.13,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.033,
+    "context_similarity": 0.2813,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

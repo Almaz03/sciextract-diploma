@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28407v1.pdf",
+    "title": "MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome",
+    "authors": [
+      "Fangda Ye; Yuxin Hu; Pengxiang Zhu; Yibo Li; Ziqi Jin; Yao Xiao; Yibo Wang; Lei Wang; Zhen Zhang; Lu Wang; Yue Deng; Bin Wang; Yifan Zhang; Liangcai Su; Xinyu Wang; He Zhao; Chen Wei; Qiang Ren; Bryan Hooi; An Bo; Shuicheng Yan; Lidong Bing"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing benchmarks for deep research systems primarily evaluate the final report without assessing the underlying research process, and they often rely on synthetic queries and static benchmarks, which may not fully capture real user needs and the evolving information landscape.",
+      "evidence": "Existing benchmarks have made valuable progress, but coverage in several areas remains limited. In particular, the majority of existing benchmarks evaluate only the final report, without assessing the underlying research process. Task construction often relies on synthetic or academic queries that do not fully capture the complexity of authentic user needs, and static benchmarks risk becoming stale as the information landscape evolves.",
+      "section": "existing benchmarks for deep research systems",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 14.99,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0699,
+    "context_similarity": 0.75,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

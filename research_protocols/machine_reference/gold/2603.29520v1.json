@@ -1,0 +1,129 @@
+{
+  "problems": [
+    {
+      "problem": "Существующие фреймворки классификации зашифрованного трафика используют статичные и однородные конвейеры с единым разделением параметров и статичными стратегиями слияния, не учитывающие структурную гетерогенность трафика",
+      "evidence": "Most existing frameworks rely on static and homogeneous pipelines that apply uniform parameter sharing and static fusion strategies across all inputs. This 'one-size-fits-all' static design is inherently flawed: by forcing structured headers and randomized payloads into a unified processing pipeline, it inevitably entangles the raw protocol signals with stochastic encryption noise, thereby degrading the fine-grained discriminative features.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Единое разделение параметров не позволяет разделить детерминированную синтаксическую структуру заголовков и стохастические паттерны зашифрованных полезных нагрузок",
+      "evidence": "First, uniform parameter sharing constrains modeling capacity, failing to decouple the deterministic syntax of headers from the stochastic patterns of payloads.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Недискриминирующая обработка токенов позволяет шуму шифрования распространяться по сети и ухудшать качество признаков",
+      "evidence": "Second, indiscriminate processing treats all tokens equally, allowing inherent encryption noise to propagate and degrade feature quality.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Статичные стратегии слияния модальностей игнорируют контекст отдельных образцов и варьирующуюся дискриминирующую ценность заголовков и полезных нагрузок",
+      "evidence": "Third, static fusion strategies overlook the sample-specific context and the varying discriminative utility of headers as well as payloads across flows.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Зашифрованный трафик является внутренне гетерогенным: заголовки пакетов несут детерминированную протокольную логику, тогда как зашифрованные полезные нагрузки демонстрируют высокую энтропию и стохастические характеристики, что создаёт несоответствие индуктивных смещений при использовании статичных архитектур",
+      "evidence": "Encrypted traffic is inherently heterogeneous. A typical flow comprises two distinct modalities: headers, which encapsulate deterministic protocol logic, and encrypted payloads, which exhibit high-entropy and stochastic characteristics. Moreover, the discriminative properties of these components are not uniform, which fluctuates depending on the application type and encryption settings. Modeling such dynamic data with static architectures creates a misalignment in inductive bias.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Традиционные методы классификации трафика на основе портов и полезных нагрузок теряют эффективность при работе с зашифрованным трафиком",
+      "evidence": "Early studies mainly relied on port-based and payload-based methods for traffic classification. While these approaches can achieve satisfactory performance in plaintext scenarios, their effectiveness is severely degraded under encrypted traffic.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Методы машинного обучения для классификации зашифрованного трафика зависят от ручного конструирования признаков и имеют ограниченную обобщающую способность",
+      "evidence": "Statistical and machine learning–based methods were proposed, leveraging flow-level features such as packet sizes and temporal patterns. Although applicable to encrypted environments, these methods depend heavily on hand-crafted features and often suffer from limited generalization.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Методы глубокого обучения для классификации зашифрованного трафика требуют большого количества размеченных данных и испытывают трудности с обобщением на новые приложения и настройки шифрования",
+      "evidence": "Deep learning based approaches have demonstrated superior capability in automatically learning discriminative representations from raw traffic data, yet they typically require large-scale labeled datasets and still struggle to generalize across unseen applications and encryption settings.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Существующие методы на основе предобучения по-прежнему используют однородные конвейеры моделирования и не различают обработку различных компонентов зашифрованного трафика",
+      "evidence": "Despite these advances, most existing methods still rely on relatively uniform modeling pipelines across heterogeneous traffic components, without distinguishing the treatment of different ingredients in encrypted traffic. This hinders traffic representations.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Существующие архитектуры Mixture-of-Experts предполагают однородность входных данных или специализацию на уровне задач, тогда как зашифрованный трафик обладает структурной гетерогенностью между заголовками и полезными нагрузками",
+      "evidence": "Despite these advances, most existing MoE designs assume homogeneous input or task-level specialization, while encrypted traffic, by contrast, exhibits intrinsic structural heterogeneity, with headers and payloads carrying fundamentally distinct features.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Маршрутизация в MoE стимулирует специализацию экспертов, но не оценивает явно надёжность токенов, вследствие чего токены с нестабильными межмодальными взаимодействиями продолжают распространять шум в последующие слои слияния",
+      "evidence": "Although the heterogeneous MoE branches generate modality-specific representations, encrypted traffic still contains unreliable, indiscriminative and noisy components, particularly within long and noisy payload sequences. Notably, MoE routing primarily encourages expert specialization rather than explicitly assess token reliability. As a result, tokens that exhibit unstable cross-modal interactions may continue to propagate noise to subsequent fusion layers.",
+      "section": "III. THE PROPOSED TRAFFICMOE / D. Uncertainty-aware Filtering",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Статичные стратегии слияния признаков из нескольких модальностей не адаптируются к контексту конкретного образца трафика и не учитывают динамически изменяющийся вклад заголовков и полезных нагрузок",
+      "evidence": "To enable context-aware multi-modal integration while avoiding the rigidity of static fusion schemes, we propose an implicit Conditional Aggregation (CA) mechanism that adaptively modulates cross-modal interactions based on sample-specific traffic characteristics.",
+      "section": "III. THE PROPOSED TRAFFICMOE / E. Implicit Conditional Aggregation",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "После слияния признаков из разных модальностей объединённые представления могут демонстрировать значительную вариабельность между паттернами трафика, что требует дополнительной глобальной специализации",
+      "evidence": "The above CA module aggregates purified header and payload representations into a unified feature space. However, the fused representations may still exhibit substantial variability across traffic patterns.",
+      "section": "III. THE PROPOSED TRAFFICMOE / F. Global MoE Branch",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Применение единого кодировщика к заголовкам и полезным нагрузкам без разделения приводит к смещённым представлениям из-за фундаментально различных статистических и семантических свойств этих двух компонентов",
+      "evidence": "Optimizing a single shared encoder for both modalities often leads to biased representation, as the statistical and semantic properties of headers and payloads are fundamentally different. Directly applying a unified encoder to such inputs without distinction often leads to biased representations.",
+      "section": "III. THE PROPOSED TRAFFICMOE / C. Heterogeneous MoE Branches",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Маршрутизация экспертов в существующих подходах осуществляется без учёта явных структурных априорных знаний (протокольных или временных ограничений), что ограничивает интерпретируемость и стабильность модели",
+      "evidence": "First, current expert routing is learned in a data-driven manner without explicit structural priors. Incorporating protocol-level or temporal constraints into the routing process may further enhance interpretability and stability.",
+      "section": "V. CONCLUSION AND FUTURE WORK",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Классификация зашифрованного трафика в условиях непрерывно изменяющихся распределений трафика (open-world / continual learning сценарии) остаётся нерешённой задачей",
+      "evidence": "Second, extending the framework to continual or open-world traffic scenarios, where traffic distributions evolve over time, is challenging, unexplored and a promising direction.",
+      "section": "V. CONCLUSION AND FUTURE WORK",
+      "type": "secondary",
+      "confidence": 0.85
+    },
+    {
+      "problem": "Оценка неопределённости токенов на основе энтропии кросс-модальных взаимодействий не имеет теоретически обоснованного фундамента, что ограничивает надёжность механизма фильтрации в зашифрованных средах",
+      "evidence": "Finally, exploring more principled uncertainty estimation strategies beyond entropy-based interaction measures may provide deeper theoretical grounding for reliability-aware modeling in encrypted environments.",
+      "section": "V. CONCLUSION AND FUTURE WORK",
+      "type": "secondary",
+      "confidence": 0.84
+    }
+  ],
+  "paper": "2603.29520v1",
+  "title": "TrafficMoE: Heterogeneity-aware Mixture of Experts for Encrypted Traffic Classification",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 684.99,
+  "timestamp": "2026-04-12T01:32:50",
+  "authors": "Qing He, Xiaowei Fu, Lei Zhang"
+}

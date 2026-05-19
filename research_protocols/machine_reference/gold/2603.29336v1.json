@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Ограниченность языковых ресурсов для японского связывания сущностей (Entity Linking) и отсутствие общепринятых бенчмарков для сравнения систем",
+      "evidence": "language resources constructed for Japanese EL remain limited (Jargalsaikhan et al., 2016; Murawaki and Mori, 2016; Sekine et al., 2023), and it is still rare to compare systems using a shared benchmark.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Недостаточное покрытие японскоязычных выражений, специфичных для Японии, в существующих мультиязычных моделях и ресурсах",
+      "evidence": "for the Japanese EL task, it remains important to develop systems that can appropriately analyze linguistic expressions and link them to Japan-specific concepts. For the training and evaluation of such systems, it is therefore desirable to have access to a Japanese corpus rich in Japanese-language expressions.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие стандартизированного определения задачи Entity Linking и единых критериев аннотирования",
+      "evidence": "Ling et al. (2015) pointed out that no standard task definition for EL had been established, and identified the following five items (perspectives) as design choices that should be defined in annotation guidelines to ensure data consistency",
+      "section": "Related Work (2.2)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Нетривиальность выбора записи в базе знаний при концептуальном перекрытии между референтом упоминания и доступными записями KB",
+      "evidence": "non-trivial issues remain in entry selection. Difficult cases of entry selection such as those discussed above can be understood as cases of conceptual overlap between the referent of a mention and available KB entries. These cases arise when the same or similar names are used for concepts whose boundaries do not fully coincide.",
+      "section": "Related Work (2.3)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Неполнота и неравномерность баз знаний, ограничивающие доступные записи для выбора при аннотировании",
+      "evidence": "They are further complicated by the uneven and incomplete nature of KB, which limits the entries actually available for selection.",
+      "section": "Related Work (2.3)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Отсутствие исчерпывающей классификации типов концептуального перекрытия в существующих определениях задачи EL",
+      "evidence": "existing studies still lack comprehensive coverage in terms of what kinds of conceptual overlap should be permitted as link targets.",
+      "section": "Related Work (2.3)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблемы качества и согласованности аннотаций в автоматически построенных мультиязычных датасетах",
+      "evidence": "Although automatically constructed multilingual datasets are useful as large-scale silver-standard data, they are not necessarily accompanied by quality evaluation, and concerns remain regarding annotation consistency and coverage.",
+      "section": "Related Work (2.1, Positioning)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Низкое согласие между аннотаторами при разметке неименованных упоминаний (NOMINAL), обусловленное субъективностью критерия идентифицируемости референта",
+      "evidence": "By contrast, agreement was lower for non-named mentions (NOMINAL), at 0.522–0.547... non-named mentions (NOMINAL) show lower agreement (0.522–0.547), suggesting substantial individual variation in applying the criterion of whether the referent is identifiable.",
+      "section": "Analysis (6.1) / Appendix D.1",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Смещённость корпуса в сторону простых случаев, снижающая его ценность как бенчмарка для различения производительности систем",
+      "evidence": "The results on exact-link cases (with a maximum Recall@1 of 0.755) indicate that approximately 75% of all named mentions can be disambiguated by simple methods, suggesting that the corpus as a whole is skewed toward easy cases. This is likely due to the nature of the source documents, which are published by government institutions and therefore tend to use official and widely accepted surface forms.",
+      "section": "Analysis (6.3)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Существенная сложность дизамбигуации связанных ссылок (related links) в сравнении с точными ссылками (exact links): системы разрешают менее 10% таких случаев",
+      "evidence": "For related-link cases, the two popularity-based heuristics yielded only slight improvements, and the Recall@k values indicate that the correct entry was retrieved in only around 10% of the cases. This is unsurprising, since related-link entries based on relations such as whole–part or predecessor–successor are often expected to have names that differ from those of the mention's direct referent.",
+      "section": "Analysis (6.2)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Ограниченная переиспользуемость существующих японских корпусов EL из-за устаревших текстов, закрытости данных и привязки к Wikipedia вместо Wikidata",
+      "evidence": "the publication years of the source texts are more recent (Jawikify: 2001–2005; CADEL: mostly 2022–2023); (3) the entire data, including the source texts, can be made publicly available; and (4) it is linked to multilingual knowledge by adopting Wikidata.",
+      "section": "Related Work (2.1, Positioning)",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Отсутствие единого определения того, какие типы сущностей и упоминаний должны быть целью системы EL, независимой от конкретного прикладного приложения",
+      "evidence": "Rosales-Méndez et al. (2018b) argue that the question to be resolved in EL is not 'What is an entity?' but rather 'What should be linked in EL?', and that the answer depends on the target application... they concluded that there is no universal task definition suitable for all situations, and that the criteria to be adopted depend on the intended application.",
+      "section": "Related Work (2.2) / Design Policy (3.1)",
+      "type": "secondary",
+      "confidence": 0.9
+    }
+  ],
+  "paper": "2603.29336v1",
+  "title": "CADEL: A Corpus of Administrative Web Documents for Japanese Entity Linking",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 445.34,
+  "timestamp": "2026-04-12T01:28:42",
+  "authors": "Shohei Higashiyama, Masao Ideuchi, Masao Utiyama"
+}

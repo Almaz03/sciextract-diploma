@@ -1,0 +1,80 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие Северного Курдского языка в бенчмарке FLEURS, что ограничивает возможности оценки систем автоматического распознавания речи и перевода речи для данного языка",
+      "evidence": "FLEURS offers n-way parallel speech for 100+ languages, but Northern Kurdish is not one of them, which limits benchmarking for automatic speech recognition and speech translation tasks in this language.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Общий дефицит высококачественных стандартизированных бенчмарков для малоресурсных и многоязычных задач NLP, препятствующий справедливому сравнению результатов между языками и исследовательскими группами",
+      "evidence": "A major obstacle in low-resource and multilingual NLP is not only training data scarcity, but also the lack of high-quality, standardized evaluation benchmarks that enable fair comparison across languages and research groups.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Неравномерное распределение речевых ресурсов по курдским диалектам и задачам: основные ASR и S2TT ресурсы сосредоточены на Центральном Курдском, тогда как Северный Курдский практически отсутствует в стандартных бенчмарках",
+      "evidence": "Taken together, prior Kurdish speech research is unevenly distributed across dialects and tasks. The most substantial ASR and S2TT resources are concentrated on Central Kurdish. While Northern Kurdish is occasionally included in multilingual asr efforts (Omnilingual ASR team et al., 2025), it remains largely missing from standard evaluation benchmarks for ASR, S2TT and S2ST tasks.",
+      "section": "1.2. Related Work",
+      "type": "secondary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие каких-либо публичных ресурсов для задачи перевода речи (S2TT) применительно к Северному Курдскому языку",
+      "evidence": "To the best of our knowledge, this dataset is the first attempt to curate speech translation resources for Northern Kurdish.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Социально-политические и технические ограничения в регионе Rojava, приводящие к значительному гендерному дисбалансу в составе дикторов и затрудняющие сбор данных",
+      "evidence": "Socio-political and technical constraints in the Rojava region directly influenced the recording process. A primary limitation is the significant demographic imbalance; the project was initiated with a core team of eight female students, and despite subsequent outreach efforts, the team remains heavily skewed, with 26 female speakers compared with only 5 male participants.",
+      "section": "2.2. Validation",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Техническая ненадёжность инфраструктуры сбора данных (нестабильный интернет, использование личных смартфонов, ограниченная цифровая инфраструктура), приводящая к высокому проценту невалидных записей",
+      "evidence": "Data collection was further hampered by unstable internet connectivity and limited digital infrastructure outside of the University of Kobani, and the reliance on personal cellphones for recordings contributed to a high rate of invalid entries due to varying microphone quality and technical inconsistencies.",
+      "section": "2.2. Validation",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Низкий уровень формального образования участников на курдском языке, негативно влияющий на беглость чтения, вариативность записей и произношение аббревиатур и иностранных имён собственных",
+      "evidence": "Furthermore, many participants reported limited formal education in Kurdish, with most having started studying it only in seventh grade as an elective subject. This negatively affected reading fluency, increased variability in the recordings, and resulted in specific linguistic inconsistencies, particularly in the pronunciation of abbreviations and foreign proper names, including the names of cities and countries.",
+      "section": "2.2. Validation",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Низкое качество E2E-перевода речи с Северного Курдского на лингвистически близкие языки (Центральный Курдский, Фарси) при использовании английского как языка-посредника, вследствие лексических и типологических расхождений между целевыми языками и языком-посредником",
+      "evidence": "For the KMR–CKB and KMR–FA pairs, despite their linguistic similarity to KMR, we did not achieve significant results. This behavior may be attributed to divergences introduced by lexical and typological differences between the target languages and the pivot language.",
+      "section": "4.2. E2E S2TT Results",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие в существующем бенчмарке детальной оценки на уровне дикторов и анализа региональной диалектной вариативности относительно письменной нормы Северного Курдского",
+      "evidence": "Since there are two variables—fluency and dialect—in the utterances, a more granular evaluation at the speaker level, as well as an analysis of regional dialect variability in comparison to the written form, will provide a clearer view of the obtained results in future research.",
+      "section": "5. Conclusion",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Ограниченное покрытие курдских языковых разновидностей в существующих наборах данных и бенчмарках: диалекты помимо Центрального и Северного Курдского (Южный Курдский, Заза, Хеврами) практически не представлены в речевых ресурсах",
+      "evidence": "This work encourages future research to expand coverage to additional Kurdish varieties.",
+      "section": "5. Conclusion",
+      "type": "secondary",
+      "confidence": 0.85
+    }
+  ],
+  "paper": "2603.29892v1",
+  "title": "FLEURS-Kobani: Extending the FLEURS Dataset for Northern Kurdish",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 941.42,
+  "timestamp": "2026-04-12T01:37:20",
+  "authors": "Daban Q. Jaff, Mohammad Mohammadamini"
+}

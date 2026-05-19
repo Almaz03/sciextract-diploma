@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_02_metody-glubokogo-obucheniya-dlya-obrabotki-tekstov-na-estest.pdf",
+    "title": "Секция систем автоматического управления",
+    "authors": [
+      "Алексей-Наталия"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper highlights that comprehensive comparisons of network performance related to deep learning methods for Natural Language Processing (NLP) tasks have not been discussed, indicating a need for further research in this area.",
+      "evidence": "Мы не обсуждали вопросы сравнения производительности нейронных сетей, связанные с методами глубокого обучения, используемыми для задач обработки есте языка. Это следует всесторонне изучить в рамках будущих исследований.",
+      "section": "Section III. Algorithms for Information Processing",
+      "type": "primary",
+      "marker": "not discussed/should be studied in future research",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 82.2,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2703,
+    "context_similarity": 0.6893,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

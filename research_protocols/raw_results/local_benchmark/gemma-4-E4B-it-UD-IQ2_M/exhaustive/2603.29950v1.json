@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29950v1.pdf",
+    "title": "Physiological and Semantic Patterns in Medical Teams Using an Intelligent Tutoring System",
+    "authors": [
+      "Xiaoshan Huang; Conrad Borchers; Jiayi Zhang; Susanne P. Lajoie"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Detecting when Socially Shared Regulation of Learning (SSRL) occurs remains a central challenge for AI in education (AIED), particularly in autonomous collaborative settings.",
+      "evidence": "However, detecting when SSRL occurs remains a central challenge for AI in education (AIED), particularly in autonomous collaborative settings.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The integration of semantic models and physiological measures to examine how meaning-making and embodied coordination unfold together during collaboration is lacking in prior work.",
+      "evidence": "Yet, despite their promise, semantic models have rarely been integrated with physiological measures to examine how meaning-making and embodied coordination unfold together during collaboration.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To investigate how semantic shifts in dialogue relate to physiological synchrony and SSRL interactions.",
+      "evidence": "Specifically, we address: RQ1. How semantic shifts in dialogue relate to physiological synchrony and SSRL interactions;",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To investigate how teams experience pivotal collaborative moments.",
+      "evidence": "Specifically, we address: RQ2. how teams experience pivotal collaborative moments.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Physiological synchrony alone is difficult to interpret on its own.",
+      "evidence": "Physiological synchrony (i.e., longitudinal alignment in physiological signals) can indicate these states, but is hard to interpret on its own.",
+      "section": "Paragraph 1",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 100.01,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1262,
+    "context_similarity": 0.8842,
+    "avg_confidence": 0.69,
+    "problem_count": 5
+  }
+}

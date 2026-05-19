@@ -1,0 +1,55 @@
+{
+  "paper_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov",
+  "language": "ru",
+  "title": "Анализ модели BERT как инструмента определения смысловой близости",
+  "authors": "Салып Б.Ю., Смирнов А.А.",
+  "source": "КиберЛенинка",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "нужно формально и численно оценивать semantic similarity пар предложений.",
+      "problem_type": "method_limitation",
+      "evidence": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости. Под мерой семантической близости пары текстов или предложений понимается числовая оценка семантической близости этой пары, от точности которой зависит полнота использования потенциальных возможностей семантического ресурса.",
+      "section": "Введение / основной текст",
+      "evidence_page_start": 2,
+      "evidence_page_end": 2,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "нужно понять применимость и ограничения BERT для этой задачи.",
+      "problem_type": "method_limitation",
+      "evidence": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+      "section": "Введение / постановка цели",
+      "evidence_page_start": 3,
+      "evidence_page_end": 3,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "BERT теряет информацию о взаимосвязях между masked tokens.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "BERT является автоэнкодером, что обуславливает недостатки модели, в том числе индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами. При попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+      "section": "Анализ недостатков BERT",
+      "evidence_page_start": 6,
+      "evidence_page_end": 6,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

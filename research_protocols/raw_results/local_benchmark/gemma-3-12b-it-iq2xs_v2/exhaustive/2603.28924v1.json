@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28924v1.pdf",
+    "title": "CrossTrace: A Cross-Domain Dataset of Grounded Scientific Reasoning Traces for Hypothesis Generation",
+    "authors": [
+      "Andrew Bouras; OMS-II Research Fellow"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The need for high-quality reasoning trace datasets for hypothesis generation.",
+      "evidence": "These findings point to a clear data bottleneck: the field needs high-quality reasoning trace datasets, but existing resources are limited.",
+      "section": "3",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The lack of domain-specific datasets for hypothesis generation, particularly in biomedicine.",
+      "evidence": "Second, missing reasoning chains: datasets like IdeaBench [Pu et al., 2025] and ResearchBench [Liu et al., 2025] provide paper-level metadata but do not capture the step-by-step reasoning process that connects prior knowledge to a new hypothesis.",
+      "section": "3",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The lack of grounding in existing datasets, making it impossible to verify whether reasoning chains reflect actual arguments.",
+      "evidence": "Third, lack of grounding: even where reasoning chains exist, individual steps are rarely linked back to source text, making it impossible to verify whether the chain reflects the paper’s actual argument or is a plausible fabrication.",
+      "section": "3",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The challenge of identifying novel research directions given the vast volume of scientific literature.",
+      "evidence": "The pace of scientific publishing has made it increasingly difficult for researchers to identify novel research directions by reading the literature alone.",
+      "section": "1",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need for structured reasoning traces to connect prior knowledge to novel contributions.",
+      "evidence": "I introduce CrossTrace, a dataset of 1,389 grounded scientific reasoning traces spanning biomedical research (518), AI/ML (605), and cross-domain work (266). Each trace captures the structured reasoning chain from established knowledge through intermediate logical steps to a novel hypothesis.",
+      "section": "1",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 66.3,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0337,
+    "context_similarity": 0.7548,
+    "avg_confidence": 0.66,
+    "problem_count": 5
+  }
+}

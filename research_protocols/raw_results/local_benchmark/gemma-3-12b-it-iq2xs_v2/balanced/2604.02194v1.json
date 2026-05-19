@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02194v1.pdf",
+    "title": "Neuro-RIT: Neuron-Guided Instruction Tuning for Robust Retrieval-Augmented Language Model",
+    "authors": [
+      "Jaemin Kim; Jae O Lee; Sumyeong Ahn; Seo Yeon Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is to improve the robustness of Retrieval-Augmented Language Models (RALMs) when faced with irrelevant or noisy retrieved contexts. This impacts the LLM's performance and can lead to inaccurate responses.",
+      "evidence": "Retrieval-Augmented Language Models (RALMs) have demonstrated significant potential in knowledge-intensive tasks; however, they remain vulnerable to performance degradation when presented with irrelevant or noisy retrieved contexts.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The paper aims to address the neuron-level sparsity of Large Language Models (LLMs) and how existing methods overlook this.",
+      "evidence": "While prior work has mainly focused on refining retrieved context... This suggests that neuron-aware instruction tuning—specifically targeting neurons responsible for distinguishing relevant information from retrieval noise—could offer a more precise and robust adaptation.",
+      "section": "Related Work",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The paper aims to develop a method to explicitly disentangle neurons responsible for processing relevant versus irrelevant contexts.",
+      "evidence": "To this end, we propose Neuro-RIT (Neuron-guided Robust Instruction Tuning) where we aim to specify neurons that significantly contribute to processing relevant and irrelevant contexts separately, and then perform parameter updates based on these identified neurons to improve the robustness of RALM.",
+      "section": "Methods",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 51.53,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0632,
+    "context_similarity": 0.8218,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

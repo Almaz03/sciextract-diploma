@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29570v1.pdf",
+    "title": "Generating Key Postures of Bharatanatyam Adavus with Pose Estimation",
+    "authors": [
+      "Jagadish Kashinath Kamble; Jayanta Mukhopadhyay; Debaditya Roy; Partha Pratim Das"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Explicitly: The primary research problem is accurately generating Bharatanatyam key postures while preserving their cultural and symbolic integrity.",
+      "evidence": "The authors identify that accurately generating these postures is crucial not only for maintaining the dance’s anatomical and stylistic integrity but also for enabling its effective documentation.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Implicitly: The research problem is the lack of domain-specific datasets for Bharatanatyam postures.",
+      "evidence": "The document mentions that a key bottleneck is the absence of high-quality datasets specifically curated for classical dance postures, which lack the annotated precision and cultural granularity needed for traditional forms like Bharatanatyam.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Implicitly: The research problem is the challenge in enforcing pose constraints such as keypoint-level and pose consistency losses.",
+      "evidence": "The authors mention that incorporating pose-aware guidance mechanisms is crucial for enforcing keypoint-level and pose-level consistency losses, ensuring accurate skeletal alignment, joint symmetry, and relative body part placement across frames.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Implicitly: The research problem is the difficulty in replicating nuanced expressions essential for Bharatanatyam.",
+      "evidence": "Despite advancements, challenges remain in replicating facial expressions essential to Bharatanatyam’s abhinaya, as models struggle with nuanced emotions and eye movements.",
+      "section": "Background",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Implicitly: The research problem is the generalization of the approach to other codified dance forms.",
+      "evidence": "The authors suggest that their framework is generalizable to other codified dance or ritual movement systems that require precise pose representation, offering utility for digital preservation, pedagogy, and avatar animation in culturally sensitive domains.",
+      "section": "Background",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 80.68,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1755,
+    "context_similarity": 0.5768,
+    "avg_confidence": 0.72,
+    "problem_count": 5
+  }
+}

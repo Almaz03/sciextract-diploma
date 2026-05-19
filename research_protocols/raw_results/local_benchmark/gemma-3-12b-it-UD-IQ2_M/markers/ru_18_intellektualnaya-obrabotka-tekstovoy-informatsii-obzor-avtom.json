@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper highlights that while automated summarization technologies are advancing, they still face limitations. Specifically, extractive models often fail to capture nuances and create disjointed summaries, while abstractive models can distort the original content. This suggests a need for further research into methods that balance accuracy and coherence in text summarization.",
+      "evidence": "Однако, следуя жестко заданным алгоритмам, экстрактивные модели часто упускают важные нюансы и создают резюме, которые могут быть несвязными и нелогичными. В свою очередь, абстрактивные технологии используют более сложные лингвистические приемы...способность модели к созданию нового текста может приводить к искажению исходного содержания",
+      "section": "text",
+      "type": "primary",
+      "marker": "Однако",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 49.71,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0622,
+    "context_similarity": 0.2345,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

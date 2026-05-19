@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28643v1.pdf",
+    "title": "The Ultimate Tutorial for AI-driven Scale Development in Generative Psychometrics: Releasing AIGENIE from its Bottle",
+    "authors": [
+      "Lara Russell-Lasalandra; Hudson Golino; Luis Eduardo Garrido; Alexander P. Christensen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Traditional psychological scale development requires extensive expert involvement, iterative revision, and large-scale pilot testing, which are resource-intensive and time-consuming.",
+      "evidence": "Psychological scale development has traditionally required extensive expert involvement, iterative revision, and large-scale pilot testing before psychometric evaluation can begin.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The high cost and resource barriers associated with traditional measurement development necessitate a method to streamline and accelerate the scale development process.",
+      "evidence": "Given the considerable cost of traditional scale development (see Boateng et al. Boateng et al., 2018 & Clark and Watson Clark and Watson, 2016), researchers have begun leveraging LLMs to streamline this process.",
+      "section": "Paragraph 2",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The challenge of developing and structurally validating entire scales entirely in silico, prior to human data collection, is addressed by integrating AI and network psychometrics.",
+      "evidence": "In AIGENIE, item content produced by LLMs (or by humans) is subjected to rigorous quantitative evaluation prior to any human data collection, enabling the development and structural validation of entire scales in silico.",
+      "section": "Paragraph 3",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 90.2,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2076,
+    "context_similarity": 0.761,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

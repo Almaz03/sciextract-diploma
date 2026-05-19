@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28737v1.pdf",
+    "title": "ParaSpeechCLAP: A Dual-Encoder Speech-Text Model for Rich Stylistic Language-Audio Pretraining",
+    "authors": [
+      "Anuj Diwan; Eunsol Choi; David Harwath"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop a model capable of representing and aligning speech styles with textual descriptions, addressing the limitations of existing models that handle only a narrow set of stylistic attributes.",
+      "evidence": "Existing speech-caption alignment models [1] handle only a narrow set of stylistic attributes. Yet, real-world speech varies along many more dimensions: pitch, texture, clarity and beyond [2].",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "To determine the relative performance of specialized versus unified models for different style dimensions.",
+      "evidence": "We find that specialization yields stronger performance on individual intrinsic and situational style dimensions, while ParaSpeechCLAP-Combined excels on compositional evaluation that requires knowledge of both intrinsic and situational attributes jointly.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To explore the use of a reward model for improving style consistency in text-to-speech systems.",
+      "evidence": "We further demonstrate the use of such models for inference-time reward guidance to improve style-prompted TTS models in a training-free fashion.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 41.47,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0479,
+    "context_similarity": 0.6895,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

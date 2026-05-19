@@ -1,0 +1,46 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka.pdf",
+    "title": "ЖУРНАЛ ПРИКЛАДНЫХ ИССЛЕДОВАНИЙ",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge addressed is the limitations of current NLP systems in handling complex linguistic nuances, such as specialized text, slang, and context dependency, which leads to errors or lack of effectiveness in communication.",
+      "evidence": "However, automatic translation also has its limitations, especially when translating text with a high degree of specialization or using slang and idioms. Some translations may also contain errors or be incomprehensible to native speakers, that makes them less effective in communication.",
+      "section": "1. Автоматический перевод",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A secondary challenge is overcoming accuracy and performance issues in speech recognition, specifically related to variations in pronunciation (accents and dialects) and noise interference.",
+      "evidence": "One of the main problems is the difference in pronunciation of words depending on the accent and dialect of the speaker. Also, noise and other distortions in the sound signal affect accuracy.",
+      "section": "2. Распознавание речи",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Another secondary challenge is accurately determining sentiment when analyzing complex linguistic features like slang, irony, or context-dependent expressions.",
+      "evidence": "First, it may be difficult when analyzing slang expressions, ironic statements, and sarcasm. Second, the sentiment can depend on the context, which can significantly affect the analysis results.",
+      "section": "3. Анализ тональности",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 79.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3061,
+    "context_similarity": 0.6687,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

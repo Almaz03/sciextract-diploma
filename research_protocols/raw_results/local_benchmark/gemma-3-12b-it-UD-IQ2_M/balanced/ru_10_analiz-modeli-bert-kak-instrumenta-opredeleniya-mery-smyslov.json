@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+    "title": "3509",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is analyzing the BERT model as a tool for determining the measure of semantic similarity of natural language sentences.",
+      "evidence": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+      "section": "Цель работы",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is developing methods and algorithms for establishing and formally describing the meaning of natural language entities and subsequently evaluating their pairwise semantic similarity.",
+      "evidence": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости",
+      "section": "Одной из наиболее заметных...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 52.61,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0348,
+    "context_similarity": 0.7609,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

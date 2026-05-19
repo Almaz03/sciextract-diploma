@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29454v1.pdf",
+    "title": "Authorship Impersonation via LLM Prompting does not Evade Authorship Verification Methods",
+    "authors": [
+      "Baoyi Zeng; Andrea Nini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper investigates whether large language models (LLMs) can generate convincing authorial impersonations that can evade existing authorship verification (AV) systems.",
+      "evidence": "This study investigates whether prompted LLMs can generate convincing authorial impersonations and whether such outputs can evade existing forensic AV systems.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 20.8,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0167,
+    "context_similarity": 0.7706,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

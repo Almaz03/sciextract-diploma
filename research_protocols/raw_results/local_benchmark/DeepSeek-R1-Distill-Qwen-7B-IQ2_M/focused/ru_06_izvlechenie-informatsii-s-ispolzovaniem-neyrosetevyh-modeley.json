@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers_ru/ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley.pdf",
+    "title": "ВЕСТНИК ЮГОРСКОГО ГОСУДАРСТВЕННОГО УНИВЕРСИТЕТА",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "Evaluating the effectiveness of neural network models, such as word2vec, fasttext, and paragraph2vec, in identifying the type of person involved in job descriptions compared to traditional rule-based methods, and demonstrating how neural networks can overcome these challenges more effectively.",
+      "evidence": "The document presents a study where neural networks are used to identify the type of person involved in job descriptions, comparing different models and evaluating their performance.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 48.66,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3488,
+    "context_similarity": 0.8616,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

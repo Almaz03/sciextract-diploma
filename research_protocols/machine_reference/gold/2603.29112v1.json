@@ -1,0 +1,143 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие бенчмарков для оценки способности LLM извлекать интересы пользователей из истории взаимодействий в рекомендательных системах",
+      "evidence": "Despite rapid growth in LLM benchmarks for reasoning, coding, and knowledge retrieval, none evaluate whether LLMs can accurately extract user interests from behavioral interaction histories.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие метрики оценки рекомендательных систем фокусируются на точности предсказания отдельных элементов, а не на качестве извлечения пользовательских интересов",
+      "evidence": "Traditional RecSys evaluation typically measures single-item engagement prediction (e.g., click-through rate, next-item ranking). Such evaluations conflate user interest with confounding factors like positional bias in ranked lists, temporal context such as time of day, and variation in content production quality.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Существующие подходы к генерации текстовых профилей пользователей не верифицируют, насколько сгенерированный текст фактически обоснован поведенческой историей пользователя",
+      "evidence": "Existing approaches either optimize the profile for downstream recommendation accuracy or treat it as a static display artifact, without verifying whether the generated text is factually grounded in the user's behavioral history.",
+      "section": "Introduction / Related Work",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Существующие метрики объяснимого ИИ (faithfulness, plausibility) не предназначены для оценки точности и согласованности выведенных пользовательских интересов",
+      "evidence": "Existing xAI metrics, such as faithfulness and plausibility, are designed to evaluate a model's reasoning process rather than the precision and consistency of inferred user interests.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Сложность установления надёжных эталонных данных (ground truth) для понимания пользователей из-за разногласий между аннотаторами, разрыва между выраженными и поведенческими предпочтениями, и субъективности разметки интересов",
+      "evidence": "Establishing reliable ground-truth for User Understanding is difficult because of inter-annotator disagreement, the gap between a user's expressed and behavioral preferences, and the subjective nature of interest labeling.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Стандартные LLM-судьи подвержены галлюцинациям при оценке качества рекомендательных систем",
+      "evidence": "Standard LLM judges also suffer from hallucination. We address this by constraining the evaluator with strict evidence-counting tasks (IG), moving from open-ended 'judging' to verifiable 'auditing.'",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие метрик для проверки текстовых объяснений рекомендаций на соответствие поведенческим данным пользователя",
+      "evidence": "No existing metric verifies textual explanations against behavioral data. We introduce IG to fill this role: it checks whether a predicted interest is supported by specific engagement signals in the User Interaction History (UIH), separating plausible hallucinations from grounded inferences.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Существующие рекомендательные датасеты имеют существенные ограничения для оценки понимания пользователей LLM: недостаточная текстовая насыщенность, отсутствие полного спектра сигналов взаимодействия, проблема конфиденциальности",
+      "evidence": "Existing recommendation benchmarks vary significantly in their suitability for evaluating LLM-based user understanding... To address these gaps, we construct a benchmark dataset that emulates real-world user behavior while preserving privacy through synthetic user construction.",
+      "section": "Benchmark Dataset",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблема разграничения и корректной интерпретации неявных отрицательных сигналов (например, пропуск контента) в отличие от явных отрицательных сигналов при построении профиля пользователя",
+      "evidence": "An implicit negative signal such as a skip may instead reflect momentary disinterest, content fatigue, or simply content that does not match the user's current context... The presence of implicit negative signals challenges models to appropriately weight contradictory evidence, as a user who skips several cooking videos should not necessarily be classified as disinterested in cooking if they also exhibit strong positive engagement with other culinary content.",
+      "section": "Benchmark Dataset",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Текущие LLM испытывают трудности с точным подсчётом и атрибуцией сигналов взаимодействия различных типов при извлечении пользовательских интересов",
+      "evidence": "Our findings reveal performance bottlenecks in current LLMs, particularly their limited ability to accurately count and attribute engagement signals across heterogeneous interaction types.",
+      "section": "Abstract / Results",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Проблема агрегации слишком обобщённых интересов (generic interests) моделью без достаточной специфичности, позволяющей реально идентифицировать предпочтения пользователя",
+      "evidence": "A model could achieve high verification scores by predicting overly generic interests (e.g., 'Entertainment') that trivially apply to many engagement signals. To address this, we introduce a complementary specificity metric that tests whether predicted interests are sufficiently granular to identify their source content from a pool of distractors.",
+      "section": "Evaluation Metrics",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Проблема смешения глубины (множество предсказаний в одной теме) и широты охвата (покрытие разных тем) при агрегации метрик оценки интересов",
+      "evidence": "Directly aggregating across interests conflates depth (many predictions within a topic) with breadth (coverage across diverse topics). For example, a model that predicts 'LeBron James', 'NBA Draft Picks', and 'Lakers Trade Rumors' (all mapping to Basketball) would be rewarded three times for a single topical area.",
+      "section": "Evaluation Metrics",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Недостаточное покрытие (recall) верифицируемых интересов пользователей является основным узким местом LLM, а не галлюцинации (низкая precision)",
+      "evidence": "Across all models, IGP ≫IGR: models are substantially more precise than they are complete. The bottleneck is coverage, not hallucination. DeepSeek-R1 exemplifies this pattern most strongly: it achieves 82.4% IGP on Synthetic (the highest) but only 43.9% IGR, indicating that nearly all of its predicted categories are genuine, yet it discovers less than half of all discoverable interests.",
+      "section": "Results",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Способность следовать инструкциям является необходимым, но недостаточным условием для качественного извлечения пользовательских интересов: после преодоления порогового значения Elo общая способность следовать инструкциям не предсказывает ранжирование моделей",
+      "evidence": "Arena IF Elo correlates moderately with IGF 1 across the full model set (Spearman ρ = 0.48, n = 8)... Above this threshold, Elo loses predictive power... Once format compliance is met, domain-specific reasoning about engagement signals, not general instruction compliance, determines model ranking.",
+      "section": "Results",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Дистилляция reasoning-моделей не обеспечивает автоматического переноса способности к точному подсчёту и атрибуции сигналов взаимодействия в модели меньшего размера",
+      "evidence": "This suggests that reasoning-model distillation does not automatically transfer evidence-counting ability to smaller models, at least for the single distillation pair evaluated here. Generating descriptively specific interest labels (IS) does not require deep reasoning or large scale; accurately counting and attributing engagement signals (IGF 1) does.",
+      "section": "Results",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Оценка понимания пользователей LLM ограничена текстовыми данными и не учитывает мультимодальные сигналы (изображения, аудио, видео)",
+      "evidence": "Our benchmark uses text-only interaction histories. A natural next step is multimodal signals: image engagement, audio consumption, and video watch patterns all carry evidence about user interests that text metadata alone cannot capture.",
+      "section": "Conclusion / Future Work",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Текущая оценка не поддерживает продольный (longitudinal) анализ дрейфа интересов пользователей во времени",
+      "evidence": "On the temporal axis, our evaluation takes a single snapshot of each user, but interests drift: a user who binged cooking videos last month may have moved on. Detecting such shifts requires longitudinal evaluation that our current setup does not support.",
+      "section": "Conclusion / Future Work",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Бенчмарк не решает проблему холодного старта для пользователей с разреженными историями взаимодействий",
+      "evidence": "Our benchmark assumes sufficient engagement data and does not address cold-start users with sparse histories.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Оракул для IGR (IG Recall) построен как объединение верифицированных категорий по всем оцениваемым моделям, что делает значения IGR несопоставимыми между запусками с разными наборами моделей",
+      "evidence": "The oracle used for IG Recall is constructed from the union of verified categories across all evaluated models, meaning that IGR scores are not directly comparable across evaluation runs with different model sets.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.91
+    }
+  ],
+  "paper": "2603.29112v1",
+  "title": "GISTBench: Evaluating LLM User Understanding via Evidence-Based Interest Verification",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 329.67,
+  "timestamp": "2026-04-12T01:26:42",
+  "authors": "Iordanis Fostiropoulos, Muhammad Rafay Azhar, Abdalaziz Sawwan, Boyu Fang, Yuchen Liu, Jiayi Liu, Hanchao Yu, Qi Guo, Jianyu Wang, Fei Liu, Xiangjun Fan"
+}

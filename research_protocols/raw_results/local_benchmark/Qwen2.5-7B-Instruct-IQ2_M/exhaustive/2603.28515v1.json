@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28515v1.pdf",
+    "title": "EarlySciRev: A Dataset of Early-Stage Scientific Revisions Extracted from LaTeX Writing Traces",
+    "authors": [
+      "Léane Jourdan; Julien Aubert-Béduchaud; Yannis Chupin; Marah Baccari; Florian Boudin"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of access to early-stage revisions limits the ability to study authentic writing dynamics, measure quality improvements, and evaluate the role of LLMs in scientific writing.",
+      "evidence": "However, assessing the impact of LLMs on scientific writing remains challenging. The key data required for such analysis, drafts, revisions, and writing traces, are largely inaccessible.",
+      "section": "1.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The lack of early-stage revisions in publicly accessible resources hinders systematic investigation of issues such as stylistic homogenisation, bias propagation, or factual distortion introduced during automated rewriting.",
+      "evidence": "This inaccessibility largely stems from ethical, legal, and ownership concerns: drafts may contain personal information, unpublished ideas, or confidential comments, and they often relate to papers that later fall under publisher copyright.",
+      "section": "1.",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need for a human-annotated benchmark for revision detection in scientific text.",
+      "evidence": "We additionally provide a human-annotated benchmark for revision detection.",
+      "section": "1.",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.6
+    },
+    {
+      "problem": "The limitation of existing datasets to late-stage revisions or synthetic rewrites, which EarlySciRev aims to complement.",
+      "evidence": "EarlySciRev complements existing resources focused on late-stage revisions or synthetic rewrites and supports research on scientific writing dynamics, revision modelling, and LLM-assisted editing.",
+      "section": "1.",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 34.61,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0445,
+    "context_similarity": 0.8881,
+    "avg_confidence": 0.6625,
+    "problem_count": 4
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29892v1.pdf",
+    "title": "FLEURS-Kobani: Extending the FLEURS Dataset for Northern Kurdish",
+    "authors": [
+      "Daban Q. Jaff; Mohammad Mohammadamini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Northern Kurdish is not included in the FLEURS benchmark, limiting benchmarking for speech recognition and translation tasks.",
+      "evidence": "FLEURS offers n-way parallel speech for 100+ languages, but Northern Kurdish is not one of them, which limits benchmarking for automatic speech recognition and speech translation tasks in this language.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The lack of high-quality, standardized evaluation benchmarks for multilingual NLP, particularly for under-resourced languages like Northern Kurdish.",
+      "evidence": "A major obstacle in low-resource and multilingual NLP is not only training data scarcity, but also the lack of high-quality, standardized evaluation benchmarks that enable fair comparison across languages and research groups.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need for expanding available speech resources for new languages to reduce data curation effort.",
+      "evidence": "Expanding available speech resources for new languages can significantly reduce the effort required for data curation across multiple tasks.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need for benchmarking core speech technologies such as ASR, S2TT, and S2ST for Northern Kurdish.",
+      "evidence": "The dataset helps address a key resource gap by enabling benchmarking of core speech technologies such as ASR, speech-to-text translation (S2TT), and Speech-to-Speech Translation (S2ST) for Northern Kurdish.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The need for benchmarking Northern Kurdish in FLORES-101, which includes Central Kurdish but not Northern Kurdish.",
+      "evidence": "However, while the FLEURS benchmark includes Central Kurdish (ISO 639-3 CKB), it does not include Northern Kurdish, leaving it underrepresented in widely used benchmarking suites.",
+      "section": "full_document",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 37.63,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0418,
+    "context_similarity": 0.8058,
+    "avg_confidence": 0.67,
+    "problem_count": 5
+  }
+}

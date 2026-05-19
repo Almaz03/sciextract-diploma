@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29552v1.pdf",
+    "title": "Bringing Up a Bilingual BabyLM: Investigating Multilingual Language Acquisition Using Small-Scale Models",
+    "authors": [
+      "Linda Zeng; Steven Y. Feng; Michael C. Frank"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central challenge is the difficulty of obtaining definitive answers regarding multilingual acquisition because correlational studies inherently lack experimental control, preventing random assignment of language exposure conditions.",
+      "evidence": "Many correlational studies address these questions, but it is surprisingly difficult to get definitive answers because children cannot be randomly assigned to be multilingual and data are typically not matched between languages.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To investigate how different multilingual exposure structures influence language learning, the paper investigates whether bilingual training causes confusion or degrades first-language performance.",
+      "evidence": "Across a range of training regimes, model scales, and exposure conditions, we find little evidence that bilingual training induces confusion or degrades first-language performance.",
+      "section": "Paragraph 1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The paper aims to demonstrate that multilingual learning may be supported by general statistical principles, rather than being limited by specific cognitive mechanisms.",
+      "evidence": "our results nonetheless provide evidence against a strong version of the confusion hypothesis and suggest that multilingual learning may be supported by more general statistical principles.",
+      "section": "Paragraph 1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 83.43,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2219,
+    "context_similarity": 0.781,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

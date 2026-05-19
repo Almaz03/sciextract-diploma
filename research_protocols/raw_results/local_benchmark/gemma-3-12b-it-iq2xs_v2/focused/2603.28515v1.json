@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28515v1.pdf",
+    "title": "EarlySciRev: A Dataset of Early-Stage Scientific Revisions Extracted from LaTeX Writing Traces",
+    "authors": [
+      "Léane Jourdan; Julien Aubert-Béduchaud; Yannis Chupin; Marah Baccari; Florian Boudin"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of studying scientific writing dynamics and revision processes, which are typically inaccessible due to ethical, legal, and ownership concerns surrounding early drafts and revisions.",
+      "evidence": "This inaccessibility largely stems from ethical, legal, and ownership concerns: drafts may contain personal information, unpublished ideas, or confidential comments, and they often relate to papers that later fall under publisher copyright.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 30.73,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0884,
+    "context_similarity": 0.7571,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

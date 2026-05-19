@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29025v1.pdf",
+    "title": "The Model Says Walk: How Surface Heuristics Override Implicit Constraints in LLM Reasoning",
+    "authors": [
+      "Yubo Li; Lu Zhang; Tianchong Jiang; Ramayya Krishnan; Rema Padman"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the systematic failure of large language models when a salient surface cue conflicts with an unstated feasibility constraint. This failure is not well understood, and existing work primarily focuses on measuring accuracy rather than identifying the underlying reasoning processes.",
+      "evidence": "no prior study has provided a systematic analysis that (i) identifies which surface features trigger the heuristic, (ii) measures how robustly it persists under controlled perturbation, or (iii) characterises the reasoning traces that distinguish correct from incorrect responses.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "no prior study",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 34.25,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0814,
+    "context_similarity": 0.908,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

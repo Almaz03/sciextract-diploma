@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the insufficient handling of class imbalance in real-world text classification datasets. This imbalance causes models to learn predominantly frequent classes while ignoring rare ones, leading to a reduction in classification quality.",
+      "evidence": "Приводятся сведения о представлении текстов (модель “мешок слов”, TF-IDF, эмбеддинги слов) и о влиянии дисбаланса классов.",
+      "section": "Представление текстовых данных и дисбаланс классов",
+      "type": "primary",
+      "marker": "влиянии дисбаланса классов",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 86.74,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2916,
+    "context_similarity": 0.2155,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

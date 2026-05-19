@@ -1,0 +1,108 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие стандартизированных, структурированных лексических ресурсов для малоресурсных языков, препятствующее развитию NLP-приложений и равенству знаний",
+      "evidence": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia, often forcing editors to rely on inconsistent, ad-hoc methods to create new words in their language.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Цифровое доминирование высокоресурсных языков (прежде всего английского), усугубляющее лингвистическое неравенство в науке и технологиях",
+      "evidence": "The digital age has amplified the academic and technological dominance of high-resource languages, notably English, creating a significant linguistic disparity that hinders global knowledge equity [1, 2]. This challenge is particularly acute for underrepresented, unstandardized languages, which often lack the formal, structured lexical resources necessary to articulate modern scientific and technical concepts [3].",
+      "section": "I. INTRODUCTION",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Использование редакторами Википедии ненаучных, ad-hoc методов при создании терминологии для малоресурсных языков, порождающее непоследовательность и конфликты правок",
+      "evidence": "Editors working in languages such as Moroccan Darija—our paper's case study—are forced to rely on ad-hoc methods for terminology creation, leading to widespread inconsistencies, frustrating edit conflicts, and ultimately, hampering the development of comprehensive and trustworthy knowledge bases. An additional complexity comes from the fact that most editors are volunteer non-subject matter experts, who do not have the necessary tools in terms of linguistics to conduct such complex tasks.",
+      "section": "I. INTRODUCTION",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "«Разрыв данных» (data divide): острая нехватка аннотированных корпусов для малоресурсных языков при обилии ресурсов для высокоресурсных языков",
+      "evidence": "Research in Low-Resource Language Processing (LRLP) has historically struggled with a 'data divide,' where languages like English benefit from vast, annotated resources, while languages like Moroccan Darija suffer from acute data sparsity, making it difficult to train robust computational models for essential tasks like machine translation, morphological analysis, or named entity recognition [6].",
+      "section": "II. RELATED WORK AND BACKGROUND — A",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие стандартизированной орфографии и регулирующих лингвистических органов для малоресурсных языков, что порождает диалектную вариативность и шум в данных",
+      "evidence": "Many underserved languages, including Moroccan Darija, lack standardized orthography and formal linguistic bodies to regulate term creation, resulting in significant dialectal variation and spelling inconsistency within available text [7]. This lack of standardization directly impacts the creation of usable datasets, as data are typically noisy and require extensive manual cleaning.",
+      "section": "II. RELATED WORK AND BACKGROUND — A",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Существующие крупные текстовые корпуса для марокканского дариджа лишены детальной грамматической разметки (морфология, род, деривация), необходимой для лексической стандартизации и генерации терминов",
+      "evidence": "While these contributions are critical for statistical modeling, they lack the fine-grained grammatical tagging required for lexical standardization. They prioritize token quantity over structured quality (morphology, root derivation, gender), leaving a gap in the resources needed for dictionary generation and deep morphological analysis.",
+      "section": "II. RELATED WORK AND BACKGROUND — A",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие синтезированного воспроизводимого фреймворка для миграции лексических данных малоресурсного языка из нецифровых источников в структурированные базы знаний типа Wikidata Lexemes",
+      "evidence": "Established high-resource infrastructures, such as [13], provide a blueprint for organizing lexical concepts, yet these infrastructures remain largely empty for underrepresented languages... However, literature lacks a synthesized framework for migrating a low-resource language into such infrastructures when the source material is non-digital.",
+      "section": "II. RELATED WORK AND BACKGROUND — B",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Диглоссийное смещение OCR-инструментов в сторону современного стандартного арабского (MSA), искажающее специфические для дариджа графемы и морфологию",
+      "evidence": "Commercial OCR tools are predominantly trained on Modern Standard Arabic (MSA) and frequently hallucinate corrections, altering valid Darija syntax to fit MSA norms, both in terms of letters and morphology. [8]. This means that data gathered via OCR requires substantial, costly manual correction and validation before it can be used for any computational task.",
+      "section": "II. RELATED WORK AND BACKGROUND — C",
+      "type": "secondary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие стандартизированного рабочего процесса (workflow) для преодоления ограничений OCR и неструктурированности веб-скрейпинга при создании лексических ресурсов",
+      "evidence": "While current literature acknowledges these problems, it does not propose a standardized workflow to mitigate it.",
+      "section": "II. RELATED WORK AND BACKGROUND — C",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Низкое качество сканирования ряда физических источников, делающее OCR неприменимым и требующее полной ручной транскрипции",
+      "evidence": "Some sources, notably the dictionaries by Amili, had an inherently poor print quality in their original physical versions. This poor-quality rendered OCR unusable, necessitating full manual transcription for approximately 20% of the corpus.",
+      "section": "III. METHODOLOGY — B",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Методологическое разнообразие и структурная несовместимость лексических источников, затрудняющие создание единого стандартизированного датасета",
+      "evidence": "The selected books, while authoritative, used different linguistic methodologies and internal structures. Some sources provided long descriptive text for word explanations, while others offered only simple translations or tables. Key lexical fields, such as etymology and grammatical gender, were an integral part of some sources, but completely absent in others. This required a unified consolidation approach and a consequent work of manual input, a critical challenge when comprehensive source material and time are scarce.",
+      "section": "III. METHODOLOGY — B",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Высокая доля ошибок OCR (CER 17%, из которых 59% обусловлены MSA-смещением) и как следствие — неосуществимость полностью автоматизированного извлечения данных для диалектного арабского",
+      "evidence": "A quantitative analysis of a random sample of (N=100) entries processed via Google Drive OCR revealed a Character Error Rate (CER) of 17%. Crucially, 59% of these errors were attributed to MSA bias, where the engine incorrectly 'corrected' Darija-specific graphemes to match Standard Arabic morphology. This high error rate necessitated a shift from automated ingestion to a semi-automated pipeline, where manual verification accounted for approximately 90% of the total dataset preparation time.",
+      "section": "III. METHODOLOGY — D",
+      "type": "secondary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие специализированных OCR-инструментов для диалектного арабского и дорогостоящая зависимость от ручного труда при подготовке данных, ограничивающая масштаб итогового датасета",
+      "evidence": "These challenges highlight the need for investment in LRL-specific OCR tools and robust, semi-automated data cleaning scripts in future iterations of this framework to reduce dependence on costly human labor.",
+      "section": "IV. CONCLUSION, UTILITY AND FUTURE WORK",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие воспроизводимого, обобщаемого pipeline'а, доступного языковым сообществам без специальных лингвистических знаний для построения фундаментальных лексических ресурсов",
+      "evidence": "Our primary goal is to empower linguistic volunteer communities with the foundational tools needed for language standardization and digital growth, without needing to be experts in linguistics. By combining rigorous linguistic requirements with computational data engineering, the L-ReLF is designed to move terminology creation beyond subjective, isolated efforts toward a sustainable, community-driven technical pipeline.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.97
+    }
+  ],
+  "paper": "2603.29346v1",
+  "title": "Paper Title (use style: paper title)",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 450.46,
+  "timestamp": "2026-04-12T01:28:48",
+  "authors": "IEEE"
+}

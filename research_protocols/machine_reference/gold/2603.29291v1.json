@@ -1,0 +1,66 @@
+{
+  "problems": [
+    {
+      "problem": "Частотное смещение в методах CIR приводит к игнорированию редких образцов при поиске изображений",
+      "evidence": "L1: Frequency bias induces rare sample neglect. As depicted in Fig. 1(b), the distribution of objects and modification instructions in CIR datasets is highly imbalanced. Certain objects or instructions (e.g., \"dog\", \"sitting\") exhibit high frequency, while others (e.g., \"in the hands of a person\") occur infrequently. Existing methods predominantly learn conditional probabilities dominated by high-frequency patterns, causing their retrieval results to bias toward target images containing common objects. Consequently, they neglect rare modification semantics and subtle regions during retrieval, leading to errors (e.g., retrieving images containing \"dog\" and \"hands\" while failing to satisfy the actual modification requirements).",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Уязвимость оценок схожести к помехам от трудных негативных образцов и шума в задаче CIR",
+      "evidence": "L2: Susceptibility to interference from hard negative samples and noise. In specific domains like fashion, datasets often contain numerous hard negative samples with similar appearance or context. When performing single-pass scoring, the initial similarity matrix is easily distorted by amplified noise, resulting in ranking errors.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Асимметричная локализация редких семантик в мультимодальных запросах CIR: редкие семантические признаки перекрываются высокочастотным фоном",
+      "evidence": "asymmetric rare semantic localization. In CIR's multimodal queries, not all words in text or regions in image correlate with modification requirements. Crucially, rare semantics affecting high-precision regions often reside in minimal image areas that easily overwhelmed by high-frequency backgrounds. The primary challenge is to precisely localize and amplify these infrequent yet critical image tokens during cross-modal interaction.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Устойчивая оценка кросс-модальной схожести в условиях присутствия трудных негативных образцов требует механизма итеративного уточнения матрицы схожести",
+      "evidence": "robust similarity estimation under hard negative samples. Estimating cross-modal similarity robustly amidst hard negative samples poses difficulties, demanding sequential denoising mechanisms that iteratively refine the initial similarity matrix toward progressive convergence, thus achieving robust composed matching.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Семантическая асимметрия между текстом модификации и референсным изображением: текст не имеет однозначного семантического соответствия с изображением и выступает лишь как директива изменения",
+      "evidence": "it is critical to emphasize that the modification text does not have strict one-to-one correspondence with the reference image in semantics. Instead, the text acts as \"modification directives\" for the reference image, requiring the model to generate a composed feature within this semantic asymmetry to accurately align target images.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Крайняя несбалансированность распределения объектов и инструкций модификации в датасетах CIR, создающая систематическое смещение в обучении моделей",
+      "evidence": "the distribution of objects and modification instructions in CIR datasets is highly imbalanced. Certain objects or instructions (e.g., \"dog\", \"sitting\") exhibit high frequency, while others (e.g., \"in the hands of a person\") occur infrequently.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Искажение исходной матрицы схожести при однопроходном скоринге из-за ложных пиков, образуемых трудными негативными образцами с оценками, близкими к позитивным",
+      "evidence": "After obtaining the original similarity vectors, we treat them as \"noisy signals\" because hard negative samples exhibit similarity scores close to positive samples, forming false peaks.",
+      "section": "Methodology (2.3 Diffusion-Based Similarity Denoising)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Недостаточность существующих методов кросс-модального выравнивания и обучения представлений для решения задачи CIR в условиях несбалансированных данных и трудных негативных примеров",
+      "evidence": "Although significant advances in cross-modal alignment and representation learning have been achieved by existing CIR methods [2, 15], they still suffer from two critical limitations: L1: Frequency bias induces rare sample neglect... L2: Susceptibility to interference from hard negative samples and noise.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    }
+  ],
+  "paper": "2603.29291v1",
+  "title": "MELT: Improve Composed Image Retrieval via the Modification Frequentation-Rarity Balance Network",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 403.29,
+  "timestamp": "2026-04-12T01:27:59",
+  "authors": "Guozhi Qiu, Zhiwei Chen, Zixu Li, Qinlei Huang, Zhiheng Fu, Xuemeng Song, Yupeng Hu"
+}

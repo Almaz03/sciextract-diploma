@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley.pdf",
+    "title": "ВЕСТНИК ЮГОРСКОГО ГОСУДАРСТВЕННОГО УНИВЕРСИТЕТА",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "На сегодняшний день не до конца исследованы возможности качественного решения задач извлечения информации в отдельных предметных областях с применением нейросетевых моделей, таких как word2vec, fasttext, paragraph2vec, а также других вариантов распределенных представлений слов, например, GloVe, обученных на больших текстовых корпусах.",
+      "evidence": "Но не до конца исследованы возможности качественного решения задач извлечения информации в отдельных предметных областях с применением нейросетевых моделей, таких как word2vec, fasttext, paragraph2vec, а также других вариантов распределенных представлений слов, например, GloVe, обученных на больших текстовых корпусах.",
+      "section": "Заключение",
+      "type": "primary",
+      "marker": "но не до конца исследованы",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 31.84,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0277,
+    "context_similarity": 0.9766,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

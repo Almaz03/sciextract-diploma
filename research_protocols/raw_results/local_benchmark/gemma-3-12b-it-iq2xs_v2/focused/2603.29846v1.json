@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29846v1.pdf",
+    "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+    "authors": [
+      "Adar Avsian; Larry Heck"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "{'problem': 'How can language models effectively communicate information in scenarios where different agents have varying levels of knowledge, balancing the need for informativeness with the prevention of sensitive details being revealed?', 'evidence': 'This challenge arises in many real-world settings. In pedagogy, instructors often provide hints that guide a student toward a solution without revealing the answer outright (Shafto et al., 2014; Ma et al., 2014). This reflects a well-studied trade-off known as the assistance dilemma: too little guidance leads to unproductive struggle, while too much guidance can undermine learning by removing the need for independent reasoning (Belland et al., 2013).', 'section': 'Introduction'}",
+      "id": 1,
+      "confidence": 0.6,
+      "evidence": "",
+      "section": "unknown",
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 29.38,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.042,
+    "context_similarity": 0.7514,
+    "avg_confidence": 0.6,
+    "problem_count": 1
+  }
+}

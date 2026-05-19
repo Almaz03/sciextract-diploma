@@ -1,0 +1,87 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие специализированных методов разрешения кореференции для упоминаний научного программного обеспечения как отдельного типа сущностей",
+      "evidence": "Software mentions, with their particular mix of proper names, versioned identifiers, and abbreviations, constitute a distinct entity type that has received no dedicated coreference treatment. SOMD 2026 thus serves as the first standardised benchmark for this task.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Конкурентоспособность простого несупервизируемого лексического метода (fuzzy matching) по сравнению с контекстуальными эмбеддингами для кросс-документного разрешения кореференции упоминаний ПО",
+      "evidence": "RQ1 Can a simple, unsupervised lexical baseline compete with a contextual embedding approach on cross-document software coreference? Given the high surface regularity of software names, we hypothesize that fuzzy string matching may constitute a strong baseline that is difficult to surpass without task-specific supervision.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Различная деградация лексических и контекстуальных систем кореференции под воздействием разных типов шума в аннотациях упоминаний",
+      "evidence": "RQ2 How robust are these approaches to different types and levels of annotation noise? Real-world annotations are imperfect, and understanding system behaviour under controlled degradation provides insight into practical deployment limits.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Компромисс между точностью и скоростью инференса (precision–speed trade-off) для лексических и нейросетевых подходов при масштабировании на большие корпусы",
+      "evidence": "RQ3 What is the precision–speed trade-off between the two approaches? For large-scale literature mining pipelines, inference efficiency is a major concern alongside accuracy.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие стандартизированного бенчмарка для кросс-документного разрешения кореференции упоминаний научного программного обеспечения",
+      "evidence": "While coreference resolution has been studied extensively in both within-document and cross-document settings for scientific text [...] these efforts have focused primarily on general scientific concepts, biomedical entities, and argumentative discourse structures. [...] SOMD 2026 thus serves as the first standardised benchmark for this task.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Влияние шума от вышестоящего детектора упоминаний (upstream mention detector) на качество систем разрешения кореференции в реальных условиях",
+      "evidence": "Subtask 2 operates over automatically predicted mentions, reflecting real-world conditions where upstream mention detection is imperfect and introduces noise into the coreference input [...] the noise level introduced by the automatic mention detector in Subtasks 2 and 3 is inherent to the upstream pipeline and cannot be directly quantified.",
+      "section": "Task and Corpus / Experimental Setup",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Неэффективность существующих тяжёлых нейросетевых архитектур для кореференции применительно к упоминаниям ПО с высокой лексической регулярностью и при больших масштабах обработки",
+      "evidence": "While lighter alternatives such as FastCoref (Otmazgin et al., 2022) reduce computational overhead, they remain expensive for large-scale literature mining pipelines and are designed for general coreference rather than this specific mention type. The high surface regularity of software names and the need for scalable processing together motivate our choice of two lightweight, unsupervised approaches.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Суперлинейное масштабирование лексических методов сравнения строк при росте объёма корпуса, в отличие от приблизительно линейного масштабирования контекстуальных представлений",
+      "evidence": "FM scales superlinearly with corpus size, whereas CAR scales approximately linearly, making CAR the more efficient choice at large scale. [...] FM's inference time increases 78× (0.60s → 47.06s) while CAR's increases only 10× (4.45s → 45.39s).",
+      "section": "Abstract / Results / Discussion",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Структурная зависимость контекстуального документного представления от содержимого строк упоминаний, что лишает его роли независимого компенсирующего сигнала при подмене упоминаний",
+      "evidence": "CAR's document context is constructed from mention-bearing sentences (Section 4.2): substituting mention strings corrupts both the mention-level and document-level embeddings simultaneously, so neither component can compensate for the other. [...] Future work would benefit from document-level representations genuinely decoupled from mention string content.",
+      "section": "Results / Discussion",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие устойчивых методов разрешения кореференции при тяжёлой деградации содержимого упоминаний (severe mention content corruption), при которой вышестоящий детектор становится основным узким местом",
+      "evidence": "Neither system is resilient to severe mention content corruption (RQ2), pointing to upstream mention detection as the primary bottleneck for future progress. [...] Above a certain noise threshold, improving the upstream detector is more impactful than the choice of coreference method.",
+      "section": "Conclusion / Discussion",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Недостаточная изученность кросс-документного разрешения кореференции в научном домене по сравнению с внутридокументной кореференцией и общедоменными подходами",
+      "evidence": "Cross-document scientific coreference has received comparatively less attention: Cattan et al. (2021b) introduced SciCo for cross-document coreference of scientific concepts [...] Despite this growing body of work, software mentions, as a distinct entity type combining versioned identifiers and abbreviations, remain understudied.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.95
+    }
+  ],
+  "paper": "2604.02171v1",
+  "title": "Do Lexical and Contextual Coreference Resolution Systems Degrade Differently under Mention Noise? An Empirical Study on Scientific Software Mentions",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 1036.59,
+  "timestamp": "2026-04-12T01:39:00",
+  "authors": "Atilla Kaan Alkan, Felix Grezes, Jennifer Lynn Bartlett, Anna Kelbert, Kelly Lockhart, Alberto Accomazzi"
+}

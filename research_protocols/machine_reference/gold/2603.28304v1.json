@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие принципиального обоснования выбора значений температуры в парадигме LLM-as-a-Judge: существующая практика носит эмпирический, а не систематический характер",
+      "evidence": "researchers commonly employ fixed temperature configurations during the evaluation process — with values of 0.1 and 1.0 being the most prevalent choices — a convention that is largely empirical rather than principled.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Неизвестно, влияет ли температура на качество оценивания LLM-судьи и необходимо ли задавать разные значения температуры для разных задач оценивания",
+      "evidence": "Does the temperature setting influence the evaluative performance of LLM judges, and is it necessary to configure different temperatures for evaluation?",
+      "section": "Introduction / Research Question",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Нестабильность и низкая воспроизводимость результатов LLM-оценивания под влиянием параметров генерации: температура вызывает волатильность оценок, позиционную предвзятость и снижение согласованности",
+      "evidence": "existing research reveals that LLM-based evaluation outcomes are susceptible to influences from generation parameters, such as sampling temperature (Du et al., 2025), which can induce score volatility, positional bias and decreased consistency, thus undermining the interpretability and reliability of the assessments.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие причинно-следственных доказательств влияния температуры на поведение LLM-судьи: существующие исследования устанавливают лишь корреляции, не выявляя прямых каузальных эффектов",
+      "evidence": "across different judge setups, prompting strategies, and evaluation models, there is little causal evidence showing whether temperature consistently affects judging decisions, agreement with human annotations, and evaluation stability.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Недостаточная изученность механизмов влияния температуры на «поведение судьи» (judging behavior) в отличие от хорошо исследованного влияния температуры на разнообразие генерации текста",
+      "evidence": "although the role of temperature control in the diversity of generation (Peeperkorn et al., 2024) has been extensively investigated, its underlying mechanisms on the 'judging behavior' remain underexplored through a systematic analysis.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Неопределённость относительно того, является ли низкая температура универсально оптимальной для оценивания: даже при низких значениях температуры наблюдается ненулевая вероятность несоблюдения инструкций форматирования",
+      "evidence": "what was not anticipated is that even at temperatures as low as 0.01 and 1.0, we still observe a non-negligible probability of the model deviating from the required JSON format — an outcome that we had not previously expected. This suggests that the output randomness of LLMs appears to be difficult to fully control.",
+      "section": "Results / Case Study",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблема «чрезмерного обдумывания» (overthinking) LLM-судьи при высоких значениях температуры: модель становится нерешительной и склонна к развёрнутому анализу в ущерб чёткости вынесения вердикта",
+      "evidence": "at high temperatures, LLMs exhibit a tendency toward more comprehensive analysis, which hinders their effectiveness as judges. This overthinking often leads to indecisiveness in final decisions, resulting in substantial variability in 10 repeated tests.",
+      "section": "Results / Case Study / Temperature on Judge Personas",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Структурные различия в чувствительности разных архитектур LLM к изменению температуры: отсутствие модельно-независимых рекомендаций по настройке температуры",
+      "evidence": "This reveals a structural difference in the two models' sensitivity to temperature perturbation — a finding that warrants further investigation. It also implies that model selection should be informed by model-specific characteristics, as well as by whether output diversity is desired.",
+      "section": "Results / Does temperature matter?",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Усиление негативного эффекта температуры при использовании Chain-of-Thought промптинга: CoT требует более развёрнутой генерации и тем самым amplifies вред от высоких температур",
+      "evidence": "CoT requires more extensive text generation and thus tends to amplify the negative impact of temperature on judge performance.",
+      "section": "Results / Causal Effect Analysis",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Недостаточная изученность влияния температуры на различные виды предвзятости LLM-судьи (позиционная предвзятость и др.) в разных сценариях оценивания",
+      "evidence": "We do not further investigate temperature effects on various judge biases, which represents a critically important research direction.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие исследований температурных эффектов на закрытые (closed-source) модели типа GPT из-за непрозрачности их операционных механизмов",
+      "evidence": "due to their opaque operational mechanisms, we exclude closed-source models such as GPT from our test subjects — an avenue warranting future investigation.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Предшествующие исследования температурных эффектов в LLM-as-a-Judge охватывали ограниченный диапазон значений и не давали статистически убедительных результатов",
+      "evidence": "Another work (Wei et al., 2025) preliminarily examined the impact of temperature on LLMs-as-a-Judge, testing values from 0.0 to 0.7 and finding peak self-consistency and accuracy at 0.1; nevertheless, the overall temperature effects were not pronounced, the range was limited, and the exploration remained insufficiently comprehensive.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Неопределённость оптимальной стратегии агрегирования вердиктов при высоких температурах: ensemble-оценивание через majority voting может превосходить однократный инференс при низкой температуре, но это не исследовано систематически",
+      "evidence": "ensemble judging — aggregating multiple high-temperature samples via majority voting — may prove more robust than a single low-temperature inference pass.",
+      "section": "Results / Does temperature matter?",
+      "type": "secondary",
+      "confidence": 0.87
+    }
+  ],
+  "paper": "2603.28304v1",
+  "title": "The Necessity of Setting Temperature in LLM-as-a-Judge",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 132.17,
+  "timestamp": "2026-04-12T01:23:16",
+  "authors": "Lujun Li, Lama Sleem, Yangjie Xu, Yewei Song, Aolin Jia, Jerome Francois, Radu State"
+}

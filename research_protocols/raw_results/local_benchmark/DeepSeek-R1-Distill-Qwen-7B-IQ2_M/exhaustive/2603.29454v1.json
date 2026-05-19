@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29454v1.pdf",
+    "title": "Authorship Impersonation via LLM Prompting does not Evade Authorship Verification Methods",
+    "authors": [
+      "Baoyi Zeng; Andrea Nini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem addressed is the effectiveness of large language models (LLMs) in authorship verification (AV).",
+      "evidence": "While manual authorial impersonation by perpetrators has long been a recognized threat in historical forensic cases, recent advances in large language models (LLMs) raise new challenges, as adversaries may exploit these tools to impersonate another’s writing.",
+      "section": "primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A secondary research problem is the evaluation framework's limitations in assessing LLM-generated impersonations.",
+      "evidence": "However, AV systems are increasingly confronted with adversarial attacks, in which a writer deliberately manipulates their text to influence attribution outcomes. Two prominent forms of such attacks are impersonation and obfuscation.",
+      "section": "secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A background problem is the mention of prior work on AV systems and attacks.",
+      "evidence": "One of the core tasks of AV is to determine, given two or more texts, whether they were produced by the same author, and the outcome may contribute to evidence considered in court for disputed authorship.",
+      "section": "background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 44.94,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2014,
+    "context_similarity": 0.6478,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

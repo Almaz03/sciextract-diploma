@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen.pdf",
+    "title": "",
+    "authors": [
+      "-"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The problem of understanding the content of implicit, internalized knowledge in pre-trained or transfer learning language models.",
+      "evidence": "В работе дан развернутый обзор существующих подходов к интерпретации указанного концепта – в разных исследовательско-интерпретационных проекциях.",
+      "section": "концепта и технологий предобученных языковых моделей в контексте инженерии знаний",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of using pre-trained language models for search and extraction tasks.",
+      "evidence": "В этом контексте предполагается интерес как к использованию предобученных языковых моделей в задачах поиска, извлечения и формализации знаний, так и к их эксплицитной аугментации дополнительными знаниями для решения определенных категорий задач.",
+      "section": "использованию предобученных языковых моделей в задачах поиска и извлечения неструктурированных знаний",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The problem of using pre-trained language models as auxiliary tools in the process of building knowledge bases.",
+      "evidence": "В статье также рассматриваются исследования на тему использования предобученных языковых моделей как вспомогательных инструментов в процессе построения баз знаний.",
+      "section": "использования предобученных языковых моделей как вспомогательных инструментов в процессе построения баз знаний",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of the limited development of methods for continuous fine-tuning and augmentation of pre-trained language models with external data.",
+      "evidence": "В этом контексте особый интерес представляет вопрос модификации и разработки методов непрерывной тонкой настройки и аугментации внешними данными предобученных языковых моделей для поддержания их актуальности в релевантных задачах с наименьшими временными затратами.",
+      "section": "применения композитных языковых моделей с использованием векторных представлений в задачах, чувствительных к актуальности модели и ко времени",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The problem of the high computational costs of pre-training and fine-tuning language models.",
+      "evidence": "Предобучение языковых моделей вроде BERT требует слишком значительных вычислительных ресурсов, таким образом, эти инструменты не всегда могут использоваться непосредственно на местах для решения реальных задач.",
+      "section": "вычислительных ресурсов",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 133.49,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0357,
+    "context_similarity": 0.6661,
+    "avg_confidence": 0.72,
+    "problem_count": 5
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_02_metody-glubokogo-obucheniya-dlya-obrabotki-tekstov-na-estest.pdf",
+    "title": "Секция систем автоматического управления",
+    "authors": [
+      "Алексей-Наталия"
+    ]
+  },
+  "problems": [
+    {
+      "primaryProblem": {
+        "problem": "The primary research problem is the development of an automated medical diagnostic system that leverages deep learning and neural networks to improve image quality and diagnostic accuracy.",
+        "evidence": "The authors focus on creating an automated information system for medical diagnostics, utilizing various imaging techniques such as radiography, computer tomography, and magnetic resonance tomography. They employ deep learning models, including neural networks, to process and analyze these images, aiming to enhance diagnostic accuracy.",
+        "explanation": "The research addresses the challenge of improving image quality and diagnostic accuracy by developing algorithms and neural network models that handle complex tasks like image classification and segmentation, which are crucial for medical diagnostics."
+      },
+      "secondaryProblem1": {
+        "problem": "The secondary research problem is the development of algorithms for radiography, computer tomography, and magnetic resonance tomography to improve diagnostic accuracy.",
+        "evidence": "The authors have developed specific algorithms for each imaging technique, focusing on improving image quality and diagnostic accuracy. They use neural networks for radiography and tomography, and have implemented methods for image segmentation and classification.",
+        "explanation": "These algorithms are designed to enhance the accuracy of medical diagnoses by leveraging the strengths of each imaging technique and utilizing deep learning to process the images effectively."
+      },
+      "secondaryProblem2": {
+        "problem": "The secondary research problem is the improvement of image quality through radiography, computer tomography, and magnetic resonance tomography.",
+        "evidence": "The authors have focused on improving image quality through these techniques, developing preprocessing methods and algorithms to enhance the clarity and diagnostic value of the images.",
+        "explanation": "Improving image quality is essential for accurate diagnostics, and the authors have implemented methods to preprocess and analyze images from each technique, ensuring that the diagnostic accuracy is not compromised."
+      },
+      "section": "full_document",
+      "id": 1,
+      "confidence": 0.5,
+      "problem": "",
+      "evidence": "",
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 161.22,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2329,
+    "context_similarity": null,
+    "avg_confidence": 0.5,
+    "problem_count": 1
+  }
+}

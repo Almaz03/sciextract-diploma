@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27949v1.pdf",
+    "title": "EnsemJudge: Enhancing Reliability in Chinese LLM-Generated Text Detection through Diverse Model Ensembles",
+    "authors": [
+      "Zhuoshang Wang; Yubing Ren; Guoyu Zhao; Xiaowei Zhu; Hao Li; Yanan Cao"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Detecting LLM-generated text in various domains, especially in out-of-domain and adversarial scenarios.",
+      "evidence": "While LLM-generated texts often resemble human-written ones, their misuse can lead to significant societal risks. Detecting such texts is an essential technique for mitigating LLM misuse, and many detection methods have shown promising results across different datasets. However, real-world scenarios often involve out-of-domain inputs or adversarial samples, which can affect the performance of detection methods to varying degrees.",
+      "section": "1.0",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Improving the robustness of detection methods against adversarial inputs.",
+      "evidence": "Furthermore, real-world scenarios often involve out-of-domain inputs or adversarial samples, which can affect the performance of detection methods to varying degrees.",
+      "section": "1.0",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Developing an ensemble-based framework for LLM-generated text detection that leverages the strengths of multiple models.",
+      "evidence": "We propose an ensemble-based detection framework, EnsemJudge, which effectively integrates the strengths of multiple models by applying tailored strategies and ensemble voting rules to different types of text.",
+      "section": "2.0",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 25.93,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0677,
+    "context_similarity": 0.8195,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

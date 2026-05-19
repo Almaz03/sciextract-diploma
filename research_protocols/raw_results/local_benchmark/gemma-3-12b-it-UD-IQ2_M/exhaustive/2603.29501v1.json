@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29501v1.pdf",
+    "title": "Target-Aligned Reinforcement Learning",
+    "authors": [
+      "Leonard S. Pleiss; James Harrison; Maximilian Schiffer"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Target networks in reinforcement learning introduce a stability-recency tradeoff, where slower target updates improve stability but hinder convergence speed due to outdated learning signals.",
+      "evidence": "While effective, this mechanism introduces a fundamental stability-recency tradeoff: slower target updates improve stability but reduce the recency of learning signals, hindering convergence speed.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Naively using the online network to produce target values can destabilize learning.",
+      "evidence": "Mnih et al. (2015), na¨ıvely using the online network to produce target values can destabilize learning.",
+      "section": "Background",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Target estimates can become stale due to the lag between the online network and the target network, leading to inaccurate updates.",
+      "evidence": "The lag can cause target estimates to become stale, reflecting outdated value predictions that no longer align with the current policy or representation.",
+      "section": "Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The stability-recency tradeoff necessitates that target values should be up-to-date while maintaining stability.",
+      "evidence": "Ideally, target values should be as up-to-date as possible while preserving the level of stability required for reliable bootstrapped learning.",
+      "section": "Background",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to accelerate convergence in reinforcement learning.",
+      "evidence": "We provide a theoretical analysis demonstrating that target alignment correction accelerates convergence",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 57.34,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0291,
+    "context_similarity": 0.7837,
+    "avg_confidence": 0.69,
+    "problem_count": 5
+  }
+}

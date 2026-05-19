@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29244v1.pdf",
+    "title": "The Thiomi Dataset: A Large-Scale Multimodal Corpus for Low-Resource African Languages",
+    "authors": [
+      "Hillary Mutisya; John Mugane; Gavin Nyamboga; Brian Chege; Maryruth Gathoni"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the dramatic underrepresentation of African languages in NLP research, resulting in a critical lack of substantial NLP resources (labeled corpora, pre-trained models, and benchmark evaluation sets) for these languages.",
+      "evidence": "African languages — spoken by over 1.4 billion people across more than 2,000 distinct languages — are dramatically underrepresented. Of the world’s approximately 7,000 languages, fewer than 100 have substantial NLP resources: labeled corpora, pre-trained models, benchmark evaluation sets, and deployed applications.",
+      "section": "Paragraph 2 & 3",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary challenge is the need to create a high-quality, large-scale, multimodal corpus to address the data scarcity gap for African languages.",
+      "evidence": "We present the Thiomi Dataset, a community-sourced multimodal corpus built through a dedicated data collection platform.",
+      "section": "Paragraph 1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A second challenge is validating the dataset’s utility by establishing baseline performance metrics in tasks like Automatic Speech Recognition (ASR) and Machine Translation (MT) across these languages.",
+      "evidence": "To validate the dataset’s utility, we train and evaluate ASR, MT, and TTS models, establishing baselines across all ten languages.",
+      "section": "Paragraph 1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 112.67,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1832,
+    "context_similarity": 0.7949,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

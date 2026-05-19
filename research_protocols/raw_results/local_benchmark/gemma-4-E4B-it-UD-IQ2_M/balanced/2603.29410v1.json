@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29410v1.pdf",
+    "title": "AGFT: Alignment-Guided Fine-Tuning for Zero-Shot Adversarial Robustness of Vision-Language Models",
+    "authors": [
+      "Yubo Cui; Xianchao Guan; Zijun Xiong; Zheng Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Pre-trained vision-language models (VLMs) are vulnerable to adversarial perturbations, and existing classification-guided adversarial fine-tuning methods often disrupt pre-trained cross-modal alignment, weakening visual-textual correspondence.",
+      "evidence": "Existing classification-guided adversarial fine-tuning methods often disrupt pre-trained crossmodal alignment, weakening visual-textual correspondence and degrading zero-shot performance.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To effectively improve zero-shot adversarial robustness, the fine-tuning process must preserve the pre-trained cross-modal alignment, which standard label-based methods fail to maintain.",
+      "evidence": "Unlike label-based methods that rely on hard labels and fail to maintain the relative relationships between image and text, AGFT leverages the probabilistic predictions of the original model for text-guided adversarial training, which aligns adversarial visual features with textual embeddings via soft alignment distributions.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The structural discrepancies introduced by fine-tuning must be addressed to ensure the integrity of the visual-textual correspondence structure.",
+      "evidence": "To address structural discrepancies introduced by fine-tuning, we introduce a distribution consistency calibration mechanism that adjusts the robust model’s output to match a temperature-scaled version of the pre-trained model’s predictions.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 105.2,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1486,
+    "context_similarity": 0.8188,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

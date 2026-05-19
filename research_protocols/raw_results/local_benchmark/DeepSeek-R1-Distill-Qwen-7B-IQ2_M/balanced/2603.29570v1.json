@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29570v1.pdf",
+    "title": "Generating Key Postures of Bharatanatyam Adavus with Pose Estimation",
+    "authors": [
+      "Jagadish Kashinath Kamble; Jayanta Mukhopadhyay; Debaditya Roy; Partha Pratim Das"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the accurate generation of Bharatanatyam key postures, which are essential for maintaining the integrity of the dance's anatomical, stylistic, and cultural aspects. This challenge is central to preserving Bharatanatyam's unique form and ensuring its effective digital documentation.",
+      "evidence": "Among these, Bharatanatyam, a classical Indian dance form, stands out for its emphasis on codified adavus and precise key postures. Accurately generating these postures is crucial not only for maintaining the dance’s anatomical and stylistic integrity, but also for enabling its effective documentation,",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The secondary research problem is the scarcity of domain-specific datasets for classical dance postures, which is a significant bottleneck. These datasets are crucial for training models that can generate high-quality postures according to classical norms.",
+      "evidence": "A key bottleneck is the absence of high-quality datasets specifically curated for classical dance postures. While many pose datasets focus on contemporary actions or dance genres, they lack the annotated precision and cultural granularity needed for traditional forms like Bharatanatyam.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The secondary research problem is the lack of expert input in labeling mudras, body symmetry, and pose correctness, which is essential for maintaining the cultural granularity of Bharatanatyam postures.",
+      "evidence": "Building and using such a dataset requires expert input to accurately label mudras, body symmetry, and pose correctness according to classical norms.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 53.32,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1881,
+    "context_similarity": 0.815,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие явных механизмов верификации в агентах глубокого поиска на всех ключевых этапах (синтез данных, построение траекторий, масштабирование на этапе инференса), что приводит к распространению ошибок и деградации производительности",
+      "evidence": "Despite this progress, current deep research agents face a critical bottleneck: the lack of explicit verification across the following three essential stages, leading to error propagation and overall performance degradation of agents",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Неуникальность и некорректность ответов при синтезе QA-данных: техника обфускации сущностей (entity obfuscation) порождает вопросы с множественными допустимыми ответами, что нарушает качество обучающей разметки",
+      "evidence": "entity obfuscation—the most widely adopted technique in existing pipelines—often yields non-unique or incorrect answers, undermining supervision quality and propagating errors to downstream trajectory construction",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Отсутствие явной верификации в тренировочных траекториях: агенты, обученные на ReAct-траекториях без проверки, склонны принимать ранние низкокачественные результаты и недостаточно исследовать высококачественные альтернативы",
+      "evidence": "most existing works rely on strong teacher models to generate ReAct-style trajectories that can directly reach correct final answers, but these trajectories usually lack explicit verification; as a result, trained agents tend to accept early low-quality results, under-explore high-value alternatives",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Отсутствие верификации на этапе тест-тайм масштабирования: ошибочные промежуточные состояния и неверные выводы распространяются бесконтрольно, агент не получает сигналов для повторного поиска",
+      "evidence": "systems generally lack explicit verification for both intermediate steps and the final answers during inference; consequently, flawed intermediate states and incorrect conclusions propagate unchecked, leading agents to accept early errors rather than triggering verifier-guided behaviors to effectively scale test-time compute",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Сложность одновременного обеспечения глубины поиска, уникальности ответа, корректности и контроля утечки сущностей при графовом синтезе QA-пар",
+      "evidence": "Most graph-based QA synthesis methods still face a core difficulty: it is hard to jointly guarantee search depth, answer uniqueness, correctness, and entity leakage control in QA construction",
+      "section": "Section 3.1 — Graph-Based Synthesis with Adversarial Verification",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Типичные сбои агентного веб-синтеза QA-данных: фактические галлюцинации, неоднозначные ответы и псевдо-многошаговые вопросы, решаемые путём обходных (shortcut) стратегий поиска",
+      "evidence": "this dynamic setting inevitably introduces common failure cases, such as factual hallucinations, ambiguous answers, and pseudo multi-hop questions that are easily bypassed by shortcut retrieval",
+      "section": "Section 3.2 — Agent-Based Web Exploration Synthesis",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие явной верификации в долгосрочном информационном поиске в рамках ReAct-парадигмы: агенты преждевременно завершают поиск, принимая первый правдоподобный, но потенциально ошибочный ответ",
+      "evidence": "these frameworks share a critical limitation: the absence of explicit verification during interactions. In long-horizon information seeking, agents must navigate massive search spaces where intermediate results are often noisy or misleading. Without a dedicated verification mechanism, agents are prone to accepting the first plausible-looking answer and terminating exploration prematurely, even when the result is incorrect",
+      "section": "Related Work — Trajectory construction",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Неэффективность слепого масштабирования числа взаимодействий на этапе инференса: накопление ошибок инструментов и шумных промежуточных выводов снижает надёжность на задачах с длинным горизонтом",
+      "evidence": "While this can improve coverage, blindly scaling turns often accumulates early tool errors and noisy intermediate conclusions, which reduces reliability on long-horizon search tasks",
+      "section": "Section 5 — Verifier-Guided Test-Time Scaling",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Роль явной верификации как систематической стратегии тест-тайм масштабирования для обученных агентов глубокого поиска остаётся практически неисследованной",
+      "evidence": "the role of explicit verification as a systematic test-time scaling strategy for trained deep search agents remains largely unexplored",
+      "section": "Related Work — Test-time scaling",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Разрыв в производительности между агентами глубокого поиска масштаба 8B и 30B+: существующие малые модели существенно уступают крупным агентам на сложных бенчмарках (BrowseComp, GAIA)",
+      "evidence": "Crucially, under a maximum budget of 600 tool calls, Marco DeepResearch even surpasses or approaches several 30B-scale agents, like Tongyi DeepResearch-30B",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Недостаточная глубина и длина существующих открытых обучающих датасетов для агентов глубокого поиска: они содержат короткие траектории с малым числом вызовов инструментов, что не обеспечивает плотный обучающий сигнал для долгосрочного рассуждения",
+      "evidence": "longer trajectories provide denser supervision on cross-step reasoning, and deeper tool interaction exposes the model to more realistic long-horizon decision patterns. As a result, the model can better learn to maintain state, revise intermediate hypotheses, and complete complex tasks that require extended evidence aggregation",
+      "section": "Section 8.2 — Data statistics analysis",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Ограниченность контекстного окна при обучении агентов глубокого поиска: недостаточная длина контекста снижает производительность на задачах с большим числом вызовов инструментов и межстраничной агрегацией свидетельств",
+      "evidence": "increasing the context window from 64K to 128K yields consistent gains on both benchmarks, with improvements of +2.3 on BrowseComp-200-sample and +0.8 on BrowseComp-ZH. This result supports the importance of long-context training for deep-search tasks that require many tool calls and cross-page evidence aggregation",
+      "section": "Section 8.2 — Context Window Extension during Training",
+      "type": "secondary",
+      "confidence": 0.88
+    }
+  ],
+  "paper": "2603.28376v1",
+  "title": "Marco DeepResearch: Unlocking Efficient Deep Research Agents via Verification-Centric Design",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 149.89,
+  "timestamp": "2026-04-12T01:23:35",
+  "authors": "Bin Zhu, Qianghuai Jia, Tian Lan, Junyang Ren, Feng Gu, Feihu Jiang, Longyue Wang, Zhao Xu, Weihua Luo"
+}

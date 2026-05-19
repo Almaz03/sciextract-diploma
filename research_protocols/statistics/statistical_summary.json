@@ -1,0 +1,339 @@
+{
+  "corpus_size": 120,
+  "models": [
+    "gemma-3-12b-it-iq2xs_v2",
+    "gemma-3-12b-it-UD-IQ2_M",
+    "Qwen2.5-7B-Instruct-IQ2_M",
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "gemma-4-E4B-it-UD-IQ2_M"
+  ],
+  "strategies": [
+    "focused",
+    "balanced",
+    "exhaustive",
+    "markers"
+  ],
+  "scores": {
+    "count": 2400,
+    "mean": 5.5,
+    "median": 6.0,
+    "sd": 2.06,
+    "distribution": {
+      "1": 305,
+      "2": 18,
+      "3": 47,
+      "4": 144,
+      "5": 354,
+      "6": 551,
+      "7": 798,
+      "8": 179,
+      "9": 4
+    },
+    "by_model_strategy": {
+      "gemma-3-12b-it-iq2xs_v2/focused": {
+        "count": 120,
+        "mean": 5.93,
+        "median": 6.0,
+        "sd": 1.28,
+        "p_score_ge_7": 0.383
+      },
+      "gemma-3-12b-it-iq2xs_v2/balanced": {
+        "count": 120,
+        "mean": 5.47,
+        "median": 6.0,
+        "sd": 1.23,
+        "p_score_ge_7": 0.242
+      },
+      "gemma-3-12b-it-iq2xs_v2/exhaustive": {
+        "count": 120,
+        "mean": 4.87,
+        "median": 5.0,
+        "sd": 1.64,
+        "p_score_ge_7": 0.083
+      },
+      "gemma-3-12b-it-iq2xs_v2/markers": {
+        "count": 120,
+        "mean": 5.84,
+        "median": 6.0,
+        "sd": 1.67,
+        "p_score_ge_7": 0.475
+      },
+      "gemma-3-12b-it-UD-IQ2_M/focused": {
+        "count": 120,
+        "mean": 6.76,
+        "median": 7.0,
+        "sd": 1.18,
+        "p_score_ge_7": 0.758
+      },
+      "gemma-3-12b-it-UD-IQ2_M/balanced": {
+        "count": 120,
+        "mean": 6.28,
+        "median": 7.0,
+        "sd": 1.23,
+        "p_score_ge_7": 0.525
+      },
+      "gemma-3-12b-it-UD-IQ2_M/exhaustive": {
+        "count": 120,
+        "mean": 5.95,
+        "median": 6.0,
+        "sd": 1.29,
+        "p_score_ge_7": 0.333
+      },
+      "gemma-3-12b-it-UD-IQ2_M/markers": {
+        "count": 120,
+        "mean": 6.4,
+        "median": 7.0,
+        "sd": 1.36,
+        "p_score_ge_7": 0.6
+      },
+      "Qwen2.5-7B-Instruct-IQ2_M/focused": {
+        "count": 120,
+        "mean": 6.21,
+        "median": 7.0,
+        "sd": 1.41,
+        "p_score_ge_7": 0.542
+      },
+      "Qwen2.5-7B-Instruct-IQ2_M/balanced": {
+        "count": 120,
+        "mean": 5.66,
+        "median": 6.0,
+        "sd": 1.25,
+        "p_score_ge_7": 0.25
+      },
+      "Qwen2.5-7B-Instruct-IQ2_M/exhaustive": {
+        "count": 120,
+        "mean": 5.52,
+        "median": 6.0,
+        "sd": 1.29,
+        "p_score_ge_7": 0.167
+      },
+      "Qwen2.5-7B-Instruct-IQ2_M/markers": {
+        "count": 120,
+        "mean": 6.09,
+        "median": 7.0,
+        "sd": 1.83,
+        "p_score_ge_7": 0.583
+      },
+      "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/focused": {
+        "count": 120,
+        "mean": 3.89,
+        "median": 5.0,
+        "sd": 2.64,
+        "p_score_ge_7": 0.258
+      },
+      "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/balanced": {
+        "count": 120,
+        "mean": 3.11,
+        "median": 1.0,
+        "sd": 2.34,
+        "p_score_ge_7": 0.075
+      },
+      "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/exhaustive": {
+        "count": 120,
+        "mean": 1.65,
+        "median": 1.0,
+        "sd": 1.39,
+        "p_score_ge_7": 0.0
+      },
+      "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/markers": {
+        "count": 120,
+        "mean": 4.39,
+        "median": 5.0,
+        "sd": 2.51,
+        "p_score_ge_7": 0.3
+      },
+      "gemma-4-E4B-it-UD-IQ2_M/focused": {
+        "count": 120,
+        "mean": 6.94,
+        "median": 7.0,
+        "sd": 1.39,
+        "p_score_ge_7": 0.833
+      },
+      "gemma-4-E4B-it-UD-IQ2_M/balanced": {
+        "count": 120,
+        "mean": 6.27,
+        "median": 7.0,
+        "sd": 1.45,
+        "p_score_ge_7": 0.533
+      },
+      "gemma-4-E4B-it-UD-IQ2_M/exhaustive": {
+        "count": 120,
+        "mean": 6.07,
+        "median": 6.0,
+        "sd": 1.28,
+        "p_score_ge_7": 0.458
+      },
+      "gemma-4-E4B-it-UD-IQ2_M/markers": {
+        "count": 120,
+        "mean": 6.61,
+        "median": 7.0,
+        "sd": 1.47,
+        "p_score_ge_7": 0.775
+      }
+    }
+  },
+  "success_rates": {
+    "gemma-3-12b-it-iq2xs_v2/focused": {
+      "count": 120,
+      "success_rate": 0.983
+    },
+    "gemma-3-12b-it-iq2xs_v2/balanced": {
+      "count": 120,
+      "success_rate": 1.0
+    },
+    "gemma-3-12b-it-iq2xs_v2/exhaustive": {
+      "count": 120,
+      "success_rate": 0.95
+    },
+    "gemma-3-12b-it-iq2xs_v2/markers": {
+      "count": 120,
+      "success_rate": 0.967
+    },
+    "gemma-3-12b-it-UD-IQ2_M/focused": {
+      "count": 120,
+      "success_rate": 1.0
+    },
+    "gemma-3-12b-it-UD-IQ2_M/balanced": {
+      "count": 120,
+      "success_rate": 0.992
+    },
+    "gemma-3-12b-it-UD-IQ2_M/exhaustive": {
+      "count": 120,
+      "success_rate": 0.975
+    },
+    "gemma-3-12b-it-UD-IQ2_M/markers": {
+      "count": 120,
+      "success_rate": 0.992
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/focused": {
+      "count": 120,
+      "success_rate": 0.983
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/balanced": {
+      "count": 120,
+      "success_rate": 1.0
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/exhaustive": {
+      "count": 120,
+      "success_rate": 0.983
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/markers": {
+      "count": 120,
+      "success_rate": 0.942
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/focused": {
+      "count": 120,
+      "success_rate": 0.692
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/balanced": {
+      "count": 120,
+      "success_rate": 0.492
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/exhaustive": {
+      "count": 120,
+      "success_rate": 0.275
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/markers": {
+      "count": 120,
+      "success_rate": 0.7
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/focused": {
+      "count": 120,
+      "success_rate": 0.992
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/balanced": {
+      "count": 120,
+      "success_rate": 0.958
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/exhaustive": {
+      "count": 120,
+      "success_rate": 0.983
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/markers": {
+      "count": 120,
+      "success_rate": 0.958
+    }
+  },
+  "f1_probabilities": {
+    "gemma-3-12b-it-iq2xs_v2/focused": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.417
+    },
+    "gemma-3-12b-it-iq2xs_v2/balanced": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.65
+    },
+    "gemma-3-12b-it-iq2xs_v2/exhaustive": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.65
+    },
+    "gemma-3-12b-it-iq2xs_v2/markers": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.417
+    },
+    "gemma-3-12b-it-UD-IQ2_M/focused": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.442
+    },
+    "gemma-3-12b-it-UD-IQ2_M/balanced": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.792
+    },
+    "gemma-3-12b-it-UD-IQ2_M/exhaustive": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.85
+    },
+    "gemma-3-12b-it-UD-IQ2_M/markers": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.55
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/focused": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.55
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/balanced": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.65
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/exhaustive": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.8
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/markers": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.467
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/focused": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.35
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/balanced": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.3
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/exhaustive": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.142
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/markers": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.325
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/focused": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.608
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/balanced": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.767
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/exhaustive": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.758
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/markers": {
+      "count": 120,
+      "p_f1_ge_0_7": 0.55
+    }
+  }
+}

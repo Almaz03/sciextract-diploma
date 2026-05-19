@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a key distinction between data analysis and text analysis: text analysis requires a preliminary step of organization and structuring before analytical functions can be applied. This process involves complex statistical and linguistic methods to transform unstructured text into a machine-readable format, enriched with metadata.",
+      "evidence": "С другой стороны, для интеллектуального анализа текста требуется дополнительный шаг при сохранении той же аналитической цели, что и для интеллектуального анализа данных. Анализ текста имеет дело с неструктурированными данными, поэтому, прежде чем можно будет применить какую-либо функцию моделирования данных или распознавания образов, неструктурированные данные должны быть организованы и структурированы таким образом, чтобы обеспечивалось моделирование данных и аналитика.",
+      "section": "Анализ текста и анализ данных",
+      "type": "primary",
+      "marker": "С другой стороны",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 56.87,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0481,
+    "context_similarity": 0.3149,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02209v1.pdf",
+    "title": "CV-18 NER: Augmented Common Voice for Named Entity Recognition from Arabic Speech",
+    "authors": [
+      "Youssef Saidi; Haroun Elleuch; Fethi Bougares"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How to effectively perform end-to-end Named Entity Recognition in Arabic speech given its linguistic complexity and limited resources?",
+      "evidence": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+      "section": "End-to-end speech Named Entity Recognition",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 46.75,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2957,
+    "context_similarity": 0.7673,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27960v1.pdf",
+    "title": "Efficient Inference of Large Vision Language Models",
+    "authors": [
+      "Surendra Pathak"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the primary research problem of addressing the massive computational and memory demands of Large Vision Language Models (LVLMs) due to quadratic complexity in attention mechanisms and high-resolution input data.",
+      "evidence": "The paper mentions that the massive amount of visual tokens from high-resolution input data aggravates the situation due to the quadratic complexity of attention mechanisms.",
+      "section": "primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper addresses the secondary research problem of identifying limitations in existing optimization frameworks, particularly in visual token compression and KV cache management.",
+      "evidence": "The paper states that while current methodologies have been developed, they have identified critical open problems to inspire future research directions in efficient multimodal systems.",
+      "section": "secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 44.3,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2527,
+    "context_similarity": 0.7938,
+    "avg_confidence": 0.775,
+    "problem_count": 2
+  }
+}

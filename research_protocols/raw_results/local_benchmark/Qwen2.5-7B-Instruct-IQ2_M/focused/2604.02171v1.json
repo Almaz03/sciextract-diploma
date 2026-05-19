@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02171v1.pdf",
+    "title": "Do Lexical and Contextual Coreference Resolution Systems Degrade Differently under Mention Noise? An Empirical Study on Scientific Software Mentions",
+    "authors": [
+      "Atilla Kaan Alkan; Felix Grezes; Jennifer Lynn Bartlett; Anna Kelbert; Kelly Lockhart; Alberto Accomazzi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Can a simple, unsupervised lexical baseline compete with a contextual embedding approach on cross-document software coreference?",
+      "evidence": "• RQ1 Can a simple, unsupervised lexical base-line compete with a contextual embedding approach on cross-document software coreference?",
+      "section": "4",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 10.99,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0321,
+    "context_similarity": 0.8627,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

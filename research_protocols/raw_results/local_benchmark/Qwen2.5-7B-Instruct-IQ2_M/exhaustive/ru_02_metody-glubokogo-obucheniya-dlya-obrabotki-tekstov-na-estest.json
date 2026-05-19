@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_02_metody-glubokogo-obucheniya-dlya-obrabotki-tekstov-na-estest.pdf",
+    "title": "Секция систем автоматического управления",
+    "authors": [
+      "Алексей-Наталия"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The problem of enhancing the informativeness of X-ray images and their analysis for medical diagnosis.",
+      "evidence": "С целью улучшения качества рентгеновских снимков и повышения их информативности разработан алгоритм и реализовано программное обеспечение подсистемы программного обеспечения медицинской автоматизированной информационной системы для их коррекции и анализа.",
+      "section": "Раздел III. Алгоритмы обработки информации",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of developing effective methods for verifying the state of medical biological objects, especially for the diagnosis of diseases.",
+      "evidence": "В статье рассматривается реализация решения задач диагностики заболеваний, таких как: анализ рентгенографических изображений, принятие решений на основании аналилиза этих изображений, постановка диагноза на основании принятых решений путём разработки и применения программного и информационного обеспечения реализации методов верификации состояния фрагментов биологических объектов.",
+      "section": "Раздел III. Алгоритмы обработки информации",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of modernizing medical diagnostic techniques and making them more accessible to the population.",
+      "evidence": "В статье акцент сделан на анализ рентгенографических изображений, принятие решений на основании аналилиза этих изображений, постановка диагноза на основании принятых решений.",
+      "section": "Раздел III. Алгоритмы обработки информации",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of analyzing the advantages and limitations of modern diagnostic methods, especially in comparison to traditional approaches.",
+      "evidence": "В статье акцент сделан на анализ рентгенографических изображений, принятие решений на основании аналилиза этих изображений, постановка диагноза на основании принятых решений.",
+      "section": "Раздел III. Алгоритмы обработки информации",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 58.59,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0468,
+    "context_similarity": 0.2263,
+    "avg_confidence": 0.7125,
+    "problem_count": 4
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_15_sistema-izvlecheniya-upominaniy-simptomov-iz-tekstov-na-este.pdf",
+    "title": "Система извлечения упоминаний симптомов из текстов на естественном языке с помощью нейронных сетей",
+    "authors": [
+      "Ю. П. Сердюк; Н. А. Власова; С. Р. Момот"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop a comprehensive system that can extract, normalize, and identify symptoms from unstructured medical texts (EЯ) for specific disease categories (allergic, pulmonological, COVID-19).",
+      "evidence": "Из медицинских ЕЯ-текстов в общем случае требуется извлечь сущности разных типов — названия заболеваний и нарушений функционирования человеческого организма, симптомов болезней, медицинских процедур, лекарственных препаратов, упоминания частей тела и друг...; Система осуществляет нахождение симптомов в тексте, их нормализацию (приведение к стандартной форме) и отождествление",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To overcome the limitations of traditional rule-based methods for symptom normalization, which require a large number of rules and inevitably lead to contradictions.",
+      "evidence": "Данный подход обладает тем недостаком, что для качественного выполнения нормализации требуется очень большое количество правил, составление которых является трудоемкой задачей. Кроме того, увеличение количества правил неизбежно приводит к появлению противоречий между ними.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 84.39,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2587,
+    "context_similarity": 0.1582,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

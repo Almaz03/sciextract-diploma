@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29535v1.pdf",
+    "title": "Quantization with Unified Adaptive Distillation to enable multi-LoRA based one-for-all Generative Vision Models on edge",
+    "authors": [
+      "Sowmya Vajrala; Aakash Parmar; Prasanna R; Sravanth Kodavanti; Manjunath Arveti; Srinivas Soumitri Miriyala; Ashok Senapati"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Deploying Large Vision Models (LVMs) on resource-constrained devices remains challenging due to high memory and compute requirements.",
+      "evidence": "However, deploying Large Vision Models (LVMs) for such tasks on resource-constrained devices remains challenging due to their high memory and compute requirements.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 19.02,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0419,
+    "context_similarity": 0.9804,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

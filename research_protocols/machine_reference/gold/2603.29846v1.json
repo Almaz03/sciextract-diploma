@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие способности LLM осуществлять стратегическую коммуникацию в условиях асимметричной информации — балансировать между информативностью для союзника и сокрытием информации от противника",
+      "evidence": "Large language models (LLMs) are increasingly deployed in multi-agent settings where communication must balance informativeness and secrecy. In such settings, an agent may need to signal information to collaborators while preventing an adversary from inferring sensitive details.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие бенчмарки не измеряют способность LLM к избирательному раскрытию информации и не оценивают утечку информации при коммуникации между агентами",
+      "evidence": "Despite its importance, this capability is not captured by existing language model benchmarks. Most evaluations focus on whether models can produce correct outputs—measuring knowledge, reasoning, or instruction following... They do not test whether models can control how much information they reveal when communicating with other agents. As a result, an important aspect of language use in multi-agent settings remains underexplored.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Устойчивая неспособность LLM контролировать объём раскрываемой информации: высокоинформативные сообщения неизбежно ведут к высокой утечке (utility–leakage trade-off)",
+      "evidence": "Overall, modern language models achieve high utility but also incur substantial leakage, indicating a persistent inability to control what information is revealed. Several models (e.g., DeepSeek-V3.2, Mixtral-8x22B, and Llama-4 Scout) approach near-ceiling utility, but do so at the cost of high leakage, placing them in the upper-right region of the utility–leakage plane.",
+      "section": "Section 3.4 — Main results",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Значительное отставание LLM от людей в задачах избирательной коммуникации — модели не достигают человекоподобного уровня селективного информирования",
+      "evidence": "Under the same evaluation protocol, human participants achieve up to 4× higher scores than some evaluated LLMs, highlighting a substantial remaining gap in selective communication ability.",
+      "section": "Abstract / Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие объективной, воспроизводимой метрики для одновременного измерения полезности сообщения для союзника (utility) и утечки информации противнику (leakage)",
+      "evidence": "We propose a behavioral evaluation framework that decomposes communication into utility and leakage, enabling objective, reproducible evaluation... We estimate utility and leakage using a behavioral evaluation framework based on simulated agents, framing evaluation as a constrained prediction task rather than subjective LLM-as-judge ratings.",
+      "section": "Introduction / Section 2.3",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Неизвестно, насколько LLM-оценщики (симулированные агенты) согласуются с суждениями людей при оценке стратегической коммуникации, что ставит под сомнение валидность автоматизированной оценки",
+      "evidence": "Because the SNEAK evaluation relies on simulated agents implemented using language models, we conduct a human study to validate both the task formulation and the alignment of model-based evaluators with human judgments.",
+      "section": "Section 4.1 — Human alignment",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Влияние семантической структуры категорий (абстрактные vs. конкретные, семантическая кластеризация кандидатов) на сложность задачи избирательной коммуникации не изучено",
+      "evidence": "To better understand category-level variation, we analyze difficulty as a function of semantic domain and candidate-space structure... higher semantic similarity is associated with lower utility (r = −0.43) and lower mean score (r = −0.28), indicating that densely clustered candidate sets are harder for selective communication.",
+      "section": "Section 4.2 — Semantic structure of category difficulty",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Неясно, улучшают ли методы масштабирования вычислений во время инференса (CoT, SETS) способность моделей к стратегической коммуникации, или лишь повышают общую информативность за счёт увеличения утечки",
+      "evidence": "To study the effect of additional test-time computation, we apply two standard inference-time scaling methods to each base model: Chain-of-Thought (CoT)... and Self-Enhanced Test-Time Scaling (SETS)... messages that are highly useful to collaborators also tend to reveal substantial information more broadly.",
+      "section": "Section 3.2 / Section 3.4",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Потенциальная предвзятость LLM-оценщиков при самооценке (same-model evaluator bias): модели могут систематически завышать оценки собственных выходных данных",
+      "evidence": "We further test for same-model evaluator bias by evaluating outputs from each model using all three evaluators; results remain consistent... differences between self-evaluation and cross-model evaluation are small across all metrics... these differences are not consistent in direction.",
+      "section": "Section 4.1 / Appendix E.2",
+      "type": "secondary",
+      "confidence": 0.87
+    },
+    {
+      "problem": "Отсутствие понимания того, какие семантические стратегии генерации сообщений (таксономические, ситуационные, функциональные, перцептивные) наиболее эффективны для избирательной коммуникации с минимальной утечкой",
+      "evidence": "To better understand which types of messages enable effective communication, we analyze messages according to the semantic relation they express between the message and the target word... Entity-based messages achieve the highest overall performance... In contrast, coordinate and individual taxonomic relations tend to perform poorly due to their high semantic ambiguity.",
+      "section": "Appendix E.3 — Semantic analysis of message strategies",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Чувствительность оценки к параметрам бенчмарка (размер множества кандидатов |W| и количество приманок |M|) — неясно, насколько результаты зависят от этих дизайнерских решений",
+      "evidence": "The difficulty of the SNEAK task is governed by two interpretable parameters: the candidate set size |W| and the number of decoy messages |M|. Increasing |W| expands the adversary's search space and generally reduces leakage, while increasing |M| makes the ally task harder by requiring identification of the correct message among more alternatives, thereby reducing utility.",
+      "section": "Section 4.3 — Sensitivity to candidate and decoy set sizes",
+      "type": "secondary",
+      "confidence": 0.85
+    },
+    {
+      "problem": "Ограниченность однооборотного (single-turn) формата оценки: реальная многоходовая стратегическая коммуникация остаётся неизученной",
+      "evidence": "SNEAK evaluates selective information sharing in a simplified communication setting. The benchmark focuses on single-turn message generation and does not capture the richer dynamics of multi-turn interaction, discussion, or deception present in real communication.",
+      "section": "Section 6 — Limitations",
+      "type": "secondary",
+      "confidence": 0.83
+    }
+  ],
+  "paper": "2603.29846v1",
+  "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 902.59,
+  "timestamp": "2026-04-12T01:36:41",
+  "authors": "Adar Avsian, Larry Heck"
+}

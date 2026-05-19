@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Неясно, в какой мере параллельные данные действительно способствуют совместному использованию межъязыковых представлений в многоязычных языковых моделях",
+      "evidence": "However, while intuitively attractive, it is still unclear to what extent parallel data actually helps in representation sharing.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Не установлено, насколько включение параллельных данных в предобучающий корпус реально увеличивает уровень совместного использования представлений между языками",
+      "evidence": "In this paper, we systematically assess the assumption that including parallel data in the pretraining corpus increases the level of representation sharing across languages.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Неизвестно, происходит ли фактическое межъязыковое выравнивание через механизм внимания при подаче конкатенированных параллельных предложений, и насколько этот эффект зависит от объёма параллельных данных",
+      "evidence": "Intuitively, the attention blocks in the transformer architecture could provide the necessary communication mechanism between the translation sentences for the cross-lingual signal, thus improving cross-lingual representation sharing in the models. However, it is not yet fully understood whether this actually occurs in practice and how dependent it is on the amount of parallel data used during pretraining.",
+      "section": "Background",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Проблема ненадёжности метрики косинусного сходства для оценки межъязыкового выравнивания представлений из-за феномена анизотропии языковых моделей",
+      "evidence": "Therefore, instead of simply sharing semantic representations between languages and therefore pushing the cosine similarity of translation pairs close to 1.0, the model seems to push all representations into a small region in the representation space. This phenomenon is a well-known property of many language models, often referred to as anisotropy (Ethayarajh, 2019).",
+      "section": "Results — Fully trained models",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Сложность разграничения истинного совместного использования семантических представлений и остаточного эффекта от разделяемых токенных эмбеддингов (например, именованных сущностей) при анализе межъязыкового выравнивания",
+      "evidence": "Therefore, it remains difficult to obtain a definite answer as to whether the higher cosine similarity of translation pairs is due to representation sharing or a residual effect from token embeddings that might be shared across languages through, e.g., named entities.",
+      "section": "Results — Fully trained models",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Не выяснено, ускоряют ли параллельные данные формирование межъязыкового выравнивания на ранних этапах предобучения",
+      "evidence": "the effects of parallel data are limited to potentially accelerating the representation sharing during the early phase of the pretraining and to decreasing the number of language-specific neurons in the models.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Неизвестно, влияют ли параллельные данные на количество и распределение языково-специфических нейронов в многоязычных моделях",
+      "evidence": "We expect the number of less language-specific neurons to be higher, i.e. more neurons to be cross-lingually shared, when more parallel data is used in training.",
+      "section": "Evaluation experiments — Distribution of language-specific neurons",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Проблема применимости числа языково-специфических нейронов как меры межъязыкового выравнивания: наблюдается парадоксальный рост количества таких нейронов по мере обучения у всех моделей",
+      "evidence": "what is even more interesting is that after an initial phase of rapid decrease, the number of language-specific neurons increases for all of the models throughout the whole training without showing any signs of convergence. This calls into question the use of the number of language-specific neurons as a measure for cross-lingual alignment.",
+      "section": "Results — Throughout training",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Необходимо выявить, какие факторы (помимо параллельных данных) обусловливают возникновение совместных межъязыковых представлений, в частности — не является ли ограниченный параметрический бюджет или скрытое параллельное содержимое в монолингвальных корпусах альтернативным объяснением",
+      "evidence": "Therefore, it seems likely that some other factor encourages even the model without parallel data to share representations between languages, such as a limited parameter capacity budget (Conneau et al., 2020). It is also possible that, despite the language filtering steps (Penedo et al., 2024, 2025), the monolingual corpora still contain parallel data similar to some other training corpora (Blevins and Zettlemoyer, 2022; Briakou et al., 2023). We leave the examination of these potentially overshadowing factors for future research.",
+      "section": "Conclusions",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Проблема обобщаемости результатов: неизвестно, распространяются ли выводы о роли параллельных данных на другие языковые пары (в том числе типологически близкие) и на языковые модели большего масштаба",
+      "evidence": "A primary limitation of this study is the restriction of our experiments to a single language pair, English and Finnish, which could limit the ability to generalize the findings to typologically closer pairs or other distant pairs... the generalizability of our findings to the large-scale models remains an open question as phenomena observed with small models might not always generalize to larger ones.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Открытым остаётся вопрос, проявляются ли значимые эффекты параллельных данных при их доле, превышающей реалистичный диапазон (до 5%), используемый в исследовании",
+      "evidence": "While this range might be insufficient to observe potential effects that might emerge at higher ratios (e.g., 20% or 50%), we restricted our scope to this range to reflect realistic constraints in pretraining language models. For many language pairs, particularly low-resource ones, acquiring high-quality parallel data constituting more than 5% of a massive pretraining corpus is often infeasible.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Недостаточно изучено, позволяют ли векторы управления языком (language control vectors) оценивать степень межъязыкового выравнивания представлений и коррелирует ли их эффективность с объёмом параллельных данных",
+      "evidence": "Intuitively, we expect to get better fluency and coherence scores with more aligned representations because the language direction captured by the control vectors becomes more decoupled from the other representations.",
+      "section": "Evaluation experiments — Effectiveness of language control vectors",
+      "type": "secondary",
+      "confidence": 0.87
+    }
+  ],
+  "paper": "2603.29026v1",
+  "title": "On the limited utility of parallel data for learning shared multilingual representations",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 276.63,
+  "timestamp": "2026-04-12T01:25:46",
+  "authors": "Julius Leino, Jörg Tiedemann"
+}

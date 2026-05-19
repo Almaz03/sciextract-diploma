@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28191v1.pdf",
+    "title": "DongYuan: An LLM-Based Framework for Integrative Chinese and Western Medicine Spleen-Stomach Disorders Diagnosis",
+    "authors": [
+      "Hua Li; Yingying Li; Xiaobin Feng; Xinyi Fu; Lifeng Dong; Qingfeng Yang; Yanzhe Chen; Xiaoju Feng; Zhidong Cao; Jianbin Guo; Yanru Du"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "DongYuan aims to address the core challenges in intelligent diagnosis of spleen-stomach disorders under the Integrative Chinese and Western Medicine (ICWM) paradigm, including a lack of high-quality data, models capable of integrating TCM and WM reasoning, and a standardized evaluation benchmark.",
+      "evidence": "While large language models (LLMs) offer new potential for medical applications, they face three major challenges in the context of integrative Chinese and Western medicine (ICWM): a lack of high-quality data, the absence of models capable of effectively integrating the reasoning logic of traditional Chinese medicine (TCM) syndrome differentiation with that of Western medical (WM) disease diagnosis, and the shortage of a standardized evaluation benchmark.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The study aims to construct and open-source three ICWM datasets to fill the gap in high-quality data for spleen-stomach disorders.",
+      "evidence": "Specifically, three ICWM datasets (SSDF-Syndrome2, SSDF-Dialogue, and SSDF-PD) were curated to fill the gap in high-quality data for spleen-stomach disorders.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The research aims to develop a core diagnostic LLM that can integrate TCM and WM reasoning logic, addressing the challenge of effective integration of reasoning logic.",
+      "evidence": "We then developed SSDF-Core, a core diagnostic LLM that acquires robust ICWM reasoning capabilities through a two-stage training regimen of supervised fine-tuning (SFT) and direct preference optimization (DPO).",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 33.56,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0523,
+    "context_similarity": 0.8272,
+    "avg_confidence": 0.8333,
+    "problem_count": 3
+  }
+}

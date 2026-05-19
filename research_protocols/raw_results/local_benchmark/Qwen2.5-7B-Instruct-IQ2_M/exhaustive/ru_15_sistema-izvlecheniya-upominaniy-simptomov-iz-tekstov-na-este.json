@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_15_sistema-izvlecheniya-upominaniy-simptomov-iz-tekstov-na-este.pdf",
+    "title": "Система извлечения упоминаний симптомов из текстов на естественном языке с помощью нейронных сетей",
+    "authors": [
+      "Ю. П. Сердюк; Н. А. Власова; С. Р. Момот"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The problem of extracting and normalizing mentions of symptoms from medical texts is addressed.",
+      "evidence": "Система предлагает комплексный подход к извлечению упоминаний симптомов из текстов на естественном языке, включающий извлечение, нормализацию и отождествление.",
+      "section": "извлечения и структурирования необходимых сведений из текстов на ЕЯ является критически важной задачей",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The problem of normalizing extracted symptoms to standard forms is addressed.",
+      "evidence": "Для приведения к стандартной форме и отождествления упоминаний симптомов были разработаны подходы и реализация.",
+      "section": "Для приведения к стандартной форме и отождествления упоминаний симптомов были разработаны подходы и реализация.",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The problem of annotating symptom mentions in medical texts is addressed.",
+      "evidence": "Для аннотирования упоминаний симптомов мы применяем простой XML-подобный язык.",
+      "section": "Для аннотирования упоминаний симптомов мы применяем простой XML-подобный язык.",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of comparing with similar works on symptom extraction is addressed.",
+      "evidence": "Данная работа показывает место системы в системах поддержки принятия клинических решений.",
+      "section": "Для цитирования: Сердюк Ю.П., Власова Н.А., Момот С.Р. Система извлечения упоминаний симptomов из текстов на естественном языке с помощью нейронных сетей // Программные системы: теория и приложения.",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of practical implementation of symptom extraction as a named entity recognition task is addressed.",
+      "evidence": "Для практического решения задачи извлечения упоминаний симптомов как задачи распознавания именованных сущностей мы применили систему DeepPavlov.",
+      "section": "Практическое решение задачи извлечения упоминаний симptomов как задачи распознавания именованных сущностей мы применили систему DeepPavlov",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 58.4,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0489,
+    "context_similarity": 0.1583,
+    "avg_confidence": 0.73,
+    "problem_count": 5
+  }
+}

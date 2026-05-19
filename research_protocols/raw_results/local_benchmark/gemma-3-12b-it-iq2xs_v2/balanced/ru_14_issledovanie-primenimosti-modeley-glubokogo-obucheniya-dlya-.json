@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf",
+    "title": "Microsoft Word - Будыльский_Подвесовский",
+    "authors": [
+      "Артур"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is determining how to effectively model and analyze text data where the input sequence length is variable.",
+      "evidence": "Принцип ее использования заключается в последовательном применении операций свертки и выбора максимального значения (max-polling [10]).",
+      "section": "CNN",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of efficiently parallelizing computations.",
+      "evidence": "Схематически сверточная модель для анализа текстовых данных изображена на рис. 3.",
+      "section": "CNN",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The problem of determining the tone of a statement related to each aspect, processing natural language (Russian) with all grammatical and syntactic turns, errors, and misprints.",
+      "evidence": "Задача состояла в определении тональной оценки каждого из аспектов: кухня (Food), интерьер (Interior), сервис (Service), цена (Price). В дополнение к указанным четырем список пополняется еще одним аспектом – «объект в целом» (Whole).",
+      "section": "Text Analysis",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 70.92,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1071,
+    "context_similarity": 0.2637,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

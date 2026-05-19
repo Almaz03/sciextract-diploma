@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27836v1.pdf",
+    "title": "Q-Bridge: Code Translation for Quantum Machine Learning via LLMs",
+    "authors": [
+      "Runjia Zeng; Priyabrata Senapati; Ruixiang Tang; Dongfang Liu; Qiang Guan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central challenge is developing practical algorithm design strategies for the noisy intermediate scale quantum (NISQ) regime, which requires expertise in both quantum information and systems engineering.",
+      "evidence": "Programming such hardware requires circuit depth minimization, device aware compilation, and noise robust evaluation strategies, i.e., as a result, practical algorithm design demands expertise in both quantum information and systems engineering.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary challenge is overcoming the practical limitations of Variational Quantum Algorithms (VQAs) under hardware noise, specifically addressing issues like non-convex optimization and barren plateaus.",
+      "evidence": "Nonetheless, open challenges persist, i.e., non-convex optimization under hardware noise, measurement overhead for accurate gradients, and trainability issues such as barren plateaus where regions of exponentially vanishing gradients that impede learning have been documented and partially characterized [8, 34].",
+      "section": "Paragraph 4",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Another challenge is lowering the entry barrier for ML practitioners to quantum ML, which is hindered by the steep learning curve associated with quantum programming, measurement semantics, and hardware-aware transpilation.",
+      "evidence": "The steep learning curve of quantum programming reversible logic, measurement semantics, hardware aware transpilation forms a barrier for the classical ML community.",
+      "section": "Paragraph 6",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 154.02,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2398,
+    "context_similarity": 0.8019,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

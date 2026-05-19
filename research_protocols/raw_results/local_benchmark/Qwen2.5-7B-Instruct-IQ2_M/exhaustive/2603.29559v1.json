@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29559v1.pdf",
+    "title": "When Can We Trust LLM Graders? Calibrating Confidence for Automated Assessment",
+    "authors": [
+      "Robinson Ferrer; Damla Turgut; Zhongzhou Chen; Shashank Sonkar"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "LLMs are increasingly used for automated grading, but their outputs can be unreliable.",
+      "evidence": "Large Language Models (LLMs) are increasingly used for automated grading, but their reliability remains questionable.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The fundamental question is when we can trust an LLM’s grading decision.",
+      "evidence": "Rather than attempting to improve grading accuracy directly, we address a complementary problem: predicting when an LLM grader is likely to be correct. This enables selective automation, where high-confidence predictions are processed automatically while uncertain cases are flagged for human review.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.9
+    },
+    {
+      "problem": "Modern neural networks tend to be poorly calibrated, often exhibiting systematic overconfidence.",
+      "evidence": "Unfortunately, modern neural networks tend to be poorly calibrated, often exhibiting systematic overconfidence [14], and this problem persists in LLMs [35].",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The key to effective selective automation is confidence calibration: a confidence score of 0.8 should correspond to 80% accuracy among predictions at that confidence level.",
+      "evidence": "The key to effective selective automation is confidence calibration: a confidence score of 0.8 should correspond to 80% accuracy among predictions at that confidence level.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The reliability of LLMs is dataset- and method-dependent.",
+      "evidence": "Model scale boosts accuracy more than calibration. Larger models are consistently more accurate across all three datasets, while calibration gains are mixed and dataset/method-dependent.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Confidence distributions are heavily concentrated at high values, creating practical confidence floors.",
+      "evidence": "Confidence distributions are heavily concentrated at high values; self-consistency is discrete by construction, while self-reported and token-probability are continuous. These distributions create practical confidence floors, so thresholds should be set relative to each model/method’s observed scores rather than an intuitive midpoint.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The practical implication is that simply asking LLMs to report their confidence provides a practical approach for identifying reliable grading predictions.",
+      "evidence": "These findings suggest that simply asking LLMs to report their confidence provides a practical approach for identifying reliable grading predictions. With appropriate threshold calibration relative to the model’s confidence distribution, selective automation can process high-confidence predictions automatically while flagging uncertain cases for human review.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 48.57,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0338,
+    "context_similarity": 0.8299,
+    "avg_confidence": 0.7857,
+    "problem_count": 7
+  }
+}

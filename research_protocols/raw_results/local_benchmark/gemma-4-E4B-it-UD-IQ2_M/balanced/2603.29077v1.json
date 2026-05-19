@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29077v1.pdf",
+    "title": "Dual Perspectives in Emotion Attribution: A Generator-Interpreter Framework for Cross-Cultural Analysis of Emotion in LLMs",
+    "authors": [
+      "Aizirek Turdubaeva; Uichin Lee"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is the lack of a systematic framework that captures the dual nature of emotion attribution by considering both the cultural origin of the emotion (generation) and the cultural lens through which it is judged (interpretation) in LLM systems.",
+      "evidence": "To the best of our knowledge, no systematic study has examined Generator x Interpreter country pairings on emotion attribution.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is investigating how nationality personas differ in emotion attribution across different nations, highlighting the influence of cultural context on emotional judgment.",
+      "evidence": "RQ1: How do nationality personas differ in emotion attribution across nations?",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "A secondary problem is determining how the alignment between the generator's country of origin and the interpreter's nationality affects the accuracy of emotion attribution.",
+      "evidence": "RQ2: How does generator-interpreter alignment (same country vs. different countries) affect attribution accuracy?",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 103.46,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2026,
+    "context_similarity": 0.7905,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

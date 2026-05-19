@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29454v1.pdf",
+    "title": "Authorship Impersonation via LLM Prompting does not Evade Authorship Verification Methods",
+    "authors": [
+      "Baoyi Zeng; Andrea Nini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Whether prompted large language models (LLMs) can generate convincing authorial impersonations that evade existing forensic AV systems.",
+      "evidence": "This study investigates whether prompted LLMs can generate convincing authorial impersonations and whether such outputs can evade existing forensic AV systems.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The robustness of current AV systems against entry-level impersonation attempts across multiple genres.",
+      "evidence": "Overall, these findings indicate that, despite the accessibility of LLMs, current AV systems remain robust against entry-level impersonation attempts across multiple genres.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The relevance of human judgment in evaluating the perceived authenticity of LLM-generated impersonations.",
+      "evidence": "While AV algorithms reliably rejected most LLM-generated impersonations, some passages may still appear convincing to human readers. In forensic contexts, this human susceptibility is highly relevant: impersonated messages may deceive family members, colleagues, or investigators, even if algorithms can successfully detect them.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 22.56,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0293,
+    "context_similarity": 0.8762,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

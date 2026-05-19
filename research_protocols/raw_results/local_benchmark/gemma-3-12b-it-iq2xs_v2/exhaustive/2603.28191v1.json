@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28191v1.pdf",
+    "title": "DongYuan: An LLM-Based Framework for Integrative Chinese and Western Medicine Spleen-Stomach Disorders Diagnosis",
+    "authors": [
+      "Hua Li; Yingying Li; Xiaobin Feng; Xinyi Fu; Lifeng Dong; Qingfeng Yang; Yanzhe Chen; Xiaoju Feng; Zhidong Cao; Jianbin Guo; Yanru Du"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To address the challenges in the context of integrative Chinese and Western medicine (ICWM), including a lack of high-quality data, the absence of models capable of effectively integrating the reasoning logic of traditional Chinese medicine (TCM) syndrome differentiation with that of Western medical (WM) disease diagnosis, and the shortage of a standardized evaluation benchmark.",
+      "evidence": "To address these interrelated challenges, we propose DongYuan1",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To fill the gap in high-quality data for spleen-stomach disorders.",
+      "evidence": "Specifically, three ICWM datasets (SSDF-Syndrome2, SSDF-Dialogue, and SSDF-PD) were curated to fill the gap in high-quality data for spleen-stomach disorders.",
+      "section": "Methods",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To develop ICWM reasoning capabilities through a two-stage training regimen of supervised fine-tuning (SFT) and direct preference optimization (DPO).",
+      "evidence": "We then developed SSDF-Core, a core diagnostic LLM that acquires robust ICWM reasoning capabilities through a two-stage training regimen of supervised fine-tuning (SFT) and direct preference optimization (DPO)",
+      "section": "Methods",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To establish a comprehensive evaluation benchmark focused on ICWM diagnosis of spleen-stomach disorders.",
+      "evidence": "Additionally, we established SSDF-Bench, a comprehensive evaluation benchmark focused on ICWM diagnosis of spleen-stomach disorders.",
+      "section": "Methods",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 68.91,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.022,
+    "context_similarity": 0.8562,
+    "avg_confidence": 0.7,
+    "problem_count": 4
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29093v1.pdf",
+    "title": "APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Replay",
+    "authors": [
+      "Pratyay Banerjee; Masud Moshtaghi; Ankit Chadha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "LLM-based autonomous agents rederive solutions from scratch for every task, even when structurally identical tasks have been solved before.",
+      "evidence": "LLM-based autonomous agents are fundamentally stateless at the procedural level: they rederive solutions from scratch for every task, even when structurally identical tasks have been solved before.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing memory mechanisms for LLM agents store unstructured natural language reflections, domain-specific code fragments, or narrative observations, treating all retrieved content as equally useful regardless of its actual effectiveness in prior executions.",
+      "evidence": "Despite this progress, three fundamental limitations persist in MemRL and other existing memory approaches. They store flat experience representations: either unstructured reflections (Shinn et al., 2023) or LLM-generated text summaries of past trajectories (Wang et al., 2025). These summaries discard the procedural structure of task execution: planning steps, entity and schema discovery, generated artifacts, iteration history, error traces, and the causal chain linking decisions to outcomes.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Existing systems do not directly benefit from negative experiences by implementing dual-outcome learning, where negative experiences serve as structured error annotations.",
+      "evidence": "Second, no existing system benefits directly from negative experiences by implementing dual-outcome learning. MemRL assigns each memory a single scalar Q-value that captures aggregate utility but encodes nothing about what specifically succeeded or failed within an execution. Systems like Voyager (Wang et al., 2023) store only successes; Reflexion (Shinn et al., 2023) stores unstructured reflections without systematic quality evaluation. No system maintains a quality-gated memory where successes serve as positive in-context examples and failures serve as negative examples with structured error annotations—the procedural equivalent of hindsight experience replay (Andrychowicz et al., 2018).",
+      "section": "full_document",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing systems lack structural transfer across domains, as they retrieve by embedding similarity re-ranked by Q-value, but both signals are tied to surface-level task descriptions.",
+      "evidence": "Third, all existing systems lack structural transfer across domains. MemRL retrieves by embedding similarity re-ranked by Q-value, but both signals are tied to surface-level task descriptions. MemRL’s own evaluation confirms this limitation: on HLE, where intra-dataset semantic similarity is low, cross-task retrieval provides no gain over single-task reflection (Wang et al., 2025). Procedures learned in one domain (e.g., querying a sports database) cannot transfer to a structurally analogous task in another domain (e.g., querying a financial database) when surface-level descriptions diverge.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "APEX-EM aims to address the limitations of existing memory mechanisms by storing complete structured procedural traces with multi-dimensional quality signals.",
+      "evidence": "To address these limitations, we present APEX-EM, a non-parametric online learning framework that enables LLM-based agents to accumulate, retrieve, and reuse structured procedural experience without model weight modification. Through the PRGII workflow, dual-outcome indexing, and hybrid retrieval with structural signature matching, APEX-EM achieves 89.6% accuracy / 95.3% CSR on KGQAGen-10k at epoch 5—surpassing both the no-memory baseline (41.3%) and the oracle-retrieval upper bound (GPT-4o w/ SP at 84.9%)—83.3% SR / 84.0% CSR on BigCodeBench at epoch 10 (+29.4pp over baseline), and 48.0% on HLE at epoch 10 (+22.8pp over baseline).",
+      "section": "full_document",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Component contributions are task-dependent, with rich judge feedback being critical for structured query generation but negligible for code generation.",
+      "evidence": "A key finding is that component contributions are task-dependent: rich judge feedback is negligible for code generation (A1≈A2 on BCB) but is critical for structured query generation (+10.3pp on KGQA), while iteration with binary signal can partially compensate for weaker feedback quality.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 87.43,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0223,
+    "context_similarity": 0.7536,
+    "avg_confidence": 0.6833,
+    "problem_count": 6
+  }
+}

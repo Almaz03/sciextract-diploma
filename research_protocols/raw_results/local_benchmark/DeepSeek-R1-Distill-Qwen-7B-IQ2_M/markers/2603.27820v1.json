@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27820v1.pdf",
+    "title": "Improving Clinical Diagnosis with Counterfactual Multi-Agent Reasoning",
+    "authors": [
+      "Zhiwen You; Xi Chen; Aniket Vashishtha; Simo Du; Gabriel Erion-Barner; Hongyuan Mei; Hao Peng; Yue Guo"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "existing LLM-based approaches to clinical diagnosis largely rely on standard prompting strategies or on multi-agent frameworks that simulate multidisciplinary discussion, but they exhibit several important limitations. First, most approaches reason over fixed clinical evidence without explicitly testing whether a diagnosis remains valid under alternative assumptions. Second, although multi-agent frameworks introduce structured discussion, they typically rely on fixed interaction protocols and do not explicitly verify how individual clinical findings contribute to diagnostic decisions. Third, many existing approaches depend mainly on proprietary LLMs, limiting their applicability in clinical settings where local deployment, data privacy, and interpretability are essential.",
+      "evidence": "Existing LLM-based approaches to clinical diagnosis largely rely on standard prompting strategies (e.g., zero-shot, few-shot, and chain-of-thought (CoT) prompting [14]) or on multi-agent frameworks that simulate multidisciplinary discussion [7, 15, 16, 17]. While these methods have improved diagnostic prediction, they exhibit several important limitations.",
+      "section": "Limitations in Existing Approaches",
+      "type": "primary",
+      "marker": "limitation markers",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 57.23,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2055,
+    "context_similarity": 0.8432,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

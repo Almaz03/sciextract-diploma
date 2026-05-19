@@ -1,0 +1,48 @@
+{
+  "paper_id": "2603.30025v1",
+  "language": "en",
+  "title": "ContextClaim: A Context-Driven Paradigm for Verifiable Claim Detection",
+  "authors": "Yufeng Li; Rrubaa Panchendrarajan; Arkaitz Zubiaga",
+  "source": "arXiv",
+  "annotator": "draft_independent_review",
+  "status": "draft_for_human_validation",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "Существующие подходы к обнаружению проверяемых утверждений оценивают только текст самого утверждения и не используют внешний контекст об упомянутых сущностях и событиях, хотя именно такой контекст может быть необходим для определения проверяемости.",
+      "evidence": "However, across both check-worthiness and verifiable claim detection, existing approaches share a common limitation in that they rely solely on the claim text itself, whether through linguistic heuristics and surface-level features or, more recently, large language models (LLMs) using in-context learning and fine-tuning. For verifiable claim detection specifically, this leaves a notable gap.",
+      "section": "Introduction",
+      "problem_type": "method_limitation",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "Критерии check-worthiness являются субъективными: важность, вредность и общественная значимость утверждений зависят от институционального, регионального, культурного и временного контекста, что ограничивает обобщаемость моделей.",
+      "evidence": "However, these criteria are inherently subjective, as what counts as important, harmful, or attention-worthy varies across institutions, regions, and cultural contexts, and shifts over time as events evolve and public priorities change, limiting the generalizability of models trained under such criteria.",
+      "section": "Introduction",
+      "problem_type": "domain_gap",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "Неясно, при каких условиях контекстная аугментация действительно улучшает обнаружение проверяемых утверждений, поскольку её эффект зависит от домена, архитектуры модели, режима обучения и качества извлечённой информации.",
+      "evidence": "A central question guiding our analysis is whether and under what conditions such context augmentation improves verifiable claim detection, as its effectiveness may vary depending on factors such as domain characteristics, model architecture, and the quality of retrieved information.",
+      "section": "Introduction",
+      "problem_type": "reliability",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

@@ -1,0 +1,80 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие доступа к высококачественным предметно-специфическим данным для автоматической оценки коротких ответов из-за ограничений конфиденциальности и защиты интеллектуальной собственности",
+      "evidence": "Access to high-quality domain-specific data is commonly one of the biggest obstacles in natural language research, especially for under-explored tasks. [...] certain potentially highly scientifically valuable tasks and domains are heavily restricted due to privacy regulations and intellectual property protections. The lack of access to these data restricts the research on it to specific institutions, and also limits the reproducibility of such research.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Невозможность публикации и совместного использования конфиденциального датасета PISA/OECD из-за соглашения о неразглашении (NDA), несмотря на его высокую научную ценность",
+      "evidence": "our research team was granted privileged access to a closed-source dataset containing the relevant information from previous iterations of the Programme for International Student Assessment (PISA) test by OECD. However, because access to this dataset is bound by a non-disclosure agreement, it cannot be published or shared directly.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Недостаточность существующих открытых датасетов для оценки коротких ответов: они ограничены одной предметной областью, содержат только правильные ответы или лишены оценочных рубрик",
+      "evidence": "Most openly available datasets fail to meet our criteria. They are typically restricted to a single domain, contain only correct answers, or lack grading rubrics.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Несходство полностью синтетически сгенерированных данных с реальными референсными данными, что снижает их ценность для обучения моделей",
+      "evidence": "generating entirely synthetic data would likely produce data that are not very similar to the reference. To mitigate this, we leveraged Derived Text Formats (DTFs).",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Сложность прямого использования оригинальных конфиденциальных данных в процессе генерации суррогатного датасета без нарушения условий NDA",
+      "evidence": "generating this data is not as straightforward as it might first seem, because using the original data in the generation process directly is difficult and, depending on the method used, could constitute a breach under the NDA.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Высокие вычислительные затраты существующих методов оптимального отбора подмножеств (dataset condensation) — таких как GRAD-MATCH и LESS — делают их непрактичными в данном контексте",
+      "evidence": "While potentially less powerful, our method requires significantly less computing power than most of these methods by leveraging the fact that our data has a large number of dependent fields.",
+      "section": "Related works",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Потеря тематического разнообразия (domain coverage) после применения метода отбора подмножеств, что негативно влияет на качество обучения модели",
+      "evidence": "The lack of domain coverage after subsampling. – We take the best 5% in every domain separately to try to maintain data diversity.",
+      "section": "Methodology / Data selection",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Недостаточная выразительность простых усреднённых признаков (Derived Text Features) для эффективного отбора обучающих примеров, максимально похожих на референсный датасет",
+      "evidence": "It seems sets of simple, averaged features are often not expressive enough, or they need to be weighted using a complex set of hyperparameters, which would need to undergo a resource-intensive selection process. Likely, a more expressive set of features will be necessary.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблема использования единственного среднего значения признаков референсного датасета как чрезмерно упрощённого ориентира при отборе синтетических примеров",
+      "evidence": "The potential of the single mean being too reductive. – Instead of looking at the similarity to a single mean over all OECD data, we decided to look at the similarity to the closest of eight different representatives of the OECD data feature space.",
+      "section": "Methodology / Data selection",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Ограниченная воспроизводимость и обобщаемость результатов экспериментов из-за малого числа повторных запусков и использования единственной модели/датасета",
+      "evidence": "Our evaluations generally work with only a single run, and a more rigorous repetition of the experiments on many different datasets and models would be necessary to test the potential of the method.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.96
+    }
+  ],
+  "paper": "2603.28537v2",
+  "title": "Training data generation for context-dependent rubric-based short answer grading",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 183.71,
+  "timestamp": "2026-04-12T01:24:10",
+  "authors": "Pavel Šindelář, Dávid Slivka, Christopher Bouma, Filip Prášil, Ondřej Bojar"
+}

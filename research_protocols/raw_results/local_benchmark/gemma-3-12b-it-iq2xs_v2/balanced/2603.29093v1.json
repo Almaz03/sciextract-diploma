@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29093v1.pdf",
+    "title": "APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Replay",
+    "authors": [
+      "Pratyay Banerjee; Masud Moshtaghi; Ankit Chadha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is to address the fundamental statelessness of LLM-based autonomous agents, where they rederive solutions from scratch for every task, even when structurally identical tasks have been solved before.",
+      "evidence": "LLM-based autonomous agents are fundamentally stateless at the procedural level: they rederive solutions from scratch for every task, even when structurally identical tasks have been solved before.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The development of a system that can accumulate, retrieve, and reuse structured procedural plans without modifying model weights.",
+      "evidence": "We present APEX-EM, a non-parametric online learning framework that enables agents to iteratively accumulate, retrieve, and reuse structured procedural plans without modifying model weights.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The development of a hybrid retrieval combining semantic search, structural signature matching over previous experiments, and plan graph traversal.",
+      "evidence": "APEX-EM introduces three key innovations: (2) a Plan-RetrieveGenerate-Iterate-Ingest (PRGII) workflow that decomposes task execution into deterministic phases with Task Verifiers providing multidimensional reward signals.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 62.34,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0398,
+    "context_similarity": 0.7027,
+    "avg_confidence": 0.7833,
+    "problem_count": 3
+  }
+}

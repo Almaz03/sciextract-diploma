@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29777v1.pdf",
+    "title": "Microsoft Word - IEEEAccessSethupathyDumkaSchagen_final_arXiv.docx",
+    "authors": [
+      "SETHUPATHY Ganen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing methods for skeleton-based action analysis often rely on proprietary components or lack the necessary design for practical deployment on real edge devices, leading to a lack of open-source, deployable systems that systematically integrate motion-based skeleton analysis and semantic vision-language models for public safety.",
+      "evidence": "However, many existing approaches rely on proprietary components or are not designed for practical deployment on real edge devices.",
+      "section": "Second paragraph",
+      "type": "primary",
+      "marker": "However",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 59.73,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1841,
+    "context_similarity": 0.827,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

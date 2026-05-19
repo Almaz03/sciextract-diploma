@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02171v1.pdf",
+    "title": "Do Lexical and Contextual Coreference Resolution Systems Degrade Differently under Mention Noise? An Empirical Study on Scientific Software Mentions",
+    "authors": [
+      "Atilla Kaan Alkan; Felix Grezes; Jennifer Lynn Bartlett; Anna Kelbert; Kelly Lockhart; Alberto Accomazzi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Software mentions, characterized by their specific mix of proper names, versioned identifiers, and abbreviations, constitute a distinct entity type that has received no dedicated coreference treatment, highlighting a lack of standardized research in this domain.",
+      "evidence": "Software mentions, with their particular mix of proper names, versioned identifiers, and abbreviations, constitute a distinct entity type that has received no dedicated coreference treatment.",
+      "section": "Introduction/Background",
+      "type": "primary",
+      "marker": "no dedicated coreference treatment",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 65.61,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2286,
+    "context_similarity": 0.9769,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

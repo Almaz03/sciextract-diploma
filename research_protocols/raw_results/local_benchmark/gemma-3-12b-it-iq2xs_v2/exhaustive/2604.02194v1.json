@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02194v1.pdf",
+    "title": "Neuro-RIT: Neuron-Guided Instruction Tuning for Robust Retrieval-Augmented Language Model",
+    "authors": [
+      "Jaemin Kim; Jae O Lee; Sumyeong Ahn; Seo Yeon Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To address the vulnerability of Retrieval-Augmented Language Models (RALMs) to irrelevant or noisy retrieved contexts, which can degrade performance.",
+      "evidence": "Existing approaches to enhance robustness typically operate via coarse-grained parameter updates at the layer or module level, often overlooking the inherent neuron-level sparsity of Large Language Models (LLMs).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To improve the robustness of RALMs by enhancing the generator LLM itself, rather than refining retrieved context.",
+      "evidence": "While prior work has mainly focused on refining retrieved context … a more direct and increasingly promising direction is to enhance the robustness of the generator LLM itself.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To develop a more precise and robust adaptation by targeting neurons responsible for distinguishing relevant information from retrieval noise.",
+      "evidence": "This suggests that neuron-aware instruction tuning—specifically targeting neurons responsible for distinguishing relevant information from retrieval noise—could offer a more precise and robust adaptation.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To shift the paradigm from dense adaptation to precision-driven neuron alignment.",
+      "evidence": "To address this limitation, we propose Neuro-RIT (Neuron-guided Robust Instruction Tuning), a novel framework that shifts the paradigm from dense adaptation to precision-driven neuron alignment.",
+      "section": "Abstract",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 54.74,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0317,
+    "context_similarity": 0.8018,
+    "avg_confidence": 0.8,
+    "problem_count": 4
+  }
+}

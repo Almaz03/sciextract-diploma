@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29755v1.pdf",
+    "title": "CausalPulse: An Industrial-Grade Neurosymbolic Multi-Agent Copilot for Causal Diagnostics in Smart Manufacturing",
+    "authors": [
+      "Chathurangi Shyalika; Utkarshani Jaimini; Cory Henson; Amit Sheth"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Reliable root cause analysis (RCA) in complex industrial environments is difficult due to the challenges of multimodal and incomplete production data, partially known and context-dependent causal relationships, and the necessity for explainable, auditable, operator-in-the-loop systems.",
+      "evidence": "Reliable root cause analysis (RCA) remains difficult due to multimodal and incomplete production data (Kuo et al. 2021; Pietsch et al. 2024), partially known and context-dependent causal relationships (Ko et al. 2023; Pearl 2019), and the need for explainable, auditable, operator-in-the-loop systems that ensure safety and accountability (Sofianidis et al. 2021; Trivedi et al. 2024).",
+      "section": "Contextual Gap",
+      "type": "primary",
+      "marker": "remains difficult",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 65.6,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1847,
+    "context_similarity": 0.9266,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

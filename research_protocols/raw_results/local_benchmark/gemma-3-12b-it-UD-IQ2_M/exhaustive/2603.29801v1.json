@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29801v1.pdf",
+    "title": "ENEIDE: A High Quality Silver Standard Dataset for Named Entity Recognition and Linking in Historical Italian",
+    "authors": [
+      "Cristian Santini; Sebastian Barzaghi; Paolo Sernani; Emanuele Frontoni; Laura Melosi; Mehwish Alam"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The field lacks widely adopted community standards for annotation schemas and guidelines, limiting interoperability and reusability across projects in historical NLP.",
+      "evidence": "the field lacks widely adopted community standards for annotation schemas and guidelines, limiting interoperability and reusability across projects (Ehrmann et al., 2023)",
+      "section": "1",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The time and cost required for expert human annotation create a significant bottleneck, leaving many historical language varieties severely under-resourced.",
+      "evidence": "Second, the time and cost required for expert human annotation create a significant bottleneck, leaving many historical language varieties severely under-resourced.",
+      "section": "1",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The systematic extraction and transformation of SDE annotations into reusable datasets remains an open methodological challenge.",
+      "evidence": "This paper addresses this gap by presenting ENEIDE... a methodology for semi-automatic dataset extraction from SDEs...",
+      "section": "1",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "State-of-the-art NERL systems demonstrate significant performance degradation when applied to historical documents.",
+      "evidence": "State-of-The-Art (SoTA) systems for Named Entity Recognition (NER) and Entity Linking (EL) (together NERL) demonstrate significant performance degradation (Ehrmann et al., 2023) when applied to historical documents.",
+      "section": "1",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Baseline experiments demonstrate the dataset’s challenge for NERL and the gap between zero-shot approaches and fine-tuned models.",
+      "evidence": "Baseline experiments using state-of-the-art models demonstrate the dataset’s challenge for NERL and the gap between zero-shot approaches and fine-tuned models.",
+      "section": "1",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 68.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.017,
+    "context_similarity": 0.8902,
+    "avg_confidence": 0.7,
+    "problem_count": 5
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29617v1.pdf",
+    "title": "Convergent Representations of Linguistic Constructions in Human and Artificial Neural Systems",
+    "authors": [
+      "Pegah Ramezani; Thomas Kinfe; Andreas Maier; Achim Schilling; Patrick Krauss"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research gap is the lack of direct evidence demonstrating whether human neural activity mirrors the distinct computational representations of Argument Structure Constructions (ASCs) observed in artificial language models.",
+      "evidence": "What remains unclear is whether human neural activity mirrors these computational representations.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "remains unclear",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 68.06,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2867,
+    "context_similarity": 0.8328,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

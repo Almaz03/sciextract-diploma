@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29467v1.pdf",
+    "title": "M-MiniGPT4: Multilingual VLLM Alignment via Translated Data",
+    "authors": [
+      "Seung Hun Han; Youssef Mohamed; Mohamed Elhoseiny"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a significant limitation in the development of multilingual Vision Large Language Models (VLLMs): the scarcity of high-quality multilingual multimodal data, and particularly the virtual nonexistence of parallel multilingual multimodal datasets. This limits the ability to create truly optimal multilingual VLLMs, as relying solely on translated data fails to account for cultural and linguistic nuances.",
+      "evidence": "While data for both stages are readily available for English, high-quality multilingual multimodal data is scarce, and parallel multilingual multimodal datasets are virtually nonexistent.",
+      "section": "Limitations",
+      "type": "primary",
+      "marker": "virtually nonexistent",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 32.71,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0596,
+    "context_similarity": 0.8113,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

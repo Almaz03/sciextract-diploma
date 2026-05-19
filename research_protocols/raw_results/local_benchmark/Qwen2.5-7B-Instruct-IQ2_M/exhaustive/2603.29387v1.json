@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29387v1.pdf",
+    "title": "Extend3D: Town-Scale 3D Generation",
+    "authors": [
+      "Seungwoo Yoon; Jinmo Kim; Jaesik Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To address the limitations of fixed-size latent spaces in object-centric models for representing wide scenes.",
+      "evidence": "Moreover, existing latent generative models [44, 47] represent 3D data with a fixed latent size, thereby limiting the level of detail of generated results.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "To improve spatial alignment between the image and latent patches in patch-wise 3D generation.",
+      "evidence": "Since patch-wise 3D generation with image conditioning requires strict spatial alignment between image and latent patches, we initialize the scene using a point cloud prior from a monocular depth estimator and iteratively refine occluded regions through SDEdit.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To enhance the sub-scene generation capabilities of object-centric models.",
+      "evidence": "To address the sub-optimality of object-centric models for sub-scene generation, we optimize the extended latent during denoising, ensuring that the denoising trajectories remain consistent with the sub-scene dynamics.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To ensure that the generated 3D scenes are more faithful to the given image.",
+      "evidence": "Through human preference and quantitative experiments, we demonstrate that our method outperforms state-of-the-art models in terms of geometry, appearance, and completeness, and is more faithful to the given image.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To improve the scalability and generalizability of 3D scene generation.",
+      "evidence": "We extend the latent space to integrate object-centric models into 3D scene generation, enabling a more generalizable and scalable generation pipeline.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To address the limitations of training-free 3D scene generation, such as incomplete occluded region completion and computational cost.",
+      "evidence": "We found three limitations in our method. Firstly, occluded region completion is sometimes incomplete. Secondly, SLAT optimization requires considerable memory, especially for large scenes. Lastly, our framework shows limited performance on street-level images.",
+      "section": "Conclusion",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 43.39,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0433,
+    "context_similarity": 0.7777,
+    "avg_confidence": 0.7833,
+    "problem_count": 6
+  }
+}

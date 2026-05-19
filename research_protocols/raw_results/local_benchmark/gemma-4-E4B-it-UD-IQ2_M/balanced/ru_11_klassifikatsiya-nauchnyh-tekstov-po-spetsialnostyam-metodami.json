@@ -1,0 +1,38 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_11_klassifikatsiya-nauchnyh-tekstov-po-spetsialnostyam-metodami.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "To solve the experimental problem of classifying scientific textual materials by specialty using Machine Learning and Deep Learning methods.",
+      "evidence": "Данная статья исследует экспериментальную задачу проблемы классификации научных текстовых материалов на основе методов машинного и глубокого обучения (Machine Learning & Deep Learning).",
+      "section": "Introduction/Abstract",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To increase the objectivity of assessing the affiliation of a scientific work to a specific specialty.",
+      "evidence": "Основной целью которой является повышение объективности оценки принадлежности научной работы к определенной специальности.",
+      "section": "Introduction/Abstract",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 86.09,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2572,
+    "context_similarity": 0.469,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

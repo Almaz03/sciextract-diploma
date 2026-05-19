@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_20_mashinnoe-obuchenie-v-zadachah-obrabotki-estestvennogo-yazyk.pdf",
+    "title": "Íåâçîðîâà.dvi",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "This paper aims to provide a comprehensive overview of contemporary machine learning methods applied to natural language processing tasks.",
+      "evidence": "Contemporary methods of machine learning used for natural language processing tasks are discussed in the paper.",
+      "section": "X.A.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 17.36,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0322,
+    "context_similarity": 0.9125,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Determining whether subjectivity is accurately predicted depends on how the model expresses it, especially in classification settings where widely used metrics like KL divergence and Jensen-Shannon Divergence are applied.",
+      "evidence": "Determining whether subjectivity is accurately predicted depends on how the model expresses it. When disagreement is represented through soft labels, the distance between the original disagreement and softmax distribution of the model is measured. Widely used metrics are (variations of) KLdivergence, Jensen-Shannon Divergence, Mean Absolute Error, Wasserstein, or Total Variation Distance (Rizzi et al., 2024).",
+      "section": "6.1 Existing Metrics",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Balancing conciseness and detail in representing subjectivity, especially when the model needs to cover all desiderata without explicitly addressing them.",
+      "evidence": "To what extent all the desiderata should be covered by the model also depends on the application, e.g., for an NLI model doing requirement analysis, D6. Represent all perspectives is not of utmost importance.",
+      "section": "Practical considerations",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 26.41,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0488,
+    "context_similarity": 0.8075,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29336v1.pdf",
+    "title": "CADEL: A Corpus of Administrative Web Documents for Japanese Entity Linking",
+    "authors": [
+      "Shohei Higashiyama; Masao Ideuchi; Masao Utiyama"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The problem of developing language resources for entity linking in Japanese, given the limited resources available for evaluating Japanese systems.",
+      "evidence": "Language resources for this task have primarily been developed for English, and the resources available for evaluating Japanese systems remain limited.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The problem of creating a corpus design policy for entity linking in Japanese, given the need for a corpus with rich coverage of linguistic expressions referring to entities specific to Japan.",
+      "evidence": "In this study, we develop a corpus design policy for the entity linking task and construct an annotated corpus for training and evaluating Japanese entity linking systems, with rich coverage of linguistic expressions referring to entities that are specific to Japan.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The problem of ensuring inter-annotator agreement in the entity linking task, given the need for consistency in annotations.",
+      "evidence": "To this end, we constructed CADEL, an annotated corpus for Japanese EL derived from administrative web documents. In constructing this corpus, we developed a design policy based on key issues in defining the EL task, and clarified how to handle cases in which it is difficult to determine whether a mention should be linked to an entry. The resulting corpus consists of 160 articles, mainly public relations magazines and white papers issued by Japanese ministries and agencies, and contains 6,939 named mentions and 1,143 non-named mentions, together with coreference relations among them and linked Wikidata entry IDs.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The problem of determining the types of entities in entity linking, given the need to balance broad coverage with ease of determining the appropriate entry to assign.",
+      "evidence": "Specifically, we treat the following as entities: concrete and abstract referents that have proper names and can be identified through linguistic expressions. More concretely, as shown in Table 3, we adopt the following types based on the second level of the ENE hierarchy Version 9.17 Among the categories corresponding to “1. Name” in the ENE hierarchy, we target those that correspond to the entities defined above: person names, names of living things, organization names, location names, facility names, a subset of product names, and event names.",
+      "section": "Entity Types",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of identifying mentions in entity linking, given the need to distinguish between direct and indirect references.",
+      "evidence": "Mention identification can be determined according to the intended purpose. By contrast, non-trivial issues remain in entry selection. Difficult cases of entry selection such as those discussed above can be understood as cases of conceptual overlap between the referent of a mention and available KB entries. These cases arise when the same or similar names are used for concepts whose boundaries do not fully coincide. They are further complicated by the uneven and incomplete nature of KB, which limits the entries actually available for selection.",
+      "section": "Entry Assignment",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 77.26,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0468,
+    "context_similarity": 0.7798,
+    "avg_confidence": 0.78,
+    "problem_count": 5
+  }
+}

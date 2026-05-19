@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28643v1.pdf",
+    "title": "The Ultimate Tutorial for AI-driven Scale Development in Generative Psychometrics: Releasing AIGENIE from its Bottle",
+    "authors": [
+      "Lara Russell-Lasalandra; Hudson Golino; Luis Eduardo Garrido; Alexander P. Christensen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The AIGENIE package aims to automate the early stages of psychological scale development, but it remains unclear how the package addresses the inherent limitations of relying on large language models (LLMs) for item generation and psychometric evaluation. While the package integrates LLM text generation with network psychometric methods, the tutorial suggests that the methodology combines optional item generation with network psychometric techniques for structural validation.",
+      "evidence": "The present paper details how scale developers and methodologists can harness text generation models, embedding models, or both to accelerate scale development using an R package called AIGENIE (Automatic Item Generation with Network-Integrated Evaluation Russell-Lasalandra et al., 2024). AIGENIE is free for non-commercial purposes, completely open-source, and available on R-universe at https://laralee.r-universe.dev/AIGENIE.",
+      "section": "Tutorial Overview",
+      "type": "primary",
+      "marker": "remains",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 51.94,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1079,
+    "context_similarity": 0.8028,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

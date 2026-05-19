@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29366v1.pdf",
+    "title": "AI-Generated Prior Authorization Letters: Strong Clinical Content, Weak Administrative Scaffolding",
+    "authors": [
+      "Moiz Sadiq Awan; Maryam Raza"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Prior authorization remains one of the most burdensome administrative processes in U.S. healthcare, consuming billions of dollars and thousands of physician hours each year.",
+      "evidence": "Prior authorization remains one of the most burdensome administrative processes in U.S. healthcare, consuming billions of dollars and thousands of physician hours each year.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The challenge for clinical deployment is not whether LLMs can write clinically adequate letters, but whether the systems built around them can supply the administrative precision that payer workflows require.",
+      "evidence": "The challenge for clinical deployment is not whether LLMs can write clinically adequate letters, but whether the systems built around them can supply the administrative precision that payer workflows require.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Despite the scale of the PA problem and the growing accessibility of LLMs, systematic evaluation of LLM performance on this specific task remains absent.",
+      "evidence": "Despite the scale of the PA problem and the growing accessibility of LLMs, systematic evaluation of LLM performance on this specific task remains absent.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A 2023 American Medical Association (AMA) survey found that 94% of physicians reported care delays tied to PA, while 80% reported that PA requirements led patients to abandon recommended treatments entirely.",
+      "evidence": "A 2023 American Medical Association (AMA) survey found that 94% of physicians reported care delays tied to PA, while 80% reported that PA requirements led patients to abandon recommended treatments entirely.",
+      "section": "full_document",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Ethical considerations exist regarding the dual-use of LLM capabilities to generate misleading PA documentation.",
+      "evidence": "Potential dual-use considerations exist: the same LLM capabilities evaluated here could theoretically be used to generate misleading PA documentation.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 41.9,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0201,
+    "context_similarity": 0.9674,
+    "avg_confidence": 0.67,
+    "problem_count": 5
+  }
+}

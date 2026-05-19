@@ -1,0 +1,66 @@
+{
+  "problems": [
+    {
+      "problem": "Исследование высокоразмерных пространств параметров при проектировании детекторов является вычислительно неосуществимым исчерпывающим перебором",
+      "evidence": "Performance metrics such as spatial and momentum resolution, particle identification efficiency, and geometric acceptance must be evaluated through computationally intensive simulations, making exhaustive parameter exploration infeasible.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Интеграция ML-оптимизации с распределённой вычислительной инфраструктурой остаётся значительной нерешённой задачей",
+      "evidence": "integrating ML-driven optimization with distributed computing infrastructures remains a significant challenge, especially when coordinating large numbers of simulation and reconstruction tasks.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Традиционные методы проектирования детекторов (покомпонентная настройка, перебор по сетке) недостаточны для многоцелевой системной оптимизации",
+      "evidence": "The AID(2)E framework addresses the limitations of traditional detector design methods, which often rely on subsystem-level tuning or brute-force approaches like grid search.",
+      "section": "Distributed workflow orchestration — AID(2)E workflow",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Адаптация AI-пайплайнов для выноса компонентов на удалённое распределённое исполнение требует значительной реструктуризации кода и подвержена ошибкам",
+      "evidence": "adapting AI pipelines to offload selected components as remotely executed tasks often requires significant restructuring, making the process cumbersome and error-prone.",
+      "section": "Distributed workflow orchestration — Architecture",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Управление сложными зависимостями и логикой исполнения в растущих по масштабу научных рабочих процессах становится всё более затруднительным",
+      "evidence": "As the scope and complexity of scientific workflows continue to grow, managing intricate dependencies and execution logic becomes increasingly challenging.",
+      "section": "Distributed workflow orchestration — Architecture",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Накладные расходы на генерацию проб (trial generation), задержки планировщика и конкуренция за ресурсы в распределённых средах снижают эффективность оптимизации",
+      "evidence": "Performance evaluation demonstrates that the PanDA/iDDS framework scales effectively with concurrent execution, while also highlighting overheads from trial generation, scheduling latency, and resource contention in distributed environments.",
+      "section": "Discussion and Future Work",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Необходимость масштабируемой валидации распределённого исполнения AI-оптимизации на реалистичных задачах с многоцелевыми конкурирующими метриками (разрешение, эффективность идентификации частиц, принятие детектора)",
+      "evidence": "We investigate the behavior of the PanDA scheduler and iDDS workflow orchestration under distributed conditions, including task concurrency, scheduling overhead, and system scalability.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие единой гибкой и расширяемой парадигмы для AI-управляемого проектирования детекторов, применимой за пределами конкретных экспериментальных установок",
+      "evidence": "This work establishes a flexible and extensible paradigm for AI-driven detector design and other computationally intensive scientific applications.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.91
+    }
+  ],
+  "paper": "2603.30014v1",
+  "title": "Scalable AI-assisted Workflow Management for Detector Design Optimization Using Distributed Computing",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 976.6,
+  "timestamp": "2026-04-12T01:37:57",
+  "authors": "Derek Anderson, Amit Bashyal, Markus Diefenthaler, Cristiano Fanelli, Wen Guan, Tanja Horn, Alex Jentsch Meifeng Lin, Tadashi Maeno, Kei Nagai, Hemalata Nayak, Connor Pecar, Karthik Suresh, Fang-Ying Tsai, Anselm Vossen, Tianle Wang, Torre Wenaus"
+}

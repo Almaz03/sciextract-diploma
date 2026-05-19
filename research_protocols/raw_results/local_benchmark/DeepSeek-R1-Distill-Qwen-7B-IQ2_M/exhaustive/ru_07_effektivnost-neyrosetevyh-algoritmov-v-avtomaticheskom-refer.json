@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_07_effektivnost-neyrosetevyh-algoritmov-v-avtomaticheskom-refer.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "{'problem': 'Evaluation of models is limited by traditional metrics focusing on surface-level features.', 'evidence': 'Traditional metrics focus on surfaces like word matches, which might not capture deeper semantic understanding.', 'section': 'Evaluation', 'type': 'secondary'}",
+      "section": "full_document",
+      "id": 1,
+      "confidence": 0.55,
+      "evidence": "",
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 59.09,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3136,
+    "context_similarity": 0.15,
+    "avg_confidence": 0.55,
+    "problem_count": 1
+  }
+}

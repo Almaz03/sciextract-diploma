@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29406v1.pdf",
+    "title": "PRISM: PRIor from corpus Statistics for topic Modeling",
+    "authors": [
+      "Tal Ishon; Yoav Goldberg; Uri Shaham"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a limitation in current topic modeling approaches that rely on external knowledge, particularly in emerging scientific domains. This reliance is problematic because key domain knowledge, such as regulatory genes and proteins, may be undiscovered or poorly characterized, leading to unreliable external knowledge sources. The work highlights the need for corpus-intrinsic methods that can function effectively in these resource-constrained settings.",
+      "evidence": "While recent methods often incorporate external knowledge (e.g., pre-trained embeddings), such reliance limits applicability in emerging or underexplored domains.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "limits applicability",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 31.76,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1047,
+    "context_similarity": 0.7768,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

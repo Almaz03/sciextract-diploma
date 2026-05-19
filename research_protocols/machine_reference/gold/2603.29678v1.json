@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Формат сообщений в агентных трассах рассматривается как тривиальная инженерная деталь, хотя он существенно влияет на качество анализа и обучения с контекстом",
+      "evidence": "The format of the messages themselves—how an agent trace is represented and presented to an LLM for analysis—has largely been treated as a trivial engineering detail, with plain text, JSON, YAML, and grep serving as default conventions.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Современные агентные трассы содержат глубоко структурированный контент (вложенные вызовы инструментов, chain-of-thought блоки, вызовы суб-агентов, границы компакции контекста, системные директивы), сложность которого намного превышает простые диалоги пользователь–ассистент",
+      "evidence": "Contemporary traces, however, carry a different kind of complexity. A single session from a coding agent such as Claude Code or OpenHands can produce a JSONL log exceeding ten thousand lines, in which tool-call parameters, tool-result bodies, chain-of-thought reasoning blocks, sub-agent invocations, context-compaction boundaries, base64-encoded media, and harness-injected system directives are interleaved.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Тела результатов инструментов занимают большую часть токен-бюджета, скрывая реальные точки принятия решений под объёмами содержимого файлов и вывода терминала",
+      "evidence": "Tool-result bodies alone can account for the majority of the token budget, burying the actual decision points beneath volumes of file contents and terminal output.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Идентичный контент, представленный в разных форматах (plain text, Markdown, JSON, YAML), вызывает вариацию производительности LLM до 40 процентных пунктов, то есть формат не нейтрален",
+      "evidence": "Prior empirical work supports the view that format is not neutral: identical content presented in different formats (plain text, Markdown, JSON, YAML) can cause LLM performance to vary by up to 40 percentage points on certain tasks.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "40–60% токенов в агентных траекториях являются бесполезными, избыточными или устаревшими, что делает входные данные для методов контекстного обучения некачественными",
+      "evidence": "40–60% of tokens in agent trajectories have been identified as useless, redundant, or expired information whose removal does not degrade task performance. The bottleneck, in other words, is not a lack of capable learning methods but the quality of their input.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Все существующие методы обучения на траекториях потребляют трассы в сыром формате, не имея механизма структурированного представления с семантическими аннотациями и навигацией по указателям",
+      "evidence": "All of these methods consume traces in their raw format. VCC is a preprocessing layer that structures their input.",
+      "section": "Related Work (Trajectory learning methods)",
+      "type": "primary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Плоский grep возвращает изолированные строки без контекста принадлежности: невозможно определить, встретилось ли совпадение в высказывании пользователя, цепочке рассуждений, входных параметрах вызова инструмента или в его результате",
+      "evidence": "A flat grep over a conversation trace returns a set of isolated matching lines. Each line is stripped of its conversational identity: the reader cannot determine whether a match occurred in a user utterance, an assistant's chain-of-thought, a tool-call input, or a tool result. A match tagged [tool_call] Edit (an intention) carries different implications than a match tagged [tool_result] Read (an observation)—grep collapses intention, observation, and reasoning into a uniform bag of lines.",
+      "section": "Section 2.1 (Distinction from grep)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Многоуровневые системы памяти (MemGPT, A-MEM, RAPTOR) выполняют абстракцию — генерируют новый контент, отсутствующий в источнике — и создают необратимое сжатие с потерями, тогда как для анализа трасс необходима проекция с возможностью восстановления полной информации",
+      "evidence": "Multi-level memory performs abstraction: generating new content (summaries, embeddings) not present in the source, introducing lossy compression whose faithfulness must be evaluated empirically. VCC performs projection: selecting and arranging existing content from the source, annotated with exact coordinates for recovering the unselected remainder.",
+      "section": "Section 2.1 (Distinction from multi-level memory)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Декомпозиция трассы на отдельные файлы нарушает контекстную смежность: для восстановления ситуированного понимания требуется O(k) чтений разных файлов с ручной сборкой временной последовательности, тогда как в едином файле разыменование указателя даёт контекст за O(1)",
+      "evidence": "A more sophisticated alternative—decomposing the trace into per-message files and using filesystem grep (or structured grep)—fails on a specific property: context contiguity upon dereference. In the single-file full view, a pointer dereference yields immediately adjacent surrounding context in O(1); in a per-file decomposition, recovering the same situated understanding requires O(k) reads across separate files plus manual reassembly of the temporal sequence.",
+      "section": "Section 2.1",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Отсутствие единой системы координат (нумерации строк) между различными представлениями трассы приводит к несогласованности ссылок при навигации между уровнями детализации",
+      "evidence": "A key design invariant is that all line-number references across views resolve to the same coordinate system, and this consistency is guaranteed by construction: line numbers are assigned exactly once before any view-specific lowering, and lowering passes may only select, truncate, or annotate content—never reorder or renumber it.",
+      "section": "Introduction / Section 2.2",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Сырые JSONL-логи агентов содержат артефакты низкого уровня (экранированный JSON в параметрах инструментов, внедрённая XML-разметка от harness, ANSI-коды, base64-закодированные медиа, фрагментированные сообщения после компакции контекста), которые засоряют вход аналитических механизмов",
+      "evidence": "Tool-call parameters are compiled from escaped JSON into readable YAML with block-scalar multi-line strings; harness-injected XML markup (<system-reminder>, <ide_opened_file>, <command-message>, among others) is identified and removed, and user turns consisting entirely of such markup are hidden; assistant message fragments split across JSONL records by context compaction (sharing the same message ID) are reassembled into single sections.",
+      "section": "Introduction / Section 2.3",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Высокое потребление токенов рефлектором при анализе сырых трасс ведёт к большим затратам и накоплению избыточных, многословных правил в памяти, что снижает качество контекстного обучения",
+      "evidence": "VCC cuts reflector token consumption by half to two-thirds compared with the JSON baseline: Opus 7.6M vs. 22.1M, Sonnet 8.8M vs. 20.5M, Haiku+Sonnet 12.6M vs. 23.3M... Smaller memory correlates with higher pass rates in this experiment, suggesting that VCC enables the reflector to produce more focused rules rather than accumulating verbose or redundant entries.",
+      "section": "Section 3.2 (Results)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Слабые модели-генераторы производят трассы с большим количеством ошибок, которые особенно трудно анализировать в сыром виде, что делает проблему качества формата трассы особенно острой для менее мощных моделей",
+      "evidence": "The Haiku configuration shows the largest absolute gain from context learning (baseline 39.9 → VCC 75.6 on test_normal task_goal, an increase of 35.7 percentage points) and the largest VCC-over-JSON advantage on test_normal task_goal (75.6 vs. 71.4, a difference of 4.2 percentage points). This is likely because a weaker generator produces more error-prone traces that are harder to analyze in raw form, making the structured views more beneficial for the reflector.",
+      "section": "Section 3.2 (Weak-model benefit)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Существующие методы отладки и анализа агентных трасс демонстрируют крайне низкую точность: лучшая модель на бенчмарке TRAIL набирает лишь 11%, а системы атрибуции отказов достигают менее 10% точности",
+      "evidence": "TRAIL benchmarks LLM trace-debugging ability on 148 human-annotated traces and reports that the best model scores 11%; AgenTracer finds that current reasoning LLMs achieve below 10% accuracy on failure attribution in multi-agent traces.",
+      "section": "Section 4 (Related Work — Structured trace analysis)",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Увеличение длины контекста само по себе деградирует производительность LLM независимо от качества извлечения, что требует механизмов сжатия и фильтрации трасс",
+      "evidence": "Du et al. show that input length alone degrades performance by 13.9–85% even with perfect retrieval... Performance degradation with increasing input length is also documented in [42].",
+      "section": "Section 4 (Related Work — Format affects LLM performance)",
+      "type": "secondary",
+      "confidence": 0.87
+    }
+  ],
+  "paper": "2603.29678v1",
+  "title": "View-oriented Conversation Compiler for Agent Trace Analysis",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 837.06,
+  "timestamp": "2026-04-12T01:35:31",
+  "authors": "Lvmin Zhang, Maneesh Agrawala"
+}

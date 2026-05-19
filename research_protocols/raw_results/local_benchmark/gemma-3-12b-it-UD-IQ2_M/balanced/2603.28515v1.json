@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28515v1.pdf",
+    "title": "EarlySciRev: A Dataset of Early-Stage Scientific Revisions Extracted from LaTeX Writing Traces",
+    "authors": [
+      "Léane Jourdan; Julien Aubert-Béduchaud; Yannis Chupin; Marah Baccari; Florian Boudin"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of accessible data on early-stage scientific writing revisions, hindering research on scientific writing dynamics, revision modelling, and LLM-assisted editing.",
+      "evidence": "“Because scientific writing is inherently incremental...This inaccessibility largely stems from ethical, legal, and ownership concerns...The lack of access to early-stage revisions limits our ability to study authentic writing dynamics, measure quality improvements, train models that support in-depth revision, and evaluate the role of LLMs in scientific writing.”",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A secondary problem is the need for a benchmark to evaluate revision detection capabilities of LLMs and other models.",
+      "evidence": "“We release a human-annotated benchmark for revision detection in scientific text, enabling systematic evaluation of both LLMs and future revision models.”",
+      "section": "Contributions",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Another secondary problem is the need for a method to automatically extract early-stage scientific writing traces from LaTeX source files.",
+      "evidence": "“We propose a new method to retrieve early-stage scientific writing traces by exploiting commented content in LaTeX source files.”",
+      "section": "Contributions",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 46.15,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0279,
+    "context_similarity": 0.8034,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

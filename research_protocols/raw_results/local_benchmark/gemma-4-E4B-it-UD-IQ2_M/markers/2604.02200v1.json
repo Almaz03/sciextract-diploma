@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02200v1.pdf",
+    "title": "Towards Position-Robust Talent Recommendation via Large Language Models",
+    "authors": [
+      "Silin Du; Hongyan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing LLM-based models, which typically use pointwise methods to predict matching degrees, are unable to capture the relationship among talents within a candidate list. This limitation results in potentially ineffective performance.",
+      "evidence": "Besides, the pointwise setting makes LLM unable to capture the relationship among talents in the candidate list, potentially resulting in ineffective performance [66].",
+      "section": "Paragraph 3",
+      "type": "primary",
+      "marker": "unable to capture",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 65.15,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2107,
+    "context_similarity": 0.8117,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

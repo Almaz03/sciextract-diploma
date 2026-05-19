@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey.pdf",
+    "title": "Национальная ассоциация ученых (НАУ) # 90, 2023",
+    "authors": [
+      "Катя Басаранович"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research aims to implement a text generation model that continues a given phrase based on a corpus of texts using the language of programming Python.",
+      "evidence": "Цель исследования Реализация модели генерации текста, продолжающей по смыслу фразу на основе корпуса текстов с помощью языка программирования Python.",
+      "section": "Цель исследования",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 31.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0627,
+    "context_similarity": 0.3657,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

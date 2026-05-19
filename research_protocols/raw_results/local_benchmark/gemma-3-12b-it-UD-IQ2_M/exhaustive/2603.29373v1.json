@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29373v1.pdf",
+    "title": "Beyond Idealized Patients: Evaluating LLMs under Challenging Patient Behaviors in Medical Consultations",
+    "authors": [
+      "Yahan Li; Xinyi Jie; Wanjia Ruan; Xubei Zhang; Huaijie Zhu; Yicheng Gao; Chaohao Du; Ruishan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing medical LLM evaluations assume idealized and well-posed patient questions, which limits their realism, leaving a gap in visibility into LLMs’ performance given imperfect patient inputs that arise in real medical conversations.",
+      "evidence": "However, most existing evaluations of medical LLMs emphasize idealized settings - such as well-posed questions or diagnosis-style correctness under clean inputs (Hua et al., 2025; Shah et al., 2019). This leaves a gap: we have limited visibility into LLMs’ performance given imperfect patient inputs that arise in real medical conversations, and whether they are able to respond with the clarification, verification, and de-escalation in such cases.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Models struggle to handle contradictory or medically implausible patient information.",
+      "evidence": "We also study four intervention strategies and find that they yield inconsistent improvements and can introduce unnecessary corrections. We also identify consistent, behavior-specific failure patterns, with particular difficulty in handling contradictory or medically implausible patient information.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Patients may misunderstand questions, misreport symptoms, provide inconsistent information, or express strong preferences and emotions, introducing interference to the conversation.",
+      "evidence": "Medical consultations are not clean question answering. Patients may misunderstand questions, misreport symptoms, provide inconsistent information, or express strong preferences and emotions (Schuermeyer et al., 2017). Such behaviors are common in routine clinical practice, and they often introduce non-neglible interference to the conversation.",
+      "section": "Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Clinicians prioritize conversational repair by asking targeted follow-up questions, checking internal consistency, correcting misconceptions, and setting expectations so that medical reasoning stays grounded and safe.",
+      "evidence": "In many cases, clinicians would prioritize conversational repair by asking targeted follow-up questions, checking internal consistency, correcting misconceptions, and setting expectations so that medical reasoning stays grounded and safe (King and Hoppe, 2014; Ha and Longnecker, 2010).",
+      "section": "Background",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 73.6,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0124,
+    "context_similarity": 0.8965,
+    "avg_confidence": 0.75,
+    "problem_count": 4
+  }
+}

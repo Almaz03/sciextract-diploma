@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28376v1.pdf",
+    "title": "Marco DeepResearch: Unlocking Efficient Deep Research Agents via Verification-Centric Design",
+    "authors": [
+      "Bin Zhu; Qianghuai Jia; Tian Lan; Junyang Ren; Feng Gu; Feihu Jiang; Longyue Wang; Zhao Xu; Weihua Luo"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To sustain capability on long-horizon tasks, reliable verification is critical during both training and inference.",
+      "evidence": "To sustain this capability on long-horizon tasks, reliable verification is critical during both training and inference.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A major bottleneck in existing paradigms stems from the lack of explicit verification mechanisms in QA data synthesis, trajectory construction, and test-time scaling.",
+      "evidence": "A major bottleneck in existing paradigms stems from the lack of explicit verification mechanisms in QA data synthesis, trajectory construction, and test-time scaling.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Most works synthesize QA samples from graph-based or agent-based web exploration, but entity obfuscation often yields non-unique or incorrect answers.",
+      "evidence": "most works synthesize QA samples from graph-based [Wu et al., 2025a] or agent-based web exploration [Xu et al., 2026b], but entity obfuscation—the most widely adopted technique in existing pipelines—often yields non-unique or incorrect answers [Team et al., 2026c]",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To address this, we propose Marco DeepResearch, a deep research agent optimized with a verification-centric framework design at three levels.",
+      "evidence": "To solve this, we propose Marco DeepResearch, a 8B-scale deep search agent that optimized by our proposed verification-centric design with three improvements: verified QA synthesis, verification-driven trajectory construction, and verifier-guided test-time scaling.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 68.12,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0208,
+    "context_similarity": 0.9416,
+    "avg_confidence": 0.7625,
+    "problem_count": 4
+  }
+}

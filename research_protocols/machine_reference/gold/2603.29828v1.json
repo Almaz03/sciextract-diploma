@@ -1,0 +1,122 @@
+{
+  "problems": [
+    {
+      "problem": "Практическая автоматизация научной характеризации ограничена проприетарными графическими интерфейсами (GUI), лишёнными программируемых API",
+      "evidence": "Scientific discovery increasingly depends on high-throughput experiments and complex characterization instruments, yet the practical automation of scientific characterization remains limited by proprietary graphical user interfaces (GUIs) that lack programmable APIs.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Расширяющийся разрыв между быстрым вычислительным открытием гипотез (in silico) и медленной экспериментальной валидацией в лабораториях",
+      "evidence": "the validation of computational hypotheses still depends on labor-intensive laboratory workflows, creating a widening gap between rapid in silico discovery and slow wet-lab verification.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Научная характеризация остаётся одним из наименее стандартизированных и наиболее сложных для автоматизации этапов лабораторных работ вследствие гетерогенности оборудования и зависимости от экспертных эвристик",
+      "evidence": "High-precision characterization is essential for connecting experimental outcomes to material structures, chemical states, and functional properties, but it remains one of the least standardized stages of laboratory automation. Compared with robotic synthesis and reaction optimization, characterization is substantially harder to automate in real laboratories because it depends on heterogeneous instruments, vendor-specific software, and expert-driven interpretation.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Критические операционные знания операторов инструментов не доступны через программируемые интерфейсы, а встроены в графическое программное обеспечение и неформализованные эвристики",
+      "evidence": "In many practical settings, critical operational knowledge is not exposed through programmable interfaces, but instead embedded in graphical control software, undocumented interaction procedures, and the tacit heuristics of experienced operators.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Существующие системы автономных лабораторий зависят от предварительно интегрированных API и фиксированных программно-аппаратных стеков, что затрудняет их применение в реальных гетерогенных лабораториях",
+      "evidence": "most current approaches still rely on pre-integrated device APIs, custom middleware, or tightly engineered hardware-software stacks... Such designs are effective in purpose-built automation settings, but are considerably harder to deploy in real-world laboratories populated by heterogeneous, vendor-specific, and often closed-source instruments that lack programmable interfaces.",
+      "section": "Introduction / Related Work 2.1",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Большинство LLM-агентов для научных экспериментов предполагают программную доступность инструментов через API и неспособны автономно управлять закрытым GUI-ориентированным научным программным обеспечением",
+      "evidence": "most existing approaches are built around environments in which relevant tools are already programmatically accessible through APIs, scripts, databases, or explicitly defined tool schemas. They are therefore better suited to scientific reasoning over available tools than to autonomous operation of closed, GUI-centric scientific software.",
+      "section": "Related Work 2.2",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "GUI-агенты общего назначения не приспособлены к проприетарному, безопасному и долгосрочному взаимодействию с научными инструментами и не оценивались в условиях реальных лабораторий",
+      "evidence": "most current GUI-agent evaluations focus on general-purpose desktop or mobile applications... Scientific instrumentation differs in several important respects: interfaces are often vendor-specific and weakly standardized; workflows are strongly stateful and long-horizon; visual cues must be interpreted in relation to measurement quality and experiment status; and mistakes may waste samples, time, or instrument resources.",
+      "section": "Related Work 2.3",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Конвертация проприетарного научного ПО в CLI/API-интерфейсы для LLM технически затруднена, требует значительных инженерных усилий и теряет визуальный аналитический контекст, критичный для характеризации",
+      "evidence": "many instrument control packages are proprietary and closed-source, with no publicly documented APIs, making reliable CLI conversion technically difficult and sometimes legally ambiguous. Second, building and maintaining such wrappers requires substantial software engineering effort... Third, characterization is intrinsically visual: operators make decisions based on live images, spectral previews, parameter panels, reconstruction interfaces, and real-time feedback displayed in the GUI.",
+      "section": "Related Work 2.4",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Нулевая производительность (zero-shot) современных GUI-агентов на ранее не виданном научном инструментальном программном обеспечении ненадёжна и не готова к развёртыванию",
+      "evidence": "we observed that their zero-shot performance on previously unseen scientific instrument software is often unreliable and far from deployment-ready. Instrument software often involves irregular UI design, weakly standardized interaction patterns, implicit state transitions, and domain-specific decision points. Under these conditions, expecting robust zero-shot operation is unrealistic.",
+      "section": "Method 3.3.1",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Дообучение модели (fine-tuning) непрактично как механизм адаптации для лабораторных сред, требующих быстрого освоения новых инструментов",
+      "evidence": "Fine-tuning GUI behavior typically requires large collections of trajectory data, specialized compute resources, hyperparameter tuning, and repeated retraining whenever new software or procedures must be incorporated. In contrast, scientific labs need a mechanism for rapidly onboarding new instruments, new procedures, and local operational variations with low latency and modest engineering effort.",
+      "section": "Method 3.3.1",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Инъекция руководств и инструкций в промпты недостаточна для надёжного выполнения долгосрочных научных процедур из-за дрейфа и слабой привязки текстовых инструкций к состоянию GUI",
+      "evidence": "we found it insufficient for executing long-horizon scientific procedures. Many instrument workflows span dozens of actions and contain a few difficult transitions that dominate failure. Purely textual guidance does not reliably solve problems of long-horizon drift, weak grounding between textual instructions and GUI state, or adaptive decision-making at critical steps.",
+      "section": "Method 3.3.1",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Отсутствие механизма накопления и повторного использования предметно-специфических процедурных знаний: успешные одноразовые взаимодействия не превращаются в переиспользуемые возможности системы",
+      "evidence": "The practical bottleneck in scientific software automation is not merely action generation, but the acquisition, representation, and reuse of domain-specific procedural knowledge... A transient successful behavior becomes persistent system capability only after it is abstracted into an explicit skill artifact.",
+      "section": "Method 3.3.1",
+      "type": "secondary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Коммерческие аналитические конвейеры слишком жёстки для удовлетворения разнообразных исследовательских требований к постобработке данных характеризации, которые различаются между лабораториями",
+      "evidence": "In real scientific practice, laboratories often adopt different preferences for processing the same modality of data, such as UV-vis, FTIR, Raman, XRD, or electrochemical measurements. As a result, fixed commercial pipelines are often too rigid to satisfy the flexibility required in research-oriented analysis.",
+      "section": "Method 3.3.2",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Приобретение навыков (skills) через экспертную демонстрацию ограничено: необходим самостоятельный индуктивный механизм для освоения нового программного обеспечения без участия человека",
+      "evidence": "The current reliance on expert demonstration for skill acquisition suggests a need for self-supervised skill induction, where agents learn to navigate new software via curiosity-driven exploration or by 'reading' technical manuals.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Физическая обработка чувствительных образцов между разными инструментами требует сложной роботизированной координации, которая ещё не решена в полной мере",
+      "evidence": "while we have bridged the software gap, the physical handling of sensitive samples across instruments still requires sophisticated robotic coordination.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Необходимость создания высококачественных научных данных для обучения следующего поколения Scientific Foundation Models, которых нынешние ручные лабораторные процессы не могут обеспечить в достаточном объёме и с нужной консистентностью",
+      "evidence": "by systematically converting manual laboratory procedures into structured, machine-readable datasets, we provide the essential high-quality scientific data for the next generation of Scientific Foundation Models. As these models evolve, the high-fidelity data generated through GUI-native agents will allow AI to not only execute experiments but to develop a deeper, cross-domain understanding of experimental physics and chemistry.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.85
+    }
+  ],
+  "paper": "2603.29828v1",
+  "title": "Owl-AuraID 1.0: An Intelligent System for Autonomous Scientific Instrumentation and Scientific Data Analysis",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 917.97,
+  "timestamp": "2026-04-12T01:36:55",
+  "authors": "Han Deng, Anqi Zou, Hanling Zhang, Ben Fei, Chengyu Zhang, Haobo Wang, Xinru Guo, Zhenyu Li, Xuzhu Wang, Peng Yang, Fujian Zhang, Weiyu Guo, Xiaohong Shao, Zhaoyang Liu, Shixiang Tang, Zhihui Wang, Wanli Ouyang"
+}

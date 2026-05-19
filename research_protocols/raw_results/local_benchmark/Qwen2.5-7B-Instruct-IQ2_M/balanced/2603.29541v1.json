@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29541v1.pdf",
+    "title": "Can LLM Agents Identify Spoken Dialects like a Linguist?",
+    "authors": [
+      "Tobias Bystrich; Lukas Hamm; Maria Hassan; Lea Fischbach; Lucie Flek; Akbar Karimi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Can LLMs and LLM agents use phonetic patterns to infer dialect identity, and how does this capability compare to that of human linguists?",
+      "evidence": "Specifically, we ask: Can LLMs and LLM agents use phonetic patterns to infer dialect identity, and how does this capability compare to that of human linguists?",
+      "section": "In this paper, we investigate whether LLMs can identify Swiss German dialects when provided with automatic phonetic transcriptions of dialectal speech as textual input.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can an agentic system improve the performance of LLMs in dialect analysis?",
+      "evidence": "We implemented an LLM agent to see if it can utilize linguist information about dialects as context to classify dialects (of Swiss German) given phonetic transcriptions and translation into the literary language (Standard German).",
+      "section": "8. Limitations",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 25.92,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0347,
+    "context_similarity": 0.9362,
+    "avg_confidence": 0.65,
+    "problem_count": 2
+  }
+}

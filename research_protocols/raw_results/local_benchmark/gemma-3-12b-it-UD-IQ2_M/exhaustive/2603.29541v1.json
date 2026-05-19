@@ -1,0 +1,104 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29541v1.pdf",
+    "title": "Can LLM Agents Identify Spoken Dialects like a Linguist?",
+    "authors": [
+      "Tobias Bystrich; Lukas Hamm; Maria Hassan; Lea Fischbach; Lucie Flek; Akbar Karimi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigating whether large language models (LLMs) can identify Swiss German dialects when provided with automatic phonetic transcriptions of dialectal speech.",
+      "evidence": "In this paper, we investigate whether LLMs can identify Swiss German dialects when provided with automatic phonetic transcriptions of dialectal speech as textual input. Specifically, we ask: Can LLMs and LLM agents use phonetic patterns to infer dialect identity, and how does this capability compare to that of human linguists?",
+      "section": "2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Comparing the performance of LLMs and LLM agents in dialect classification with human linguists.",
+      "evidence": "Specifically, we ask: Can LLMs and LLM agents use phonetic patterns to infer dialect identity, and how does this capability compare to that of human linguists?",
+      "section": "2",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Understanding how LLMs justify dialect distinctions through manual examination.",
+      "evidence": "(1) a manual examination of LLM dialect identification using phonetic transcriptions, uncovering how models justify dialect distinctions;",
+      "section": "2",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Establishing a baseline for dialect classification using an encoder-based model.",
+      "evidence": "(2) an encoder-based model baseline for dialect classification to compare performance with a large language model;",
+      "section": "2",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Comparing the linguistic capabilities of GPT-4o mini and GPT-5 in dialect identification.",
+      "evidence": "(3) comparing the linguistic capabilities of GPT-4o mini and GPT-5, highlighting their respective strengths and limitations.",
+      "section": "2",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Addressing the limitations of current ASR models and the need for more supervision to achieve human-level capabilities in dialect identification.",
+      "evidence": "However, given the difficulty of the task and the quality of the ASR models, it would need more supervision to show human-level capabilities.",
+      "section": "8",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Exploring the potential of using more capable models like GPT-4, GPT-5, Gemini, and Llama for dialect identification.",
+      "evidence": "Given our limited budget, we used GPT-4o mini in our experiments. While it shows considerable capacity for our task, one could also use more capable models such as GPT-4 or GPT-5 as well as other model families such as Gemini (Team et al., 2023) and Llama (Touvron et al., 2023).",
+      "section": "8",
+      "type": "background",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Investigating improved tool use within the Agentic framework through prompt engineering.",
+      "evidence": "In addition, ineffective tool use of the agent necessitated more focus on prompt engineering, something that can be investigated more for an improved framework.",
+      "section": "8",
+      "type": "background",
+      "id": 8,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Increasing the number of annotated test samples to perform a more comprehensive analysis of the system.",
+      "evidence": "With the availability of more domain experts, one could also increase the number of annotated test samples to perform a more comprehensive analysis of our system.",
+      "section": "8",
+      "type": "background",
+      "id": 9,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Comparing the performance of the agentic framework and HuBERT models, accounting for differences in input formats (phonetic transcriptions vs. audio).",
+      "evidence": "For a fair comparison of HuBERT and the agentic framework, one could opt for audio-language models instead of LLMs.",
+      "section": "8",
+      "type": "background",
+      "id": 10,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 130.13,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.02,
+    "context_similarity": 0.8193,
+    "avg_confidence": 0.675,
+    "problem_count": 10
+  }
+}

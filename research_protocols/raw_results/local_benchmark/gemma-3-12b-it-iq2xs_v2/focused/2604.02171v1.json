@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02171v1.pdf",
+    "title": "Do Lexical and Contextual Coreference Resolution Systems Degrade Differently under Mention Noise? An Empirical Study on Scientific Software Mentions",
+    "authors": [
+      "Atilla Kaan Alkan; Felix Grezes; Jennifer Lynn Bartlett; Anna Kelbert; Kelly Lockhart; Alberto Accomazzi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "{'problem': 'The central research problem addressed in this paper is to develop effective methods for cross-document software mention coreference resolution, specifically within the context of the SOMD 2026 shared task. This involves determining which mentions across multiple documents refer to the same software entity.', 'evidence': 'In this paper, we present our participation in the SOMD 2026 shared task and address the following research questions:', 'section': 'Introduction'}",
+      "id": 1,
+      "confidence": 0.65,
+      "evidence": "",
+      "section": "unknown",
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 24.17,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0792,
+    "context_similarity": 0.8771,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

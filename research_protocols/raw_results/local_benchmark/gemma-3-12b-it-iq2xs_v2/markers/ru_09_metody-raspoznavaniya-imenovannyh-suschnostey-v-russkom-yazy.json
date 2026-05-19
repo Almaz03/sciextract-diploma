@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy.pdf",
+    "title": "Шаблон оформления статьи для публикации в электронном научно-образовательном и прикладном журнале «Инженерный вестник Дона»",
+    "authors": [
+      "Инженерный вестник Дона"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the need for further exploration of architectures for bidirectional recurrent neural networks, particularly concerning their application in named entity recognition.",
+      "evidence": "В области обработки естественного языка решается много задач и используются различные подходы.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "также",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 17.28,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0925,
+    "context_similarity": 0.0946,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

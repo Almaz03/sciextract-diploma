@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_05_metody-izvlecheniya-informatsii-iz-teksta.pdf",
+    "title": "ВЕС ТНИ К П ЕР МСК О ГО  У НИ ВЕР СИ Т ЕТ А",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the incomplete development of methods for extracting knowledge from open domains, specifically focusing on time-localized facts and named entity recognition. The current methods struggle with identifying temporal boundaries and rely on assumptions of mutual exclusivity, which are not always true in real texts.",
+      "evidence": "Таким образом, несмотря на все существующие разработки, количество людей и компаний, вовлеченных в автоматическое извлечение знаний из текстов, до сих пор не решены важные проблемы информационного поиска.",
+      "section": "Conclusion",
+      "type": "primary",
+      "marker": "не решены",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 29.56,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1132,
+    "context_similarity": 0.3354,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

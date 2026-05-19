@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf",
+    "title": "Basic architecture, methods and algorithms of system for temporal information extraction from natural language texts",
+    "authors": [
+      "Yury Serdyuk"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Как автоматически извлекать упорядоченность темпоральных элементов из текстов на естественном языке, особенно для русского языка, используя синтаксические и статистические методы для выделения событий и временных ссылок и логического вывода для установления отношений порядка между ними?",
+      "evidence": "Для решения других задач, связанных с темпоральной информацией, извлекаемой из ЕЯ-текста, могут понадобиться дополнения и расширения указанных архитектуры, методов и алгоритмов. Исследования в этом направлении яляются одним из путей нашей дальнейшей работы.",
+      "section": "abstract",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 26.28,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.079,
+    "context_similarity": 0.8794,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

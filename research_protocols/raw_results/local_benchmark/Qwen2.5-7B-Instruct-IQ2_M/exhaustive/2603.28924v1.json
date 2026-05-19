@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28924v1.pdf",
+    "title": "CrossTrace: A Cross-Domain Dataset of Grounded Scientific Reasoning Traces for Hypothesis Generation",
+    "authors": [
+      "Andrew Bouras; OMS-II Research Fellow"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central bottleneck in accelerating research is the difficulty for researchers to identify novel research directions by reading the literature alone, given the vast volume of scientific publications.",
+      "evidence": "The pace of scientific publishing has made it increasingly difficult for researchers to identify novel research directions by reading the literature alone. Over 2 million biomedical articles are indexed annually in PubMed, and the rate of AI/ML preprints on arXiv has grown exponentially.",
+      "section": "The full document section",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The quality of hypothesis generation depends critically on training data, with structured reasoning traces being superior to input-output pairs alone.",
+      "evidence": "However, the quality of hypothesis generation depends critically on training data. Models trained on structured reasoning traces (explicit step-by-step chains connecting prior knowledge to novel contributions) significantly outperform those trained on input-output pairs alone [Li et al., 2025].",
+      "section": "The full document section",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing datasets for hypothesis generation are limited by domain restriction, missing reasoning chains, and lack of grounding.",
+      "evidence": "Current datasets for hypothesis generation suffer from three key limitations. First, domain restriction: Hypogen [Li et al., 2025], the largest open dataset with reasoning traces, contains 5,500 records drawn exclusively from NeurIPS and ICLR computer science papers. No comparable resource exists for biomedical research, despite biomedicine being the field with the greatest need for automated hypothesis generation. Second, missing reasoning chains: datasets like IdeaBench [Pu et al., 2025] and ResearchBench [Liu et al., 2025] provide paper-level metadata but do not capture the step-by-step reasoning process that connects prior knowledge to a new hypothesis. Third, lack of grounding: even where reasoning chains exist, individual steps are rarely linked back to source text, making it impossible to verify whether the chain reflects the paper’s actual argument or is a plausible fabrication.",
+      "section": "The full document section",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need for high-quality reasoning trace datasets to address the data bottleneck in hypothesis generation.",
+      "evidence": "These findings point to a clear data bottleneck: the field needs high-quality reasoning trace datasets, but existing resources are limited.",
+      "section": "The full document section",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The opportunity for cross-domain insights is hindered by the lack of comprehensive, multi-domain reasoning trace datasets.",
+      "evidence": "The central finding of this work is that structured, grounded reasoning traces encode transferable reasoning primitives. A matched-size ablation on training sets (Section 5.5) shows that a model trained on 590 biomedical and 590 CS traces achieves near-parity with domain specialists, indicating that the benefits of trace-based supervision are domain-general rather than domain-specific.",
+      "section": "The full document section",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need for balanced cross-domain training to outperform single-domain training.",
+      "evidence": "Balanced cross-domain training (biomedical + AI/ML + CS) outperforms single-domain training, providing evidence that scientific reasoning patterns transfer across disciplines.",
+      "section": "The full document section",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need for a dataset that combines multi-domain coverage, step-level reasoning traces, and source-text grounding for hypothesis generation.",
+      "evidence": "To my knowledge, CrossTrace is the first dataset to combine multi-domain coverage, step-level reasoning traces, and source-text grounding for hypothesis generation, and my results demonstrate that structured, grounded traces encode transferable reasoning primitives.",
+      "section": "The full document section",
+      "type": "background",
+      "id": 7,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 75.1,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0353,
+    "context_similarity": 0.8068,
+    "avg_confidence": 0.6643,
+    "problem_count": 7
+  }
+}

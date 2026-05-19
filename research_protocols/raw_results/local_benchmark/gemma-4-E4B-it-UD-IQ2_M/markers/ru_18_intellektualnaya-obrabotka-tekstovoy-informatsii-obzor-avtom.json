@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "Despite the successful application of modern summarization models (both extractive and abstractive), these models possess inherent limitations, such as the potential for content distortion when generating new text, which necessitates careful selection of the model based on the specific task and text complexity.",
+      "evidence": "хотя каждая модель имеет свои ограничения.",
+      "section": "Abstractive summarization discussion",
+      "type": "primary",
+      "marker": "ограничения",
+      "id": 1,
+      "confidence": 0.55
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 71.87,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2971,
+    "context_similarity": 0.2198,
+    "avg_confidence": 0.55,
+    "problem_count": 1
+  }
+}

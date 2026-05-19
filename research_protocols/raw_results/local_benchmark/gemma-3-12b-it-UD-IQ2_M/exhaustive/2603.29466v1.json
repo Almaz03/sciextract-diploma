@@ -1,0 +1,96 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29466v1.pdf",
+    "title": "An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms",
+    "authors": [
+      "Nils Grünefeld; Jes Frellsen; Christian Hardmeier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing methods for quantifying predictive uncertainty in neural networks are either computationally intractable for large language models or require access to training data that is typically unavailable.",
+      "evidence": "Existing methods for quantifying predictive uncertainty in neural networks are either computationally intractable for large language models or require access to training data that is typically unavailable.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Distinguishing between aleatoric (reducible with more data) and epistemic (irreducible) uncertainty is essential.",
+      "evidence": "Others are uncertain because the model has seen too little relevant training data to have settled on a reliable answer, a gap in knowledge that more data could, in principle, fill. These two sources are known as aleatoric and epistemic uncertainty, respectively, and distinguishing between them is essential: the former signals an irreducibly hard problem, while the latter flags a prediction that should not be trusted.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Applying the Bayesian framework to quantify uncertainty in modern neural networks is intractable.",
+      "evidence": "The Bayesian framework provides a natural language for quantifying both sources of uncertainty…but applying it is intractable for modern neural networks",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing approximations for uncertainty quantification (deep ensembles, Monte Carlo dropout, Laplace approximations) impose severe practical limitations.",
+      "evidence": "existing approximations—deep ensembles, Monte Carlo dropout, Laplace approximations—each impose severe practical limitations: training multiple models, requiring architectural support, or computing Hessian matrices from training data that is typically unavailable for contemporary LLMs.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need for a lightweight alternative to existing methods for quantifying predictive uncertainty in neural networks.",
+      "evidence": "We address this gap through two approximations.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Proxy covariance estimates built from non-training data can introduce structured distortions that isotropic covariance avoids.",
+      "evidence": "we argue that proxy covariance estimates built from non-training data can introduce structured distortions worse than isotropy’s uniform error",
+      "section": "Validation",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Investigating when aleatoric and epistemic uncertainty carry useful signal for predicting answer correctness in question answering with large language models.",
+      "evidence": "We then use the estimates to investigate when each uncertainty type carries useful signal for predicting answer correctness in question answering with large language models",
+      "section": "Validation",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Understanding the benchmark-dependent divergence between aleatoric and epistemic uncertainty in LLM question answering.",
+      "evidence": "revealing a benchmark-dependent divergence: the combined estimate achieves the highest mean AUROC on TruthfulQA, where questions involve genuine conflict between plausible answers, but falls to near chance on TriviaQA’s factual recall",
+      "section": "Validation",
+      "type": "secondary",
+      "id": 8,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The lack of intuitive interpretation and generalization of uncertainty estimates across model architectures.",
+      "evidence": "The estimates are on the scale of squared gradient norms, which lack intuitive interpretation and do not generalize across model architectures",
+      "section": "Limitations",
+      "type": "background",
+      "id": 9,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 108.26,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0236,
+    "context_similarity": 0.8432,
+    "avg_confidence": 0.7333,
+    "problem_count": 9
+  }
+}

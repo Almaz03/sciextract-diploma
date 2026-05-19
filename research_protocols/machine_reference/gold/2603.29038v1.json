@@ -1,0 +1,39 @@
+{
+  "problems": [
+    {
+      "problem": "Контентные классификаторы на основе больших языковых моделей недостаточны как единственная линия защиты, если злоумышленник может адаптировать модель и тем самым обходить фильтрацию опасного содержимого.",
+      "evidence": "Our findings reveal that LLM-based content classifiers alone are insufficient for preventing dangerous information disclosure when adversaries have fine-tuning access.",
+      "section": "Introduction",
+      "type": "primary"
+    },
+    {
+      "problem": "Предыдущие подходы к скрытому или кодированному обходу защит имели заметную деградацию полезных возможностей модели, поэтому оставался открытым вопрос, возможен ли обход без существенного ухудшения качества модели.",
+      "evidence": "Prior adversarial fine-tuning approaches report more than 25% capability degradation on reasoning benchmarks; Trojan-Speak incurs less than 5% degradation while achieving 99+% classifier evasion for models with 14B+ parameters.",
+      "section": "Abstract",
+      "type": "primary"
+    },
+    {
+      "problem": "Защитным системам сложно классифицировать закодированное содержимое, поскольку схема кодирования и поведение декодирования контролируются атакующей стороной.",
+      "evidence": "Defenders must classify content they cannot decode, while attackers control both the encoding scheme and the model's learned decoding behavior.",
+      "section": "Discussion",
+      "type": "secondary"
+    },
+    {
+      "problem": "Пробные методы защиты на уровне активаций остаются неполными: требуют оценки ложных срабатываний, обобщения на новые кодировки и устойчивости к адаптивным воздействиям.",
+      "evidence": "Probe robustness remains an open question: false positive rates, generalization to novel encodings, and adversarial robustness require further study.",
+      "section": "Related Work",
+      "type": "secondary"
+    },
+    {
+      "problem": "Оценка предложенного подхода ограничена конкретными реализациями защит, выбранными тестами качества, ограниченным набором пробных защит и рубрикаторной оценкой опасного содержимого.",
+      "evidence": "Our evaluation has several constraints. We assess attacks against specific defense implementations; variants of Constitutional Classifiers may exhibit different vulnerabilities.",
+      "section": "Limitations",
+      "type": "secondary"
+    }
+  ],
+  "paper": "2603.29038v1",
+  "title": "Trojan-Speak: Bypassing Constitutional Classifiers with No Jailbreak Tax via Adversarial Finetuning",
+  "model": "large-language-model-reference",
+  "processing_time_sec": 0,
+  "timestamp": "2026-05-19T01:14:22"
+}

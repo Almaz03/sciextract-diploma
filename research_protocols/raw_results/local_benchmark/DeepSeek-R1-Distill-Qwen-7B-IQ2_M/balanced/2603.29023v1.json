@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29023v1.pdf",
+    "title": "Human-Like Lifelong Memory: A Neuroscience-Grounded Architecture for Infinite Interaction",
+    "authors": [
+      "Diego C. Lerma-Torres"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Large language models (LLMs) lack persistent memory and structured retrieval mechanisms, leading to degraded reasoning performance. Recent evidence shows that context length alone degrades reasoning by up to 85% even with perfect retrieval.",
+      "evidence": "Recent evidence shows that context length alone degrades reasoning by up to 85%—even with perfect retrieval.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Expanding context windows is insufficient for improving long-term interaction in LLMs due to a U-shaped performance curve demonstrated by Liu et al. (2024).",
+      "evidence": "Liu et al. (2024) demonstrated a U-shaped performance curve: LLMs use context beginnings and ends effectively but lose the middle.",
+      "section": "2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Context length alone degrades performance by up to 85% even with perfect retrieval, as demonstrated by Du et al. (2025).",
+      "evidence": "Du et al. (2025) demonstrated that context length alone degrades performance by up to 85%—even with perfect retrieval.",
+      "section": "3",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 49.11,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2136,
+    "context_similarity": 0.8388,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

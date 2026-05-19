@@ -1,0 +1,23 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf",
+    "title": "ГГТУ",
+    "authors": [
+      "Пользователь"
+    ]
+  },
+  "problems": [],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 33.26,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0788,
+    "context_similarity": null,
+    "avg_confidence": null,
+    "problem_count": 0
+  }
+}

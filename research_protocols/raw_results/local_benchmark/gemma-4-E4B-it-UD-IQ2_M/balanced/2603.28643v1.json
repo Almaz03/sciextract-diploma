@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28643v1.pdf",
+    "title": "The Ultimate Tutorial for AI-driven Scale Development in Generative Psychometrics: Releasing AIGENIE from its Bottle",
+    "authors": [
+      "Lara Russell-Lasalandra; Hudson Golino; Luis Eduardo Garrido; Alexander P. Christensen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To overcome the resource barriers and labor-intensive nature of traditional psychological scale development, the paper seeks to automate the structural validation of measurement tools.",
+      "evidence": "Given the considerable cost of traditional scale development (see Boateng et al. Boateng et al., 2018 & Clark and Watson Clark and Watson, 2016), researchers have begun leveraging LLMs to streamline this process.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To demonstrate that psychometric questions can be investigated entirely through generated text without requiring human data collection.",
+      "evidence": "demonstrating that psychometric questions can be investigated entirely through generated text without collecting human responses",
+      "section": "Paragraph 2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To establish that the structural organization of items derived from AI-generated content can achieve a perfect match with the structural validity recovered from human response data.",
+      "evidence": "That is, in silico structural validity can be equivalent to the structural validity recovered from human response data.",
+      "section": "Paragraph 2",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 110.49,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2117,
+    "context_similarity": 0.7691,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

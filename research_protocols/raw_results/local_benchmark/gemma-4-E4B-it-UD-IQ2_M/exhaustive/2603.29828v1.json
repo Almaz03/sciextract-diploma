@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29828v1.pdf",
+    "title": "Owl-AuraID 1.0: An Intelligent System for Autonomous Scientific Instrumentation and Scientific Data Analysis",
+    "authors": [
+      "Han Deng; Anqi Zou; Hanling Zhang; Ben Fei; Chengyu Zhang; Haobo Wang; Xinru Guo; Zhenyu Li; Xuzhu Wang; Peng Yang; Fujian Zhang; Weiyu Guo; Xiaohong Shao; Zhaoyang Liu; Shixiang Tang; Zhihui Wang; Wanli Ouyang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "High-precision characterization remains one of the most difficult barriers to practical laboratory autonomy. This difficulty stems from the lack of standardization and the reliance on heterogeneous, vendor-specific instruments that lack programmable interfaces.",
+      "evidence": "High-precision characterization is essential for connecting experimental outcomes to material structures, chemical states, and functional properties, but it remains one of the least standardized stages of laboratory automation [4]. ... As a result, high-precision characterization remains one of the most difficult barriers to practical laboratory autonomy.",
+      "section": "Scientific discovery",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing autonomous laboratory systems rely on pre-integrated device APIs and tightly engineered hardware-software stacks. These approaches fail when deployed in real-world laboratories populated by heterogeneous, vendor-specific, and closed-source instruments.",
+      "evidence": "However, most current approaches still rely on pre-integrated device APIs, custom middleware, or tightly engineered hardware-software stacks, a pattern also reflected in programmatic scientific agents [13, 14]. Such designs are effective in purpose-built automation settings, but are considerably harder to deploy in real-world laboratories populated by heterogeneous, vendor-specific, and often closed-source instruments that lack programmable interfaces.",
+      "section": "Scientific discovery",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The validation of computational hypotheses is hindered by labor-intensive laboratory workflows, creating a widening gap between rapid *in silico* discovery and slow wet-lab verification.",
+      "evidence": "In practice, the validation of computational hypotheses still depends on labor-intensive laboratory workflows, creating a widening gap between rapid in silico discovery and slow wet-lab verification.",
+      "section": "Scientific discovery",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 108.07,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1431,
+    "context_similarity": 0.889,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_02_metody-glubokogo-obucheniya-dlya-obrabotki-tekstov-na-estest.pdf",
+    "title": "Секция систем автоматического управления",
+    "authors": [
+      "Алексей-Наталия"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop an algorithm and software for correcting and analyzing X-ray images to improve their quality and informativeness.",
+      "evidence": "С целью улучшения качества рентгеновских снимков и повышения их информативности разработан алгоритм и реализовано программное обеспечение подсистемы программного обеспечения медицинской автоматизированной информационной системы для их коррекции и анализа.",
+      "section": "III",
+      "type": "secondary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 39.8,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0455,
+    "context_similarity": 0.1927,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

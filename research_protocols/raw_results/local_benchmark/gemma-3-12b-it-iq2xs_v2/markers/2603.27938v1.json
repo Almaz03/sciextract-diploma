@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27938v1.pdf",
+    "title": "Top-down string-to-dependency Neural Machine Translation",
+    "authors": [
+      "Shuhei Kondo; Katsuhito Sudoh; Yuji Matsumoto"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a gap in the ability of standard neural machine translation models to effectively translate long sentences, particularly when the input is substantially longer than sentences seen during training. This issue has been largely overlooked in existing research due to limitations in standard test datasets that do not contain enough long sentences to adequately capture this phenomenon.",
+      "evidence": "In the field of language modeling, one approach to model such long-distance dependencies is to incorporate syntax information (Kuncoro et al., 2018). While some studies suggest that NMT encoders can capture source syntax implicitly (Shi et al., 2016; Mareˇcek and Rosa, 2018), S2S models do not use such information explicitly. Recently, there have been several studies that aim at incorporating syntax explicitly into NMT. Some models focus on source syntax either by adding structural labels to sequential encoders (Li et al., 2017a) or with tree-based encoders (Eriguchi et al., 2016; Chen et al., 2017a). Other models incorporate target syntax into decoders, either by augmenting the decoder outputs with syntactic information (Aharoni and Goldberg, 2017; Nguyen Le et al., 2017; N˘adejde et al., 2017; Saunders et al., 2018) or designing tree-based decoders (Wu et al., 2017; Wang et al., 2018).",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "largely overlooked",
+      "id": 1,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 53.12,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0318,
+    "context_similarity": 0.7703,
+    "avg_confidence": 0.9,
+    "problem_count": 1
+  }
+}

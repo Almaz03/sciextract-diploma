@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf",
+    "title": "ГГТУ",
+    "authors": [
+      "Пользователь"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The problem of processing and analyzing unstructured text data is becoming increasingly important due to the growing amount of unstructured text information.",
+      "evidence": "Обработка и анализ текстовых данных являются одним из наиболее важных задач в современном мире.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The challenge of developing powerful tools for analyzing and classifying texts is necessary for a wide range of applications, such as marketing, journalism, scientific research, law enforcement, and others.",
+      "evidence": "В результате необходимы мощные инструменты для анализа и классификации текстов, которые могут быть применены в широком спектре областей, таких как маркетинг, журналистика, научные исследования, правоохранительные органы и т. д.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need to investigate the application of transformers for classifying unstructured text information.",
+      "evidence": "Целью данной статьи является исследование применения трансформеров для классификации неструктурированной текстовой информации.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need to evaluate the performance of transformer models using various metrics such as accuracy, precision, recall, and F1-score.",
+      "evidence": "После обучения модели необходимо оценить ее производительность на тестовых данных. Для этого можно использовать метрики, такие как точность (accuracy), точность (precision), полнота (recall) и F1-меру (F1-score).",
+      "section": "Performance Evaluation",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to adapt pre-trained transformer models to specific classification tasks using fine-tuning or zero-shot learning.",
+      "evidence": "При файн-тюнинге модель дообучается на меньшем наборе размеченных данных, содержащих тексты и соответствующие классы.",
+      "section": "Fine-Tuning Transformer for Classification",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to consider the aspects of applying transformers to classification tasks, such as choosing the architecture, model size, and regularization techniques.",
+      "evidence": "Для успешного применения трансформеров к задаче классификации неструктурированной текстовой информации следует учесть следующие аспекты: выбор архитектуры трансформера, размерность модели и число слоев, регуляризация, размер батча.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 74.77,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0531,
+    "context_similarity": 0.3145,
+    "avg_confidence": 0.7167,
+    "problem_count": 6
+  }
+}

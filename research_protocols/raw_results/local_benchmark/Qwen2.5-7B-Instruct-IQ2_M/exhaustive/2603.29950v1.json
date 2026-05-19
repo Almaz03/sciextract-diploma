@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29950v1.pdf",
+    "title": "Physiological and Semantic Patterns in Medical Teams Using an Intelligent Tutoring System",
+    "authors": [
+      "Xiaoshan Huang; Conrad Borchers; Jiayi Zhang; Susanne P. Lajoie"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Cognitive and emotional states through Socially Shared Regulation of Learning (SSRL) require a holistic view of how groups collectively monitor, evaluate, and adapt their learning during interactions.",
+      "evidence": "cognitive and emotional states through Socially Shared Regulation of Learning (SSRL).",
+      "section": "cognitive and emotional states through Socially Shared Regulation of Learning (SSRL)",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Detecting when SSRL occurs remains a central challenge for AI in education (AIED), particularly in autonomous collaborative settings.",
+      "evidence": "detecting when SSRL occurs remains a central challenge for AI in education (AIED), particularly in autonomous collaborative settings.",
+      "section": "Recent advances in multimodal learning analytics (MMLA) have enabled intelligent systems to capture learners’ physiological signals alongside interaction data, offering new opportunities to infer latent",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The integration of physiological signals with semantic analysis provides a holistic view of “team vital signs” that is superior to analyzing either modality in isolation.",
+      "evidence": "The study concludes that integrating physiological signals with semantic analysis provides a holistic view of “team vital signs” that is superior to analyzing either modality in isolation.",
+      "section": "Physiological and Semantic Patterns in an Intelligent Tutoring System",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The ability to detect cognitive processes depends on the constructs which may vary in concreteness and level of abstraction, and the availability of additional sources of data to contextualize the utterances.",
+      "evidence": "the ability to detect cognitive processes depends on the constructs (which may vary in concreteness and level of abstraction) as well as the availability of additional sources of data to contextualize the utterances.",
+      "section": "Semantic Embeddings for Cognitive Processes",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The promise of integrating semantic models with physiological measures to examine how meaning-making and embodied coordination unfold together during collaboration remains unfulfilled.",
+      "evidence": "Despite their promise, semantic models have rarely been integrated with physiological measures to examine how meaning-making and embodied coordination unfold together during collaboration.",
+      "section": "Despite their promise, semantic models have rarely been integrated with physiological measures to examine how meaning-making and embodied coordination unfold together during collaboration.",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 48.81,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0396,
+    "context_similarity": 0.9816,
+    "avg_confidence": 0.65,
+    "problem_count": 5
+  }
+}

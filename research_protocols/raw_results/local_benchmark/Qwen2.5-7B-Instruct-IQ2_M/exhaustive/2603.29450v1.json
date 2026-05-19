@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29450v1.pdf",
+    "title": "Few-shot Writer Adaptation via Multimodal In-Context Learning",
+    "authors": [
+      "Tom Simon; Stephane Nicolas; Pierrick Tranouez; Clement Chatelain; Thierry Paquet"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "models perform well on standard benchmarks, they frequently struggle with writers exhibiting highly specific styles that are underrepresented in the training data.",
+      "evidence": "models perform well on standard benchmarks, they frequently struggle with writers exhibiting highly specific styles that are underrepresented in the training data.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The sensitivity of HTR models to previously unseen writers represents a significant limitation in real-world scenarios, where handwriting styles can vary widely, highlighting the necessity of writer adaptation strategies.",
+      "evidence": "The sensitivity of HTR models to previously unseen writers represents a significant limitation in real-world scenarios, where handwriting styles can vary widely, highlighting the necessity of writer adaptation strategies.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "leading writer adaptation methods require either offline fine-tuning or parameter updates at inference time, both involving gradient computation and backpropagation, which increase computational costs and demand careful hyperparameter tuning.",
+      "evidence": "leading writer adaptation methods require either offline fine-tuning or parameter updates at inference time, both involving gradient computation and backpropagation, which increase computational costs and demand careful hyperparameter tuning.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "few-shot and test-time adaptation strategies, where adaptation is performed at inference time using a small support set, have been explored but still rely on gradient-based parameter updates at inference time, introducing significant architectural complexity and memory overhead.",
+      "evidence": "few-shot and test-time adaptation strategies, where adaptation is performed at inference time using a small support set, have been explored but still rely on gradient-based parameter updates at inference time, introducing significant architectural complexity and memory overhead.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "a compact 8M-parameter CNN-Transformer is designed to enable few-shot in-context adaptation, but the requirement for labeled context transcriptions Yc at inference time remains a practical constraint.",
+      "evidence": "A current limitation of our approach is the requirement for labeled context transcriptions Yc at inference time. However, we argue that this constraint remains practically lightweight: fewer than ten annotated lines from the target writer are sufficient to achieve meaningful adaptation.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 42.91,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.04,
+    "context_similarity": 0.9657,
+    "avg_confidence": 0.67,
+    "problem_count": 5
+  }
+}

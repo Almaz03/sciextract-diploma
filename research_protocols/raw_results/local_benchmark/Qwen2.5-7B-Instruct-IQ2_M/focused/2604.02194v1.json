@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02194v1.pdf",
+    "title": "Neuro-RIT: Neuron-Guided Instruction Tuning for Robust Retrieval-Augmented Language Model",
+    "authors": [
+      "Jaemin Kim; Jae O Lee; Sumyeong Ahn; Seo Yeon Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing robustness enhancements for Large Language Models (LLMs) overlook neuron-level sparsity, leading to performance degradation when presented with irrelevant or noisy retrieved contexts.",
+      "evidence": "However, existing approaches to enhance robustness typically operate via coarse-grained parameter updates at the layer or module level, often overlooking the inherent neuron-level sparsity of Large Language Models (LLMs).",
+      "section": "Retrieval-Augmented Language Models remain vulnerable to performance degradation when presented with irrelevant or noisy retrieved contexts.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 14.89,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0675,
+    "context_similarity": 0.8201,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

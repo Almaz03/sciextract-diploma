@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29466v1.pdf",
+    "title": "An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms",
+    "authors": [
+      "Nils Grünefeld; Jes Frellsen; Christian Hardmeier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Contemporary large language models (LLMs) lack a built-in mechanism to assess their own reliability, leading to the inability to distinguish between knowledge and lack thereof.",
+      "evidence": "contemporary LLMs provide no built-in mechanism for distinguishing what they know from what they do not, invariably delivering outputs with the same authoritative tone regardless of whether their training provides adequate foundation for the claims they make",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing methods for quantifying predictive uncertainty in neural networks are either computationally intractable for large language models or require access to training data that is typically unavailable.",
+      "evidence": "Existing methods for quantifying predictive uncertainty in neural networks are either computationally intractable for large language models or require access to training data that is typically unavailable.",
+      "section": "Paragraph 1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The fundamental challenge of distinguishing between two sources of uncertainty—inherent ambiguity (aleatoric) and lack of knowledge (epistemic)—is essential for determining if a prediction is reliable.",
+      "evidence": "distinguishing between them is essential: the former signals an irreducibly hard problem, while the latter flags a prediction that should not be trusted.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 93.39,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1807,
+    "context_similarity": 0.8308,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

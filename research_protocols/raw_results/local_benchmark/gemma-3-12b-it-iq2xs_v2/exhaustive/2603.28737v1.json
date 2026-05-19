@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28737v1.pdf",
+    "title": "ParaSpeechCLAP: A Dual-Encoder Speech-Text Model for Rich Stylistic Language-Audio Pretraining",
+    "authors": [
+      "Anuj Diwan; Eunsol Choi; David Harwath"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop a model capable of mapping speech and text style captions into a common embedding space, supporting a wide range of intrinsic (speaker-level) and situational (utterance-level) descriptors.",
+      "evidence": "We introduce ParaSpeechCLAP, a dual-encoder contrastive model that maps speech and text style captions into a common embedding space, supporting a wide range of intrinsic (speakerlevel) and situational (utterance-level) descriptors (such as pitch, texture and emotion) far beyond the narrow set handled by existing models.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To address the lack of support for a broader set of speech styles, especially when specified as freeform natural-language descriptions.",
+      "evidence": "While emotion recognition has made significant progress [3–5], support for this broader set of speech styles, especially when specified as freeform natural-language descriptions, remains lacking.",
+      "section": "Existing work",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To close the gap between ParaSpeechCLAP-Combined and the specialized models.",
+      "evidence": "Closing this gap would benefit a range of applications including style-prompted text-to-speech (TTS) [2, 6, 7], expressive speech retrieval [1, 8], speech style captioning [9,10], and expressive spoken dialog systems [11,12].",
+      "section": "Existing work",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To develop a reward model for style-guided TTS selection.",
+      "evidence": "We further demonstrate the use of such models for inference-time reward guidance to improve style consistency of style-prompted TTS models in a training-free fashion.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To address the practical limitation of the specialized models requiring selecting the appropriate variant at inference time.",
+      "evidence": "A practical limitation of the specialized models is that they require selecting the appropriate variant at inference time; closing the gap between ParaSpeechCLAP-Combined and the specialized models remains an open challenge.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.85
+    },
+    {
+      "problem": "To develop more efficient approaches for best-of-N guidance strategy.",
+      "evidence": "Extending the best-of-N guidance strategy (which currently scales linearly with N in inference cost) to more efficient approaches such as guided decoding are also a promising future direction.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 78.28,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0234,
+    "context_similarity": 0.7208,
+    "avg_confidence": 0.7167,
+    "problem_count": 6
+  }
+}

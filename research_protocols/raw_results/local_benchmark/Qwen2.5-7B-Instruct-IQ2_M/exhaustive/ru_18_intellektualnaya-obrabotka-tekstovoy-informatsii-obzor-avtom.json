@@ -1,0 +1,54 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The problem of managing large volumes of unstructured data has increased with the availability of internet resources and digital technologies, leading to information overload and the loss of important and relevant information.",
+      "evidence": "Поступила в редакцию 03.06.2024. Принята после рецензирования 04.09.2024. Принята в печать 09.09.2024.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The challenge of developing effective methods for text summarization, particularly the balance between accuracy and coherence, is a key issue in the field.",
+      "evidence": "Резюме, создаваемые моделями автоматизированной суммаризации, нацелены на уменьшение времени, затрачиваемого на просмотр литературных источников, и предоставление ученым возможности быстро оценить соответствие определенной публикации исследовательским задачам.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.9
+    },
+    {
+      "problem": "The need to address the limitations of modern summarization models, such as the potential for loss of coherence and accuracy, is a secondary issue.",
+      "evidence": "В свою очередь, абстрактивные технологии используют более сложные лингвистические приемы, такие как перефразирование, синонимическая замена и создание новых синтаксических конструкций, помогающие в генерации более связных и осмысленных резюме. Однако способность модели к созданию нового текста может приводить к искажению исходного содержания.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.9
+    },
+    {
+      "problem": "The need to balance between extractive and abstractive summarization approaches is a secondary issue.",
+      "evidence": "Однако, следуя жестко заданным алгоритмам, экстрактивные модели часто упускают важные нюансы и создают резюме, которые могут быть несвязными и нелогичными. В свою очередь, абстрактивные технологии используют более сложные лингвистические приемы, такие как перефразирование, синонимическая замена и создание новых синтаксических конструкций, помогающие в генерации более связных и осмысленных резюме.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 56.16,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0572,
+    "context_similarity": 0.2171,
+    "avg_confidence": 0.85,
+    "problem_count": 4
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen.pdf",
+    "title": "",
+    "authors": [
+      "-"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The main research problem is the investigation of the implicit, internalized knowledge contained within pre-trained language models (PLMs) and the challenge of utilizing this knowledge for knowledge extraction and formalization tasks. The paper addresses the gap in understanding how PLMs can serve as alternative knowledge bases, and explores methods for augmenting these models with external knowledge to enhance their practical application in knowledge engineering.",
+      "evidence": "С 2019 г. активно изучаемым вопросом стало содержание в предобученных языковых моделях имплицитных, интернализированных знаний, извлеченных из текстовых корпусов, использовавшихся для предобучения (pretraining) или переноса обучения (transfer learning).",
+      "section": "Main body of text",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 77.6,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2648,
+    "context_similarity": 0.6629,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

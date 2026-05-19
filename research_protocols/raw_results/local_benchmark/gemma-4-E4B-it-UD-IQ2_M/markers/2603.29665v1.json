@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29665v1.pdf",
+    "title": "Near-Miss: Latent Policy Failure Detection in Agentic Workflows",
+    "authors": [
+      "Ella Rabinovich; David Boaz; Naama Zwerdling; Ateret Anaby-Tavor"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing evaluation methodologies for LLM-based agentic systems are insufficient because they only consider the final system state, failing to detect 'near-miss' or 'latent policy failures'—cases where required policy checks were bypassed but the final outcome was correct. This lack of process-level evaluation creates a significant blind spot in assessing policy adherence.",
+      "evidence": "Such behaviors remain undetected under conventional reference-based evaluation, which considers only the final system state.",
+      "section": "Introduction/Problem Statement",
+      "type": "primary",
+      "marker": "remain undetected",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 63.2,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1969,
+    "context_similarity": 0.7813,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

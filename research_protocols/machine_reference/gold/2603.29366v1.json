@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие систематической многомодельной и многоспециальностной оценки способности LLM генерировать готовые к подаче письма с запросом на предварительную авторизацию",
+      "evidence": "Despite the scale of the PA problem and the growing accessibility of LLMs, systematic evaluation of LLM performance on this specific task remains absent. One case report demonstrated the use of ChatGPT to draft a single orthopedic PA letter, but no study has evaluated multiple models across multiple specialties using a structured scoring framework.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Колоссальная административная нагрузка на врачей и систему здравоохранения США, обусловленная процессом предварительной авторизации",
+      "evidence": "Physicians submit over 100 million PA requests annually, spending an average of 14 hours per week on documentation that directly reduces time available for patient care. The financial cost is substantial: U.S. healthcare administrative overhead accounts for roughly 34% of total health expenditure, and independent practices spend an estimated $68,274 per physician per year on PA-related activities.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Разрыв между клиническим качеством LLM-генерируемых писем и их административной неполнотой: отсутствие биллинговых кодов, периодов авторизации, указания места оказания услуг",
+      "evidence": "However, a secondary analysis of real-world administrative requirements revealed consistent gaps that clinical scoring alone did not capture, including absent billing codes, missing authorization duration requests, and inadequate follow-up plans. These findings reframe the question: the challenge for clinical deployment is not whether LLMs can write clinically adequate letters, but whether the systems built around them can supply the administrative precision that payer workflows require.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Недостаточная встроенная осведомлённость LLM о специфических критериях отказа страховщиков, особенно в сценариях ступенчатой терапии (step therapy)",
+      "evidence": "Denial anticipation (C4) emerged as the primary differentiating criterion... Because the PA challenge field was excluded from the prompt, this criterion measures each model's independent, embedded knowledge of insurer-specific denial practices... GPT-4o's overall C4 deficit is concentrated in step therapy scenarios, where it fails to independently recognize insurer-specific medication sequencing requirements at twice the rate of the other two models.",
+      "section": "Results / Section 4.2–4.3",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие структурированного, воспроизводимого инструмента (рубрики) для оценки качества LLM-генерируемых писем по предварительной авторизации",
+      "evidence": "Existing clinical NLP evaluations focus on question answering, summarization, or documentation, and prior work on AI in healthcare administration has concentrated on claims processing and coding assistance rather than persuasive clinical correspondence. This study addresses that gap... A six-criterion scoring rubric for reproducible PA letter evaluation, validated through a physician-led review and a 62-correction manual audit.",
+      "section": "Introduction / Contributions",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Неизвестная связь между качеством LLM-генерируемого письма по предварительной авторизации (оценка по рубрике) и реальным показателем одобрения страховщиком",
+      "evidence": "Second, the evaluation assessed letter quality rather than approval outcomes. High rubric scores do not guarantee PA approval, and the relationship between letter quality and approval rates is an empirical question this study design cannot address.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Риск клинических галлюцинаций LLM в условиях реального применения с неполной или противоречивой документацией пациента",
+      "evidence": "The hallucination rate under less structured conditions remains an important open question for the safety of clinical AI deployment... In clinical practice, a PA tool might receive incomplete records, requiring the model to draw on training knowledge to fill gaps. In such settings, the risk of factual errors or fabricated details is likely higher than what we observed here.",
+      "section": "Results / Section 4.7",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Дисбаланс обучающих данных LLM: модели обучены преимущественно на клинических текстах, но практически не имеют доступа к операционным административным данным здравоохранения (формулярные базы, политики страховщиков, документация систем биллинга)",
+      "evidence": "Training corpora contain abundant clinical text from journal articles, medical education resources, and clinical documentation. They contain far less material from the operational side of healthcare: formulary databases, payer policy manuals, claims processing documentation, and practice management system outputs. The result, as observed in our evaluation, is a model that writes persuasive clinical prose but does not consistently include the billing codes, authorization periods, and site-of-care designations that administrative systems expect.",
+      "section": "Discussion / Section 5.2",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существование «серых зон» предварительной авторизации — сценариев с дискреционными или непоследовательно публикуемыми критериями страховщиков, к которым LLM-помощь без внешнего дополнения данными принципиально неприменима",
+      "evidence": "This pattern suggests a category of PA requests that may be inherently resistant to LLM assistance without external data supplementation: cases where the 'right' way to frame a request depends on payer-specific policies that are not consistently represented in publicly accessible text. For these 'gray zone' cases, the recommended approach is that deployed systems flag the request for additional clinician review rather than generating a letter with default framing.",
+      "section": "Discussion / Section 5.4",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие архитектурного решения (гибридная система LLM + детерминированный слой из структурированных баз данных) для создания производственно-готовых инструментов автоматизации предварительной авторизации",
+      "evidence": "A deployment-ready PA system requires a deterministic layer, drawing from structured data sources such as formulary databases, CPT code repositories, and payer requirement catalogs, that supplements the LLM's output with administrative precision. This hybrid architecture parallels the retrieval-augmented generation (RAG) approaches that have shown promise in other knowledge-intensive NLP contexts, though the PA application requires retrieval from structured administrative databases rather than unstructured text.",
+      "section": "Discussion / Section 5.2",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Неизученность переносимости результатов оценки на синтетических сценариях на реальные клинические условия с неполной документацией и противоречивыми записями",
+      "evidence": "First, the study used synthetic clinical scenarios rather than real patient records. While physician-validated, synthetic cases cannot fully capture the incomplete documentation, contradictory records, and patient-specific nuances present in clinical practice. Performance in real-world settings may differ from the results observed here.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Влияние длины и содержательной плотности LLM-письма на практическую эффективность запроса предварительной авторизации остаётся эмпирически неподтверждённым",
+      "evidence": "This raises a practical question that our rubric-based evaluation cannot answer: do longer, more thorough PA letters achieve higher approval rates than shorter, clinically adequate ones? A prospective study comparing approval rates across letter lengths and content profiles would provide empirical grounding for this hypothesis.",
+      "section": "Discussion / Section 5.6",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие оценки LLM-производительности при генерации писем для специализированных клинических областей с особыми паттернами предварительной авторизации (радиология, дерматология, офтальмология и др.) и для открытых моделей, доступных ресурсоограниченным практикам",
+      "evidence": "Seventh, the 45-scenario sample spans five specialties but does not cover all clinical domains. Specialties with distinct PA patterns, such as radiology, dermatology, and ophthalmology, remain untested. Finally, the study evaluates mid-tier models from three providers. Performance of flagship models and open-source alternatives remains an open question for this task.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.89
+    }
+  ],
+  "paper": "2603.29366v1",
+  "title": "AI-Generated Prior Authorization Letters: Strong Clinical Content, Weak Administrative Scaffolding",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 503.28,
+  "timestamp": "2026-04-12T01:29:41",
+  "authors": "Moiz Sadiq Awan, Maryam Raza"
+}

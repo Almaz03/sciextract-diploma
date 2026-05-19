@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29219v1.pdf",
+    "title": "Paper Title (use style: paper title)",
+    "authors": [
+      "IEEE"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Low-resource languages, such as Arabic, are underrepresented in existing benchmarks.",
+      "evidence": "While there are numerous benchmarks for high-resource sign languages, low-resource languages like Arabic remain underrepresented.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "There is a lack of publicly available data for Syrian Arabic Sign Language (SyArSL).",
+      "evidence": "Currently, there is no publicly available dataset for Syrian Arabic Sign Language (SyArSL).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "DHH individuals in Syria struggle to access local news because news is primarily delivered in spoken Arabic and often lacks captions.",
+      "evidence": "As the majority of local news is delivered in spoken Arabic, DHH individuals are often excluded unless captions are provided.",
+      "section": "Section I",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Professional SyArSL interpreters are critically scarce, limiting real-time interpretation for live broadcasts.",
+      "evidence": "Despite its importance, professional SyArSL interpreters remain critically scarce, with only 10 officially registered sworn interpreters in Syria.",
+      "section": "Section I",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 105.88,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1759,
+    "context_similarity": 0.776,
+    "avg_confidence": 0.6875,
+    "problem_count": 4
+  }
+}

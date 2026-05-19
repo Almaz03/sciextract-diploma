@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28765v1.pdf",
+    "title": "Adaptive Block-Scaled Data Types",
+    "authors": [
+      "Jack Cook; Hyemin S. Lee; Kathryn Le; Junxian Guo; Giovanni Traverso; Anantha P. Chandrakasan; Song Han"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "NVFP4 suffers from its error distribution, resulting in large amounts of quantization error on near-maximal values in each group of 16 values.",
+      "evidence": "However, recent work has shown that NVFP4 suffers from its error distribution, resulting in large amounts of quantization error on near-maximal values in each group of 16 values.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing block-scaled formats, such as NVFP4, may not fully deliver the promises of faster quantized training and inference due to precision limitations.",
+      "evidence": "Block-scaled 4-bit numerical formats hold the promise of faster quantized training and inference with minimal performance degradation relative to high-precision models. However, it remains unclear whether existing formats will be able to deliver these promises due to the lack of precision available when limited to 4 bits per parameter.",
+      "section": "full_document",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The proposed IF4 format aims to reduce quantization error relative to existing formats.",
+      "evidence": "In this work, we introduced and evaluated Adaptive Block-Scaled Data Types, which are able to reduce quantization error relative to existing formats while introducing no additional storage overhead.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a need for efficient implementation of the IF4 format in next-generation hardware accelerators.",
+      "evidence": "Furthermore, we showed that it can be implemented efficiently in next-generation hardware accelerators.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 30.73,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0368,
+    "context_similarity": 0.8214,
+    "avg_confidence": 0.6625,
+    "problem_count": 4
+  }
+}

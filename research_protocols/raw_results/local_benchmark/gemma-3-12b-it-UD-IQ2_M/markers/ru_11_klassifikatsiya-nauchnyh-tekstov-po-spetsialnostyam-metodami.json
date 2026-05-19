@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_11_klassifikatsiya-nauchnyh-tekstov-po-spetsialnostyam-metodami.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The research identifies a gap in the comparative analysis of machine learning methods for classifying scientific texts by speciality. Specifically, there is a lack of comprehensive evaluation across different methods and datasets, with limited focus on how specific text features (introduction, conclusion, bibliography) impact classification accuracy.",
+      "evidence": "Недостаток в том, что автор использовал только одну модель, но реализовал результат модели в виде веб-приложения.",
+      "section": "Сопутствующие работы",
+      "type": "primary",
+      "marker": "Недостаток",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 33.48,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0993,
+    "context_similarity": 0.8291,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

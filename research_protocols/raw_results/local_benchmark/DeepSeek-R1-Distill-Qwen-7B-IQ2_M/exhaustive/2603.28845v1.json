@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28845v1.pdf",
+    "title": "OneComp: One-Line Revolution for Generative AI Model Compression",
+    "authors": [
+      "Yuma Ichikawa; Keiji Kimura; Akihiro Yoshida; Yudai Fujimoto; Hiroki Tokura; Yamato Arai; Yoshiyuki Ishii; Yusei Kawakami; Genki Shikada; Achille Jacquemond; Yoshihiko Fujisawa; Katsuki Fujisawa; Takumi Honda; Akira Sakai"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The rapid growth of model sizes poses significant memory challenges, making it difficult for most organizations to deploy them at full precision. This necessitates the development of strategies to bridge the gap between memory constraints and practical deployment.",
+      "evidence": "Models with tens to hundreds of billions of parameters greatly exceed the memory capacity of commodity hardware, making it prohibitive for most organizations to serve them at full precision.",
+      "section": "Foundation models have become the backbone of modern generative AI, demonstrating strong performance in reasoning, coding, and other tasks [Touvron et al., 2023a,b, OpenAI, 2023, DeepSeek-AI, 2024, Gemini Team et al., 2024]; however, this rapid growth poses significant challenges for practical deployment due to substantial memory footprints and computing requirements.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "OneComp provides a fully automated, resource-adaptive PTQ toolkit for foundation models. Given a model identifier, it automatically constructs a compression plan, performs calibration and mixed-precision allocation, and executes the appropriate optimization pipeline within the available hardware budget.",
+      "evidence": "OneComp provides a fully automated, resource-adaptive PTQ toolkit for foundation models. Given a model identifier, it automatically constructs a compression plan, performs calibration and mixed-precision allocation, and executes the appropriate optimization pipeline within the available hardware budget.",
+      "section": "OneComp: One-Line Revolution for Generative AI Model Compression",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The research community has responded with a rich yet fragmented ecosystem of compression methods.",
+      "evidence": "Hessian-aware rounding [Frantar et al., 2023], activation-aware scaling [Lin et al., 2024a], rotation-based outlier suppression [Tseng et al., 2024, Ashkboos et al., 2024, Liu et al., 2024a], block-wise joint optimization [Li et al., 2021, Ding et al., 2023, Shao et al., 2024], and structured binary-factor formats [Xu et al., 2024, Boža and Macko, 2026, Ichikawa et al., 2025a] address different aspects of the problem, with varying assumptions, hyperparameters, and failure modes.",
+      "section": "The research community has responded with a rich yet fragmented ecosystem of compression methods.",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 120.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1542,
+    "context_similarity": 0.9155,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

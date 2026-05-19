@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy.pdf",
+    "title": "Шаблон оформления статьи для публикации в электронном научно-образовательном и прикладном журнале «Инженерный вестник Дона»",
+    "authors": [
+      "Инженерный вестник Дона"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the development and investigation of bidirectional recurrent neural networks, specifically focusing on their architecture and application in natural language processing.",
+      "evidence": "двунаправленные рекуррентные нейронные сети.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.55
+    },
+    {
+      "problem": "A secondary problem is the exploration of conditional random fields as a component within the bidirectional recurrent neural network architecture.",
+      "evidence": "Также описано условное случайное поле.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.55
+    },
+    {
+      "problem": "Another secondary problem is the investigation of vector representations, such as ELMo, within the context of bidirectional recurrent neural networks.",
+      "evidence": "В том числе рассматриваются векторные представление в виде модели ELMo",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 29.72,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0621,
+    "context_similarity": 0.2141,
+    "avg_confidence": 0.5833,
+    "problem_count": 3
+  }
+}

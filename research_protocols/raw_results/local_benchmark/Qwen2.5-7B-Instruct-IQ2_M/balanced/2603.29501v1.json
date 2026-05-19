@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29501v1.pdf",
+    "title": "Target-Aligned Reinforcement Learning",
+    "authors": [
+      "Leonard S. Pleiss; James Harrison; Maximilian Schiffer"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The fundamental stability-recency tradeoff in target networks, where improving stability requires sacrificing recency, hindering convergence speed.",
+      "evidence": "Despite their massive success, target networks introduce a critical limitation: by construction, their estimates are lagged relative to the online network. The lag can cause target estimates to become stale, reflecting outdated value predictions that no longer align with the current policy or representation (Vincent et al., 2025).",
+      "section": "Despite their massive success, target networks introduce a critical limitation: by construction, their estimates are lagged relative to the online network. The lag can cause target estimates to become stale, reflecting outdated value predictions that no longer align with the current policy or representation (Vincent et al., 2025).",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Improving target stability without sacrificing recency, by using the unstable but recent online network to validate the stable but partially stale target network.",
+      "evidence": "In this work, we argue that sacrificing recency is not necessary to ensure stability. We propose to circumvent this tradeoff by using the unstable but recent online network to validate the stable but partially stale target network.",
+      "section": "Our theoretical analysis formalizes the intuition behind TARL.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 27.84,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0381,
+    "context_similarity": 0.8228,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

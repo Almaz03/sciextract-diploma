@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley.pdf",
+    "title": "ВЕСТНИК ЮГОРСКОГО ГОСУДАРСТВЕННОГО УНИВЕРСИТЕТА",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper highlights the gap in the potential of neural network approaches, specifically word embeddings, for Russian language and vacancies analysis.",
+      "evidence": "The paper states, 'fails to achieve the required level of accuracy and effectiveness in the analysis of Russian language texts, especially for large texts such as those in vacancies.'",
+      "section": "Word embeddings for Russian language and vacancies analysis",
+      "type": "primary",
+      "marker": "fails to",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 41.83,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3644,
+    "context_similarity": 0.5502,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The central problem is the need for efficient analysis and processing of large volumes of textual information.",
+      "evidence": "Автоматизированная суммаризация – важный инструмент в различных областях, требующих эффективного анализа и обработки больших объемов текстовой информации.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How to balance accuracy and coherence in automated summarization, given that different models have different limitations.",
+      "evidence": "Для достижения оптимальных результатов важно учитывать специфику задачи и выбирать подходящую модель суммаризации: экстрактивную – для краткости и точности; абстрактивную – для более глубокой смысловой обработки текстовых данных.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How to address the problem of information overload and the difficulty in identifying relevant research amidst noise.",
+      "evidence": "Информационный шум затрудняет обработку получаемых данных и выявление значимых исследований и создают проблему информационной перегрузки",
+      "section": "Background",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 47.85,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0641,
+    "context_similarity": 0.2102,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27844v1.pdf",
+    "title": "Model Capability Dominates: Inference-Time Optimization Lessons from AIMO 3",
+    "authors": [
+      "Natapong Nitarach"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Correlated errors limit the effective sample size when using majority voting over multiple LLM attempts for mathematical reasoning.",
+      "evidence": "Majority voting over multiple LLM attempts improves mathematical reasoning, but correlated errors limit the effective sample size.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The effectiveness of assigning structurally different reasoning strategies (Diverse Prompt Mixer) to decorrelate errors among LLM voters.",
+      "evidence": "The natural fix: assign structurally different reasoning strategies to different voters to decorrelate errors.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 112.47,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.236,
+    "context_similarity": 0.8931,
+    "avg_confidence": 0.75,
+    "problem_count": 2
+  }
+}

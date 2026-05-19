@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29219v1.pdf",
+    "title": "Paper Title (use style: paper title)",
+    "authors": [
+      "IEEE"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The Deaf and Hard-of-Hearing (DHH) community in Syria faces substantial challenges in accessing local news.",
+      "evidence": "The Deaf and Hard-of-Hearing (DHH) community in Syria faces substantial challenges in accessing local news. A study in 2021 [1] estimates that approximately 8% of Syrians over the age of 17 suffer from partial or complete hearing loss. As the majority of local news is delivered in spoken Arabic, DHH individuals are often excluded unless captions are provided.",
+      "section": "I. The Deaf and Hard-of-Hearing (DHH) community in Syria faces substantial challenges in accessing local news.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "There is no publicly available dataset for Syrian Arabic Sign Language (SyArSL).",
+      "evidence": "Currently, there is no publicly available dataset for Syrian Arabic Sign Language (SyArSL). To overcome this gap, we introduce SyriSign, a dataset comprising 1500 video samples across 150 unique lexical signs, designed for text-to-SyArSL translation tasks.",
+      "section": "I. Currently, there is no publicly available dataset for Syrian Arabic Sign Language (SyArSL).",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Professional SyArSL interpreters remain critically scarce, with only 10 officially registered sworn interpreters in Syria.",
+      "evidence": "Furthermore, digital platforms rarely provide content in SyArSL, forcing deaf Syrians to rely on limited and inconsistently provided news or completely lose their rightful access to local news. Moreover, this challenge is compounded by the fact that many members of the community do not achieve full proficiency in written Arabic. Professional SyArSL interpreters remain critically scarce, with only 10 officially registered sworn interpreters in Syria.",
+      "section": "I. Professional SyArSL interpreters remain critically scarce, with only 10 officially registered sworn interpreters in Syria.",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "There is a need for a publicly available benchmark for SyArSL translation.",
+      "evidence": "We will release SyriSign publicly, hoping it serves as an initial benchmark.",
+      "section": "I. We will release SyriSign publicly, hoping it serves as an initial benchmark.",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.6
+    },
+    {
+      "problem": "There is a need to evaluate the translation approaches for SyArSL.",
+      "evidence": "Moreover, we investigate three distinct approaches to Arabic text-to-SyArSL translation, evaluating the feasibility, strengths, and limitations of various state-of-the-art architectures.",
+      "section": "I. Moreover, we investigate three distinct approaches to Arabic text-to-SyArSL translation, evaluating the feasibility, strengths, and limitations of various state-of-the-art architectures.",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "There is a need to scale the dataset to include more signers and incorporate full facial and hand features.",
+      "evidence": "Future work will focus on scaling the dataset to include more signers and shifting to a sentence-level recording, incorporating full facial and hand features to capture full linguistic features.",
+      "section": "I. Future work will focus on scaling the dataset to include more signers and shifting to a sentence-level recording, incorporating full facial and hand features to capture full linguistic features.",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 60.14,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0304,
+    "context_similarity": 0.8672,
+    "avg_confidence": 0.6917,
+    "problem_count": 6
+  }
+}

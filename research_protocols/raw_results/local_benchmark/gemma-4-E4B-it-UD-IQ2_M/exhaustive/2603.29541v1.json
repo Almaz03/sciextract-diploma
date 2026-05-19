@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29541v1.pdf",
+    "title": "Can LLM Agents Identify Spoken Dialects like a Linguist?",
+    "authors": [
+      "Tobias Bystrich; Lukas Hamm; Maria Hassan; Lea Fischbach; Lucie Flek; Akbar Karimi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is investigating the capability of Large Language Models (LLMs) to classify dialects of Swiss German when provided with phonetic transcriptions, and comparing this capability against human linguists.",
+      "evidence": "In this paper, we investigate whether LLMs can identify Swiss German dialects when provided with automatic phonetic transcriptions of dialectal speech as textual input. Specifically, we ask: Can LLMs and LLM agents use phonetic patterns to infer dialect identity, and how does this capability compare to that of human linguists?",
+      "section": "1.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary challenge is the comparison between LLM performance and models like HuBERT, which are designed for audio data, highlighting the need to evaluate the agentic system against non-LLM baselines.",
+      "evidence": "In this work, we explore the ability of large language models (LLMs) as agents in understanding the dialects and whether they can show comparable performance to models such as HuBERT in dialect classification.",
+      "section": "1.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A background challenge is the scarcity of labeled dialectal speech, which makes audio dialect classification a difficult task for most languages, including Swiss German.",
+      "evidence": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+      "section": "1.",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary challenge is the limitation of current systems needing more supervision to achieve human-level capabilities, indicating a gap in the current state-of-the-art performance.",
+      "evidence": "However, given the difficulty of the task and the quality of the ASR models, it would need more supervision to show human-level capabilities.",
+      "section": "1.",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 106.01,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1645,
+    "context_similarity": 0.7968,
+    "avg_confidence": 0.7375,
+    "problem_count": 4
+  }
+}

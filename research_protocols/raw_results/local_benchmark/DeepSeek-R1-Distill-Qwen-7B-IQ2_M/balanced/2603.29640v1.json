@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29640v1.pdf",
+    "title": "ASI-Evolve: AI Accelerates AI",
+    "authors": [
+      "Weixian Xu; Tiantian Mi; Yixiu Liu; Yang Nan; Zhimeng Zhou; Lyumanshan Ye; Lin Zhang; Yu Qiao; Pengfei Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem addressed is how AI can accelerate its own development beyond human-designed systems. The authors present ASI-EVOLVE as a framework that enables AI to close research loops through a learn–design–experiment–analyze cycle.",
+      "evidence": "While recent agentic systems have shown strong performance on well-scoped tasks with rapid feedback, it remains unclear whether they can tackle the costly, longhorizon, and weakly supervised research loops that drive real AI progress.",
+      "section": "2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The ASI-EVOLVE framework improves AI research by incorporating a cognition base that injects human priors and a dedicated analyzer that distills insights from experiments.",
+      "evidence": "ASI-EVOLVE augments standard evolutionary agents with two key components: a cognition base that injects accumulated human priors into each round of exploration, and a dedicated analyzer that distills complex experimental outcomes into reusable insights for future iterations.",
+      "section": "3",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The framework demonstrates significant generalization improvements across unseen drugs, proteins, and both, showing substantial gains in performance on cold-start scenarios.",
+      "evidence": "The results reveal substantial generalization improvements: +6.94 AUROC points for unseen drugs, +3.56 points for unseen proteins, and +4.36 points in the doubly-cold-start setting.",
+      "section": "3",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 55.75,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2546,
+    "context_similarity": 0.851,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

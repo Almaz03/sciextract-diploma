@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf",
+    "title": "ГГТУ",
+    "authors": [
+      "Пользователь"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The increasing volume of unstructured textual information necessitates powerful tools for analysis and classification across various fields (marketing, journalism, legal, etc.).",
+      "evidence": "В результате необходимы мощные инструменты для анализа и классификации текстов, которые могут быть применены в широком спектре областей, таких как маркетинг, журналистика, научные исследования, правоохранительные органы и т. д. [1].",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The core objective of the paper is to investigate the application of Transformer architectures to solve the problem of classifying unstructured textual information.",
+      "evidence": "Целью данной статьи является исследование применения трансформеров для классификации неструктурированной текстовой информации.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 81.9,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2382,
+    "context_similarity": 0.263,
+    "avg_confidence": 0.8,
+    "problem_count": 2
+  }
+}

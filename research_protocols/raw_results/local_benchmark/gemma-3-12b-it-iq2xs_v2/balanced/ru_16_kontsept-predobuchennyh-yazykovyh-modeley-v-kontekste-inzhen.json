@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen.pdf",
+    "title": "",
+    "authors": [
+      "-"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Understanding the nature and content of implicit knowledge within pre-trained language models.",
+      "evidence": "Автором обосновывает актуальность вопроса о содержании в предобученных языковых моделях имплицитных, интернализированных знаний, извлеченных из текстовых корпусов.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Exploring methods for augmenting language models with external knowledge to improve their performance.",
+      "evidence": "Автор рассматриваются новейшие исследования на темы аугментации языковых моделей внешними знаниями.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Investigating the use of pre-trained language models as knowledge bases.",
+      "evidence": "Автором рассмотрен ряд новейших исследований, связанных с вопросом применения языковых моделей в качестве баз знаний.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 65.73,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0661,
+    "context_similarity": 0.6801,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

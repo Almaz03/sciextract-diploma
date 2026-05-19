@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29654v1.pdf",
+    "title": "Concept frustration: Aligning human concepts and machine representations",
+    "authors": [
+      "Enrico Parisini; Christopher J. Soelistyo; Ahab Isaac; Alessandro Barp; Christopher R. S. Banerji"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research addresses the challenge of identifying and resolving incomplete concept ontologies in concept bottleneck models (CBMs) to improve both performance and interpretability.",
+      "evidence": "We identify a phenomenon we term concept frustration, in which information that is predictive of the task but absent from the supervised concept set induces contradictions between known concepts, revealing that the ontology is incomplete.",
+      "section": "Here we introduce a diagnostic framework for incomplete concept ontologies that addresses limitations of prior work.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 12.98,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0489,
+    "context_similarity": 0.7221,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28537v2.pdf",
+    "title": "Training data generation for context-dependent rubric-based short answer grading",
+    "authors": [
+      "Pavel Šindelář; Dávid Slivka; Christopher Bouma; Filip Prášil; Ondřej Bojar"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "{'problem': 'The paper addresses the challenge of creating training data for automatic grading of student answers, particularly in domains where access to high-quality data is restricted due to privacy regulations and intellectual property protections.', 'evidence': 'Access to high-quality domain-specific data is commonly one of the biggest obstacles in natural language research.', 'section': '1', 'type': 'primary'}",
+      "id": 1,
+      "confidence": 0.65,
+      "evidence": "",
+      "section": "unknown",
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 19.41,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.072,
+    "context_similarity": 0.7071,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

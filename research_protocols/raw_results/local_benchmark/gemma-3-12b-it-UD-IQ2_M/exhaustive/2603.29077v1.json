@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29077v1.pdf",
+    "title": "Dual Perspectives in Emotion Attribution: A Generator-Interpreter Framework for Cross-Cultural Analysis of Emotion in LLMs",
+    "authors": [
+      "Aizirek Turdubaeva; Uichin Lee"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Prior work on emotion attribution has focused mainly on interpretation, overlooking the cultural background of emotion generators.",
+      "evidence": "However, prior work on emotion attribution has focused mainly on interpretation, overlooking the cultural background of emotion generators.",
+      "section": "1",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "This assumption of universality neglects variation in how emotions are expressed and perceived across nations.",
+      "evidence": "This assumption of universality neglects variation in how emotions are expressed and perceived across nations.",
+      "section": "1",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To address this gap, we propose a GeneratorInterpreter framework that captures dual perspectives of emotion attribution by considering both expression and interpretation.",
+      "evidence": "To address this gap, we propose a GeneratorInterpreter framework that captures dual perspectives of emotion attribution by considering both expression and interpretation.",
+      "section": "1",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Despite longstanding research in emotion analysis, most existing studies examined only the interpreter’s side—how a model or person interprets emotions in text.",
+      "evidence": "Despite longstanding research in emotion analysis, most existing studies examined only the interpreter’s side—how a model or person interprets emotions in text.",
+      "section": "4",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To the best of our knowledge, no systematic study has examined Generator x Interpreter country pairings on emotion attribution.",
+      "evidence": "To the best of our knowledge, no systematic study has examined Generator x Interpreter country pairings on emotion attribution.",
+      "section": "5",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The ISEAR dataset covers only seven basic emotion categories based on Ekman’s theory, which may fail to capture fine-grained, nuanced emotion categories.",
+      "evidence": "The ISEAR dataset covers only seven basic emotion categories based on Ekman’s theory (Ekman and Friesen, 1969), which may fail to capture finegrained, nuanced emotion categories.",
+      "section": "7",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Future research should investigate multilingual prompts and datasets with diverse persona settings, such as gender and religion, to better disentangle cultural variation from translation effects.",
+      "evidence": "Future research should investigate multilingual prompts and datasets with diverse persona settings, such as gender and religion (Plaza-del Arco et al., 2024c), to better disentangle cultural variation from translation effects.",
+      "section": "7",
+      "type": "background",
+      "id": 7,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 99.85,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0056,
+    "context_similarity": 0.9932,
+    "avg_confidence": 0.6714,
+    "problem_count": 7
+  }
+}

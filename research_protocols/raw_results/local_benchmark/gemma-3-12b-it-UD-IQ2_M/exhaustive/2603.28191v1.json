@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28191v1.pdf",
+    "title": "DongYuan: An LLM-Based Framework for Integrative Chinese and Western Medicine Spleen-Stomach Disorders Diagnosis",
+    "authors": [
+      "Hua Li; Yingying Li; Xiaobin Feng; Xinyi Fu; Lifeng Dong; Qingfeng Yang; Yanzhe Chen; Xiaoju Feng; Zhidong Cao; Jianbin Guo; Yanru Du"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of high-quality data for integrative Chinese and Western medicine (ICWM) applications, specifically for spleen-stomach disorders.",
+      "evidence": "While large language models (LLMs) offer new potential for medical applications, they face... a lack of high-quality data...",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The absence of models capable of effectively integrating the reasoning logic of traditional Chinese medicine (TCM) syndrome differentiation with that of Western medical (WM) disease diagnosis.",
+      "evidence": "the absence of models capable of effectively integrating the reasoning logic of traditional Chinese medicine (TCM) syndrome differentiation with that of Western medical (WM) disease diagnosis",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The shortage of a standardized evaluation benchmark for ICWM diagnosis.",
+      "evidence": "the shortage of a standardized evaluation benchmark.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Spleen-stomach disorders present sustained challenges to the clinical management.",
+      "evidence": " Collectively, these epidemiological trends present sustained challenges to the clinical management of spleen-stomach disorders.",
+      "section": "Background",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "SSDF-Core currently relies solely on text input and does not incorporate multimodal data that are valuable in ICWM diagnosis.",
+      "evidence": "Methodologically, SSDF-Core currently relies solely on text input and does not incorporate multimodal data that are valuable in ICWM diagnosis.",
+      "section": "Limitations",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The computational overhead and interoperability with hospital information systems pose implementation challenges.",
+      "evidence": "In practical deployment, its computational overhead and interoperability with hospital information systems pose implementation challenges.",
+      "section": "Limitations",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 68.25,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0138,
+    "context_similarity": 0.8984,
+    "avg_confidence": 0.7083,
+    "problem_count": 6
+  }
+}

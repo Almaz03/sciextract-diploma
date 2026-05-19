@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28537v2.pdf",
+    "title": "Training data generation for context-dependent rubric-based short answer grading",
+    "authors": [
+      "Pavel Šindelář; Dávid Slivka; Christopher Bouma; Filip Prášil; Ondřej Bojar"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is the lack of access to high-quality, domain-specific data, which is often restricted by privacy regulations and intellectual property protections. This lack of data restricts research to specific institutions and limits reproducibility.",
+      "evidence": "Access to high-quality domain-specific data is commonly one of the biggest obstacles in natural language research, especially for under-explored tasks. ... certain potentially highly scientifically valuable tasks and domains are heavily restricted due to privacy regulations and intellectual property protections. The lack of access to these data restricts the research on it to specific institutions, and also limits the reproducibility of such research.",
+      "section": "1.",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary challenge is the difficulty of training robust evaluators for short open-ended answers because available datasets are often limited to a single domain, contain only correct answers, or lack grading rubrics, leading to grading ambiguity.",
+      "evidence": "Most openly available datasets fail to meet our criteria. They are typically restricted to a single domain, contain only correct answers, or lack grading rubrics.",
+      "section": "1.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The core problem addressed is the need to create a large-scale training dataset using only a small, confidential reference dataset while maintaining confidentiality. This requires generating open proxy datasets that are sufficiently similar to the original data.",
+      "evidence": "In this work, we explore a small number of methods for creating a large-scale training dataset using only a relatively small confidential dataset as a reference, leveraging a set of very simple derived text formats to preserve confidentiality. ... To address these issues and stay within the bounds of our non-disclosure agreement, we decided to use the confidential data to generate an open proxy dataset to be used instead.",
+      "section": "1.",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 98.86,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1593,
+    "context_similarity": 0.7733,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

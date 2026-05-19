@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "There is a need for more nuanced evaluation of subjectivity in NLP models, particularly concerning the distinction between polyphony and ambiguity. This distinction is crucial for effective evaluation, but current research efforts do not adequately address it.",
+      "evidence": "Additionally, current research efforts do not touch on our seventh desideratum: Express, nor the interplay between different desiderata.",
+      "section": "Conclusion",
+      "type": "primary",
+      "marker": "has overlooked",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 22.14,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0953,
+    "context_similarity": 0.8786,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

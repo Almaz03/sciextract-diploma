@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+    "title": "3509",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is determining the measure of semantic similarity between natural language sentences, which is crucial for fully utilizing the semantic resources of text.",
+      "evidence": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости [2].",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary challenge is overcoming the inherent limitations of BERT models, such as the loss of information regarding relationships between masked words and the reliance on potentially flawed heuristics due to data selection.",
+      "evidence": "BERT является автоэнкодером, что обуславливает недостатки модели, в том числе индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами [12]. ... исследования показали, что после обучения данная система ориентируется в том числе на ложные эвристики, которые обусловлены неудачным подбором данных в используемых датасетах [13].",
+      "section": "Paragraph 12 and 14",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 102.22,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2125,
+    "context_similarity": 0.6966,
+    "avg_confidence": 0.725,
+    "problem_count": 2
+  }
+}

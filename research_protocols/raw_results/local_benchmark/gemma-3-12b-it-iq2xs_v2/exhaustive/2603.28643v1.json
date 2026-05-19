@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28643v1.pdf",
+    "title": "The Ultimate Tutorial for AI-driven Scale Development in Generative Psychometrics: Releasing AIGENIE from its Bottle",
+    "authors": [
+      "Lara Russell-Lasalandra; Hudson Golino; Luis Eduardo Garrido; Alexander P. Christensen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The development of psychological scales traditionally requires expert involvement, iterative revision, and large-scale pilot testing. This work aims to automate the early stages of this process.",
+      "evidence": "Psychological scale development has traditionally required extensive expert involvement, iterative revision, and large-scale pilot testing before psychometric evaluation can begin.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The challenge is to streamline the process of scale development, reducing the time and financial burden of creating new measurement tools.",
+      "evidence": "Users can build a scale from scratch or refine an existing item pool, offering a flexible entry point into the emerging field of Generative Psychometrics.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need to evaluate and assess language algorithmically.",
+      "evidence": "This package serves an emerging research domain called Generative Psychometrics Garrido et al., 2025; Russell-Lasalandra et al., 2024; Russell-Lasalandra and Golino, 2026, in which language itself is treated as a resource that can be evaluated and assessed algorithmically.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The need to develop a method for structural validation of items in silico.",
+      "evidence": "This approach substantially reduces the resource barriers that have long characterized measurement development.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 61.94,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0488,
+    "context_similarity": 0.7189,
+    "avg_confidence": 0.7625,
+    "problem_count": 4
+  }
+}

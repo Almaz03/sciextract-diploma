@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29288v1.pdf",
+    "title": "Sima AIunty: Caste Audit in LLM-Driven Matchmaking",
+    "authors": [
+      "Atharva Naik; Shounok Kar; Varnika Sharma; Ashwin Rajadesingan; Koustuv Saha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How might AI and algorithmic evaluators reproduce or reconfigure inherited social hierarchies when assessing relational compatibility?",
+      "evidence": "Popular portrayals of matchmaking, such as Netflix’s Indian Matchmaking, foreground how partner selection is often evaluated through criteria such as family background, cultural fit, and social acceptability. These portrayals reflect a broader reality: matchmaking is not merely a matter of individual preference, but a socially embedded process shaped by cultural norms, relational expectations, and historical hierarchies.",
+      "section": "arXiv:2603.29288v1 [cs.CY] 31 Mar 2026",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How do LLMs perform comparative social evaluation across caste categories in relational domains such as marriage?",
+      "evidence": "First, little is known about how LLMs perform comparative social evaluation across caste categories in relational domains such as marriage.",
+      "section": "arXiv:2603.29288v1 [cs.CY] 31 Mar 2026",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "What forms of caste-based and hierarchical bias emerge in LLM-mediated matchmaking evaluations?",
+      "evidence": "In this paper, we address these gaps by examining caste-based bias in LLM-mediated matchmaking evaluations. Our audit framework enables systematic comparison of model judgments under controlled variations of caste and income, allowing us to isolate how social hierarchy is encoded in LLM outputs.",
+      "section": "arXiv:2603.29288v1 [cs.CY] 31 Mar 2026",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How do LLMs assess matrimonial profiles under systematic variations of caste and income?",
+      "evidence": "We adopted a controlled experimental design based on real-world matrimonial profiles sourced from Shaadi.com. We systematically varied caste identity across five major caste categories—Brahmin, Kshatriya, Vaishya, Shudra, and Dalit—and income across five brackets, and evaluate five state-of-the-art LLMs (GPT, Gemini, Llama, Qwen, and BharatGPT).",
+      "section": "arXiv:2603.29288v1 [cs.CY] 31 Mar 2026",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How do LLMs reflect and reinforce social norms surrounding desirability, legitimacy, and compatibility?",
+      "evidence": "In societies shaped by long-standing systems of social stratification, these norms are inseparable from historical hierarchies. In India and across the South Asian diaspora, caste remains a central organizing axis of marriage, kinship, and social mobility, continuing to influence partner selection even in digital and ostensibly merit-based environments.",
+      "section": "arXiv:2603.29288v1 [cs.CY] 31 Mar 2026",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How do LLMs structure social evaluation in culturally grounded settings?",
+      "evidence": "While prior work on algorithmic bias has focused extensively on formal decision-making contexts such as hiring, credit, and criminal justice, comparatively less attention has been paid to how AI systems structure social evaluation in culturally grounded settings.",
+      "section": "arXiv:2603.29288v1 [cs.CY] 31 Mar 2026",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 63.06,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0211,
+    "context_similarity": 0.8227,
+    "avg_confidence": 0.6667,
+    "problem_count": 6
+  }
+}

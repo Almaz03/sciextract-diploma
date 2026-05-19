@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se.pdf",
+    "title": "№6(9) 2017",
+    "authors": [
+      "пользователь Microsoft Office"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Developing a classifier to categorize incoming messages for use in a chatbot.",
+      "evidence": "Цель данной работы ― построить модель (классификатор) с помощью сверточных нейронных сетей для определения типа новых сообщений, которые пользователь посылает чатботу.",
+      "section": "Цель данной работы",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Classifying text, specifically determining the category of messages in a chatbot context.",
+      "evidence": "Классификация текста применяется в решении многих практических задач, таких как фильтрация документов, распознавание спама, классификация новостей и т. д.",
+      "section": "Цель данной работы",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Comparing the performance of different classification methods (CNN, LSTM, SVM) and demonstrating the effectiveness of CNNs in this context.",
+      "evidence": "Так как создание чатбота связано с обработкой большой количества текстов, применение сверточных нейронных сетей будет эффективнее с точки зрения вычислительной сложности, чем LSTM.",
+      "section": "Результаты",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 48.0,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0491,
+    "context_similarity": 0.378,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

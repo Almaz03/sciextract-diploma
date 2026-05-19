@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29373v1.pdf",
+    "title": "Beyond Idealized Patients: Evaluating LLMs under Challenging Patient Behaviors in Medical Consultations",
+    "authors": [
+      "Yahan Li; Xinyi Jie; Wanjia Ruan; Xubei Zhang; Huaijie Zhu; Yicheng Gao; Chaohao Du; Ruishan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The study addresses the gap in evaluating large language models (LLMs) in medical consultation settings, where existing evaluations assume idealized patient inputs, and the central challenge is to understand how LLMs respond to challenging patient behaviors that complicate safe clinical reasoning.",
+      "evidence": "However, most existing evaluations of medical LLMs emphasize idealized settings - such as well-posed questions or diagnosis-style correctness under clean inputs (Hua et al., 2025; Shah et al., 2019). This leaves a gap: we have limited visibility into LLMs’ performance given imperfect patient inputs that arise in real medical conversations, and whether they are able to respond with the clarification, verification, and de-escalation in such cases.",
+      "section": "high-stakes setting",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 19.22,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0626,
+    "context_similarity": 0.8104,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

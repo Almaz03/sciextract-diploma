@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28765v1.pdf",
+    "title": "Adaptive Block-Scaled Data Types",
+    "authors": [
+      "Jack Cook; Hyemin S. Lee; Kathryn Le; Junxian Guo; Giovanni Traverso; Anantha P. Chandrakasan; Song Han"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing 4-bit quantization formats suffer from error distribution and lack the necessary precision to deliver promised performance gains due to the limitations of 4 bits per parameter.",
+      "evidence": "it remains unclear whether existing formats will be able to deliver these promises due to the lack of precision available when limited to 4 bits per parameter.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Designing new Adaptive Block-Scaled Data Types that can adapt to the distribution of their input values to reduce quantization error.",
+      "evidence": "we leverage this insight to design new Adaptive Block-Scaled Data Types that can adapt to the distribution of their input values.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Demonstrating that the proposed data type can be implemented efficiently in next-generation hardware accelerators.",
+      "evidence": "We additionally design and evaluate an IF4 Multiply-Accumulate (MAC) unit to demonstrate that IF4 can be implemented efficiently in next-generation hardware accelerators.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 100.65,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2108,
+    "context_similarity": 0.8384,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

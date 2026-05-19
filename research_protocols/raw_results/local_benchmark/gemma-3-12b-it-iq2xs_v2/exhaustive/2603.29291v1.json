@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29291v1.pdf",
+    "title": "MELT: Improve Composed Image Retrieval via the Modification Frequentation-Rarity Balance Network",
+    "authors": [
+      "Guozhi Qiu; Zhiwei Chen; Zixu Li; Qinlei Huang; Zhiheng Fu; Xuemeng Song; Yupeng Hu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The challenge of frequency bias leading to rare sample neglect in Composed Image Retrieval.",
+      "evidence": "Frequency bias induces rare sample neglect.",
+      "section": "6",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.55
+    },
+    {
+      "problem": "Addressing the limitations of existing CIR methods, specifically frequency bias leading to rare sample neglect and susceptibility to interference from hard negative samples.",
+      "evidence": "To address these limitations, we are confronted with two challenges: asymmetric rare semantic localization and robust similarity estimation under hard negative samples.",
+      "section": "6",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The challenge of asymmetric rare semantic localization in multimodal queries.",
+      "evidence": "Asymmetric rare semantic localization.",
+      "section": "6",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.55
+    },
+    {
+      "problem": "The challenge of robust similarity estimation under hard negative samples.",
+      "evidence": "robust similarity estimation under hard negative samples.",
+      "section": "6",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The primary challenge is to precisely localize and amplify infrequent yet critical image tokens during cross-modal interaction.",
+      "evidence": "Crucially, rare semantics affecting high-precision regions often reside in minimal image areas that easily overwhelmed by high-frequency backgrounds.",
+      "section": "6",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 52.49,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0485,
+    "context_similarity": 0.86,
+    "avg_confidence": 0.65,
+    "problem_count": 5
+  }
+}

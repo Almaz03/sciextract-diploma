@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29410v1.pdf",
+    "title": "AGFT: Alignment-Guided Fine-Tuning for Zero-Shot Adversarial Robustness of Vision-Language Models",
+    "authors": [
+      "Yubo Cui; Xianchao Guan; Zijun Xiong; Zheng Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How can we enhance the zero-shot adversarial robustness of pre-trained vision-language models while preserving their cross-modal alignment and visual-textual correspondence?",
+      "evidence": "In this paper, we propose AGFT, a novel alignment-guided adversarial fine-tuning framework designed to enhance the zero-shot adversarial robustness of vision-language models.",
+      "section": "introduction and methodology",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 10.17,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0311,
+    "context_similarity": 0.811,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

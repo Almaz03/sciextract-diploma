@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29661v1.pdf",
+    "title": "Agenda-based Narrative Extraction: Steering Pathfinding Algorithms with Large Language Models",
+    "authors": [
+      "Brian Felipe Keith-Norambuena; Carolina Inés Rojas-Córdova; Claudio Juvenal Meneses-Villegas; Elizabeth Johanna Lam-Esquenazi; Angélica María Flores-Bustos; Ignacio Alejandro Molina-Villablanca; Joshua Emanuel Leyton-Vallejos"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the trade-off between coherence and multi-storyline support in narrative extraction methods, which existing methods like Narrative Maps and Narrative Trails address at the cost of either individual path coherence or lack of multiple perspectives.",
+      "evidence": "Narrative extraction methods face a trade-off between coherence, interactivity, and multi-storyline support. Existing methods achieve high coherence through maximum capacity path optimization but provide no mechanism for user guidance or multiple perspectives.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The limitations of existing methods in handling this trade-off are addressed by introducing a new method that bridges this gap by integrating large language models into the Narrative Trails pathfinding process.",
+      "evidence": "We introduce agenda-based narrative extraction, a method that bridges the gap between the interactivity of Narrative Maps and the coherence of Narrative Trails by integrating large language models into the Narrative Trails pathfinding process.",
+      "section": "Methodology",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 63.62,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2412,
+    "context_similarity": 0.8357,
+    "avg_confidence": 0.825,
+    "problem_count": 2
+  }
+}

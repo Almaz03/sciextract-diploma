@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29678v1.pdf",
+    "title": "View-oriented Conversation Compiler for Agent Trace Analysis",
+    "authors": [
+      "Lvmin Zhang; Maneesh Agrawala"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the problem of how agent traces are represented and presented to LLMs for context learning, which has been largely overlooked as a trivial engineering detail despite the increasing complexity of modern traces.",
+      "evidence": "For simple user–assistant exchanges, these conventions may suffice. Contemporary traces, however, carry a different kind of complexity...The format of the messages themselves—how an agent trace is represented and presented to an LLM for analysis—has largely been treated as a trivial engineering detail...",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper investigates whether replacing raw JSONL agent traces with semantically annotated, structured views (VCC) improves context learning performance.",
+      "evidence": "Replacing only the reflector’s input format—from raw JSONL to VCC-compiled views—yields higher pass rates, lower token consumption, and more concise learned memory...",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The paper aims to extend the evaluation of VCC to other agent benchmarks and trajectory-learning methods.",
+      "evidence": "The current evaluation is limited to AppWorld; extending to other agent benchmarks...and to additional trajectory-learning methods remains an open direction.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 41.11,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0216,
+    "context_similarity": 0.7012,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

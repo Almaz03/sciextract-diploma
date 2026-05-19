@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya.pdf",
+    "title": "Самигулин Т.Р., Джурабаев А.Э.У. Анализ тональности текста методами",
+    "authors": [
+      "Светлана"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is determining the most effective methods for sentiment analysis in natural language processing.",
+      "evidence": "Анализ тональности текста – это подраздел обработки естественного языка (NLP) целью которого является классификация текста по тональности.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is comparing and contrasting traditional machine learning approaches with deep learning approaches for sentiment analysis.",
+      "evidence": "В настоящее время в основном используются следующие подходы для выявления эмоциональной окраски текста:",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Another secondary problem is evaluating the limitations of rule-based linguistic approaches to sentiment analysis, particularly concerning scalability and domain specificity.",
+      "evidence": "Основной недостаток данного подхода в большой сложности подготовки словарей, надо хорошо знать предметную область, для которой составляется словарь.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 38.8,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.048,
+    "context_similarity": 0.2933,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

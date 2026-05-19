@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_02_metody-glubokogo-obucheniya-dlya-obrabotki-tekstov-na-estest.pdf",
+    "title": "Секция систем автоматического управления",
+    "authors": [
+      "Алексей-Наталия"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is developing algorithms for learning from precedents to recover an implicit dependency between objects and answers, enabling accurate classification for any possible input object.",
+      "evidence": "Имеется множество объектов и множество возможных ответов. Существует некоторая зависимость между ответами и объектами, но она неизвестна. Известна только конечная совокупность прецедентов – пар «объект/ответ», называемая обучающей выборкой. На основе этих данных требуется восстановить неявную зависимость, то есть построить алгоритм, способный для любого возможного входного объекта выдать достаточно точный классифицирующий ответ.",
+      "section": "Общая постановка задачи обучения по прецедентам",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem involves the ability of the learning system to generalize, providing an adequate response to data that goes beyond the available training sample.",
+      "evidence": "Важной особенностью при этом является способность обучаемой системы к обобщению, то есть к адекватному отклику на данные, выходящие за пределы имеющейся обучающей выборки.",
+      "section": "Общая постановка задачи обучения по прецедентам",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 58.3,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0658,
+    "context_similarity": 0.4182,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_05_metody-izvlecheniya-informatsii-iz-teksta.pdf",
+    "title": "ВЕС ТНИ К П ЕР МСК О ГО  У НИ ВЕР СИ Т ЕТ А",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of building knowledge bases from unstructured text, specifically highlighting unsolved problems in information extraction.",
+      "evidence": "Извлечение информации является ключевым этапом в построении сложных систем информационного поиска, в т.ч. вопросноответных системах. Несмотря на разнообразие существующих методов извлечения информации из неструктурированных данных, а именно текстовых корпусов, до сих пор не решены ключевые проблемы информационного поиска, связанные с автоматическим построением баз знаний.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The paper identifies the problem of identifying named entities, which are rare even in large corpora.",
+      "evidence": "Проблема извлечения именованных сущностей связана, прежде всего, с тем, что даже в большом корпусе они встречаются редко.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper highlights the difficulty of managing the open nature of named entity classes, where new entities can appear quickly but require significant time to register.",
+      "evidence": "Вторая трудность заключается в открытости класса. Если крупные географические объекты относительно полно покрываются газетирами, то другие именованные сущности достаточно быстро могут появиться в корпусе, однако их регистрация в списках требует значительного времени.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The paper addresses the problem of resolving ambiguity, particularly in relation to named entities.",
+      "evidence": "Третья проблема сводится к проблеме снятия омонимии.",
+      "section": "...",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper focuses on the challenge of extracting temporally localized facts, particularly when temporal boundaries are vaguely defined.",
+      "evidence": "Большинство фактов локализовано во времени. Проблема стоит в автоматическом определении этих временных границ.",
+      "section": "...",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper notes that existing methods for evaluating information extraction systems rely on comparing with manually annotated corpora, and these methods need improvement.",
+      "evidence": "Методы оценки систем извлечения информации также нуждаются в доработке, т.к. опираются на сравнение с эталонной разметкой корпуса.",
+      "section": "...",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 81.29,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0413,
+    "context_similarity": 0.3123,
+    "avg_confidence": 0.725,
+    "problem_count": 6
+  }
+}

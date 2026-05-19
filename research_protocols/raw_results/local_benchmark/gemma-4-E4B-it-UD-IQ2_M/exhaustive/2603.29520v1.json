@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29520v1.pdf",
+    "title": "TrafficMoE: Heterogeneity-aware Mixture of Experts for Encrypted Traffic Classification",
+    "authors": [
+      "Qing He; Xiaowei Fu; Lei Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The core challenge of encrypted traffic classification is the severe degradation of traditional traffic analysis techniques when encryption technologies are adopted, making encrypted traffic classification a critical yet challenging problem.",
+      "evidence": "In particular, the widespread adoption of encryption technologies (e.g., TLS) and anonymization mechanisms (e.g., VPNs) has significantly challenged traditional traffic analysis techniques, making encrypted traffic classification a critical yet challenging problem.",
+      "section": "network security.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing modeling approaches are inherently flawed because they rely on static and homogeneous pipelines, which inevitably entangles raw protocol signals with stochastic encryption noise, thereby degrading fine-grained discriminative features.",
+      "evidence": "Most existing frameworks rely on static and homogeneous pipelines that apply uniform parameter sharing and static fusion strategies across all inputs. This “one-size-fits-all” static design is inherently flawed: by forcing structured headers and randomized payloads into a unified processing pipeline, it inevitably entangles the raw protocol signals with stochastic encryption noise, thereby degrading the fine-grained discriminative features.",
+      "section": "network security.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The inability of current models to decouple the deterministic syntax of headers from the stochastic patterns of payloads, leading to a misalignment in inductive bias when using uniform processing mechanisms.",
+      "evidence": "Specifically, uniform mechanisms inherently conflate protocol logic with random encryption noise, thereby diminishing the model’s sensitivity to fine-grained features. ... A typical flow comprises two distinct modalities: headers, which encapsulate deterministic protocol logic, and encrypted payloads, which exhibit high-entropy and stochastic characteristics.",
+      "section": "network security.",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 94.87,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.22,
+    "context_similarity": 0.8415,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

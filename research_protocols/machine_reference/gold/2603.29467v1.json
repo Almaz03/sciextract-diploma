@@ -1,0 +1,87 @@
+{
+  "problems": [
+    {
+      "problem": "Ограниченные мультиязычные возможности открытых VLLM-моделей, оставляющие ~75% мирового населения без доступа к преимуществам этих технологий",
+      "evidence": "as early LLM development focused primarily on the English language, the derived VLLMs also tended to possess limited multilingual capabilities. Consequently, the benefiting audience has been restricted to English speakers, leaving approximately 75% of the global population unable to benefit from advancements in these powerful open-source VLLMs.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Острая нехватка высококачественных мультиязычных мультимодальных данных для обучения VLLM, и практически полное отсутствие параллельных мультиязычных мультимодальных датасетов",
+      "evidence": "While data for both stages are readily available for English, high-quality multilingual multimodal data is scarce, and parallel multilingual multimodal datasets are virtually nonexistent.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Переведённые данные не охватывают культурные и лингвистические нюансы, присущие нативно собранным датасетам, что ведёт к субоптимальному качеству мультиязычных VLLM",
+      "evidence": "translated data does not account for the cultural and linguistic nuances that manifest only in natively collected datasets. As a result, relying solely on translation can result in sub-optimal multilingual VLLMs.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Существующие мультиязычные VLLM (в частности, PALO) демонстрируют слабую производительность на задачах визуального рассуждения и прямых вопросно-ответных задачах из-за ограниченного размера и разнообразия обучающих датасетов",
+      "evidence": "Although PALO showed promising visual understanding, it performed poorly on visual reasoning benchmarks. We observed that PALO models excelled at lengthy descriptions but failed at direct question answering. In this paper, we show that this issue stems from the limited size of the PALO dataset.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Большинство современных мультиязычных LLM и VLLM не создавались с мультиязычностью как основной целью, что приводит к ограниченному охвату языков",
+      "evidence": "many of these models were not developed with multilinguality as their core objective, leading to limitations in language coverage.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие стандартизированного мультиязычного бенчмарка для оценки способностей VLLM к визуальному рассуждению на нескольких языках",
+      "evidence": "We utilized NLLB to translate the MMMU benchmark, which is designed to evaluate the reasoning capabilities of VLLMs... We validated the quality of our translation via evaluation before and after back-translation.",
+      "section": "Datasets / Section 3.3",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Неравномерное качество машинного перевода между высокоресурсными и низкоресурсными языками, что создаёт диспропорцию в качестве обучающих данных",
+      "evidence": "Translation quality varies, with high-resource languages (e.g., Spanish, French) benefiting from better translations compared to lower-resource languages (e.g., Bengali, Urdu).",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Ограниченный охват языков мира существующими мультиязычными VLLM — даже при поддержке 11 языков покрывается лишь малая доля языкового разнообразия человечества",
+      "evidence": "While our model was finetuned on 11 languages, this covers only a fraction of the world's languages.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Существующие метрики оценки не позволяют всесторонне измерить кросс-культурное понимание при визуальном рассуждении",
+      "evidence": "Our metrics may not comprehensively assess all aspects of cross-cultural understanding in visual reasoning.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Унаследованные предвзятости и ограничения предобученных LLM, которые переносятся в мультиязычные VLLM",
+      "evidence": "Reliance on pretrained LLMs inherits the biases and limitations inherent in the base models.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.85
+    },
+    {
+      "problem": "Отсутствие эффективного механизма мультиязычного выравнивания (alignment) в рамках архитектуры VLLM без деградации производительности на английском языке",
+      "evidence": "We show that translated data improves the model's multilingual performance without any notable degradation in English performance... we leverage parallel text corpora used for training machine translation models, as well as multilingual non-parallel text-only data, to improve the multilingual alignment of our models.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.92
+    }
+  ],
+  "paper": "2603.29467v1",
+  "title": "M-MiniGPT4: Multilingual VLLM Alignment via Translated Data",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 609.84,
+  "timestamp": "2026-04-12T01:31:33",
+  "authors": "Seung Hun Han, Youssef Mohamed, Mohamed Elhoseiny"
+}

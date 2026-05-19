@@ -1,0 +1,150 @@
+{
+  "problems": [
+    {
+      "problem": "Неприменимость когнитивных движков структурного маппинга к неструктурированным нарративным текстам без предварительного извлечения сущностей",
+      "evidence": "cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Чувствительность LLM к формату промпта и степени поверхностного сходства между нарративами при выполнении аналогического рассуждения",
+      "evidence": "LLMs' performance is sensitive to prompt format and the degree of surface similarity between narratives",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Неспособность существующих когнитивных фреймворков (SMT/SME) напрямую обрабатывать неструктурированные нарративные данные",
+      "evidence": "A common limitation of these cognitive engines is their inability to process unstructured texts, such as narratives, directly.",
+      "section": "Related Work — 2.1",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие единого концептуального и вычислительного метода абстрагирования поверхностных форм при сохранении структуры нарратива",
+      "evidence": "we note the lack of a unified conceptual and computational method for abstracting surface forms while preserving narrative structure",
+      "section": "Related Work — 2.3",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Низкая производительность LLM на «дальних» аналогиях (far analogies) с низким поверхностным сходством между нарративами",
+      "evidence": "Analogies between narratives, as in Figure 1, have only recently gained interest in AI and NLP, revealing human-level performance on near analogies (high surface similarity), but low, and often below-random, performance on far analogies (across two domains with low surface similarity)",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Неисследованность взаимосвязи между LLM и фреймворками структурного маппинга с точки зрения их совместимости и интеграции",
+      "evidence": "the relationship between LLMs and structural mapping frameworks, both in terms of complementarity and integration, has not yet been systematically explored, as also noted in recent work",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Трудности LLM в захвате обобщённого значения единиц нарратива (абстракции), необходимого для аналогического рассуждения",
+      "evidence": "Prior studies identify two underlying issues: difficulty in capturing the generalized meaning of units, which correspond to the abstractions in Figure 1",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Ограниченность LLM в понимании и надёжной передаче причинно-следственных отношений между событиями в контексте аналогий",
+      "evidence": "limitations in understanding and reliably transferring causal relations across contexts",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Хрупкость аналогических способностей LLM: резкое падение производительности при смещении тестовых данных за пределы обучающего распределения",
+      "evidence": "LLMs exhibit sharp performance drops when testing data shifts from their training distribution, failing to transfer abstract relations as humans do",
+      "section": "Related Work — 2.2",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Предположительное происхождение аналогических способностей LLM из загрязнения данных или сопоставления поверхностных паттернов, а не из подлинного аналогического рассуждения",
+      "evidence": "these capabilities probably stem from data contamination or surface pattern matching rather than from analogical reasoning abilities reminiscent of those of humans",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие у существующих предоставленных решений убедительных данных о том, какими должны быть представления нарративов и как их интегрировать с когнитивными фреймворками",
+      "evidence": "previous work does not provide conclusive evidence on what those representations should be or how they could be integrated with cognitive frameworks for structural mapping",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Ошибки извлечения событий LLM: пропуски событий, изменение значения, дублирование и галлюцинации",
+      "evidence": "While LLMs can generally extract event phrases effectively, we observe four recurring issues: (i) Missing events... (ii) Altered meaning... (iii) Redundant events... (iv) Hallucinated events",
+      "section": "Results — 5.3 Error Analysis",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Трудности LLM с абстрагированием событий: поверхностное обобщение, упущение прагматической роли события и неверная интерпретация причинно-следственных маркеров",
+      "evidence": "Our analysis shows that LLMs struggle with abstraction, particularly when causality is central. We observe three main issues: (i) Staying close to the surface... (ii) Missing the pragmatic role of an event... (iii) Misinterpreting causal cues",
+      "section": "Results — 5.3 Error Analysis",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Ломкость функции сходства в структурном маппинге: дистрибутивные эмбеддинги фиксируют поверхностные паттерны, упуская функциональные роли, причинность и отрицание",
+      "evidence": "distributional embeddings mainly capture surface-level semantics and often miss deeper aspects such as functional roles, causal structure, or logical relations like negation and contradiction",
+      "section": "Results — 5.1 Main Results",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Неспособность жадного глобального маппинга фиксировать различные паттерны аналогий между нарративами (в том числе противоположные последовательности событий)",
+      "evidence": "SM's greedy global mapping enforces a single one-to-one alignment and cannot flexibly capture such variations",
+      "section": "Results — 5.3 Error Analysis",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Несоответствие существующих бенчмарков для оценки аналогического рассуждения: опора на грамматическое сходство (MCQ) и наличие множественных паттернов аналогий (ARN), не предусмотренных определением задачи",
+      "evidence": "We identified several patterns in the employed benchmarks that raise doubts about their suitability for assessing analogical reasoning. On the one hand, in MCQ, the correct answer can often be selected based on grammatical similarity rather than structural reasoning... On the other hand, the longer and richer stories in ARN introduce a different challenge.",
+      "section": "Results — 5.3 Error Analysis",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Непоследовательность LLM при аналогическом рассуждении в зависимости от гранулярности входных единиц и формулировки инструкции",
+      "evidence": "These mixed patterns suggest that while switching to event phrases generally does not remove crucial information, it still alters the model's reasoning... This indicates sensitivity to input format rather than consistent reasoning, aligning with prior findings on the lack of robustness of LLMs",
+      "section": "Results — 5.2 Ablation Studies",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие датасетов с детальными аннотациями реляционных маппингов для обучения и оценки аналогического рассуждения на структурном уровне",
+      "evidence": "current datasets lack fine-grained annotations of relational alignments and mappings, making it difficult to evaluate analogical reasoning at a structural level... no dataset currently exists for analogical reasoning to enable such fine-tuning",
+      "section": "Discussion and Future Directions — 6",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Неопределённость оптимального формализма для представления единиц нарратива, пригодного одновременно для захвата структуры истории и надёжного маппинга",
+      "evidence": "What is the optimal formalism to represent story units? In subsection 3.1, we outlined the rationale for decomposing stories into units... future work should consider alternative representations that may capture story structure while remaining amenable to reliable and effective mapping.",
+      "section": "Discussion and Future Directions — 6",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Сложность проектирования уровней абстракции нарратива, одновременно выразительных и надёжных, с учётом высокоуровневых смысловых аспектов (эмоций, моральности)",
+      "evidence": "designing abstraction levels for narratives that are both expressive and reliable remains a challenge, and our four levels serve as a first operational step towards that goal. Future abstraction designs should incorporate higher layers of meaning, such as emotions and morality.",
+      "section": "Discussion and Future Directions — 6",
+      "type": "secondary",
+      "confidence": 0.94
+    }
+  ],
+  "paper": "2603.29997v1",
+  "title": "Enhancing Structural Mapping with LLM-derived Abstractions for Analogical Reasoning in Narratives",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 999.85,
+  "timestamp": "2026-04-12T01:38:20",
+  "authors": "Mohammadhossein Khojasteh, Yifan Jiang, Stefano De Giorgis, Frank van Harmelen, Filip Ilievski"
+}

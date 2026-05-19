@@ -1,0 +1,55 @@
+{
+  "paper_id": "2603.28537v2",
+  "language": "en",
+  "title": "Training data generation for context-dependent rubric-based short answer grading",
+  "authors": "Pavel Šindelář, Dávid Slivka, Christopher Bouma, Filip Prášil, Ondřej Bojar",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "нет доступа к качественным domain-specific данным для ASAG из-за privacy/IP restrictions.",
+      "problem_type": "reliability",
+      "evidence": "Access to high-quality domain-specific data is commonly one of the biggest obstacles in natural language research, especially for under-explored tasks. [...] certain potentially highly scientifically valuable tasks and domains are heavily restricted due to privacy regulations and intellectual property protections. The lack of access to these data restricts the research on it to specific institutions, and also limits the reproducibility of such research.",
+      "section": "Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "ценный PISA/OECD dataset нельзя публиковать из-за NDA.",
+      "problem_type": "data_gap",
+      "evidence": "our research team was granted privileged access to a closed-source dataset containing the relevant information from previous iterations of the Programme for International Student Assessment (PISA) test by OECD. However, because access to this dataset is bound by a non-disclosure agreement, it cannot be published or shared directly.",
+      "section": "Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "открытые datasets ограничены доменом, часто без rubrics или только с правильными ответами.",
+      "problem_type": "data_gap",
+      "merged_from": "P4, P5",
+      "evidence": "Most openly available datasets fail to meet our criteria. They are typically restricted to a single domain, contain only correct answers, or lack grading rubrics.",
+      "section": "Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

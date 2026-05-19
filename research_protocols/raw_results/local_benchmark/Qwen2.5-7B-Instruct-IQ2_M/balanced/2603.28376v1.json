@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28376v1.pdf",
+    "title": "Marco DeepResearch: Unlocking Efficient Deep Research Agents via Verification-Centric Design",
+    "authors": [
+      "Bin Zhu; Qianghuai Jia; Tian Lan; Junyang Ren; Feng Gu; Feihu Jiang; Longyue Wang; Zhao Xu; Weihua Luo"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of explicit verification mechanisms in QA data synthesis, trajectory construction, and test-time scaling leads to error propagation and degradation of overall agent performance.",
+      "evidence": "Despite this progress, current deep research agents face a critical bottleneck: the lack of explicit verification across the following three essential stages, leading to error propagation and overall performance degradation of agents [Xu et al., 2026a, Lan et al., 2024a,b].",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 24.41,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0388,
+    "context_similarity": 0.8405,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

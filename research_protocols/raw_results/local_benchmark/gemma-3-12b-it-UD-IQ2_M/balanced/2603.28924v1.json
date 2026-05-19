@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28924v1.pdf",
+    "title": "CrossTrace: A Cross-Domain Dataset of Grounded Scientific Reasoning Traces for Hypothesis Generation",
+    "authors": [
+      "Andrew Bouras; OMS-II Research Fellow"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the need for high-quality datasets for training hypothesis-generating models, specifically reasoning traces that connect prior knowledge to novel contributions, across multiple scientific domains.",
+      "evidence": "Recent work has demonstrated that large language models (LLMs) can generate scientific hypotheses when given appropriate context… These findings point to a clear data bottleneck: the field needs high-quality reasoning trace datasets, but existing resources are limited.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A secondary problem is the difficulty for researchers to identify novel research directions due to the overwhelming volume of scientific publications, hindering the synthesis of cross-domain insights.",
+      "evidence": "The pace of scientific publishing has made it increasingly difficult for researchers to identify novel research directions by reading the literature alone… This volume creates both an opportunity (vast latent connections between fields) and a bottleneck: no individual researcher… can synthesize even a fraction of this literature broadly enough to identify cross-domain insights consistently.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Another secondary problem is the need to verify the grounding of reasoning steps in source text to ensure the validity of generated hypotheses and prevent fabrication.",
+      "evidence": "lack of grounding: even where reasoning chains exist, individual steps are rarely linked back to source text, making it impossible to verify whether the chain reflects the paper’s actual argument or is a plausible fabrication.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 55.61,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.046,
+    "context_similarity": 0.7948,
+    "avg_confidence": 0.8,
+    "problem_count": 3
+  }
+}

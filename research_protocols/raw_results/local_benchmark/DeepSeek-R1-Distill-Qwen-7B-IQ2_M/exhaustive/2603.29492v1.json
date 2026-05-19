@@ -1,0 +1,23 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29492v1.pdf",
+    "title": "Calibrated Confidence Expression for Radiology Report Generation",
+    "authors": [
+      "David Bani-Harouni; Chantal Pellegrini; Julian Lüers; Su Hwan Kim; Markus Baalmann; Benedikt Wiestler; Rickmer Braren; Nassir Navab; Matthias Keicher"
+    ]
+  },
+  "problems": [],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 27.5,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2753,
+    "context_similarity": null,
+    "avg_confidence": null,
+    "problem_count": 0
+  }
+}

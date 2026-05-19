@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29901v1.pdf",
+    "title": "Less Is More? Selective Visual Attention to High-Importance Regions for Multimodal Radiology Summarization",
+    "authors": [
+      "Mst. Fahmida Sultana Naznin; Adnan Ibney Faruq; Mushfiqur Rahman; Niloy Kumar Mondal; Md. Mehedi Hasan Shawon; Md Rakibul Hasan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is to challenge the prevailing assumptions in automated radiology report summarization, specifically that more visual input is always better and that multimodal models add limited value when findings already contain rich image-derived detail.",
+      "evidence": "We challenge two prevailing assumptions: (1) that more visual input is always better, and (2) that multimodal models add limited value when findings already contain rich image-derived detail.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary research problem is to demonstrate that selectively focusing on pathology-relevant visual patches rather than full images yields substantially better performance in radiology summarization.",
+      "evidence": "Through controlled ablations on MIMIC-CXR benchmark, we show that selectively focusing on pathology-relevant visual patches rather than full images yields substantially better performance.",
+      "section": "1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary research problem is to show that properly integrated multiview visual context meaningfully improves FINDINGS →IMPRESSION summarization quality across all major automatic and clinical metrics.",
+      "evidence": "contrary to the second assumption, properly integrated multiview visual context does meaningfully improve FINDINGS →IMPRESSION summarization quality across all major automatic and clinical metrics.",
+      "section": "1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 48.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0195,
+    "context_similarity": 0.8998,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

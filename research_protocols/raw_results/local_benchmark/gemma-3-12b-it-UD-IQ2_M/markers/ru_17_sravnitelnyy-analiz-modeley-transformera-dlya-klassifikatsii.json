@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf",
+    "title": "ГГТУ",
+    "authors": [
+      "Пользователь"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper explores the application of transformers for text classification, but acknowledges the need for further research to optimize model architecture, training parameters, and data preprocessing techniques to achieve higher accuracy and efficiency in real-world scenarios.",
+      "evidence": "Возможности и гибкость моделей трансформера открывают перспективы для дальнейших исследований и применения в различных задачах анализа текста.",
+      "section": "Заключение",
+      "type": "primary",
+      "marker": "открывают перспективы для дальнейших исследований",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 43.57,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0756,
+    "context_similarity": 0.2978,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "problems": [
+    {
+      "problem": "Уязвимость RALM к нерелевантным и зашумлённым извлечённым контекстам, ведущая к деградации производительности",
+      "evidence": "RALMs face a significant challenge: query irrelevant (or even incorrectly retrieved contexts) containing noisy retrieved contexts can mislead the LLM and consequently degrade its performance. This is because LLMs are not explicitly trained to be robust against noisy or irrelevant contexts, and thus they may be distracted by such misinformation.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Склонность LLM к генерации галлюцинаций в knowledge-intensive задачах",
+      "evidence": "While Large Language Models (LLMs) have achieved remarkable success, they still face significant limitations, including their tendency to produce hallucinations in knowledge-intensive tasks (e.g., question-answering).",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существующие методы повышения устойчивости RALM работают на грубом уровне слоёв/модулей и не учитывают нейронную разреженность LLM",
+      "evidence": "Existing approaches to enhance robustness typically operate via coarse-grained parameter updates at the layer or module level, often overlooking the inherent neuron-level sparsity of Large Language Models (LLMs).",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Методы instruction tuning используют плотные стратегии оптимизации (full fine-tuning или LoRA), игнорируя потенциал нейронной разреженности и обновляя нерелевантные параметры",
+      "evidence": "However, existing works typically perform parameter updates at the layer or module level, or low-rank adaptation. While effective, these approaches may not fully leverage the inherent neuron-level sparsity of LLMs, overlooking the observation that only a limited subset of neurons is active for any given task or input. Consequently, these methods might inadvertently affect unrelated parameters, which is suboptimal for enhancing the robustness of RALM.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Методы уточнения контекста (reranking, summarization) вводят дополнительные вычислительные затраты и каскадные ошибки, снижая практичность развёртывания",
+      "evidence": "Many existing works have created extra modules for the knowledge refinement, which introduce additional steps beyond generation on RALM. These additional steps introduce extra computational costs, making it less practical for large-scale deployment. Moreover, these additional steps may suffer from cascading errors, which ultimately limit their effectiveness in real-world applications.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Значительное перекрытие между нейронами, ответственными за обработку релевантных и нерелевантных контекстов, затрудняет точную идентификацию контекстно-специфичных нейронов",
+      "evidence": "We observe that identified neuron sets P̃irrel and P̃rel reveal a significant overlap. This is natural since parameters associated to neurons in LLMs form distributed and overlapping representations rather than being functionally exclusive. However, such overlapping neurons do not provide discriminative signals for identifying context-specific awareness, as their activations cannot be uniquely attributed to either relevant or irrelevant contexts.",
+      "section": "Methodology (3.1)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Высокая вычислительная стоимость полного дообучения (full fine-tuning) при обновлении всех ~8 млрд параметров модели",
+      "evidence": "Our approach demonstrates substantial parameter efficiency when compared to full fine-tuning. While full fine-tuning updates approximately 8 billion parameters, our method selectively updates only about 0.529 billion parameters, corresponding to approximately 6.6% of the entire model. As a result, we reduce the number of trainable parameters by roughly 93.4%, while achieving performance comparable to or even exceeding that of full fine-tuning.",
+      "section": "Analysis (4.5)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Ограниченная обобщаемость методов повышения устойчивости RALM на разные архитектуры генераторов и вне обучающего распределения",
+      "evidence": "Notably, this strong base performance is observed despite Neuro-RIT being trained exclusively on HOTPOTQA, indicating that the learned behavior generalizes beyond the training distribution to the remaining six datasets... we evaluate whether the proposed approach generalizes to a different generator LLM beyond the original LLaMA-based setup.",
+      "section": "Experiments (4.4, 4.5)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие механизма одновременного подавления нерелевантных контекстов и активного извлечения релевантных доказательств в рамках единого фреймворка",
+      "evidence": "Consequently, Neuro-RIT equips RALMs with the dual capability of effectively suppressing irrelevant contexts while actively leveraging relevant evidence.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Нейроны, ответственные за обработку нерелевантных контекстов, при участии в обработке релевантной информации создают риск латентной интерференции",
+      "evidence": "Since Pirrel are identified as primarily responsible for processing irrelevant or misleading contexts, allowing them to participate in processing relevant information poses a risk of latent interference. Hence, we propose to instruction-tune these neurons to emit an End-of-Text (EOT) token, even when presented with a query and its relevant contexts.",
+      "section": "Methodology (3.2)",
+      "type": "secondary",
+      "confidence": 0.92
+    }
+  ],
+  "paper": "2604.02194v1",
+  "title": "Neuro-RIT: Neuron-Guided Instruction Tuning for Robust Retrieval-Augmented Language Model",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 1046.44,
+  "timestamp": "2026-04-12T01:39:10",
+  "authors": "Jaemin Kim, Jae O Lee, Sumyeong Ahn, Seo Yeon Park"
+}

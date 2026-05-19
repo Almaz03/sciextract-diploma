@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_07_effektivnost-neyrosetevyh-algoritmov-v-avtomaticheskom-refer.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the challenges of automatic text summarization, specifically concerning the ability to understand context, irony, and maintain coherence in text. This is an area where existing methods struggle to accurately interpret language and adapt to different writing styles.",
+      "evidence": "Особое внимание уделяется нейросетевым моделям, таким как Transformer, BERT и GPT, которые благодаря своей способности обучаться на больших объемах данных показали выдающуюся эффективность в автоматическом реферировании текстов.",
+      "section": "Conclusion",
+      "type": "primary",
+      "marker": "Особое внимание уделяется",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 39.05,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.106,
+    "context_similarity": 0.4933,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

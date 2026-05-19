@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29399v1.pdf",
+    "title": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+    "authors": [
+      "Christopher Zanoli; Andrea Giovannini; Tengjun Jin; Ana Klimovic; Yotam Perlitz"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Constructing Extract-Load-Transform (ELT) pipelines remains a highly manual, labor-intensive process requiring expertise across diverse data sources, cloud warehouses, and transformation frameworks.",
+      "evidence": "However, constructing these pipelines remains a highly manual, labor-intensive process requiring expertise across diverse data sources [2, 17], cloud warehouses like Snowflake [7], and transformation frameworks like dbt [8].",
+      "section": "background",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Current AI agents are far from practical utility in real-world data engineering tasks, as evidenced by low success rates in ELT-Bench.",
+      "evidence": "Yet, the initial baseline results were stark: SWE-Agent with Claude Sonnet 3.5 [4] achieved only a 37% success rate on data extraction and loading and a mere 1% on data transformation.",
+      "section": "primary",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The original evaluation of ELT-Bench underestimated agent capabilities due to model improvement and benchmark quality issues.",
+      "evidence": "We revisit these findings and show that this assessment was premature, driven by two compounding factors. First, the original evaluation was driven by model improvement (SRDEL: 37%→96%, SRDT: 1%→22.66%) and benchmark quality issues (SRDT: 22.66%→32.51% after correction) that jointly led the original evaluation to substantially underestimate agent capabilities.",
+      "section": "primary",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Ground truth calculation errors in ELT-Bench can lead to misjudged agent performance.",
+      "evidence": "A.1 Ground Truth Error: We illustrate the nature of ground truth calculation errors with a concrete example from the codebase_community database. The term “most influential user” is inherently ambiguous—it could reasonably refer to the user with the highest reputation, the most posts, the most upvotes, or other engagement metrics.",
+      "section": "secondary",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Transformation remains challenging, with 67.5% of data models still failing.",
+      "evidence": "While transformation remains challenging—67.5% of data models still fail—our error taxonomy and analysis of recurring failure patterns provide actionable guidance for building more effective agentic ELT systems.",
+      "section": "primary",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 45.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0405,
+    "context_similarity": 0.7597,
+    "avg_confidence": 0.66,
+    "problem_count": 5
+  }
+}

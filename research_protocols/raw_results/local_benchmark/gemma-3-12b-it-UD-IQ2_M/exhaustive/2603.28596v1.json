@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28596v1.pdf",
+    "title": "Moving Beyond Review: Applying Language Models to Planning and Translation in Reflection",
+    "authors": [
+      "Seyed Parsa Neshaei; Richard Lee Davis; Tanja Käser"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Learners often struggle to engage in deep reflection, limiting learning gains.",
+      "evidence": "students’ metacognitive skills, yet learners often struggle to engage in deep reflection, limiting learning gains.",
+      "section": "1",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing approaches to using LLMs for reflective writing have largely focused on providing feedback on reflective texts, rather than support during planning and organizing.",
+      "evidence": "Although large language models (LLMs) have been shown to improve writing skills, their use as conversational agents for reflective writing has produced mixed results and has largely focused on providing feedback on reflective texts, rather than support during planning and organizing.",
+      "section": "1",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Novice learners often struggle with higher-order processes, reflecting mainly descriptively and not sufficiently analytically, resulting in limited learning gains and necessitating reflection support.",
+      "evidence": "Novice learners often struggle with these higher-order processes; they reflect mainly descriptively and not sufficiently analytically [22], resulting in limited learning gains and necessitating reflection support.",
+      "section": "2",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To what extent does explicit AI support during planning and translation steps of reflective writing affect reflection depth and structural quality?",
+      "evidence": "We introduce Pensée, a tool to explore the effects of explicit AI support during these stages by scaffolding structured reflection planning using a conversational agent, and supporting translation by automatically extracting key concepts.",
+      "section": "1",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Does AI support in the planning and translation steps of CPT lead to significantly greater reflection depth and structural quality?",
+      "evidence": "Results show significantly greater reflection depth and structural quality when learners receive support during planning and translation stages of CPT, though these effects reduce in a delayed post-test.",
+      "section": "Results",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How does CPT-aligned conversational support shape reflection processes and learner experience?",
+      "evidence": "Analyses of learner behavior and perceptions further illustrate how CPT-aligned conversational support shapes reflection processes and learner experience, contributing empirical evidence for theory-driven uses of LLMs in AI-supported reflective writing.",
+      "section": "Results",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 84.41,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0176,
+    "context_similarity": 0.7894,
+    "avg_confidence": 0.65,
+    "problem_count": 6
+  }
+}

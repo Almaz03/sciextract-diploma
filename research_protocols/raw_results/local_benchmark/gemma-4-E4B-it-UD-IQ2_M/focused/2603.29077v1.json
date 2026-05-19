@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29077v1.pdf",
+    "title": "Dual Perspectives in Emotion Attribution: A Generator-Interpreter Framework for Cross-Cultural Analysis of Emotion in LLMs",
+    "authors": [
+      "Aizirek Turdubaeva; Uichin Lee"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of systematic studies that account for the cultural background of emotion generators alongside the interpretation process. Existing emotion analysis models typically only examine the interpreter's perspective, neglecting how cultural norms shape the emotional expression itself (the generator's side).",
+      "evidence": "Despite longstanding research in emotion analysis, most existing studies examined only the interpreter’s side—how a model or person interprets emotions in text. This neglects the cultural background of the generators, the people producing those emotional texts.",
+      "section": "Introduction/Gap Statement",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 56.25,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.23,
+    "context_similarity": 0.8523,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

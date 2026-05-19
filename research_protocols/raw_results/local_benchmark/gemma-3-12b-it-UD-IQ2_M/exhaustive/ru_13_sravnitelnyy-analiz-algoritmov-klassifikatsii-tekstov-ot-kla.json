@@ -1,0 +1,62 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The article addresses the challenge of classifying text documents, a key task in natural language processing (NLP) and machine learning.",
+      "evidence": "Цель такой задачи – обучить модель, способную автоматически присваивать документу правильную категорию на основании его содержимого.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The article investigates the evolution of machine learning methods for text classification, from basic approaches effective on small datasets to transformer models achieving high accuracy.",
+      "evidence": "Сравнительный анализ демонстрирует эволюцию качества классификации – от базовых подходов, эффективных на небольших наборах данных, к трансформерам, задающим новый стандарт точности.",
+      "section": "...",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The article examines the impact of class imbalance on text classification performance.",
+      "evidence": "Этот дисбаланс классов может приводить к тому, что модель “выучивает” преимущественно частые классы и игнорирует редкие, что снижает качество классификации.",
+      "section": "Представление текстовых данных и дисбаланс классов.",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Prior research, as reflected in a large number of studies [1, 2], has explored various approaches to text classification.",
+      "evidence": "Существуют различные подходы к этой задаче, что отражено в большом количестве исследований [1, 2].",
+      "section": "...",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.6
+    },
+    {
+      "problem": "The article addresses the need to analyze data distribution and apply methods to handle class imbalance when developing text classification solutions.",
+      "evidence": "При разработке решений важно анализировать распределение данных и при необходимости применять методы борьбы с дисбалансом (взвешивание классов, oversampling/undersampling и др.).",
+      "section": "Представление текстовых данных и дисбаланс классов.",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 77.67,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0336,
+    "context_similarity": 0.2837,
+    "avg_confidence": 0.68,
+    "problem_count": 5
+  }
+}

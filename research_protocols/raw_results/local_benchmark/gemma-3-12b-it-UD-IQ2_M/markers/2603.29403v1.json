@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29403v1.pdf",
+    "title": "Security in LLM-as-a-Judge: A Comprehensive SoK",
+    "authors": [
+      "Aiman Almasoud; Antony Anju; Marco Arazzi; Mert Cihangiroglu; Vignesh Kumar Kembu; Serena Nicolazzo; Antonino Nocera; Vinod P.; Saraga Sakthidharan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a critical gap in understanding the security implications of using LLM-as-a-Judge (LaaJ) systems, noting that these concerns remain only partially explored despite the growing adoption of this paradigm.",
+      "evidence": "Despite the growing adoption of LLM-as-a-Judge (LaaJ) systems across multiple domains, the security implications associated with their use remain only partially explored.",
+      "section": "Overall",
+      "type": "primary",
+      "marker": "partially explored",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 28.94,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0409,
+    "context_similarity": 0.933,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka.pdf",
+    "title": "ЖУРНАЛ ПРИКЛАДНЫХ ИССЛЕДОВАНИЙ",
+    "authors": []
+  },
+  "problems": [],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 35.98,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.4256,
+    "context_similarity": null,
+    "avg_confidence": null,
+    "problem_count": 0
+  }
+}

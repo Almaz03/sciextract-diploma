@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28304v1.pdf",
+    "title": "The Necessity of Setting Temperature in LLM-as-a-Judge",
+    "authors": [
+      "Lujun Li; Lama Sleem; Yangjie Xu; Yewei Song; Aolin Jia; Jerome Francois; Radu State"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a gap in understanding how temperature settings influence the performance of LLMs used as judges in evaluation pipelines. Specifically, it highlights that the extent to which different LLM-as-a-judge configurations are affected remains an underexplored avenue, particularly in industrial scenarios. Furthermore, while the impact of temperature on generation diversity is known, its effects on 'judging behavior' remain largely underexplored through systematic analysis.",
+      "evidence": "Moreover, the extent to which different LLMas-a-judge configurations are affected represents a still underexplored avenue for industrial scenarios.",
+      "section": "Research Question",
+      "type": "primary",
+      "marker": "underexplored",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 31.76,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0542,
+    "context_similarity": 0.8075,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

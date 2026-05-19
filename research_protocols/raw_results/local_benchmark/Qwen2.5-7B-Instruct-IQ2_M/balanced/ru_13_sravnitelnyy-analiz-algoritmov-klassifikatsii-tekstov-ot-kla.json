@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "Целая задача классификации текстовых документов требует сравнения различных алгоритмов машинного обучения для определения их эффективности и пригодности на различных наборах данных.",
+      "evidence": "Цель такой задачи – обучить модель, способную автоматически присваивать документу правильную категорию на основании его содержимого.",
+      "section": "Целая задача классификации текстовых документов",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 33.32,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0907,
+    "context_similarity": 0.8065,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

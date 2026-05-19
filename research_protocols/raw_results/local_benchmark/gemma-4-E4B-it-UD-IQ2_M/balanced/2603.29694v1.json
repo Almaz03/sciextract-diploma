@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29694v1.pdf",
+    "title": "Exploring the Impact of Skin Color on Skin Lesion Segmentation",
+    "authors": [
+      "Kuniko Paxton; Medina Kapo; Amila Akagić; Koorosh Aslansefat; Dhavalkumar Thakker; Yiannis Papadopoulos"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "What is the impact of skin tone on skin lesion segmentation, and how can this influence be quantified beyond coarse, discrete categories?",
+      "evidence": "While fairness concerns regarding skin tone have been widely studied for lesion classification, the influence of skin tone on the segmentation stage remains under-quantified and is frequently assessed using coarse, discrete skin-tone categories. In this work, we evaluate three strong segmentation architectures... and introduce a continuous pigment/contrast analysis that treats pixel-wise ITA values as distributions.",
+      "section": "Paragraph 6",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can the segmentation process be improved to robustly handle low-contrast lesions, which are identified as key drivers of segmentation failure?",
+      "evidence": "In contrast, low lesion–skin contrast is consistently associated with larger segmentation errors in models, indicating that boundary ambiguity and low contrast are key drivers of failure.",
+      "section": "Paragraph 3",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can the fairness of segmentation be improved by using distribution-based pigment measures rather than relying on coarse, discrete skin-tone categories?",
+      "evidence": "The distribution-based pigment measures provide a more informative audit signal than discrete skin-tone categories.",
+      "section": "Paragraph 4",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 96.97,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1785,
+    "context_similarity": 0.79,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

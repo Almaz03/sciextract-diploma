@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30025v1.pdf",
+    "title": "ContextClaim: A Context-Driven Paradigm for Verifiable Claim Detection",
+    "authors": [
+      "Yufeng Li; Rrubaa Panchendrarajan; Arkaitz Zubiaga"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How can context retrieval improve verifiable claim detection beyond relying solely on claim text?",
+      "evidence": "The paper addresses the limitation of existing approaches to verifiable claim detection, which rely solely on claim text.",
+      "section": "Abstract, Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How do entities in claims affect verifiable claim detection?",
+      "evidence": "The paper highlights that existing approaches are limited because they do not consider the entities mentioned in the claim.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How does the effectiveness of context retrieval vary across different factors?",
+      "evidence": "The paper identifies that the effectiveness of context retrieval varies across different domains, model architectures, and learning settings.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 49.86,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2427,
+    "context_similarity": 0.8017,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

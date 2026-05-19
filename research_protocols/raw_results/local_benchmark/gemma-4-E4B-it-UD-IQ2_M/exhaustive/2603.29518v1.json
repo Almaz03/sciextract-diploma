@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29518v1.pdf",
+    "title": "Impact of enriched meaning representations for language generation in dialogue tasks: A comprehensive exploration of the relevance of tasks, corpora and metrics",
+    "authors": [
+      "Alain Vázquez; Maria Inés Torres"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To investigate whether providing a task demonstrator to the generator enhances the generation quality of a fine-tuned model, and to conduct a comparative analysis of the impact of Meaning Representations (MRs) on generation quality across different domains, corpora characteristics, and the metrics used to evaluate these generations.",
+      "evidence": "In this work, our objective is to analyse whether providing a task demonstrator to the generator enhances the generations of a fine-tuned model. ... To the best of our knowledge, this is the first study on dialogue NLG, implementing a comparative analysis of the impact of MRs on the generation quality across domains, corpora characteristics and the metrics used to evaluate these generations.",
+      "section": "Introduction/Analysis",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To address the challenge of existing evaluation metrics (like n-gram overlapping) being inadequate for accurately assessing output quality, necessitating the use of semantic metrics.",
+      "evidence": "First, metrics that evaluate lexical aspects based on n-gram overlapping do not seem adequate to assess output quality. In this regard, semantic metrics are more accurate.",
+      "section": "Analysis of Metrics",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To understand the impact of meaning representations on performance across multiple dialogue datasets, specifically addressing how enriched inputs (task demonstrators) can improve generation quality, especially in small datasets or zero-shot settings.",
+      "evidence": "In this work, we have carried out a comprehensive analysis of the impact of different meaning representations on the performance of fine-tuned NLG models across multiple dialogue datasets. ... We have observed that even in those datasets where these enriched inputs have not been effective after fine-tuning, the models without training perform better with prompt representations than the baseline one.",
+      "section": "Analysis of Representations",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 90.17,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1701,
+    "context_similarity": 0.8259,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

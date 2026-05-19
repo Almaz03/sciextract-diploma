@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29418v1.pdf",
+    "title": "Adversarial Prompt Injection Attack on Multimodal Large Language Models",
+    "authors": [
+      "Meiwen Ding; Song Xia; Chenqi Kong; Xudong Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing prompt injection methods rely on explicit instruction payloads that are visually or textually apparent to human users, which limits the expressivity of feasible malicious prompts. The proposed CoTTA method aims to induce specified malicious sentences from closed-source MLLMs via imperceptible input modifications, but the feasibility and effectiveness of such a method need to be further explored.",
+      "evidence": "However, existing targeted adversarial attacks on MLLMs predominantly formulate the attack objective as reproducing the semantic description of another natural image, thereby imposing an inherent limitation on the expressivity of feasible malicious prompts.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "however",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 19.09,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0767,
+    "context_similarity": 0.7794,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

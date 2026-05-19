@@ -1,0 +1,108 @@
+{
+  "problems": [
+    {
+      "problem": "Способность промптинга LLM генерировать убедительные авторские имитации, способные обойти существующие системы верификации авторства",
+      "evidence": "Our aim is to test whether prompted LLMs can successfully impersonate real authors effectively enough to evade detection by AV methods. This goal can be examined from two complementary perspectives: the capability of LLMs to reproduce an idiolect, and the robustness of AV methods when confronted with such impersonations.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие систематических оценок имитации авторства с помощью LLM в рамках судебно-криминалистической науки с использованием фреймворка отношения правдоподобия",
+      "evidence": "Crucially, prior work has predominantly assessed performance through linguistic similarity metrics or human judgments, rather than evaluating whether LLM-generated impersonations can evade the established AV systems deployed in forensic investigations. Moreover, most studies treat AV as a classification task, without using the likelihood ratio framework that underpins the admissibility and interpretation of forensic evidence.",
+      "section": "Related Work",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Угроза появления «текстовых дипфейков» на основе LLM как нового класса криминалистических угроз, аналогичных аудиовизуальным дипфейкам",
+      "evidence": "Just as audiovisual deepfakes synthesise highly realistic but fabricated identities, LLMs now facilitate the creation of 'textual deepfakes' that convincingly mimic an individual's authorial voice... This ease of authorship impersonation amplifies the potential forensic impact, yet, systematic evaluations of LLM impersonation against established AV methods remain scarce.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Устойчивость существующих систем верификации авторства (нейросетевых и ненейросетевых) к имитационным атакам с использованием LLM",
+      "evidence": "By situating the evaluation within a forensic framework, this study assesses the resilience of current AV techniques against emerging adversarial threats and provides empirical insight into the risks posed by LLM-assisted authorship manipulation.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Несоответствие предшествующих исследований реальным криминалистическим сценариям: фокус на известных авторах вместо частных лиц в повседневной коммуникации",
+      "evidence": "Research on prompting LLMs for text style transfer or impersonation has largely focused on well-known figures, such as literary authors or public personalities... these scenarios do not reflect the types of impersonation most relevant to forensic contexts, where malicious actors are more likely to impersonate private individuals in everyday communication.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Загрязнение данных в существующих исследованиях: письма известных личностей могли входить в предобучающие данные LLM, искажая результаты имитации",
+      "evidence": "the writings of famous individuals may have been included in the LLMs' pre-training data, raising concerns about data contamination and memorisation.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Эффективность различных стратегий промптинга (наивный, само-промптинг, ролевой, Tree-of-Thoughts) для задачи авторской имитации",
+      "evidence": "Variation across prompting techniques was limited. While minor fluctuations in LLRs can be observed for individual methods within specific corpora, no prompting strategy exhibited a consistent advantage across authorship verification methods or across datasets. Moreover, more structured prompting approaches, including planning-based and linguistically informed approaches did not yield systematically higher LLRs compared to naive prompting.",
+      "section": "Results",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Зависимость эффективности имитации LLM от жанра текста (электронная почта, SMS, социальные сети)",
+      "evidence": "This selection allows us to evaluate whether the effectiveness of LLM-based impersonation varies across domains with differing stylistic and structural properties... the Twitter corpus produced the most strongly negative LLRs across all prompting conditions, suggesting that LLM-generated imitations of social media texts were the easiest for AV systems to robustly identify and reject.",
+      "section": "Methods / Results",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Контринтуитивный феномен улучшения производительности некоторых AV-систем при отклонении сгенерированных LLM имитаций по сравнению с реальными негативными образцами",
+      "evidence": "Notably, STAR and LUAR reliably achieve higher TNRs on impersonation texts than on genuine human-authored test sets. This effect is particularly extreme on the Enron corpus, where LUAR's rejection rate improved by 69% relative to its baseline, and n-gram tracing improved by 40%. This indicates that these methods rejected LLM-generated impersonations more reliably than genuine negative cases.",
+      "section": "Results",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Систематически более высокое лексическое разнообразие и энтропия LLM-генерируемых текстов по сравнению с подлинными человеческими текстами как причина их детектируемости",
+      "evidence": "LLM-generated texts consistently exhibited larger compressed size, higher entropy, and higher TTRs than samples from the target author across all three corpora. This pattern indicates that generated texts are systematically more lexically diverse and less redundant than authentic human writing, regardless of genre or prompting strategy. Such properties are atypical of individual writing idiolects, which are inherently characterised by recurring lexical choices, preferred constructions, and predictable redundancies.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Уязвимость человека к LLM-имитациям авторства в отличие от алгоритмических систем верификации",
+      "evidence": "While AV algorithms reliably rejected most LLM-generated impersonations, some passages may still appear convincing to human readers. In forensic contexts, this human susceptibility is highly relevant: impersonated messages may deceive family members, colleagues, or investigators, even if algorithms can successfully detect them.",
+      "section": "Limitations and Future Work",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Ограниченность оценки противодействия имитации при рассмотрении только entry-level атакующих: необходимость исследования адаптивных стратегий и тонкой настройки (PEFT) для более сложных злоумышленников",
+      "evidence": "More sophisticated attackers might adopt adversarial tactics, such as using feedback from AV systems themselves to iteratively refine prompts and converge on more convincing impersonations... future work could investigate the impact of parameter-efficient fine-tuning (PEFT) techniques, which may enable attackers to customise models toward a specific authorial profile with minimal data and computational cost.",
+      "section": "Limitations and Future Work",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Влияние параметров декодирования LLM (температура, штраф за частоту) на лексическое разнообразие и детектируемость сгенерированных имитаций",
+      "evidence": "It should also be noted that in our text generation setup, decoding parameters such as temperature and frequency penalty were kept at their default values. Since these parameters directly affect lexical diversity and entropy, future work could systematically vary them to examine whether controlling for output randomness influences the detectability of LLM-generated impersonations.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Неспособность LLM воспроизводить идиолектальные маркеры глубинного уровня, а не только поверхностные стилистические характеристики автора",
+      "evidence": "Even with access to genuine samples provided in the prompt, GPT-4o failed to generate passages that AV systems would consistently judge as being authored by the same individual. This suggests that, under a few-shot in-context learning setting, LLMs struggle to reproduce the idiolectal features that characterise a specific author's linguistic identity.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.97
+    }
+  ],
+  "paper": "2603.29454v1",
+  "title": "Authorship Impersonation via LLM Prompting does not Evade Authorship Verification Methods",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 605.8,
+  "timestamp": "2026-04-12T01:31:28",
+  "authors": "Baoyi Zeng, Andrea Nini"
+}

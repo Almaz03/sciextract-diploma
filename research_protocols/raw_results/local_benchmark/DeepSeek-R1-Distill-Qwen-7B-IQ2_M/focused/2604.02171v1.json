@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02171v1.pdf",
+    "title": "Do Lexical and Contextual Coreference Resolution Systems Degrade Differently under Mention Noise? An Empirical Study on Scientific Software Mentions",
+    "authors": [
+      "Atilla Kaan Alkan; Felix Grezes; Jennifer Lynn Bartlett; Anna Kelbert; Kelly Lockhart; Alberto Accomazzi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Selecting between Fuzzy Matching and Context-Aware Representations for software mention coreference resolution, considering the noise profile of the upstream mention detector and the scale of the target corpus.",
+      "evidence": "The automatic detection and disambiguation of software mentions in scientific literature has gained increasing attention as a means of improving research reproducibility and enabling large-scale meta-analyses of the use of methodologies across disciplines.",
+      "section": "The main research problem addresses the selection between FM and CAR based on noise and scale.",
+      "id": 1,
+      "confidence": 0.65,
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 39.26,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2933,
+    "context_similarity": 0.7665,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

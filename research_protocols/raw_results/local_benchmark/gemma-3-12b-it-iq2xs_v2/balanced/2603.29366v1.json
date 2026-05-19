@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29366v1.pdf",
+    "title": "AI-Generated Prior Authorization Letters: Strong Clinical Content, Weak Administrative Scaffolding",
+    "authors": [
+      "Moiz Sadiq Awan; Maryam Raza"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To systematically evaluate the ability of large language models (LLMs) to generate prior authorization letters across multiple medical specialties.",
+      "evidence": "This study provides the first systematic evaluation of LLM performance on prior authorization letter generation across multiple medical specialties.",
+      "section": "9",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To identify gaps in administrative content, such as billing codes, authorization duration requests, and follow-up plans, that are not captured by clinical scoring alone.",
+      "evidence": "These findings reframe the question: the challenge for clinical deployment is not whether LLMs can write clinically adequate letters, but whether the systems built around them can supply the administrative precision that payer workflows require.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To assess the transferability of LLM performance on synthetic scenarios to clinical conditions with incomplete records and ambiguous histories.",
+      "evidence": "First, a prospective evaluation using de-identified real PA submissions, conducted with appropriate institutional review, would test whether performance on synthetic scenarios transfers to clinical conditions with incomplete records and ambiguous histories.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 44.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0466,
+    "context_similarity": 0.7967,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

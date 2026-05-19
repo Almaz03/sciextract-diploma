@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29450v1.pdf",
+    "title": "Few-shot Writer Adaptation via Multimodal In-Context Learning",
+    "authors": [
+      "Tom Simon; Stephane Nicolas; Pierrick Tranouez; Clement Chatelain; Thierry Paquet"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the need to address the performance degradation of HTR models when encountering writers exhibiting highly specific styles that are underrepresented in the training data.",
+      "evidence": "To handle unseen and atypical writers, writer adaptation techniques personalize HTR models to individual handwriting styles.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary problem is the computational cost and hyperparameter tuning challenges associated with existing writer adaptation methods, which require either offline fine-tuning or parameter updates at inference time.",
+      "evidence": "Leading writer adaptation methods require either offline fine-tuning or parameter updates at inference time, both involving gradient computation and backpropagation, which increase computational costs and demand careful hyperparameter tuning.",
+      "section": "1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary problem is the need to design a compact and efficient model architecture (8M parameters) that enables few-shot in-context adaptation and achieves strong performance.",
+      "evidence": "we design a compact 8 million parameters CNN-Transformer model that enables few-shot in-context adaptation, and show that combining context-driven and standard OCR training strategies leads to complementary improvements.",
+      "section": "3",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 46.55,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0493,
+    "context_similarity": 0.76,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

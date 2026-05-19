@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29791v1.pdf",
+    "title": "Reasoning-Driven Synthetic Data Generation and Evaluation",
+    "authors": [
+      "Tim R. Davidson; Benoit Seguin; Enrico Bacis; Cesar Ilharco; Hamza Harkous"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central challenge is the scarcity and inaccessibility of specialized data, which hinders the development of specialized AI models.",
+      "evidence": "Despite these models’ impressive versatility, widespread integration will require them to specialize on novel, uncommon, and privacy-sensitive applications. Unfortunately, specialized data in these areas is often intrinsically scarce or inaccessible, motivating enormous investments by frontier research labs.",
+      "section": "Recent advances in AI",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 25.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0762,
+    "context_similarity": 0.6254,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

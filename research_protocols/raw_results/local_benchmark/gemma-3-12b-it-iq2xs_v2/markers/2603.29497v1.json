@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29497v1.pdf",
+    "title": "Distilling Human-Aligned Privacy Sensitivity Assessment from Large Language Models",
+    "authors": [
+      "Gabriel Loiseau; Damien Sileo; Damien Riquet; Maxime Meyer; Marc Tommasi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The work addresses the need for lightweight privacy evaluation models, which are currently limited by the computational cost and impracticality of large language models for processing sensitive data at scale. It proposes distilling the privacy assessment capabilities of large language models into smaller, more efficient models.",
+      "evidence": "We address this gap through knowledge distillation.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "gap",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 34.11,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1317,
+    "context_similarity": 0.8546,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

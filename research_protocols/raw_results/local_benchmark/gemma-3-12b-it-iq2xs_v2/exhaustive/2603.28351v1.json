@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To determine whether an online comment is offensive, there is no universally agreed notion of offensiveness or hate speech.",
+      "evidence": "Instead, the sociocultural",
+      "section": "6",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.5
+    },
+    {
+      "problem": "To strike a balance between being concise and detailed according to user preference.",
+      "evidence": "Here, it should strike a balance between being concise and detailed according to user preference.",
+      "section": "6",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.6
+    },
+    {
+      "problem": "To capture human disagreement well.",
+      "evidence": "To measure whether the model can capture human disagreement well, Uma et al. (2020) propose measuring the correlation between the entropy of the soft label and the softmax distribution (Hcorr).",
+      "section": "6.1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 32.56,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0291,
+    "context_similarity": 0.6985,
+    "avg_confidence": 0.5833,
+    "problem_count": 3
+  }
+}

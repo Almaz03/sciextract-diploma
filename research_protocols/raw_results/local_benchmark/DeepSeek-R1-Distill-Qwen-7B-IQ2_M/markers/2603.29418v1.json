@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29418v1.pdf",
+    "title": "Adversarial Prompt Injection Attack on Multimodal Large Language Models",
+    "authors": [
+      "Meiwen Ding; Song Xia; Chenqi Kong; Xudong Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper highlights the limitations in creating imperceptible visual prompt injection against MLLMs, specifically focusing on the security vulnerabilities that remain despite existing methods relying on textual or visual prompts that are observable by human users.",
+      "evidence": "Despite existing prompt injection methods relying on textual prompts or perceptible visual prompts that are observable by human users, our work focuses on imperceptible visual prompt injection against powerful closed-source MLLMs.",
+      "section": "Section 2",
+      "type": "primary",
+      "marker": "despite",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 39.86,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2918,
+    "context_similarity": 0.9055,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

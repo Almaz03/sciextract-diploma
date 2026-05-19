@@ -1,0 +1,46 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_05_metody-izvlecheniya-informatsii-iz-teksta.pdf",
+    "title": "ВЕС ТНИ К П ЕР МСК О ГО  У НИ ВЕР СИ Т ЕТ А",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The central challenge is the failure to resolve key problems in the automatic construction of knowledge bases from unstructured text data.",
+      "evidence": "Несмотря на разнообразие существующих методов извлечения информации из неструктурированных данных, а именно текстовых корпусов, до сих пор не решены ключевые проблемы информационного поиска, связанные с автоматическим построением баз знаний.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary challenge is the difficulty of extracting knowledge from open domains.",
+      "evidence": "Наибольшие трудности возникают при извлечении знаний из открытых областей",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "A second challenge involves automatically determining temporal boundaries in real-world texts, especially when the boundaries are vaguely defined.",
+      "evidence": "В реальных текстах временные границы часто задаются нечетко (\"в детстве\", \"в старости\" и т.д.)",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 77.57,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2436,
+    "context_similarity": 0.2339,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

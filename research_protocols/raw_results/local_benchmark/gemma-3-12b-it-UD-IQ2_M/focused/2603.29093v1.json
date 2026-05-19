@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29093v1.pdf",
+    "title": "APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Replay",
+    "authors": [
+      "Pratyay Banerjee; Masud Moshtaghi; Ankit Chadha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the challenge that LLM-based autonomous agents lack a mechanism for accumulating and reusing task execution experience, resulting in the need to rederive solutions from scratch for every task.",
+      "evidence": "LLM-based agents operate without a comparable mechanism for accumulating and reusing task execution experience. Each task invocation triggers the full reasoning pipeline from scratch, even when a near-identical task was successfully completed moments earlier.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 37.67,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0377,
+    "context_similarity": 0.8419,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

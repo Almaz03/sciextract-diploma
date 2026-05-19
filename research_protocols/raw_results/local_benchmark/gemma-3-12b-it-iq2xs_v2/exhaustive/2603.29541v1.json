@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29541v1.pdf",
+    "title": "Can LLM Agents Identify Spoken Dialects like a Linguist?",
+    "authors": [
+      "Tobias Bystrich; Lukas Hamm; Maria Hassan; Lea Fischbach; Lucie Flek; Akbar Karimi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigate whether LLMs can identify Swiss German dialects when provided with automatic phonetic transcriptions of dialectal speech as textual input.",
+      "evidence": "Specifically, we ask: Can LLMs and LLM agents use phonetic patterns to infer dialect identity, and how does this capability compare to that of human linguists?",
+      "section": "2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Compare the linguistic capabilities of GPT-4o mini and GPT-5.",
+      "evidence": "shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+      "section": "2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Determine how LLMs perform on dialect classification compared to human linguists.",
+      "evidence": "We find that, for binary classification of dialects, fine-tuning an encoder-based model still outperforms the LLM approaches.",
+      "section": "2",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Explore the ability of LLMs as agents in understanding dialects.",
+      "evidence": "In this work, we explore the ability of large language models (LLMs) as agents in understanding the dialects and whether they can show comparable performance to models such as HuBERT in dialect classification.",
+      "section": "1",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Investigate whether modern LLMs can differentiate between dialects using phonetic representations.",
+      "evidence": "While some have utilized acoustic modeling (Fischbach et al., 2025a) or text-based methods (Dolev et al., 2024; Peng et al., 2024) for dialect analysis, whether modern LLMs can differentiate between dialects using phonetic representations is under-explored.",
+      "section": "2",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 62.72,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0291,
+    "context_similarity": 0.8007,
+    "avg_confidence": 0.67,
+    "problem_count": 5
+  }
+}

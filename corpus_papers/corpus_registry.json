@@ -1,0 +1,1589 @@
+{
+  "description": "Standalone SciExtract experiment corpus: 100 arXiv EN papers + 20 CyberLeninka RU papers.",
+  "selection_criteria": [
+    "PDF доступен локально и парсится пайплайном SciExtract.",
+    "Тематика связана с NLP, LLM, information extraction, reasoning, evaluation или анализом текста.",
+    "Для EN-корпуса статья присутствует в общих результатах всех пяти локальных моделей.",
+    "Для RU-корпуса статья взята из локального набора КиберЛенинки по NLP/нейросетевым методам.",
+    "Корпус фиксируется как единая выборка для локального экспериментального сравнения."
+  ],
+  "english_count": 100,
+  "russian_count": 20,
+  "total_count": 120,
+  "papers": [
+    {
+      "paper_id": "2603.27820v1",
+      "language": "en",
+      "title": "Improving Clinical Diagnosis with Counterfactual Multi-Agent Reasoning",
+      "authors": [
+        "Zhiwen You",
+        "Xi Chen",
+        "Aniket Vashishtha",
+        "Simo Du",
+        "Gabriel Erion-Barner"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.27820v1",
+      "pdf": "corpus_papers/en/2603.27820v1.pdf"
+    },
+    {
+      "paper_id": "2603.27836v1",
+      "language": "en",
+      "title": "Q-Bridge: Code Translation for Quantum Machine Learning via LLMs",
+      "authors": [
+        "Runjia Zeng",
+        "Priyabrata Senapati",
+        "Ruixiang Tang",
+        "Dongfang Liu",
+        "Qiang Guan"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.27836v1",
+      "pdf": "corpus_papers/en/2603.27836v1.pdf"
+    },
+    {
+      "paper_id": "2603.27844v1",
+      "language": "en",
+      "title": "Model Capability Dominates: Inference-Time Optimization Lessons from AIMO 3",
+      "authors": [
+        "Natapong Nitarach"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.27844v1",
+      "pdf": "corpus_papers/en/2603.27844v1.pdf"
+    },
+    {
+      "paper_id": "2603.27938v1",
+      "language": "en",
+      "title": "Top-down string-to-dependency Neural Machine Translation",
+      "authors": [
+        "Shuhei Kondo",
+        "Katsuhito Sudoh",
+        "Yuji Matsumoto"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.27938v1",
+      "pdf": "corpus_papers/en/2603.27938v1.pdf"
+    },
+    {
+      "paper_id": "2603.27949v1",
+      "language": "en",
+      "title": "EnsemJudge: Enhancing Reliability in Chinese LLM-Generated Text Detection through Diverse Model Ensembles",
+      "authors": [
+        "Zhuoshang Wang",
+        "Yubing Ren",
+        "Guoyu Zhao",
+        "Xiaowei Zhu",
+        "Hao Li"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.27949v1",
+      "pdf": "corpus_papers/en/2603.27949v1.pdf"
+    },
+    {
+      "paper_id": "2603.27960v1",
+      "language": "en",
+      "title": "Efficient Inference of Large Vision Language Models",
+      "authors": [
+        "Surendra Pathak"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.27960v1",
+      "pdf": "corpus_papers/en/2603.27960v1.pdf"
+    },
+    {
+      "paper_id": "2603.28191v1",
+      "language": "en",
+      "title": "DongYuan: An LLM-Based Framework for Integrative Chinese and Western Medicine Spleen-Stomach Disorders Diagnosis",
+      "authors": [
+        "Hua Li",
+        "Yingying Li",
+        "Xiaobin Feng",
+        "Xinyi Fu",
+        "Lifeng Dong"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28191v1",
+      "pdf": "corpus_papers/en/2603.28191v1.pdf"
+    },
+    {
+      "paper_id": "2603.28304v1",
+      "language": "en",
+      "title": "The Necessity of Setting Temperature in LLM-as-a-Judge",
+      "authors": [
+        "Lujun Li",
+        "Lama Sleem",
+        "Yangjie Xu",
+        "Yewei Song",
+        "Aolin Jia"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28304v1",
+      "pdf": "corpus_papers/en/2603.28304v1.pdf"
+    },
+    {
+      "paper_id": "2603.28351v1",
+      "language": "en",
+      "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+      "authors": [
+        "Urja Khurana",
+        "Michiel van der Meer",
+        "Enrico Liscio",
+        "Antske Fokkens",
+        "Pradeep K. Murukannaiah"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28351v1",
+      "pdf": "corpus_papers/en/2603.28351v1.pdf"
+    },
+    {
+      "paper_id": "2603.28376v1",
+      "language": "en",
+      "title": "Marco DeepResearch: Unlocking Efficient Deep Research Agents via Verification-Centric Design",
+      "authors": [
+        "Bin Zhu",
+        "Qianghuai Jia",
+        "Tian Lan",
+        "Junyang Ren",
+        "Feng Gu"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28376v1",
+      "pdf": "corpus_papers/en/2603.28376v1.pdf"
+    },
+    {
+      "paper_id": "2603.28407v1",
+      "language": "en",
+      "title": "MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome",
+      "authors": [
+        "Fangda Ye",
+        "Yuxin Hu",
+        "Pengxiang Zhu",
+        "Yibo Li",
+        "Ziqi Jin"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28407v1",
+      "pdf": "corpus_papers/en/2603.28407v1.pdf"
+    },
+    {
+      "paper_id": "2603.28515v1",
+      "language": "en",
+      "title": "EarlySciRev: A Dataset of Early-Stage Scientific Revisions Extracted from LaTeX Writing Traces",
+      "authors": [
+        "Léane Jourdan",
+        "Julien Aubert-Béduchaud",
+        "Yannis Chupin",
+        "Marah Baccari",
+        "Florian Boudin"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28515v1",
+      "pdf": "corpus_papers/en/2603.28515v1.pdf"
+    },
+    {
+      "paper_id": "2603.28537v2",
+      "language": "en",
+      "title": "Training data generation for context-dependent rubric-based short answer grading",
+      "authors": [
+        "Pavel Šindelář",
+        "Dávid Slivka",
+        "Christopher Bouma",
+        "Filip Prášil",
+        "Ondřej Bojar"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28537v2",
+      "pdf": "corpus_papers/en/2603.28537v2.pdf"
+    },
+    {
+      "paper_id": "2603.28596v1",
+      "language": "en",
+      "title": "Moving Beyond Review: Applying Language Models to Planning and Translation in Reflection",
+      "authors": [
+        "Seyed Parsa Neshaei",
+        "Richard Lee Davis",
+        "Tanja Käser"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28596v1",
+      "pdf": "corpus_papers/en/2603.28596v1.pdf"
+    },
+    {
+      "paper_id": "2603.28643v1",
+      "language": "en",
+      "title": "The Ultimate Tutorial for AI-driven Scale Development in Generative Psychometrics: Releasing AIGENIE from its Bottle",
+      "authors": [
+        "Lara Russell-Lasalandra",
+        "Hudson Golino",
+        "Luis Eduardo Garrido",
+        "Alexander P. Christensen"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28643v1",
+      "pdf": "corpus_papers/en/2603.28643v1.pdf"
+    },
+    {
+      "paper_id": "2603.28737v1",
+      "language": "en",
+      "title": "ParaSpeechCLAP: A Dual-Encoder Speech-Text Model for Rich Stylistic Language-Audio Pretraining",
+      "authors": [
+        "Anuj Diwan",
+        "Eunsol Choi",
+        "David Harwath"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28737v1",
+      "pdf": "corpus_papers/en/2603.28737v1.pdf"
+    },
+    {
+      "paper_id": "2603.28765v1",
+      "language": "en",
+      "title": "Adaptive Block-Scaled Data Types",
+      "authors": [
+        "Jack Cook",
+        "Hyemin S. Lee",
+        "Kathryn Le",
+        "Junxian Guo",
+        "Giovanni Traverso"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28765v1",
+      "pdf": "corpus_papers/en/2603.28765v1.pdf"
+    },
+    {
+      "paper_id": "2603.28845v1",
+      "language": "en",
+      "title": "OneComp: One-Line Revolution for Generative AI Model Compression",
+      "authors": [
+        "Yuma Ichikawa",
+        "Keiji Kimura",
+        "Akihiro Yoshida",
+        "Yudai Fujimoto",
+        "Hiroki Tokura"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28845v1",
+      "pdf": "corpus_papers/en/2603.28845v1.pdf"
+    },
+    {
+      "paper_id": "2603.28858v1",
+      "language": "en",
+      "title": "OptiMer: Optimal Distribution Vector Merging Is Better than Data Mixing for Continual Pre-Training",
+      "authors": [
+        "Haiyue Song",
+        "Masao Utiyama"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28858v1",
+      "pdf": "corpus_papers/en/2603.28858v1.pdf"
+    },
+    {
+      "paper_id": "2603.28924v1",
+      "language": "en",
+      "title": "CrossTrace: A Cross-Domain Dataset of Grounded Scientific Reasoning Traces for Hypothesis Generation",
+      "authors": [
+        "Andrew Bouras",
+        "OMS-II Research Fellow"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.28924v1",
+      "pdf": "corpus_papers/en/2603.28924v1.pdf"
+    },
+    {
+      "paper_id": "2603.29023v1",
+      "language": "en",
+      "title": "Human-Like Lifelong Memory: A Neuroscience-Grounded Architecture for Infinite Interaction",
+      "authors": [
+        "Diego C. Lerma-Torres"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29023v1",
+      "pdf": "corpus_papers/en/2603.29023v1.pdf"
+    },
+    {
+      "paper_id": "2603.29025v1",
+      "language": "en",
+      "title": "The Model Says Walk: How Surface Heuristics Override Implicit Constraints in LLM Reasoning",
+      "authors": [
+        "Yubo Li",
+        "Lu Zhang",
+        "Tianchong Jiang",
+        "Ramayya Krishnan",
+        "Rema Padman"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29025v1",
+      "pdf": "corpus_papers/en/2603.29025v1.pdf"
+    },
+    {
+      "paper_id": "2603.29026v1",
+      "language": "en",
+      "title": "On the limited utility of parallel data for learning shared multilingual representations",
+      "authors": [
+        "Julius Leino",
+        "Jörg Tiedemann"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29026v1",
+      "pdf": "corpus_papers/en/2603.29026v1.pdf"
+    },
+    {
+      "paper_id": "2603.29038v1",
+      "language": "en",
+      "title": "Trojan-Speak: Bypassing Constitutional Classifiers with No Jailbreak Tax via Adversarial Finetuning",
+      "authors": [
+        "Bilgehan Sel",
+        "Xuanli He",
+        "Alwin Peng",
+        "Ming Jin",
+        "Jerry Wei"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29038v1",
+      "pdf": "corpus_papers/en/2603.29038v1.pdf"
+    },
+    {
+      "paper_id": "2603.29077v1",
+      "language": "en",
+      "title": "Dual Perspectives in Emotion Attribution: A Generator-Interpreter Framework for Cross-Cultural Analysis of Emotion in LLMs",
+      "authors": [
+        "Aizirek Turdubaeva",
+        "Uichin Lee"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29077v1",
+      "pdf": "corpus_papers/en/2603.29077v1.pdf"
+    },
+    {
+      "paper_id": "2603.29093v1",
+      "language": "en",
+      "title": "APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Replay",
+      "authors": [
+        "Pratyay Banerjee",
+        "Masud Moshtaghi",
+        "Ankit Chadha"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29093v1",
+      "pdf": "corpus_papers/en/2603.29093v1.pdf"
+    },
+    {
+      "paper_id": "2603.29112v1",
+      "language": "en",
+      "title": "GISTBench: Evaluating LLM User Understanding via Evidence-Based Interest Verification",
+      "authors": [
+        "Iordanis Fostiropoulos",
+        "Muhammad Rafay Azhar",
+        "Abdalaziz Sawwan",
+        "Boyu Fang",
+        "Yuchen Liu"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29112v1",
+      "pdf": "corpus_papers/en/2603.29112v1.pdf"
+    },
+    {
+      "paper_id": "2603.29211v1",
+      "language": "en",
+      "title": "Xuanwu: Evolving General Multimodal Models into an Industrial-Grade Foundation for Content Ecosystems",
+      "authors": [
+        "Zhiqian Zhang",
+        "Xu Zhao",
+        "Xiaoqing Xu",
+        "Guangdong Liang",
+        "Weijia Wang"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29211v1",
+      "pdf": "corpus_papers/en/2603.29211v1.pdf"
+    },
+    {
+      "paper_id": "2603.29219v1",
+      "language": "en",
+      "title": "SyriSign: A Parallel Corpus for Arabic Text to Syrian Arabic Sign Language Translation",
+      "authors": [
+        "Mohammad Amer Khalil",
+        "Raghad Nahas",
+        "Ahmad Nassar",
+        "Khloud Al Jallad"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29219v1",
+      "pdf": "corpus_papers/en/2603.29219v1.pdf"
+    },
+    {
+      "paper_id": "2603.29221v1",
+      "language": "en",
+      "title": "SiPaKosa: A Comprehensive Corpus of Canonical and Classical Buddhist Texts in Sinhala and Pali",
+      "authors": [
+        "Ranidu Gurusinghe",
+        "Nevidu Jayatilleke"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29221v1",
+      "pdf": "corpus_papers/en/2603.29221v1.pdf"
+    },
+    {
+      "paper_id": "2603.29244v1",
+      "language": "en",
+      "title": "The Thiomi Dataset: A Large-Scale Multimodal Corpus for Low-Resource African Languages",
+      "authors": [
+        "Hillary Mutisya",
+        "John Mugane",
+        "Gavin Nyamboga",
+        "Brian Chege",
+        "Maryruth Gathoni"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29244v1",
+      "pdf": "corpus_papers/en/2603.29244v1.pdf"
+    },
+    {
+      "paper_id": "2603.29247v1",
+      "language": "en",
+      "title": "MemRerank: Preference Memory for Personalized Product Reranking",
+      "authors": [
+        "Zhiyuan Peng",
+        "Xuyang Wu",
+        "Huaixiao Tou",
+        "Yi Fang",
+        "Yi Gong"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29247v1",
+      "pdf": "corpus_papers/en/2603.29247v1.pdf"
+    },
+    {
+      "paper_id": "2603.29259v1",
+      "language": "en",
+      "title": "Aligning Multimodal Sequential Recommendations via Robust Direct Preference Optimization with Sparse MoE",
+      "authors": [
+        "Hejin Huang",
+        "Jusheng Zhang",
+        "Kaitong Cai",
+        "Jian Wang",
+        "Rong Pan"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29259v1",
+      "pdf": "corpus_papers/en/2603.29259v1.pdf"
+    },
+    {
+      "paper_id": "2603.29288v1",
+      "language": "en",
+      "title": "Sima AIunty: Caste Audit in LLM-Driven Matchmaking",
+      "authors": [
+        "Atharva Naik",
+        "Shounok Kar",
+        "Varnika Sharma",
+        "Ashwin Rajadesingan",
+        "Koustuv Saha"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29288v1",
+      "pdf": "corpus_papers/en/2603.29288v1.pdf"
+    },
+    {
+      "paper_id": "2603.29291v1",
+      "language": "en",
+      "title": "MELT: Improve Composed Image Retrieval via the Modification Frequentation-Rarity Balance Network",
+      "authors": [
+        "Guozhi Qiu",
+        "Zhiwei Chen",
+        "Zixu Li",
+        "Qinlei Huang",
+        "Zhiheng Fu"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29291v1",
+      "pdf": "corpus_papers/en/2603.29291v1.pdf"
+    },
+    {
+      "paper_id": "2603.29318v1",
+      "language": "en",
+      "title": "PSPA-Bench: A Personalized Benchmark for Smartphone GUI Agent",
+      "authors": [
+        "Hongyi Nie",
+        "Xunyuan Liu",
+        "Yudong Bai",
+        "Yaqing Wang",
+        "Yang Liu"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29318v1",
+      "pdf": "corpus_papers/en/2603.29318v1.pdf"
+    },
+    {
+      "paper_id": "2603.29336v1",
+      "language": "en",
+      "title": "CADEL: A Corpus of Administrative Web Documents for Japanese Entity Linking",
+      "authors": [
+        "Shohei Higashiyama",
+        "Masao Ideuchi",
+        "Masao Utiyama"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29336v1",
+      "pdf": "corpus_papers/en/2603.29336v1.pdf"
+    },
+    {
+      "paper_id": "2603.29346v1",
+      "language": "en",
+      "title": "L-ReLF: A Framework for Lexical Dataset Creation",
+      "authors": [
+        "Anass Sedrati",
+        "Mounir Afifi",
+        "Reda Benkhadra"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29346v1",
+      "pdf": "corpus_papers/en/2603.29346v1.pdf"
+    },
+    {
+      "paper_id": "2603.29347v1",
+      "language": "en",
+      "title": "Developing a Guideline for the Labovian-Structural Analysis of Oral Narratives in Japanese",
+      "authors": [
+        "Amane Watahiki",
+        "Tomoki Doi",
+        "Akari Kikuchi",
+        "Hiroshi Ohata",
+        "Yuki I. Nakata"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29347v1",
+      "pdf": "corpus_papers/en/2603.29347v1.pdf"
+    },
+    {
+      "paper_id": "2603.29353v1",
+      "language": "en",
+      "title": "Nomad: Autonomous Exploration and Discovery",
+      "authors": [
+        "Bokang Jia",
+        "Samta Kamboj",
+        "Satheesh Katipomu",
+        "Seung Hun Han",
+        "Neha Sengupta"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29353v1",
+      "pdf": "corpus_papers/en/2603.29353v1.pdf"
+    },
+    {
+      "paper_id": "2603.29366v1",
+      "language": "en",
+      "title": "AI-Generated Prior Authorization Letters: Strong Clinical Content, Weak Administrative Scaffolding",
+      "authors": [
+        "Moiz Sadiq Awan",
+        "Maryam Raza"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29366v1",
+      "pdf": "corpus_papers/en/2603.29366v1.pdf"
+    },
+    {
+      "paper_id": "2603.29373v1",
+      "language": "en",
+      "title": "Beyond Idealized Patients: Evaluating LLMs under Challenging Patient Behaviors in Medical Consultations",
+      "authors": [
+        "Yahan Li",
+        "Xinyi Jie",
+        "Wanjia Ruan",
+        "Xubei Zhang",
+        "Huaijie Zhu"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29373v1",
+      "pdf": "corpus_papers/en/2603.29373v1.pdf"
+    },
+    {
+      "paper_id": "2603.29375v1",
+      "language": "en",
+      "title": "Deep Learning-Based Anomaly Detection in Spacecraft Telemetry on Edge Devices",
+      "authors": [
+        "Christopher Goetze",
+        "Tim Schlippe",
+        "Daniel Lakey"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29375v1",
+      "pdf": "corpus_papers/en/2603.29375v1.pdf"
+    },
+    {
+      "paper_id": "2603.29387v1",
+      "language": "en",
+      "title": "Extend3D: Town-Scale 3D Generation",
+      "authors": [
+        "Seungwoo Yoon",
+        "Jinmo Kim",
+        "Jaesik Park"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29387v1",
+      "pdf": "corpus_papers/en/2603.29387v1.pdf"
+    },
+    {
+      "paper_id": "2603.29399v1",
+      "language": "en",
+      "title": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+      "authors": [
+        "Christopher Zanoli",
+        "Andrea Giovannini",
+        "Tengjun Jin",
+        "Ana Klimovic",
+        "Yotam Perlitz"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29399v1",
+      "pdf": "corpus_papers/en/2603.29399v1.pdf"
+    },
+    {
+      "paper_id": "2603.29403v1",
+      "language": "en",
+      "title": "Security in LLM-as-a-Judge: A Comprehensive SoK",
+      "authors": [
+        "Aiman Almasoud",
+        "Antony Anju",
+        "Marco Arazzi",
+        "Mert Cihangiroglu",
+        "Vignesh Kumar Kembu"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29403v1",
+      "pdf": "corpus_papers/en/2603.29403v1.pdf"
+    },
+    {
+      "paper_id": "2603.29406v1",
+      "language": "en",
+      "title": "PRISM: PRIor from corpus Statistics for topic Modeling",
+      "authors": [
+        "Tal Ishon",
+        "Yoav Goldberg",
+        "Uri Shaham"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29406v1",
+      "pdf": "corpus_papers/en/2603.29406v1.pdf"
+    },
+    {
+      "paper_id": "2603.29407v1",
+      "language": "en",
+      "title": "Hybrid Quantum-Classical Spatiotemporal Forecasting for 3D Cloud Fields",
+      "authors": [
+        "Fu Wang",
+        "Qifeng Lu",
+        "Xinyu Long",
+        "Meng Zhang",
+        "Xiaofei Yang"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29407v1",
+      "pdf": "corpus_papers/en/2603.29407v1.pdf"
+    },
+    {
+      "paper_id": "2603.29410v1",
+      "language": "en",
+      "title": "AGFT: Alignment-Guided Fine-Tuning for Zero-Shot Adversarial Robustness of Vision-Language Models",
+      "authors": [
+        "Yubo Cui",
+        "Xianchao Guan",
+        "Zijun Xiong",
+        "Zheng Zhang"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29410v1",
+      "pdf": "corpus_papers/en/2603.29410v1.pdf"
+    },
+    {
+      "paper_id": "2603.29418v1",
+      "language": "en",
+      "title": "Adversarial Prompt Injection Attack on Multimodal Large Language Models",
+      "authors": [
+        "Meiwen Ding",
+        "Song Xia",
+        "Chenqi Kong",
+        "Xudong Jiang"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29418v1",
+      "pdf": "corpus_papers/en/2603.29418v1.pdf"
+    },
+    {
+      "paper_id": "2603.29450v1",
+      "language": "en",
+      "title": "Few-shot Writer Adaptation via Multimodal In-Context Learning",
+      "authors": [
+        "Tom Simon",
+        "Stephane Nicolas",
+        "Pierrick Tranouez",
+        "Clement Chatelain",
+        "Thierry Paquet"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29450v1",
+      "pdf": "corpus_papers/en/2603.29450v1.pdf"
+    },
+    {
+      "paper_id": "2603.29454v1",
+      "language": "en",
+      "title": "Authorship Impersonation via LLM Prompting does not Evade Authorship Verification Methods",
+      "authors": [
+        "Baoyi Zeng",
+        "Andrea Nini"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29454v1",
+      "pdf": "corpus_papers/en/2603.29454v1.pdf"
+    },
+    {
+      "paper_id": "2603.29466v1",
+      "language": "en",
+      "title": "An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms",
+      "authors": [
+        "Nils Grünefeld",
+        "Jes Frellsen",
+        "Christian Hardmeier"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29466v1",
+      "pdf": "corpus_papers/en/2603.29466v1.pdf"
+    },
+    {
+      "paper_id": "2603.29467v1",
+      "language": "en",
+      "title": "M-MiniGPT4: Multilingual VLLM Alignment via Translated Data",
+      "authors": [
+        "Seung Hun Han",
+        "Youssef Mohamed",
+        "Mohamed Elhoseiny"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29467v1",
+      "pdf": "corpus_papers/en/2603.29467v1.pdf"
+    },
+    {
+      "paper_id": "2603.29492v1",
+      "language": "en",
+      "title": "Calibrated Confidence Expression for Radiology Report Generation",
+      "authors": [
+        "David Bani-Harouni",
+        "Chantal Pellegrini",
+        "Julian Lüers",
+        "Su Hwan Kim",
+        "Markus Baalmann"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29492v1",
+      "pdf": "corpus_papers/en/2603.29492v1.pdf"
+    },
+    {
+      "paper_id": "2603.29493v1",
+      "language": "en",
+      "title": "MemFactory: Unified Inference & Training Framework for Agent Memory",
+      "authors": [
+        "Ziliang Guo",
+        "Ziheng Li",
+        "Zhiyu Li"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29493v1",
+      "pdf": "corpus_papers/en/2603.29493v1.pdf"
+    },
+    {
+      "paper_id": "2603.29497v1",
+      "language": "en",
+      "title": "Distilling Human-Aligned Privacy Sensitivity Assessment from Large Language Models",
+      "authors": [
+        "Gabriel Loiseau",
+        "Damien Sileo",
+        "Damien Riquet",
+        "Maxime Meyer",
+        "Marc Tommasi"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29497v1",
+      "pdf": "corpus_papers/en/2603.29497v1.pdf"
+    },
+    {
+      "paper_id": "2603.29501v1",
+      "language": "en",
+      "title": "Target-Aligned Reinforcement Learning",
+      "authors": [
+        "Leonard S. Pleiss",
+        "James Harrison",
+        "Maximilian Schiffer"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29501v1",
+      "pdf": "corpus_papers/en/2603.29501v1.pdf"
+    },
+    {
+      "paper_id": "2603.29518v1",
+      "language": "en",
+      "title": "Impact of enriched meaning representations for language generation in dialogue tasks: A comprehensive exploration of the relevance of tasks, corpora and metrics",
+      "authors": [
+        "Alain Vázquez",
+        "Maria Inés Torres"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29518v1",
+      "pdf": "corpus_papers/en/2603.29518v1.pdf"
+    },
+    {
+      "paper_id": "2603.29520v1",
+      "language": "en",
+      "title": "TrafficMoE: Heterogeneity-aware Mixture of Experts for Encrypted Traffic Classification",
+      "authors": [
+        "Qing He",
+        "Xiaowei Fu",
+        "Lei Zhang"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29520v1",
+      "pdf": "corpus_papers/en/2603.29520v1.pdf"
+    },
+    {
+      "paper_id": "2603.29535v1",
+      "language": "en",
+      "title": "Quantization with Unified Adaptive Distillation to enable multi-LoRA based one-for-all Generative Vision Models on edge",
+      "authors": [
+        "Sowmya Vajrala",
+        "Aakash Parmar",
+        "Prasanna R",
+        "Sravanth Kodavanti",
+        "Manjunath Arveti"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29535v1",
+      "pdf": "corpus_papers/en/2603.29535v1.pdf"
+    },
+    {
+      "paper_id": "2603.29541v1",
+      "language": "en",
+      "title": "Can LLM Agents Identify Spoken Dialects like a Linguist?",
+      "authors": [
+        "Tobias Bystrich",
+        "Lukas Hamm",
+        "Maria Hassan",
+        "Lea Fischbach",
+        "Lucie Flek"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29541v1",
+      "pdf": "corpus_papers/en/2603.29541v1.pdf"
+    },
+    {
+      "paper_id": "2603.29552v1",
+      "language": "en",
+      "title": "Bringing Up a Bilingual BabyLM: Investigating Multilingual Language Acquisition Using Small-Scale Models",
+      "authors": [
+        "Linda Zeng",
+        "Steven Y. Feng",
+        "Michael C. Frank"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29552v1",
+      "pdf": "corpus_papers/en/2603.29552v1.pdf"
+    },
+    {
+      "paper_id": "2603.29557v1",
+      "language": "en",
+      "title": "FlowPIE: Test-Time Scientific Idea Evolution with Flow-Guided Literature Exploration",
+      "authors": [
+        "Qiyao Wang",
+        "Hongbo Wang",
+        "Longze Chen",
+        "Zhihao Yang",
+        "Guhong Chen"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29557v1",
+      "pdf": "corpus_papers/en/2603.29557v1.pdf"
+    },
+    {
+      "paper_id": "2603.29559v1",
+      "language": "en",
+      "title": "When Can We Trust LLM Graders? Calibrating Confidence for Automated Assessment",
+      "authors": [
+        "Robinson Ferrer",
+        "Damla Turgut",
+        "Zhongzhou Chen",
+        "Shashank Sonkar"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29559v1",
+      "pdf": "corpus_papers/en/2603.29559v1.pdf"
+    },
+    {
+      "paper_id": "2603.29570v1",
+      "language": "en",
+      "title": "Generating Key Postures of Bharatanatyam Adavus with Pose Estimation",
+      "authors": [
+        "Jagadish Kashinath Kamble",
+        "Jayanta Mukhopadhyay",
+        "Debaditya Roy",
+        "Partha Pratim Das"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29570v1",
+      "pdf": "corpus_papers/en/2603.29570v1.pdf"
+    },
+    {
+      "paper_id": "2603.29617v1",
+      "language": "en",
+      "title": "Convergent Representations of Linguistic Constructions in Human and Artificial Neural Systems",
+      "authors": [
+        "Pegah Ramezani",
+        "Thomas Kinfe",
+        "Andreas Maier",
+        "Achim Schilling",
+        "Patrick Krauss"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29617v1",
+      "pdf": "corpus_papers/en/2603.29617v1.pdf"
+    },
+    {
+      "paper_id": "2603.29640v1",
+      "language": "en",
+      "title": "ASI-Evolve: AI Accelerates AI",
+      "authors": [
+        "Weixian Xu",
+        "Tiantian Mi",
+        "Yixiu Liu",
+        "Yang Nan",
+        "Zhimeng Zhou"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29640v1",
+      "pdf": "corpus_papers/en/2603.29640v1.pdf"
+    },
+    {
+      "paper_id": "2603.29651v1",
+      "language": "en",
+      "title": "Semantic Interaction for Narrative Map Sensemaking: An Insight-based Evaluation",
+      "authors": [
+        "Brian Felipe Keith-Norambuena",
+        "Fausto German",
+        "Eric Krokos",
+        "Sarah Joseph",
+        "Chris North"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29651v1",
+      "pdf": "corpus_papers/en/2603.29651v1.pdf"
+    },
+    {
+      "paper_id": "2603.29654v1",
+      "language": "en",
+      "title": "Concept frustration: Aligning human concepts and machine representations",
+      "authors": [
+        "Enrico Parisini",
+        "Christopher J. Soelistyo",
+        "Ahab Isaac",
+        "Alessandro Barp",
+        "Christopher R. S. Banerji"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29654v1",
+      "pdf": "corpus_papers/en/2603.29654v1.pdf"
+    },
+    {
+      "paper_id": "2603.29661v1",
+      "language": "en",
+      "title": "Agenda-based Narrative Extraction: Steering Pathfinding Algorithms with Large Language Models",
+      "authors": [
+        "Brian Felipe Keith-Norambuena",
+        "Carolina Inés Rojas-Córdova",
+        "Claudio Juvenal Meneses-Villegas",
+        "Elizabeth Johanna Lam-Esquenazi",
+        "Angélica María Flores-Bustos"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29661v1",
+      "pdf": "corpus_papers/en/2603.29661v1.pdf"
+    },
+    {
+      "paper_id": "2603.29665v1",
+      "language": "en",
+      "title": "Near-Miss: Latent Policy Failure Detection in Agentic Workflows",
+      "authors": [
+        "Ella Rabinovich",
+        "David Boaz",
+        "Naama Zwerdling",
+        "Ateret Anaby-Tavor"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29665v1",
+      "pdf": "corpus_papers/en/2603.29665v1.pdf"
+    },
+    {
+      "paper_id": "2603.29678v1",
+      "language": "en",
+      "title": "View-oriented Conversation Compiler for Agent Trace Analysis",
+      "authors": [
+        "Lvmin Zhang",
+        "Maneesh Agrawala"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29678v1",
+      "pdf": "corpus_papers/en/2603.29678v1.pdf"
+    },
+    {
+      "paper_id": "2603.29694v1",
+      "language": "en",
+      "title": "Exploring the Impact of Skin Color on Skin Lesion Segmentation",
+      "authors": [
+        "Kuniko Paxton",
+        "Medina Kapo",
+        "Amila Akagić",
+        "Koorosh Aslansefat",
+        "Dhavalkumar Thakker"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29694v1",
+      "pdf": "corpus_papers/en/2603.29694v1.pdf"
+    },
+    {
+      "paper_id": "2603.29709v1",
+      "language": "en",
+      "title": "Symphony for Medical Coding: A Next-Generation Agentic System for Scalable and Explainable Medical Coding",
+      "authors": [
+        "Joakim Edin",
+        "Andreas Motzfeldt",
+        "Simon Flachs",
+        "Lars Maaløe"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29709v1",
+      "pdf": "corpus_papers/en/2603.29709v1.pdf"
+    },
+    {
+      "paper_id": "2603.29755v1",
+      "language": "en",
+      "title": "CausalPulse: An Industrial-Grade Neurosymbolic Multi-Agent Copilot for Causal Diagnostics in Smart Manufacturing",
+      "authors": [
+        "Chathurangi Shyalika",
+        "Utkarshani Jaimini",
+        "Cory Henson",
+        "Amit Sheth"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29755v1",
+      "pdf": "corpus_papers/en/2603.29755v1.pdf"
+    },
+    {
+      "paper_id": "2603.29765v1",
+      "language": "en",
+      "title": "Training-Free Dynamic Upcycling of Expert Language Models",
+      "authors": [
+        "Eros Fanì",
+        "Oğuzhan Ersoy"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29765v1",
+      "pdf": "corpus_papers/en/2603.29765v1.pdf"
+    },
+    {
+      "paper_id": "2603.29777v1",
+      "language": "en",
+      "title": "From Skeletons to Semantics: Design and Deployment of a Hybrid Edge-Based Action Detection System for Public Safety",
+      "authors": [
+        "Ganen Sethupathy",
+        "Lalit Dumka",
+        "Jan Schagen"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29777v1",
+      "pdf": "corpus_papers/en/2603.29777v1.pdf"
+    },
+    {
+      "paper_id": "2603.29791v1",
+      "language": "en",
+      "title": "Reasoning-Driven Synthetic Data Generation and Evaluation",
+      "authors": [
+        "Tim R. Davidson",
+        "Benoit Seguin",
+        "Enrico Bacis",
+        "Cesar Ilharco",
+        "Hamza Harkous"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29791v1",
+      "pdf": "corpus_papers/en/2603.29791v1.pdf"
+    },
+    {
+      "paper_id": "2603.29801v1",
+      "language": "en",
+      "title": "ENEIDE: A High Quality Silver Standard Dataset for Named Entity Recognition and Linking in Historical Italian",
+      "authors": [
+        "Cristian Santini",
+        "Sebastian Barzaghi",
+        "Paolo Sernani",
+        "Emanuele Frontoni",
+        "Laura Melosi"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29801v1",
+      "pdf": "corpus_papers/en/2603.29801v1.pdf"
+    },
+    {
+      "paper_id": "2603.29828v1",
+      "language": "en",
+      "title": "Owl-AuraID 1.0: An Intelligent System for Autonomous Scientific Instrumentation and Scientific Data Analysis",
+      "authors": [
+        "Han Deng",
+        "Anqi Zou",
+        "Hanling Zhang",
+        "Ben Fei",
+        "Chengyu Zhang"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29828v1",
+      "pdf": "corpus_papers/en/2603.29828v1.pdf"
+    },
+    {
+      "paper_id": "2603.29846v1",
+      "language": "en",
+      "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+      "authors": [
+        "Adar Avsian",
+        "Larry Heck"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29846v1",
+      "pdf": "corpus_papers/en/2603.29846v1.pdf"
+    },
+    {
+      "paper_id": "2603.29861v1",
+      "language": "en",
+      "title": "Towards Empowering Consumers through Sentence-level Readability Scoring in German ESG Reports",
+      "authors": [
+        "Benjamin Josef Schüßler",
+        "Jakob Prange"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29861v1",
+      "pdf": "corpus_papers/en/2603.29861v1.pdf"
+    },
+    {
+      "paper_id": "2603.29892v1",
+      "language": "en",
+      "title": "FLEURS-Kobani: Extending the FLEURS Dataset for Northern Kurdish",
+      "authors": [
+        "Daban Q. Jaff",
+        "Mohammad Mohammadamini"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29892v1",
+      "pdf": "corpus_papers/en/2603.29892v1.pdf"
+    },
+    {
+      "paper_id": "2603.29901v1",
+      "language": "en",
+      "title": "Less Is More? Selective Visual Attention to High-Importance Regions for Multimodal Radiology Summarization",
+      "authors": [
+        "Mst. Fahmida Sultana Naznin",
+        "Adnan Ibney Faruq",
+        "Mushfiqur Rahman",
+        "Niloy Kumar Mondal",
+        "Md. Mehedi Hasan Shawon"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29901v1",
+      "pdf": "corpus_papers/en/2603.29901v1.pdf"
+    },
+    {
+      "paper_id": "2603.29902v1",
+      "language": "en",
+      "title": "ATP-Bench: Towards Agentic Tool Planning for MLLM Interleaved Generation",
+      "authors": [
+        "Yinuo Liu",
+        "Zi Qian",
+        "Heng Zhou",
+        "Jiahao Zhang",
+        "Yajie Zhang"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29902v1",
+      "pdf": "corpus_papers/en/2603.29902v1.pdf"
+    },
+    {
+      "paper_id": "2603.29915v1",
+      "language": "en",
+      "title": "Uncertainty Gating for Cost-Aware Explainable Artificial Intelligence",
+      "authors": [
+        "Georgii Mikriukov",
+        "Grégoire Montavon",
+        "Marina M. -C. Höhne"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29915v1",
+      "pdf": "corpus_papers/en/2603.29915v1.pdf"
+    },
+    {
+      "paper_id": "2603.29937v1",
+      "language": "en",
+      "title": "Rewrite the News: Tracing Editorial Reuse Across News Agencies",
+      "authors": [
+        "Soveatin Kuntur",
+        "Nina Smirnova",
+        "Anna Wroblewska",
+        "Philipp Mayr",
+        "Sebastijan Razboršek Maček"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29937v1",
+      "pdf": "corpus_papers/en/2603.29937v1.pdf"
+    },
+    {
+      "paper_id": "2603.29950v1",
+      "language": "en",
+      "title": "Physiological and Semantic Patterns in Medical Teams Using an Intelligent Tutoring System",
+      "authors": [
+        "Xiaoshan Huang",
+        "Conrad Borchers",
+        "Jiayi Zhang",
+        "Susanne P. Lajoie"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29950v1",
+      "pdf": "corpus_papers/en/2603.29950v1.pdf"
+    },
+    {
+      "paper_id": "2603.29979v1",
+      "language": "en",
+      "title": "Structural Feature Engineering for Generative Engine Optimization: How Content Structure Shapes Citation Behavior",
+      "authors": [
+        "Junwei Yu",
+        "Mufeng Yang",
+        "Yepeng Ding",
+        "Hiroyuki Sato"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29979v1",
+      "pdf": "corpus_papers/en/2603.29979v1.pdf"
+    },
+    {
+      "paper_id": "2603.29997v1",
+      "language": "en",
+      "title": "Enhancing Structural Mapping with LLM-derived Abstractions for Analogical Reasoning in Narratives",
+      "authors": [
+        "Mohammadhossein Khojasteh",
+        "Yifan Jiang",
+        "Stefano De Giorgis",
+        "Frank van Harmelen",
+        "Filip Ilievski"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.29997v1",
+      "pdf": "corpus_papers/en/2603.29997v1.pdf"
+    },
+    {
+      "paper_id": "2603.30014v1",
+      "language": "en",
+      "title": "Scalable AI-assisted Workflow Management for Detector Design Optimization Using Distributed Computing",
+      "authors": [
+        "Derek Anderson",
+        "Amit Bashyal",
+        "Markus Diefenthaler",
+        "Cristiano Fanelli",
+        "Wen Guan"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.30014v1",
+      "pdf": "corpus_papers/en/2603.30014v1.pdf"
+    },
+    {
+      "paper_id": "2603.30025v1",
+      "language": "en",
+      "title": "ContextClaim: A Context-Driven Paradigm for Verifiable Claim Detection",
+      "authors": [
+        "Yufeng Li",
+        "Rrubaa Panchendrarajan",
+        "Arkaitz Zubiaga"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.30025v1",
+      "pdf": "corpus_papers/en/2603.30025v1.pdf"
+    },
+    {
+      "paper_id": "2603.30032v1",
+      "language": "en",
+      "title": "Covertly improving intelligibility with data-driven adaptations of speech timing",
+      "authors": [
+        "Paige Tuttösí",
+        "Angelica Lim",
+        "H. Henny Yeung",
+        "Yue Wang",
+        "Jean-Julien Aucouturier"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.30032v1",
+      "pdf": "corpus_papers/en/2603.30032v1.pdf"
+    },
+    {
+      "paper_id": "2603.30040v1",
+      "language": "en",
+      "title": "Automatic Identification of Parallelizable Loops Using Transformer-Based Source Code Representations",
+      "authors": [
+        "Izavan dos S. Correia",
+        "Henrique C. T. Santos",
+        "Tiago A. E. Ferreira"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2603.30040v1",
+      "pdf": "corpus_papers/en/2603.30040v1.pdf"
+    },
+    {
+      "paper_id": "2604.02156v1",
+      "language": "en",
+      "title": "AstroConcepts: A Large-Scale Multi-Label Classification Corpus for Astrophysics",
+      "authors": [
+        "Atilla Kaan Alkan",
+        "Felix Grezes",
+        "Sergi Blanco-Cuaresma",
+        "Jennifer Lynn Bartlett",
+        "Daniel Chivvis"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2604.02156v1",
+      "pdf": "corpus_papers/en/2604.02156v1.pdf"
+    },
+    {
+      "paper_id": "2604.02171v1",
+      "language": "en",
+      "title": "Do Lexical and Contextual Coreference Resolution Systems Degrade Differently under Mention Noise? An Empirical Study on Scientific Software Mentions",
+      "authors": [
+        "Atilla Kaan Alkan",
+        "Felix Grezes",
+        "Jennifer Lynn Bartlett",
+        "Anna Kelbert",
+        "Kelly Lockhart"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2604.02171v1",
+      "pdf": "corpus_papers/en/2604.02171v1.pdf"
+    },
+    {
+      "paper_id": "2604.02194v1",
+      "language": "en",
+      "title": "Neuro-RIT: Neuron-Guided Instruction Tuning for Robust Retrieval-Augmented Language Model",
+      "authors": [
+        "Jaemin Kim",
+        "Jae O Lee",
+        "Sumyeong Ahn",
+        "Seo Yeon Park"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2604.02194v1",
+      "pdf": "corpus_papers/en/2604.02194v1.pdf"
+    },
+    {
+      "paper_id": "2604.02200v1",
+      "language": "en",
+      "title": "Towards Position-Robust Talent Recommendation via Large Language Models",
+      "authors": [
+        "Silin Du",
+        "Hongyan Liu"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2604.02200v1",
+      "pdf": "corpus_papers/en/2604.02200v1.pdf"
+    },
+    {
+      "paper_id": "2604.02209v1",
+      "language": "en",
+      "title": "CV-18 NER: Augmented Common Voice for Named Entity Recognition from Arabic Speech",
+      "authors": [
+        "Youssef Saidi",
+        "Haroun Elleuch",
+        "Fethi Bougares"
+      ],
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2604.02209v1",
+      "pdf": "corpus_papers/en/2604.02209v1.pdf"
+    },
+    {
+      "paper_id": "ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka",
+      "language": "ru",
+      "title": "Применение нейронных сетей в обработке естественного языка",
+      "authors": "Тюрина Д.А., Пальмов С.В.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka/pdf",
+      "pdf": "corpus_papers/ru/ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka.pdf"
+    },
+    {
+      "paper_id": "ru_02_metody-glubokogo-obucheniya-dlya-obrabotki-tekstov-na-estest",
+      "language": "ru",
+      "title": "Методы глубокого обучения для обработки текстов на естественном языке",
+      "authors": "Курейчик В.В., Родзин С.И., Бова В.В.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_02_metody-glubokogo-obucheniya-dlya-obrabotki-tekstov-na-estest/pdf",
+      "pdf": "corpus_papers/ru/ru_02_metody-glubokogo-obucheniya-dlya-obrabotki-tekstov-na-estest.pdf"
+    },
+    {
+      "paper_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey",
+      "language": "ru",
+      "title": "Генерация текста с помощью нейронных сетей",
+      "authors": "Митина О.А., Жаров В.В.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey/pdf",
+      "pdf": "corpus_papers/ru/ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey.pdf"
+    },
+    {
+      "paper_id": "ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se",
+      "language": "ru",
+      "title": "Классификация текстов с помощью сверточных нейронных сетей",
+      "authors": "Воробьев Е.В., Пучков Е.В.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se/pdf",
+      "pdf": "corpus_papers/ru/ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se.pdf"
+    },
+    {
+      "paper_id": "ru_05_metody-izvlecheniya-informatsii-iz-teksta",
+      "language": "ru",
+      "title": "Методы извлечения информации из текста",
+      "authors": "Ермакова Л.М.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_05_metody-izvlecheniya-informatsii-iz-teksta/pdf",
+      "pdf": "corpus_papers/ru/ru_05_metody-izvlecheniya-informatsii-iz-teksta.pdf"
+    },
+    {
+      "paper_id": "ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley",
+      "language": "ru",
+      "title": "Извлечение информации с использованием нейросетевых моделей языка",
+      "authors": "Ботов Д.С., Кленин Ю.Д., Николаев И.Е.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley/pdf",
+      "pdf": "corpus_papers/ru/ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley.pdf"
+    },
+    {
+      "paper_id": "ru_07_effektivnost-neyrosetevyh-algoritmov-v-avtomaticheskom-refer",
+      "language": "ru",
+      "title": "Эффективность нейросетевых алгоритмов в реферировании и суммаризации",
+      "authors": "Ребенок К.В.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_07_effektivnost-neyrosetevyh-algoritmov-v-avtomaticheskom-refer/pdf",
+      "pdf": "corpus_papers/ru/ru_07_effektivnost-neyrosetevyh-algoritmov-v-avtomaticheskom-refer.pdf"
+    },
+    {
+      "paper_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya",
+      "language": "ru",
+      "title": "Анализ тональности текста методами машинного обучения",
+      "authors": "Самигулин Т.Р., Джурабаев А.Э.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya/pdf",
+      "pdf": "corpus_papers/ru/ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya.pdf"
+    },
+    {
+      "paper_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy",
+      "language": "ru",
+      "title": "Методы распознавания именованных сущностей в русском языке",
+      "authors": "Маслова М.А., Дмитриев А.С., Холкин Д.О.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy/pdf",
+      "pdf": "corpus_papers/ru/ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy.pdf"
+    },
+    {
+      "paper_id": "ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov",
+      "language": "ru",
+      "title": "Анализ модели BERT как инструмента определения смысловой близости",
+      "authors": "Салып Б.Ю., Смирнов А.А.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov/pdf",
+      "pdf": "corpus_papers/ru/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf"
+    },
+    {
+      "paper_id": "ru_11_klassifikatsiya-nauchnyh-tekstov-po-spetsialnostyam-metodami",
+      "language": "ru",
+      "title": "Классификация научных текстов по специальностям методами МО",
+      "authors": "Иномов Б.Б., Тропманн-Фрик М.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_11_klassifikatsiya-nauchnyh-tekstov-po-spetsialnostyam-metodami/pdf",
+      "pdf": "corpus_papers/ru/ru_11_klassifikatsiya-nauchnyh-tekstov-po-spetsialnostyam-metodami.pdf"
+    },
+    {
+      "paper_id": "ru_12_intellektualnyy-analiz-teksta",
+      "language": "ru",
+      "title": "Интеллектуальный анализ текста",
+      "authors": "Цитульский А.М., Иванников А.В., Рогов И.С.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_12_intellektualnyy-analiz-teksta/pdf",
+      "pdf": "corpus_papers/ru/ru_12_intellektualnyy-analiz-teksta.pdf"
+    },
+    {
+      "paper_id": "ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla",
+      "language": "ru",
+      "title": "Сравнительный анализ алгоритмов классификации текстов",
+      "authors": "Орловский К.А.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla/pdf",
+      "pdf": "corpus_papers/ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf"
+    },
+    {
+      "paper_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-",
+      "language": "ru",
+      "title": "Исследование моделей глубокого обучения для аспектного анализа тональности",
+      "authors": "Будылский Д.В., Подвесовский А.Г.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-/pdf",
+      "pdf": "corpus_papers/ru/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf"
+    },
+    {
+      "paper_id": "ru_15_sistema-izvlecheniya-upominaniy-simptomov-iz-tekstov-na-este",
+      "language": "ru",
+      "title": "Система извлечения упоминаний симптомов из текстов с помощью НС",
+      "authors": "Сердюк Ю.П., Власова Н.А., Момот С.Р.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_15_sistema-izvlecheniya-upominaniy-simptomov-iz-tekstov-na-este/pdf",
+      "pdf": "corpus_papers/ru/ru_15_sistema-izvlecheniya-upominaniy-simptomov-iz-tekstov-na-este.pdf"
+    },
+    {
+      "paper_id": "ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen",
+      "language": "ru",
+      "title": "Концепт предобученных языковых моделей в контексте инженерии знаний",
+      "authors": "Понкин Д.И.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen/pdf",
+      "pdf": "corpus_papers/ru/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen.pdf"
+    },
+    {
+      "paper_id": "ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii",
+      "language": "ru",
+      "title": "Сравнительный анализ моделей трансформера для классификации текстов",
+      "authors": "Нежников Р.И., Марьенков А.Н.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii/pdf",
+      "pdf": "corpus_papers/ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf"
+    },
+    {
+      "paper_id": "ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom",
+      "language": "ru",
+      "title": "Интеллектуальная обработка текстовой информации: обзор методов суммаризации",
+      "authors": "Сорокина С.Г.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom/pdf",
+      "pdf": "corpus_papers/ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf"
+    },
+    {
+      "paper_id": "ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya",
+      "language": "ru",
+      "title": "Базовая архитектура системы извлечения темпоральной информации из текстов",
+      "authors": "Сердюк Ю.П.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya/pdf",
+      "pdf": "corpus_papers/ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf"
+    },
+    {
+      "paper_id": "ru_20_mashinnoe-obuchenie-v-zadachah-obrabotki-estestvennogo-yazyk",
+      "language": "ru",
+      "title": "Машинное обучение в задачах обработки естественного языка: обзор",
+      "authors": "Найденова К.А., Невзорова О.А.",
+      "source": "КиберЛенинка",
+      "url": "https://cyberleninka.ru/article/n/ru_20_mashinnoe-obuchenie-v-zadachah-obrabotki-estestvennogo-yazyk/pdf",
+      "pdf": "corpus_papers/ru/ru_20_mashinnoe-obuchenie-v-zadachah-obrabotki-estestvennogo-yazyk.pdf"
+    }
+  ]
+}

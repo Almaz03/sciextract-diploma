@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central challenge is the difficulty of processing and extracting valuable information from massive, unstructured textual data streams (like those from the internet) because human capacity is limited.",
+      "evidence": "Поток информации из всемирной паутины труден для восприятия людьми, принимающими решения. ... Ручной анализ текста это трудоемкий процесс, который превышает человеческую способность читать, маркировать или сортировать терабайты текстовых данных по различным критериям.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary challenge is the necessity to convert unstructured textual data into structured information so that it can be analyzed using standard data modeling techniques.",
+      "evidence": "Анализ текста имеет дело с неструктурированными данными, поэтому, прежде чем можно будет применить какую-либо функцию моделирования данных или распознавания образов, неструктурированные данные должны быть организованы и структурированы таким образом, чтобы обеспечивалось моделирование данных и аналитика.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary challenge involves identifying and extracting implicit knowledge from large volumes of textual data, which is a key function of intelligent text analysis.",
+      "evidence": "Возможные задачи интеллектуального анализа текста разнообразны. Они включают, например, извлечение неявных знаний из больших объемов текстовых данных...",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 120.29,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2512,
+    "context_similarity": 0.1835,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

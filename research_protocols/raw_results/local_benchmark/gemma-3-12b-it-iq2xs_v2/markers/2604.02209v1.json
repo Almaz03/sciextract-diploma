@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02209v1.pdf",
+    "title": "CV-18 NER: Augmented Common Voice for Named Entity Recognition from Arabic Speech",
+    "authors": [
+      "Youssef Saidi; Haroun Elleuch; Fethi Bougares"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the lack of standardized benchmarks and resources for Arabic speech Named Entity Recognition (NER). This is due to the morphological complexity of Arabic and the limited availability of annotated datasets, hindering the development of effective NER models.",
+      "evidence": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "but",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 38.8,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0573,
+    "context_similarity": 0.8813,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

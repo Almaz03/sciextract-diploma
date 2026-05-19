@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+    "title": "3509",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Таким образом, несмотря на высокую точность модели BERT в решении различных задач, исследования показали, что после обучения система ориентируется на ложные эвристики из-за неудачного подбора данных в использованных датасетах.",
+      "evidence": "Так, при попытке самостоятельного предсказания таких слов в контексте не будут учитываться взаимосвязи между ними.",
+      "section": "Центральный элемент в обработке ЕЯ является представление текста в виде отражающих его семантику набора численных характеристик",
+      "type": "primary",
+      "marker": "неудачный подбор данных в использованных датасетах",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 30.41,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0564,
+    "context_similarity": 0.8389,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

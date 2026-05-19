@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of evaluating how well a subjectivity-sensitive model captures the full human judgment distribution, particularly in free-text generation settings where existing metrics may not be applicable.",
+      "evidence": "Determining whether subjectivity is accurately predicted depends on how the model expresses it, especially in free-text generation settings where existing metrics may not be applicable.",
+      "section": "6.1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 10.83,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0715,
+    "context_similarity": 0.7827,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

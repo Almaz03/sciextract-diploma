@@ -1,0 +1,74 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28924v1.pdf",
+    "title": "CrossTrace: A Cross-Domain Dataset of Grounded Scientific Reasoning Traces for Hypothesis Generation",
+    "authors": [
+      "Andrew Bouras; OMS-II Research Fellow"
+    ]
+  },
+  "problems": [
+    {
+      "primary": [
+        {
+          "problem": "The field of scientific hypothesis generation faces a significant bottleneck due to the lack of datasets that provide structured reasoning traces connecting prior knowledge to novel contributions.",
+          "evidence": "The pace of scientific publishing makes it difficult for researchers to identify novel research directions by reading literature alone. Over 2 million biomedical articles are indexed in PubMed, and AI/ML preprints on arXiv have grown exponentially, creating both opportunities and bottlenecks.",
+          "section": "Background",
+          "type": "primary"
+        },
+        {
+          "problem": "Existing datasets for training large language models to generate scientific hypotheses are limited in scope and quality.",
+          "evidence": "The quality of hypothesis generation depends critically on training data. Models trained on structured reasoning traces significantly outperform those trained on input-output pairs alone.",
+          "section": "Background",
+          "type": "primary"
+        }
+      ],
+      "secondary": [
+        {
+          "problem": "Domain restriction: Lack of resources for biomedical research despite its high need for automated hypothesis generation.",
+          "evidence": "HypoGen contains 5,500 records exclusively from NeurIPS and ICLR computer science papers, with no comparable resource for biomedical research.",
+          "section": "Dataset Limitations",
+          "type": "secondary"
+        },
+        {
+          "problem": "Missing reasoning chains: Datasets like IdeaBench and ResearchBench provide paper-level metadata but do not capture step-by-step reasoning processes.",
+          "evidence": "These datasets do not capture the step-by-step reasoning process that connects prior knowledge to a new hypothesis.",
+          "section": "Dataset Limitations",
+          "type": "secondary"
+        },
+        {
+          "problem": "Lack of grounding: Even where reasoning chains exist, steps are rarely linked back to source text.",
+          "evidence": "Individual steps are rarely linked back to source text, making it impossible to verify whether the chain reflects the paper’s actual argument or is a plausible fabrication.",
+          "section": "Dataset Limitations",
+          "type": "secondary"
+        }
+      ],
+      "background": [
+        {
+          "problem": "The identified gaps are addressed through CrossTrace, a dataset that provides grounded reasoning traces across biomedical research, AI/ML, and cross-domain work.",
+          "evidence": "CrossTrace provides 1,389 grounded scientific reasoning traces spanning biomedical research, AI/ML, and cross-domain work.",
+          "section": "Dataset Introduction",
+          "type": "background"
+        }
+      ],
+      "section": "full_document",
+      "id": 1,
+      "confidence": 0.5,
+      "problem": "",
+      "evidence": "",
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 75.67,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1961,
+    "context_similarity": null,
+    "avg_confidence": 0.5,
+    "problem_count": 1
+  }
+}

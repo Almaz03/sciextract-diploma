@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf",
+    "title": "Microsoft Word - Будыльский_Подвесовский",
+    "authors": [
+      "Артур"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To solve the task of aspect-based sentiment analysis of textual data in Russian.",
+      "evidence": "Четыре описанные модели (простая рекуррентная нейронная сеть, GRU, LSTM, сверточная нейронная сеть) необходимо проверить на практике, оценив их возможность решать задачу аспектного анализа тональности текстовых данных на русском языке.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To address the challenge of applying standard machine learning models to tasks involving variable-length input sequences, which fixed-feature models cannot handle.",
+      "evidence": "Так как n различно для каждого из примеров обучающей выборки, то ряд моделей машинного обучения, для которых фиксированное количество входных признаков является критически важным, попросту неприменимы к подобной задаче.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 87.92,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2891,
+    "context_similarity": 0.3216,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

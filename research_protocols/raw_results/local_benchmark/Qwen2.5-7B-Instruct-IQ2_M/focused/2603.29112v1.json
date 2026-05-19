@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29112v1.pdf",
+    "title": "GISTBench: Evaluating LLM User Understanding via Evidence-Based Interest Verification",
+    "authors": [
+      "Iordanis Fostiropoulos; Muhammad Rafay Azhar; Abdalaziz Sawwan; Boyu Fang; Yuchen Liu; Jiayi Liu; Hanchao Yu; Qi Guo; Jianyu Wang; Fei Liu; Xiangjun Fan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This work addresses the challenge of accurately evaluating LLMs in generating user interests that are grounded in user interaction histories, without requiring perfect ground-truth labels, and identifies specific failure modes such as hallucination and incomplete coverage.",
+      "evidence": "Current evaluation paradigms do not address this task well. Existing xAI metrics, such as faithfulness and plausibility, are designed to evaluate a model’s reasoning process rather than the precision and consistency of inferred user interests Dwivedi et al. (2023).",
+      "section": "Current evaluation paradigms do not address this task well. Existing xAI metrics, such as faithfulness and plausibility, are designed to evaluate a model’s reasoning process rather than the precision and consistency of inferred user interests Dwivedi et al. (2023).",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 20.84,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0507,
+    "context_similarity": 0.7571,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

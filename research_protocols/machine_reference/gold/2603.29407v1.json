@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Сложность точного прогнозирования трёхмерных облачных полей из-за многомасштабной пространственно-временной динамики, межслойных взаимодействий и нелокальных зависимостей",
+      "evidence": "Accurate forecasting of three-dimensional (3D) cloud fields is important for atmospheric analysis and short-range numerical weather prediction, yet it remains challenging because cloud evolution involves cross-layer interactions, nonlocal dependencies, and multiscale spatiotemporal dynamics.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие пространственно-временные модели (свёрточные, рекуррентные, основанные на механизме внимания) ограничены локальными рецептивными полями и не способны сохранять тонкие структуры облаков при объёмном прогнозировании",
+      "evidence": "Existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Традиционные системы NWP вносят значительную неопределённость в представление вертикальной структуры облаков, особенно в условиях сложной конвекции",
+      "evidence": "Traditional numerical weather prediction (NWP) systems model cloud evolution through microphysical parameterizations and data assimilation schemes. Although these approaches remain essential in operational forecasting, they often introduce considerable uncertainty in the representation of vertical cloud structure, especially under complex convective conditions.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Недостаточная изученность прогнозирования полных трёхмерных облачных полей в существующих исследованиях: большинство работ сосредоточено на упрощённых дескрипторах облаков (вершина облака, суммарное содержание облачности), а не на моделировании полной объёмной структуры",
+      "evidence": "Recent advances in data-driven forecasting have significantly improved the prediction of core meteorological variables, but 3D cloud-field forecasting is still relatively underexplored. Many existing studies focus on simplified cloud descriptors, such as cloud-top properties or bulk cloud content, rather than directly modeling the full spatiotemporal evolution of volumetric cloud structure.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Неспособность глубоких пространственно-временных моделей захватывать дальнодействующие зависимости между удалёнными облачными регионами и вертикальными слоями из-за доминирования локальных рецептивных полей",
+      "evidence": "First, most of them are dominated by local receptive fields or locality-constrained attention mechanisms, which makes it difficult to capture long-range dependencies across distant cloud regions and vertical layers.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Классические латентные представления не обеспечивают корректного сохранения многомасштабных нелинейных взаимодействий в облачной динамике, что приводит к размытию границ, потере структурной согласованности и мелкомасштабной морфологии облаков в прогнозах",
+      "evidence": "Second, multiscale cloud dynamics involve highly coupled nonlinear interactions, which are not always well preserved by purely classical latent representations. These limitations often lead to blurred boundaries, weakened structural consistency, and loss of fine-scale cloud morphology in future predictions.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Неспособность рекуррентных моделей (ConvLSTM, PredRNN++) моделировать нелокальные взаимодействия в вертикальной структуре облаков вследствие использования локальных свёрток",
+      "evidence": "PredRNN plus tackles this 'deep-time dilemma' by introducing the Causal LSTM and the Gradient Highway Unit (GHU)... Yet, because it still relies on local convolutions, it struggles to represent non-local interactions across the vertical structure of clouds.",
+      "section": "Related Work — RNN-based Methods",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Ограниченность физически-мотивированных моделей (PhyDNet) при работе с высококомплексными нелокальными поведениями трёхмерных облачных структур из-за использования идеализированных PDE-приближений",
+      "evidence": "However, the reliance on idealized PDE assumptions hampers its adaptability to the highly complex, non-local behaviors characteristic of three-dimensional cloud structures.",
+      "section": "Related Work — RNN-based Methods",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Механизм внимания в CNN-моделях не способен захватывать нелинейные нелокальные зависимости в высокоразмерных данных, таких как вертикальные профили облаков, из-за использования классических метрик сходства",
+      "evidence": "However, because its attention weights rely on classical similarity metrics, MAU struggles to capture nonlinear, non-local dependencies in high-dimensional data such as cloud vertical profiles.",
+      "section": "Related Work — CNN-Based Methods and attention mechanisms",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Высокие вычислительные затраты и сохранение локального приоритета при кубическом разбиении в трансформерных архитектурах (Earthformer) для высокоразмерных облачных полей",
+      "evidence": "While it excels in precipitation nowcasting, its cube decomposition still adheres to a locality prior, and the attention mechanism incurs high computational costs for the high dimensionality of cloud fields.",
+      "section": "Related Work — CNN-Based Methods and attention mechanisms",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Методы квантового машинного обучения для временных рядов (Quantum-LSTM) страдают от неспособности классическо-квантового кодирования сохранять структуру высокоразмерных входных данных, что подрывает квантовое преимущество",
+      "evidence": "Former studies have attempted to extend QNN to time-series tasks, such as Quantum-LSTM. However, these methods suffer from two major limitations. One is that classical-to-quantum encodings (e.g., amplitude or angle encoding) often fail to preserve structure in high-dimensional inputs, undermining any quantum advantage.",
+      "section": "Related Work — Quantum-enhanced Machine Learning Model",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существующие квантовые подходы лишены физической обоснованности и не используют топологию задачи, что делает невозможным соотнесение паттернов запутанности с реальными физическими динамиками (такими как эволюция облаков)",
+      "evidence": "The other one is existing designs lack physical grounding and don't leverage problem-specific topology, making it hard to relate entanglement patterns to real-world dynamics such as cloud evolution.",
+      "section": "Related Work — Quantum-enhanced Machine Learning Model",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие механизма согласования паттернов квантовой запутанности с пространственной топологией трёхмерных облачных структур в существующих квантово-классических гибридных моделях",
+      "evidence": "To overcome these issues, this paper introduces QENO, the first framework to align quantum entanglement patterns with the spatial topology of 3D cloud structures, ensuring that qubit correlations mirror actual cloud features.",
+      "section": "Related Work — Quantum-enhanced Machine Learning Model",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Необходимость обеспечения бесшовного двунаправленного обмена информацией между квантовыми и классическими модулями в гибридных архитектурах прогнозирования",
+      "evidence": "Also, it implements a fusion mechanism where quantum measurement outcomes adaptively gate the weights of a classical spatiotemporal backbone, enabling seamless information exchange between quantum and classical modules.",
+      "section": "Related Work — Quantum-enhanced Machine Learning Model",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Высокие вычислительные издержки квантовых модулей, ограничивающие практическое применение квантово-классических гибридных моделей в задачах прогнозирования атмосферных явлений",
+      "evidence": "Future work will focus on reducing the computational overhead of quantum modules and extending the methodology to additional meteorological forecasting tasks, thereby charting new pathways for the practical deployment of quantum computing in Earth system modeling.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "confidence": 0.93
+    }
+  ],
+  "paper": "2603.29407v1",
+  "title": "Hybrid Quantum-Classical Spatiotemporal Forecasting for 3D Cloud Fields",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 549.24,
+  "timestamp": "2026-04-12T01:30:31",
+  "authors": "Fu Wang, Qifeng Lu, Xinyu Long, Meng Zhang, Xiaofei Yang, Weijia Cao, Xiaowen Chu"
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29709v1.pdf",
+    "title": "Symphony for Medical Coding: A Next-Generation Agentic System for Scalable and Explainable Medical Coding",
+    "authors": [
+      "Joakim Edin; Andreas Motzfeldt; Simon Flachs; Lars Maaløe"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is the need for an automated medical coding system that can reason over clinical narrative and coding guidelines, allowing it to operate across any coding system and provide transparent, evidence-based decision support.",
+      "evidence": "We introduce Symphony for Medical Coding, a system that approaches the task the way expert human coders do: by reasoning over the clinical narrative with direct access to the coding guidelines. This design allows Symphony to operate across any coding system and to provide span-level evidence linking each predicted code to the text that supports it.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Existing automated approaches are limited because they cannot adapt to new codes or different coding systems without requiring extensive retraining on new data.",
+      "evidence": "Existing automated approaches learn to predict a fixed set of codes from labeled data, thereby preventing adaptation to new codes or different coding systems without retraining on different data.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The lack of explanation in prior supervised approaches limits trust in safety-critical settings, necessitating a system that provides transparent, span-level evidence attribution.",
+      "evidence": "They also provide no explanation for their predictions, limiting trust in safety-critical settings.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 86.84,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2177,
+    "context_similarity": 0.7101,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

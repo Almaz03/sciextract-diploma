@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey.pdf",
+    "title": "Национальная ассоциация ученых (НАУ) # 90, 2023",
+    "authors": [
+      "Катя Басаранович"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Исследование требует более детального анализа недостатков генерации текста с помощью нейронных сетей, особенно в отношении требований к мощности и объему данных для обучения моделей.",
+      "evidence": "Однако у третьего способа имеются и недостатки. Обучение хороших языковых моделей требует невероятных мощностей и большого количества машинного времени. Всё это доступно только крупным компаниям.",
+      "section": "Обучение нейронных сетей",
+      "type": "primary",
+      "marker": "недостатки",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 24.38,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0686,
+    "context_similarity": 0.7461,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

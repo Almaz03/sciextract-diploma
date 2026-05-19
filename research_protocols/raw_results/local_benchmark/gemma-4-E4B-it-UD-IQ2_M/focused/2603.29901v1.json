@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29901v1.pdf",
+    "title": "Less Is More? Selective Visual Attention to High-Importance Regions for Multimodal Radiology Summarization",
+    "authors": [
+      "Mst. Fahmida Sultana Naznin; Adnan Ibney Faruq; Mushfiqur Rahman; Niloy Kumar Mondal; Md. Mehedi Hasan Shawon; Md Rakibul Hasan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the failure of existing multimodal models to meaningfully improve over strong text-only baselines in the FINDINGS $\rightarrow$ IMPRESSION transformation, specifically due to visual noise and the assumption that increased visual input always leads to better performance. The authors aim to demonstrate that selective, pathology-relevant visual input is superior to simply increasing the volume of visual data.",
+      "evidence": "existing multimodal models often struggle with visual noise and fail to meaningfully improve over strong text-only baselines in the FINDINGS →IMPRESSION transformation. We challenge two prevailing assumptions: (1) that more visual input is always better, and (2) that multimodal models add limited value when findings already contain rich image-derived detail.",
+      "section": "Automated radiology report summarization",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 68.92,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2285,
+    "context_similarity": 0.8272,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29375v1.pdf",
+    "title": "Deep Learning-Based Anomaly Detection in Spacecraft Telemetry on Edge Devices",
+    "authors": [
+      "Christopher Goetze; Tim Schlippe; Daniel Lakey"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Deploying sophisticated models on-board spacecraft presents significant challenges due to hardware constraints.",
+      "evidence": "yet deploying sophisticated models on-board presents significant challenges due to hardware constraints.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Optimizing deep learning models for edge deployment on spacecraft to balance detection performance and resource efficiency.",
+      "evidence": "We employ neural architecture optimization techniques to systematically reduce model size and computational requirements while preserving detection accuracy.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Ensuring that optimized anomaly detection models maintain near-perfect precision even on highly constrained hardware.",
+      "evidence": "However, its accuracy depends heavily on a sophisticated non-parametric dynamic thresholding mechanism that operates on batches of data, introducing computational overhead beyond the model itself.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 21.41,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0579,
+    "context_similarity": 0.6962,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

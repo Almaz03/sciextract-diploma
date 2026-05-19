@@ -1,0 +1,80 @@
+{
+  "problems": [
+    {
+      "problem": "Высокие требования к памяти и вычислительным ресурсам больших визуальных моделей (LVM) делают их развёртывание на мобильных устройствах с ограниченными ресурсами крайне затруднительным",
+      "evidence": "deploying Large Vision Models (LVMs) for such tasks on resource-constrained devices remains challenging due to their high memory and compute requirements",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие облачные решения для GenAI-инференса порождают проблемы задержки, конфиденциальности пользовательских данных и зависимости от интернет-соединения",
+      "evidence": "this approach introduces latency due to network communication, raises privacy concerns related to user data transmission, and requires a reliable internet connection",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Существующие пайплайны мобильного развёртывания компилируют отдельный бинарный файл модели для каждого LoRA-адаптера, что приводит к избыточному расходу памяти (ROM) и увеличенным накладным расходам при выполнении",
+      "evidence": "existing Mobile deployment pipelines typically compile separate model binaries for each LoRA + a copy of the foundation model, resulting in redundant storage and increased runtime overhead",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Независимо квантизованные LoRA-адаптеры имеют несовместимые параметры квантизации (scale и zero-point), что делает невозможным их использование в рамках единого статического графа инференса",
+      "evidence": "when each LoRA adapter is quantized independently, the resulting adapters often require different quantization parameters (e.g., scale and zero-point), making them incompatible with a single static inference graph",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Несовместимость нескольких состояний калибровки LoRA с архитектурой NPU, которая требует фиксированных параметров квантизации, препятствует эффективному переключению между задачами во время выполнения",
+      "evidence": "This prevents efficient runtime switching between tasks, increases memory overhead due to multiple calibration states, and complicates deployment on NPUs where fixed quantization parameters are typically required",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "В существующих подходах веса LoRA встраиваются в граф модели статически, что исключает возможность динамического переключения между задачами во время выполнения без перекомпиляции",
+      "evidence": "in most deployment pipelines LoRA weights are merged into the model prior to inference, resulting in static computation graphs that prevent runtime task switching",
+      "section": "Related Work (Adapter-Based Fine-Tuning)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существующие системы для граничных устройств предполагают статические графы моделей и фиксированную интеграцию адаптеров, не поддерживая модульный и адаптивный инференс",
+      "evidence": "existing systems generally assume static model graphs and fixed adapter integration",
+      "section": "Related Work (Quantization and Edge Deployment)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Независимо обученные LoRA-адаптеры имеют разные распределения весов, что требует их выравнивания под единый профиль квантизации без деградации качества для каждой отдельной задачи",
+      "evidence": "since the LoRAs are built independent of each other at training time, it is our responsibility to finetune the trained LoRAs such that their distributions result in shared quantization parameters at inference time",
+      "section": "Proposed Method (QUAD)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Компромисс между точностью квантизации и производительностью на устройстве (задержка, объём памяти) при выборе битности представления активаций и весов LoRA",
+      "evidence": "we conducted an exhaustive study to reduce the bit precision of activations to INT8 (W8A8) specifically in prompt guided Image Transformation use-case... indicating a clear trade-off between accuracy and on-device KPIs",
+      "section": "Ablation Analysis",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Масштабируемость хранения резко ухудшается при росте числа задач: при раздельной компиляции каждого LoRA требуется экспоненциально больше памяти по сравнению с единой моделью с разделяемым базовым графом",
+      "evidence": "a latent diffusion model of size 1.4GB combined with ten LoRA modules (~120MB each) would require 15GB when compiled separately. In contrast, our method requires only 2.6GB by sharing a single base model with runtime LoRA loading, resulting in a 6× reduction in memory footprint",
+      "section": "Experiments and Results",
+      "type": "secondary",
+      "confidence": 0.96
+    }
+  ],
+  "paper": "2603.29535v1",
+  "title": "Quantization with Unified Adaptive Distillation to enable multi-LoRA based one-for-all Generative Vision Models on edge",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 671.76,
+  "timestamp": "2026-04-12T01:32:38",
+  "authors": "Sowmya Vajrala, Aakash Parmar, Prasanna R, Sravanth Kodavanti, Manjunath Arveti, Srinivas Soumitri Miriyala, Ashok Senapati"
+}

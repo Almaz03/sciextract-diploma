@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28924v1.pdf",
+    "title": "CrossTrace: A Cross-Domain Dataset of Grounded Scientific Reasoning Traces for Hypothesis Generation",
+    "authors": [
+      "Andrew Bouras; OMS-II Research Fellow"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The field lacks high-quality reasoning trace datasets across multiple domains, particularly in biomedicine where automated hypothesis generation is most needed.",
+      "evidence": "The field needs high-quality reasoning trace datasets, but existing resources are limited to single domains and lack explicit reasoning chains connecting prior knowledge to novel contributions.",
+      "section": "Background problems",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing datasets for hypothesis generation suffer from three key limitations: domain restriction, missing reasoning chains, and lack of grounding.",
+      "evidence": "First, domain restriction: HypGen contains 5,500 records drawn exclusively from NeurIPS and ICLR computer science papers, and no comparable resource exists for biomedical research. Second, missing reasoning chains: datasets like IdeaBench and ResearchBench provide paper-level metadata but do not capture the step-by-step reasoning process that connects prior knowledge to a new hypothesis. Third, lack of grounding: even where reasoning chains exist, individual steps are rarely linked back to source text, making it impossible to verify whether the chain reflects the paper’s actual argument or is a plausible fabrication.",
+      "section": "Background problems",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The dataset underlying experiments addresses these gaps by providing 1,389 grounded scientific reasoning traces spanning biomedical research, AI/ML, and cross-domain work.",
+      "evidence": "CrossTrace provides 1,389 grounded scientific reasoning traces spanning biomedical research, AI/ML, and cross-domain work. Fine-tuning Qwen2.5-7BInstruct on this data yields substantial improvements over the untuned baseline.",
+      "section": "Experiments",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 65.8,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1924,
+    "context_similarity": 0.8695,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

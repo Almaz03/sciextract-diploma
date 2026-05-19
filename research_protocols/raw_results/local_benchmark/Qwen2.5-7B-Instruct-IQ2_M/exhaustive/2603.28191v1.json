@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28191v1.pdf",
+    "title": "DongYuan: An LLM-Based Framework for Integrative Chinese and Western Medicine Spleen-Stomach Disorders Diagnosis",
+    "authors": [
+      "Hua Li; Yingying Li; Xiaobin Feng; Xinyi Fu; Lifeng Dong; Qingfeng Yang; Yanzhe Chen; Xiaoju Feng; Zhidong Cao; Jianbin Guo; Yanru Du"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Spleen-stomach disorders are among the most common, highly recurrent, and challenging conditions in integrative Chinese and Western medicine (ICWM) clinical practice, and their management efficacy is closely linked to overall population health.",
+      "evidence": "Spleen-stomach disorders are among the most common, highly recurrent, and challenging conditions in integrative Chinese and Western medicine (ICWM) clinical practice, and their management eﬀicacy is closely linked to overall population health.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "There is a lack of high-quality data, models capable of effectively integrating the reasoning logic of TCM syndrome differentiation with that of WM disease diagnosis, and a standardized evaluation benchmark in the context of ICWM spleen-stomach disorders diagnosis.",
+      "evidence": "While large language models (LLMs) offer new potential for medical applications, they face three major challenges in the context of integrative Chinese and Western medicine (ICWM): a lack of high-quality data, the absence of models capable of effectively integrating the reasoning logic of traditional Chinese medicine (TCM) syndrome differentiation with that of Western medical (WM) disease diagnosis, and the shortage of a standardized evaluation benchmark.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The proposed DongYuan framework aims to address these interrelated challenges by integrating specialized datasets, domain-adapted models, and a standardized evaluation benchmark.",
+      "evidence": "To address these interrelated challenges, we propose DongYuan, a unified framework that integrates specialized datasets, domain-adapted models, and a standardized evaluation benchmark.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The computational overhead and interoperability with hospital information systems pose implementation challenges for practical deployment of SSDF-Core.",
+      "evidence": "In practical deployment, its computational overhead and interoperability with hospital information systems pose implementation challenges.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The current reliance on text input and lack of multimodal data in SSDF-Core limits its applicability in ICWM diagnosis.",
+      "evidence": "Methodologically, SSDF-Core currently relies solely on text input and does not incorporate multimodal data that are valuable in ICWM diagnosis.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 43.04,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0354,
+    "context_similarity": 0.8874,
+    "avg_confidence": 0.77,
+    "problem_count": 5
+  }
+}

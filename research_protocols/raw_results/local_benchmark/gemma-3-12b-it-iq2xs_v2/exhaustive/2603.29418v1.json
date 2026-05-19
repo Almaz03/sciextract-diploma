@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29418v1.pdf",
+    "title": "Adversarial Prompt Injection Attack on Multimodal Large Language Models",
+    "authors": [
+      "Meiwen Ding; Song Xia; Chenqi Kong; Xudong Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigate the vulnerability of multimodal large language models (MLLMs) to prompt injection attacks, specifically focusing on imperceptible visual prompts.",
+      "evidence": "Specifically, our work studies imperceptible visual prompt injection against powerful closed-source MLLMs, where adversarial instructions are hidden in the visual modality.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Develop a targeted attack method to induce closed-source MLLMs to generate specific malicious expressions with high precision while preserving stealthiness.",
+      "evidence": "Accordingly, we explore a complementary attack paradigm, termed adversarial prompt injection, which enables targeted manipulation toward arbitrary malicious prompts.",
+      "section": "Methods",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Address the challenge of constructing a targeted image that is semantically consistent with the targeted text.",
+      "evidence": "A key challenge is to construct a targeted image that is semantically consistent with the targeted text.",
+      "section": "Methods",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 44.11,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0311,
+    "context_similarity": 0.8651,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

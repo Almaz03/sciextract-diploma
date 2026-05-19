@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey.pdf",
+    "title": "Национальная ассоциация ученых (НАУ) # 90, 2023",
+    "authors": [
+      "Катя Басаранович"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Исследование целиком сосредоточено на улучшении качества генерации текста с помощью нейронных сетей, особенно в контексте механизма внимания и трансформера, при условии, что у нее есть недостатки в обучении и требовании больших данных.",
+      "evidence": "Цель исследования состоит в реализации модели генерации текста, продолжающей по смыслу фразу на основе корпуса текстов с помощью языка программирования Python.",
+      "section": "Цель исследования",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 23.71,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1497,
+    "context_similarity": 0.7382,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

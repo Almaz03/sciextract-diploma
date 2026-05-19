@@ -1,0 +1,38 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_11_klassifikatsiya-nauchnyh-tekstov-po-spetsialnostyam-metodami.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The central problem is to develop and evaluate a method for classifying scientific texts (specifically abstracts and dissertations) by specialty, leveraging machine learning techniques to improve accuracy and speed.",
+      "evidence": "Для решения задачи предложен метод классификации текстов, учитывающий предобработку и специфику научных текстовых материалов, позволяющий при использовании алгоритмов ML, повысить точность и быстродействие классификации текстов.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The research investigates which features (e.g., table of contents, introduction, conclusion, bibliography) are most important for accurately classifying dissertations by specialty.",
+      "evidence": "В результате данной работы выяснилось, что для классификации диссертационных исследований по специальностям нужны: оглавление, введение, заключение и список литературы, а не полный текст диссертации.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 51.16,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0357,
+    "context_similarity": 0.566,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

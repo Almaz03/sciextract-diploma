@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29259v1.pdf",
+    "title": "Aligning Multimodal Sequential Recommendations via Robust Direct Preference Optimization with Sparse MoE",
+    "authors": [
+      "Hejin Huang; Jusheng Zhang; Kaitong Cai; Jian Wang; Rong Pan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How Direct Preference Optimization (DPO) behaves under implicit feedback in recommendation systems, where unobserved items are not reliable negatives.",
+      "evidence": "Yet, existing work rarely examines how Direct Preference Optimization (DPO) behaves under implicit feedback, where unobserved items are not reliable negatives.",
+      "section": "Yet, existing work rarely examines how Direct Preference Optimization (DPO) behaves under implicit feedback, where unobserved items are not reliable negatives.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "What negative selection strategy is most effective for DPO in recommendation systems, given the challenge of false negatives.",
+      "evidence": "Our central finding is that the effectiveness of DPO in recommendation hinges critically on the negative selection strategy.",
+      "section": "Our central finding is that the effectiveness of DPO in recommendation hinges critically on the negative selection strategy.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 27.21,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0255,
+    "context_similarity": 0.8875,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

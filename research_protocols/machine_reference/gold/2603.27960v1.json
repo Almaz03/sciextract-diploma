@@ -1,0 +1,178 @@
+{
+  "problems": [
+    {
+      "problem": "Огромные вычислительные требования LVLM, ограничивающие их масштабируемость и практическое развёртывание",
+      "evidence": "Although Large Vision Language Models (LVLMs) have demonstrated impressive multimodal reasoning capabilities, their scalability and deployment are constrained by massive computational requirements.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Квадратичная вычислительная сложность механизма самовнимания при обработке визуальных токенов высокого разрешения",
+      "evidence": "the massive amount of visual tokens from high-resolution input data aggravates the situation due to the quadratic complexity of attention mechanisms. [...] the quadratic complexity O(N²) of the attention block to compute attention values during training and inference has become a critical computational bottleneck, necessitating the adoption of optimizations to reduce computational demands.",
+      "section": "Abstract / II.B Self-Attention in Large Language Models",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Стремительный рост KV-кэша из-за массового потока визуальных токенов, приводящий к исчерпанию памяти GPU HBM и задержкам на фазе декодирования",
+      "evidence": "the massive influx of visual input sequences from high-resolution images and long videos increases the KV cache footprint. This scenario worsens during the decode phase, where the model repeatedly reads large context from the Key Value (KV) cache, incurring a large latency.",
+      "section": "I. Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Избыточность визуальных токенов в изображениях: множество патчей не несут уникальной семантической ценности, создавая излишнюю вычислительную нагрузку",
+      "evidence": "Unlike text, where each word has a distinct role in the sentence, an image may consist of multiple patches that do not have a unique visual feature. For instance, though an image may contain multiple visual patches to represent a sky or a wall, these patches contribute negligible unique semantic value. However, retaining such redundant patches has massive computational implications, especially during the computation of self-attention values.",
+      "section": "IV.A Visual Token Compression",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Задача-агностичность ранних методов обрезки визуальных токенов: агрессивное удаление патчей без учёта контекста запроса пользователя",
+      "evidence": "FastV aggressively discarded visual tokens with low attention scores after the second decoder layer of the backbone LLM. Even though FastV achieves massive computational savings, it occasionally discards visual patches critical for certain fine-grained user prompts due to its task-agnostic mechanism.",
+      "section": "IV.A.1.a Image Token Pruning",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Квадратичный рост вычислительной нагрузки при переходе от изображений к видео, а также двойная (пространственная и временна́я) избыточность видеоданных",
+      "evidence": "The transition from image to video LVLMs introduced a quadratic increase in computational overhead. For instance, a 10-minute video, though sampled at only 1 FPS, generates a token sequence that rapidly overflows the context window of standard LVLMs. Apart from that, video-based token aggregation poses distinct challenges compared to the prior image-based approaches. For instance, while images contain spatial redundancy, videos further introduce temporal redundancy, necessitating more robust strategies to address this complexity.",
+      "section": "IV.A.2 Video Token Compression",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Неоднородность видеоконтента: статичные и динамичные сцены требуют различного объёма вычислений, тогда как фиксированные алгоритмы слияния не адаптируются к этой гетерогенности",
+      "evidence": "While relying on single-frame clustering representations misses subtle temporal dynamics, fixed-rate merging algorithms make the approach brittle to the diverse complexity of underlying videos. [...] the literature quickly recognized the inherent heterogeneity of the underlying videos, such that processing a static frame of a mountain requires less compute than processing a complex action sequence.",
+      "section": "IV.A.2.a-b",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Неэффективное управление памятью GPU: фрагментация KV-кэша при обслуживании запросов разной длины",
+      "evidence": "LVLMs need sophisticated system-level memory management techniques to accommodate the massive influx of visual tokens in modern multimodal architectures. [...] vLLM [...] introduced PagedAttention mechanism [...] vLLM can dynamically allocate memory block as per demand rather than pre-allocating maximum possible sequence blocks. Consequently, this strategy eliminates both external fragmentation and the internal memory waste.",
+      "section": "IV.B.2.a Block-wise Memory Allocation",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Вычислительная избыточность при обработке повторяющихся общих префиксов (изображений, системных промптов) в многоходовых сессиях LVLM",
+      "evidence": "advanced memory management frameworks address the huge computational redundancy inherent in LVLM inferences via prefix caching. In a multi-turn question answering setup, multiple requests may share identical high-resolution images or system prompts.",
+      "section": "IV.B.2.b Prefix-Aware Caching",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Исчерпание ёмкости GPU HBM при обработке ультрадлинных видеоданных даже после применения эффективного управления страницами памяти",
+      "evidence": "Even after implementing efficient paging and prefix sharing techniques, ultra-long visual data, such as very long videos, inevitably exhaust the available capacity of the GPU High Bandwidth Memory.",
+      "section": "IV.B.2.c Tiered Heterogeneous Storage",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Неэффективное планирование вычислительных ресурсов при одновременном обслуживании множества LVLM-запросов разной длины",
+      "evidence": "scheduling the computational resources for these requests presents a unique challenge. [...] the inherent prefill and decode stages during autoregressive generation pose distinct challenges. [...] the inherent diverse request lengths [are addressed] by introducing a skip-join Multi-Level Feedback Queue (MLFQ).",
+      "section": "IV.B.3 LVLM Serving",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Неравномерная нагрузка фаз prefill и decode на GPU: compute-bound prefill и memory-bound decode имеют принципиально разные требования к ресурсам",
+      "evidence": "Although previous batching mechanisms enabled efficient resource utilization, the inherent prefill and decode stages during autoregressive generation pose distinct challenges. Prefill-Decode disaggregation paradigms separate the compute-bound prefill phase and memory-bound decode phase into separate GPU pools, further optimizing GPU usage.",
+      "section": "IV.B.3.b Prefill-Decode Disaggregation",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Субоптимальное распределение бюджета KV-кэша при применении единого коэффициента сжатия ко всем слоям и головам внимания модели",
+      "evidence": "Due to the hierarchical architecture of LVLMs, the KV Cache of different layers uniquely contributes to model performance. In that regard, applying a uniform cache compression ratio often becomes suboptimal. To maximize memory utilization while retaining prediction accuracy, KV cache budget allocation strategies distribute memory resources based on the component's importance.",
+      "section": "IV.B.1.b KV Cache Budget Allocation",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Необратимая потеря информации при постоянном вытеснении токенов из KV-кэша, ухудшающая качество модели на длинных контекстах",
+      "evidence": "While permanent eviction effectively reduces GPU HBM usage, it irreversibly eliminates information, degrading the model's performance on long contexts.",
+      "section": "IV.B.1.a KV Cache Selection",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Дилемма важности и разнообразия при компрессии визуальных токенов: неясно, следует ли сохранять высокосалиентные или максимально разнообразные патчи",
+      "evidence": "after the introduction of diversity-based approaches, there is an importance-diversity dilemma on whether to use high-salience important patches or a comprehensive set of diverse patches during complex visual reasoning tasks.",
+      "section": "V. Open Problems",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Проблема компрессии видеотокенов в режиме реального времени (стриминг): невозможность доступа к будущим кадрам делает устранение временно́й избыточности принципиально затруднённым",
+      "evidence": "The live video setup restricts access to future video patches, fundamentally making temporal redundancy elimination a challenging objective. Furthermore, the infinite context length of these inferences becomes a severe memory bottleneck as the KV cache grows linearly with autoregressive generation.",
+      "section": "V. Open Problems",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Галлюцинации модели из-за необратимого удаления визуального контекста, который оказывается релевантным в будущих шагах генерации",
+      "evidence": "a visual context eliminated at the current time can eventually be relevant in the future. Since the visual information is already discarded, the model can hallucinate in such circumstances.",
+      "section": "V. Open Problems",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Высокие вычислительные затраты на получение полных матриц внимания перед принятием решений о вытеснении токенов из KV-кэша для длинных видео",
+      "evidence": "Current KV cache compression techniques often require full attention matrices before deciding which tokens to evict. However, such an approach for high frame rate and long videos results in massive computational waste while computing attention values. An alternative proxy for token salience can be introduced to avoid expensive attention computation.",
+      "section": "V. Open Problems",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Высокие накладные расходы на передачу массивного визуального кэша по сети при disaggregated inference, нивелирующие выигрыш от разделения фаз",
+      "evidence": "existing prefill-decode disaggregation strategies suffer from several limitations for long video or streaming video inferences. While separating the compute-bound prefill and memory-bound decode phases optimizes GPU utilization, transferring the massive visual cache for an inference across the network may incur substantial latency. Due to this, the latency gains from the disaggregation may be diminished.",
+      "section": "V. Open Problems",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Несбалансированная маршрутизация в Sparse MoE: визуальный контекст направляется к небольшому подмножеству «популярных» экспертов, что ведёт к недоиспользованию остальных",
+      "evidence": "the routing algorithm in MoE often routes visual context to a small subset of 'popular' experts, failing to distribute the tasks across different experts. Consequently, other experts are underutilized, and the model stops functioning like a true mixture of experts.",
+      "section": "V. Open Problems",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Сохраняющаяся квадратичная сложность механизма внимания O(N²) даже при использовании FlashAttention, критичная для высокого разрешения и длинных видео",
+      "evidence": "even though FlashAttention optimizes attention for hardware, the underlying mechanism is still O(N²) complexity, which becomes critical while processing high-resolution images or long videos.",
+      "section": "V. Open Problems",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Потеря детализации визуального контента при использовании альтернативных (линейных) механизмов внимания, что ведёт к снижению качества на сложных задачах VQA",
+      "evidence": "While some alternative strategies, such as state-space models and linear attention, mitigate this issue, they suffer from limited expressivity compared to standard attention. These techniques often lose the fine-grained details of the visual content that leads to inadequate performance in complex visual question answering tasks.",
+      "section": "V. Open Problems",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Использование значений внимания для отбора токенов подвержено артефактам угасания rotary positional embedding, что снижает надёжность эвристических методов компрессии",
+      "evidence": "many of these techniques use attention values, which are susceptible to the decay artifact of rotary positional embedding.",
+      "section": "V. Open Problems",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Проблема «token selection ambiguity» в мультимодальном спекулятивном декодировании: визуальные авторегрессионные модели равномерно присваивают низкие вероятности последовательностям токенов",
+      "evidence": "LANTERN acknowledges the 'token selection ambiguity' inherent in visual autoregressive models, where models uniformly assign low probabilities to token sequences. LANTERN subsequently mitigates the phenomenon by introducing a relaxed acceptance condition that permits the interchange of semantically similar latent tokens.",
+      "section": "IV.D.1 Multimodal Speculative Decoding",
+      "type": "secondary",
+      "confidence": 0.91
+    }
+  ],
+  "paper": "2603.27960v1",
+  "title": "Efficient Inference of Large Vision Language Models",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 161.29,
+  "timestamp": "2026-04-12T01:23:45",
+  "authors": "Surendra Pathak"
+}

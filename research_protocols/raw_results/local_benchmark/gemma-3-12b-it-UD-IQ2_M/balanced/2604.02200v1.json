@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02200v1.pdf",
+    "title": "Towards Position-Robust Talent Recommendation via Large Language Models",
+    "authors": [
+      "Silin Du; Hongyan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the need for a more efficient and effective talent recruitment system, specifically focusing on the limitations of current pointwise methods using large language models (LLMs) for talent recommendation. These methods repeatedly call LLMs to process the same job posting, consuming significant tokens and resources, and failing to capture relationships between candidates.",
+      "evidence": "Therefore, a recommender system is necessary to recommend a small number of suitable candidates to the company’s human resources (HR) staff for efficient screening.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper identifies and addresses position bias and token bias issues within LLMs when applied to listwise talent recommendation, where input resembles RAG and MCQs. These biases negatively impact performance and require mitigation strategies.",
+      "evidence": "Besides, Shi et al. [53] reveals that LLM-as-a-judge suffers from non-random position bias, where judgments are influenced by candidate ordering.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 51.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.061,
+    "context_similarity": 0.7912,
+    "avg_confidence": 0.75,
+    "problem_count": 2
+  }
+}

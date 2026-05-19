@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29997v1.pdf",
+    "title": "Enhancing Structural Mapping with LLM-derived Abstractions for Analogical Reasoning in Narratives",
+    "authors": [
+      "Mohammadhossein Khojasteh; Yifan Jiang; Stefano De Giorgis; Frank van Harmelen; Filip Ilievski"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Analogies between narrative structures remain challenging for machines.",
+      "evidence": "Yet, analogies between narrative structures remain challenging for machines.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Existing cognitive engines and LLMs are limited because they rely on pre-extracted entities or are sensitive to surface similarity, hindering structural mapping.",
+      "evidence": "Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs’ performance is sensitive to prompt format and the degree of surface similarity between narratives.",
+      "section": "Paragraph 1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Challenges persist in abstracting information at the correct level, incorporating implicit causality, and categorizing analogical patterns in narratives.",
+      "evidence": "Closer error analysis reveals the remaining challenges in abstraction at the right level, in incorporating implicit causality, and an emerging categorization of analogical patterns in narratives.",
+      "section": "Paragraph 1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 82.81,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.181,
+    "context_similarity": 0.8705,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

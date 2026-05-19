@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28765v1.pdf",
+    "title": "Adaptive Block-Scaled Data Types",
+    "authors": [
+      "Jack Cook; Hyemin S. Lee; Kathryn Le; Junxian Guo; Giovanni Traverso; Anantha P. Chandrakasan; Song Han"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the ability of existing formats to deliver promises of faster quantized training and inference with minimal performance degradation relative to high-precision models. Specifically, it remains unclear whether existing formats will be able to deliver these promises due to the lack of precision available when limited to 4 bits per parameter.",
+      "evidence": "However, it remains unclear whether existing formats will be able to deliver these promises due to the lack of precision available when limited to 4 bits per parameter.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "remains unclear",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 28.73,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0592,
+    "context_similarity": 0.7421,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

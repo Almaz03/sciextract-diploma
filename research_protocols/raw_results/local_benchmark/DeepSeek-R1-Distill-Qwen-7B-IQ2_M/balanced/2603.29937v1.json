@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29937v1.pdf",
+    "title": "Rewrite the News: Tracing Editorial Reuse Across News Agencies",
+    "authors": [
+      "Soveatin Kuntur; Nina Smirnova; Anna Wroblewska; Philipp Mayr; Sebastijan Razboršek Maček"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper investigates how to detect cross-lingual reuse in multilingual journalism without requiring full translations, focusing on identifying the earliest foreign source for reused sentences in English-language articles from the Slovenian Press Agency.",
+      "evidence": "The study presents a weakly supervised method for detecting sentence-level cross-lingual reuse, designed to support automated pre-selection for journalists.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The paper examines how to identify the earliest likely foreign source for reused sentences using publication timestamps in English-language articles from the Slovenian Press Agency.",
+      "evidence": "The study uses publication timestamps to retain the earliest likely foreign source for each reused sentence.",
+      "section": "Methodology",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The paper analyzes the location of reused content within articles, finding that reused content tends to appear in the middle and end of English articles.",
+      "evidence": "Reused content tends to appear in the middle and end of English articles, while leads are more often original, indicating that simple lexical matching overlooks substantial editorial reuse.",
+      "section": "Findings",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 47.78,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1934,
+    "context_similarity": 0.8253,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

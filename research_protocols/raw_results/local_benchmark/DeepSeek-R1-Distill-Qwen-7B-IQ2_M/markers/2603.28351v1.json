@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies desiderata for subjectivity-sensitive models but fails to address all of them comprehensively, especially in free-text generation settings. The gap lies in the lack of a balanced approach that covers all desiderata across different applications.",
+      "evidence": "Subjectivity Evaluation Practices\nIn Section 5, we formulate the desiderata for a subjectivity-sensitive model in a top-down fashion. We now look bottom-up, exploring how these desiderata translate to concrete evaluation practices. We discuss existing metrics and analyze how current evaluation practices relate to our desiderata in both classification and free-text generation settings.\n\n6.1\nExisting Metrics\nWe first discuss metrics used to measure aspects of how well a model captures subjectivity in its predictions. We review related literature and identify the main metrics and evaluation practices.3\nPredicting the full human judgment distribution.\nDetermining whether subjectivity is accurately predicted depends on how the model expresses it.\nWhen disagreement is represented through soft labels, the distance between the original disagreement and softmax distribution of the model is measured.\nWidely used metrics are (variations of) KL divergence, Jensen-Shannon Divergence, Mean Absolute Error, Wasserstein, or Total Variation Distance (Rizzi et al., 2024). Wasserstein distance is particularly beneficial when working with ordinal labels.\nTo represent whether a single distribution has high or low variation, entropy H is used\n(Hours et al., 2025). To measure whether the model can capture human disagreement well, Uma et al. (2020) propose measuring the correlation between the entropy of the soft label and the softmax distribution (Hcorr). These metrics work in classification settings but are not applicable when evaluating free-text generated responses.\nIn generation\nOur aim is not to provide an exhaustive list of existing metrics, but to provide a snapshot of important metrics and their application\n",
+      "section": "Section 6.1",
+      "type": "primary",
+      "marker": "This excludes the setting where the output of the model is distributional.",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 171.25,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1106,
+    "context_similarity": 0.7213,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

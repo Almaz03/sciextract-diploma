@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29640v1.pdf",
+    "title": "ASI-Evolve: AI Accelerates AI",
+    "authors": [
+      "Weixian Xu; Tiantian Mi; Yixiu Liu; Yang Nan; Zhimeng Zhou; Lyumanshan Ye; Lin Zhang; Yu Qiao; Pengfei Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the uncertainty surrounding whether AI systems can effectively conduct research loops that are costly, long-horizon, and weakly supervised, which are essential for advancing AI development.",
+      "evidence": "“While recent agentic systems have shown strong performance on well-scoped tasks with rapid feedback, it remains unclear whether they can tackle the costly, longhorizon, and weakly supervised research loops that drive real AI progress.”",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 25.37,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0705,
+    "context_similarity": 0.7276,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

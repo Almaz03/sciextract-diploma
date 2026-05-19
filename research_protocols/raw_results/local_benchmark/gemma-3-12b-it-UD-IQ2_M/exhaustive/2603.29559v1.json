@@ -1,0 +1,88 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29559v1.pdf",
+    "title": "When Can We Trust LLM Graders? Calibrating Confidence for Automated Assessment",
+    "authors": [
+      "Robinson Ferrer; Damla Turgut; Zhongzhou Chen; Shashank Sonkar"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "LLMs' reliability in automated grading remains questionable, and existing approaches struggle with accuracy and arithmetic errors.",
+      "evidence": "Studies have found that GPT-4 produces scores that differ from human evaluators [20] and makes common arithmetic errors that reduce accuracy to 20% on complex problems [12].",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The fundamental question is: when can we trust an LLM’s grading decision?",
+      "evidence": "These limitations raise a fundamental question: when can we trust an LLM’s grading decision?",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Rather than improving grading accuracy directly, the paper addresses the complementary problem of predicting when an LLM grader is likely to be correct.",
+      "evidence": "Rather than attempting to improve grading accuracy directly, we address a complementary problem: predicting when an LLM grader is likely to be correct.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Modern neural networks, including LLMs, tend to be poorly calibrated and exhibit systematic overconfidence.",
+      "evidence": "Unfortunately, modern neural networks tend to be poorly calibrated, often exhibiting systematic overconfidence [14], and this problem persists in LLMs [35].",
+      "section": "Introduction",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The key to effective selective automation is confidence calibration, where a confidence score of 0.8 should correspond to 80% accuracy.",
+      "evidence": "The key to effective selective automation is confidence calibration: a confidence score of 0.8 should correspond to 80% accuracy among predictions at that confidence level.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper aims to systematically evaluate three approaches to confidence estimation: self-reported confidence, self-consistency voting, and token probability.",
+      "evidence": "We systematically evaluate three approaches to confidence estimation, each grounded in foundational NLP research: sampling-based consistency checks (self-consistency) [34], prompting the model to verbalize its uncertainty (self-reported confidence) [18], and leveraging internal probability mass over “yes”/“no” verdict tokens (token probability) [21].",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper investigates how model scale affects accuracy and calibration across different educational datasets.",
+      "evidence": "We evaluate these methods across seven LLMs spanning two orders of magnitude in scale (4B to 120B parameters): ... We test on three established educational datasets...",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The paper aims to determine whether self-reported confidence yields the most calibrated signal within automated scoring settings.",
+      "evidence": "We evaluated which confidence signal can best tell us when an LLM grader is reliable, comparing self-consistency, self-reported confidence, and token-probability estimates across seven models and three educational datasets.",
+      "section": "Abstract",
+      "type": "primary",
+      "id": 8,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 100.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.027,
+    "context_similarity": 0.8311,
+    "avg_confidence": 0.8,
+    "problem_count": 8
+  }
+}

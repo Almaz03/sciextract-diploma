@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29023v1.pdf",
+    "title": "Human-Like Lifelong Memory: A Neuroscience-Grounded Architecture for Infinite Interaction",
+    "authors": [
+      "Diego C. Lerma-Torres"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Large language models struggle with persistent, structured memory for long-term interaction and context-sensitive retrieval, and simply expanding context windows is not a solution.",
+      "evidence": "Large language models lack persistent, structured memory for long-term interaction and context-sensitive retrieval. Expanding context windows does not solve this...",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Context expansion degrades reasoning in large language models, even with perfect retrieval.",
+      "evidence": "recent evidence shows that context length alone degrades reasoning by up to 85%—even with perfect retrieval",
+      "section": "1",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Large language models conflate instructions, identity, conversation history, and retrieved documents into a single undifferentiated context window.",
+      "evidence": "Large language models (LLMs) conflate instructions, identity, conversation history, and retrieved documents into a single undifferentiated context window.",
+      "section": "1",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "LLMs exhibit a U-shaped performance curve when using context, performing well at the beginnings and ends but losing information in the middle.",
+      "evidence": "Liu et al. (2024) demonstrated a U-shaped performance curve: LLMs use context beginnings and ends effectively but lose the middle.",
+      "section": "1",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Context expansion is insufficient to improve LLM performance.",
+      "evidence": "Context expansion is insufficient.",
+      "section": "1",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.5
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 63.28,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0191,
+    "context_similarity": 0.8351,
+    "avg_confidence": 0.62,
+    "problem_count": 5
+  }
+}

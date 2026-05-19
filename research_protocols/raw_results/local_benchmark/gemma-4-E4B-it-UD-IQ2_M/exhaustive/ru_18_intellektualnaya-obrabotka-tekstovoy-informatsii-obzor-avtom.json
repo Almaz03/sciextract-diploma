@@ -1,0 +1,54 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The core challenge of managing large volumes of unstructured data and information overload, which hinders the processing of data and the identification of significant research findings.",
+      "evidence": "Информационный шум затрудняет обработку получаемых данных и выявление значимых исследований и создают проблему информационной перегрузки и принятия решения [Вертинова и др. 2022].",
+      "section": "Contextual description of data processing challenges",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The loss of important and high-quality information among less relevant data, which can lead to researchers being isolated from key scientific trends.",
+      "evidence": "При этом важная и качественная информация часто теряется среди менее релевантных данных, что, как бы это ни было парадоксально, может приводить к изоляции от ключевых научных тенденций.",
+      "section": "Contextual description of data processing challenges",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Extractive models often fail to capture important nuances and produce summaries that are incoherent and illogical when following rigid algorithms.",
+      "evidence": "Однако, следуя жестко заданным алгоритмам, экстрактивные модели часто упускают важные нюансы и создают резюме, которые могут быть несвязными и нелогичными.",
+      "section": "Discussion on summarization methods",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Abstractive models, while generating new text, risk distorting the original content, requiring careful selection of the summarization model based on the task and text complexity.",
+      "evidence": "Однако способность модели к созданию нового текста может приводить к искажению исходного содержания, что требует внимательного подхода к выбору модели суммаризации в зависимости от специфики задачи и сложности текста.",
+      "section": "Discussion on summarization methods",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 151.23,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1496,
+    "context_similarity": 0.1822,
+    "avg_confidence": 0.6625,
+    "problem_count": 4
+  }
+}

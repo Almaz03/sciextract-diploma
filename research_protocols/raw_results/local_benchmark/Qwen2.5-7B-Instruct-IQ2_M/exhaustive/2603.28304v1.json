@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28304v1.pdf",
+    "title": "The Necessity of Setting Temperature in LLM-as-a-Judge",
+    "authors": [
+      "Lujun Li; Lama Sleem; Yangjie Xu; Yewei Song; Aolin Jia; Jerome Francois; Radu State"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Does temperature influence judge performance in LLM-centric evaluation?",
+      "evidence": "This raises a critical research question: does temperature influence judge performance in LLM-centric evaluation?",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "What is the causal effect of temperature on LLM judges?",
+      "evidence": "In particular, across different judge setups, prompting strategies, and evaluation models, there is little causal evidence showing whether temperature consistently affects judging decisions, agreement with human annotations, and evaluation stability.",
+      "section": "1",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How does temperature affect the consistency and error rates of LLM judges?",
+      "evidence": "The findings confirm that low temperatures yield near-perfect consistency and negligible error rates, while high temperatures cause consistency to drop and error rates to surge dramatically.",
+      "section": "1",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "What temperature strategies should be used in LLM evaluation pipelines?",
+      "evidence": "A promising solution for superior judging—particularly in agentic systems—entails deploying a high-temperature agent for primary judging and a low-temperature agent for output correction, balancing exploratory depth with deterministic refinement.",
+      "section": "1",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 36.68,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0365,
+    "context_similarity": 0.8416,
+    "avg_confidence": 0.6625,
+    "problem_count": 4
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+    "title": "3509",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper lacks comparative analysis between different models when determining semantic similarity of sentences.",
+      "evidence": "The paper discusses the advantages and limitations of BERT but does not compare it with other models.",
+      "section": "full_document",
+      "type": "primary",
+      "marker": "limitation markers",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 48.75,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3417,
+    "context_similarity": 0.6463,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

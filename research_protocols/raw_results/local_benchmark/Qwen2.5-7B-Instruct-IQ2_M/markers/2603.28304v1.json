@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28304v1.pdf",
+    "title": "The Necessity of Setting Temperature in LLM-as-a-Judge",
+    "authors": [
+      "Lujun Li; Lama Sleem; Yangjie Xu; Yewei Song; Aolin Jia; Jerome Francois; Radu State"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Does the temperature setting influence the evaluative performance of LLM judges, and is it necessary to configure different temperatures for evaluation? Moreover, the extent to which different LLM-as-a-judge configurations are affected represents a still underexplored avenue for industrial scenarios.",
+      "evidence": "Nevertheless, existing research reveals that LLM-based evaluation outcomes are susceptible to influences from generation parameters, such as sampling temperature (Du et al., 2025), which can induce score volatility, positional bias and decreased consistency, thus undermining the interpretability and reliability of the assessments. However, a critical question remains: Does the temperature setting influence the evaluative performance of LLM judges, and is it necessary to configure different temperatures for evaluation? Moreover, the extent to which different LLM-as-a-judge configurations are affected represents a still underexplored avenue for industrial scenarios.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "Nevertheless, existing research reveals that LLM-based evaluation outcomes are susceptible to influences from generation parameters, such as sampling temperature (Du et al., 2025), which can induce score volatility, positional bias and decreased consistency, thus undermining the interpretability and reliability of the assessments. However, a critical question remains: Does the temperature setting influence the evaluative performance of LLM judges, and is it necessary to configure different temperatures for evaluation? Moreover, the extent to which different LLM-as-a-judge configurations are affected represents a still underexplored avenue for industrial scenarios.",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 28.51,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0131,
+    "context_similarity": 0.9575,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

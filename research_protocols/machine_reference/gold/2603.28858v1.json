@@ -1,0 +1,108 @@
+{
+  "problems": [
+    {
+      "problem": "Соотношение смешивания данных при непрерывном предобучении является чувствительным гиперпараметром, требующим фиксации до начала обучения, что делает коррекцию ошибочного выбора невозможной без повторного обучения",
+      "evidence": "the mixture ratio of training data remains a sensitive hyperparameter that is expensive to tune: they must be fixed before training begins, and a suboptimal choice can waste weeks of compute.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Субоптимальный выбор соотношения данных деградирует производительность модели и приводит к недельным потерям вычислительных ресурсов GPU-кластера",
+      "evidence": "a suboptimal ratio can degrade model performance (Xie et al., 2023; Ye et al., 2025). Although recent methods estimate ratios via proxy models or small-scale experiments... these estimates must be fixed before training begins and cannot be corrected afterward, meaning a poor choice may waste days or even weeks of GPU cluster time before its effect becomes apparent.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Существующие методы оптимизации смешивания данных (DoReMi, RegMix) требуют фиксации соотношений до обучения и не допускают post-hoc корректировки",
+      "evidence": "Despite these advances, such methods must fix the ratio before training. Instead, we propose to adjust ratios post-hoc which avoids retraining.",
+      "section": "Related Work — Data Mixture Optimization",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Равномерное усреднение весов моделей (weight averaging) при объединении приводит к субоптимальной производительности",
+      "evidence": "rather than weight averaging, which leads to suboptimal performance (Yadav et al., 2023), OPTIMER searches for optimal merge weights via Bayesian optimization",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Поиск оптимальных весов слияния методом перебора (grid search) экспоненциально дорожает с ростом числа векторов",
+      "evidence": "A straightforward approach is grid search (Ram et al., 2024), but its cost is O(G^{n+1}) for G grid points per dimension, which becomes impractical as the number of vectors grows.",
+      "section": "Methodology — Problem Formulation",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Непрерывное предобучение на смешанных данных разрушает (dilutes) способность модели следовать инструкциям (instruction-following capability), приобретённую в процессе alignment",
+      "evidence": "Since our CPT models are trained from θpt, they lack instruction-following capability, and adding τit recovers this capability without additional supervised fine-tuning.",
+      "section": "Methodology — Preliminaries",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Существующие методы автоматического поиска весов слияния (AdaMerging, эволюционный поиск) не масштабируются на большое число моделей из-за высоких вычислительных затрат многомерного поиска",
+      "evidence": "They have been applied to at most two to three models or small-scale models due to the computational cost of the high-dimensional search spaces or population-based iterations.",
+      "section": "Related Work — Automatic Merge Weight Search",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Существующие методы слияния моделей (Task Arithmetic, TIES, DARE) при объединении нескольких CPT-векторов приводят к катастрофическим сбоям на отдельных доменах (например, генерация кода)",
+      "evidence": "Model averaging methods such as DARE-Linear achieve reasonable overall scores, but suffer from catastrophic failures on Code tasks. After inspecting outputs, we found these models generate syntactically malformed code (e.g., missing indentation), rather than hallucinated content.",
+      "section": "Results and Analysis — Main Results",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Невозможность повторного использования обученных моделей для генерации нескольких специализированных под разные цели моделей без повторного обучения",
+      "evidence": "the same collection of distribution vectors can be re-optimized toward different objectives, yielding multiple target-tailored models without any retraining.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Интерференция между распределениями при линейной композиции векторов CPT-моделей потенциально снижает качество объединённой модели",
+      "evidence": "We find vector merging viable because vectors from distinct datasets are approximately orthogonal, allowing linear combination with minimal interference.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие интерпретируемой связи между весами слияния моделей и соотношениями данных при обучении, что затрудняет перенос найденных решений обратно в парадигму data mixing",
+      "evidence": "Key findings reveal that 1) the optimized weights can be interpreted as data mixture ratios, and retraining with these ratios improves data mixture CPT",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Проблема сохранения производительности на низкоресурсных языках при адаптации LLM к новым языкам и доменам через CPT",
+      "evidence": "We apply OPTIMER to the Gemma-SEA-LION-v4-27B model... optimizing for Japanese task performance... while maintaining the ASEAN language task performance.",
+      "section": "Results and Analysis — Generalization to SEA-LION Model",
+      "type": "secondary",
+      "confidence": 0.85
+    },
+    {
+      "problem": "Отрицательное влияние перекрёстной дистрибутивной интерференции при слиянии многоязыковых и мультидоменных векторов, когда один вектор (например, английский) мешает оптимизации под другую цель",
+      "evidence": "Notably, the English vector often receives negative weights, suggesting it may introduce interference and OPTIMER actively removes its effect as a regularization process.",
+      "section": "Results and Analysis — Search with Negative Weights",
+      "type": "secondary",
+      "confidence": 0.89
+    },
+    {
+      "problem": "Деградация точности (truthfulness) модели после непрерывного предобучения и слияния: базовые методы воспроизводят распространённые заблуждения вместо правдивых ответов",
+      "evidence": "OPTIMER maintains strong TruthfulQA (TQA) scores (51–55) where all other methods degrade significantly (30–49), suggesting that optimized weights better preserve the base model's calibration.",
+      "section": "Results and Analysis — Main Results",
+      "type": "secondary",
+      "confidence": 0.87
+    }
+  ],
+  "paper": "2603.28858v1",
+  "title": "OptiMer: Optimal Distribution Vector Merging Is Better than Data Mixing for Continual Pre-Training",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 235.74,
+  "timestamp": "2026-04-12T01:25:04",
+  "authors": "Haiyue Song, Masao Utiyama"
+}

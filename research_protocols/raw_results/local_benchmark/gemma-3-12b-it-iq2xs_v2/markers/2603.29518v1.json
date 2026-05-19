@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29518v1.pdf",
+    "title": "Impact of enriched meaning representations for language generation in dialogue tasks: A comprehensive exploration of the relevance of tasks, corpora and metrics",
+    "authors": [
+      "Alain Vázquez; Maria Inés Torres"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The study identifies a gap in the ability of fine-tuned language models to accurately generate language in complex tasks where meaning representations exhibit high variability. This suggests a need for improved methods to handle these situations.",
+      "evidence": "In this context, the demonstrator enriches the input for MRs where the reduced fine-tuning is insufficient for an accurate generation.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "insufficient",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 27.11,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1473,
+    "context_similarity": 0.715,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

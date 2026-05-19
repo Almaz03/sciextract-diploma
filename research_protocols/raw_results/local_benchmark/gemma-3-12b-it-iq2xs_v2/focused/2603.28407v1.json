@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28407v1.pdf",
+    "title": "MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome",
+    "authors": [
+      "Fangda Ye; Yuxin Hu; Pengxiang Zhu; Yibo Li; Ziqi Jin; Yao Xiao; Yibo Wang; Lei Wang; Zhen Zhang; Lu Wang; Yue Deng; Bin Wang; Yifan Zhang; Liangcai Su; Xinyu Wang; He Zhao; Chen Wei; Qiang Ren; Bryan Hooi; An Bo; Shuicheng Yan; Lidong Bing"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper aims to develop a reliable framework for evaluating deep research systems, focusing on both the final output and the underlying research process, including the ability to incorporate multimodal materials.",
+      "evidence": "Meeting these demands requires continued improvement of deep research systems, which in turn requires reliable ways to measure whether a system truly conducts thorough, factually grounded investigation or merely produces a plausible-looking report.",
+      "section": "Introduction",
+      "id": 1,
+      "confidence": 0.75,
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 22.29,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1427,
+    "context_similarity": 0.6853,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

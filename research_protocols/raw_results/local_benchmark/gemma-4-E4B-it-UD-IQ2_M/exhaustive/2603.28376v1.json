@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28376v1.pdf",
+    "title": "Marco DeepResearch: Unlocking Efficient Deep Research Agents via Verification-Centric Design",
+    "authors": [
+      "Bin Zhu; Qianghuai Jia; Tian Lan; Junyang Ren; Feng Gu; Feihu Jiang; Longyue Wang; Zhao Xu; Weihua Luo"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing deep research agents suffer from a major bottleneck due to the lack of explicit verification mechanisms across QA data synthesis, trajectory construction, and test-time scaling. This lack of verification causes errors to propagate downstream, leading to overall performance degradation.",
+      "evidence": "A major bottleneck in existing paradigms stems from the lack of explicit verification mechanisms in QA data synthesis, trajectory construction, and test-time scaling. Errors introduced at each stage propagate downstream and degrade the overall agent performance.",
+      "section": "Deep research agents autonomously conduct open-ended investigations...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "In QA data synthesis, the common technique of entity obfuscation often results in non-unique or incorrect answers, which undermines the quality of supervision and propagates errors to subsequent trajectory construction.",
+      "evidence": "most works synthesize QA samples from graph-based [Wu et al., 2025a] or agent-based web exploration [Xu et al., 2026b], but entity obfuscation—the most widely adopted technique in existing pipelines—often yields non-unique or incorrect answers [Team et al., 2026c], undermining supervision quality and propagating errors to downstream trajectory construction.",
+      "section": "Deep research agents autonomously conduct open-ended investigations...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "In trajectory construction, existing methods often lack explicit verification, causing trained agents to accept early low-quality results and fail to explore high-value alternatives.",
+      "evidence": "most existing works rely on strong teacher models to generate ReAct-style trajectories that can directly reach correct final answers, but these trajectories usually lack explicit verification [Yao et al., 2023]; as a result, trained agents tend to accept early low-quality results, under-explore high-value alternatives [Hu et al., 2025b, Wan et al., 2026a].",
+      "section": "Deep research agents autonomously conduct open-ended investigations...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "During inference (test-time scaling), systems generally lack explicit verification for both intermediate steps and final answers. This lack of verification allows flawed intermediate states and incorrect conclusions to propagate unchecked, preventing the agent from triggering verifier-guided behaviors to effectively scale test-time compute.",
+      "evidence": "systems generally lack explicit verification for both intermediate steps and the final answers during inference; consequently, flawed intermediate states and incorrect conclusions propagate unchecked, leading agents to accept early errors rather than triggering verifier-guided behaviors to effectively scale test-time compute [Wan et al., 2026a].",
+      "section": "Deep research agents autonomously conduct open-ended investigations...",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 124.96,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1123,
+    "context_similarity": 0.7922,
+    "avg_confidence": 0.65,
+    "problem_count": 4
+  }
+}

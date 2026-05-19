@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29399v1.pdf",
+    "title": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+    "authors": [
+      "Christopher Zanoli; Andrea Giovannini; Tengjun Jin; Ana Klimovic; Yotam Perlitz"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The core challenge of data engineering is that constructing Extract-Load-Transform (ELT) pipelines, which are the backbone of modern data integration, remains a highly manual and labor-intensive process.",
+      "evidence": "Constructing Extract-Load-Transform (ELT) pipelines—the backbone of modern data integration—remains one of the most laborintensive tasks in data engineering, making it a high-impact target for AI-driven automation.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The initial assessment of AI agents on ELT-Bench was flawed, leading to a substantial underestimation of agent capabilities, which is the specific gap the authors address.",
+      "evidence": "Yet, the initial baseline results were stark: SWE-Agent with Claude Sonnet 3.5 [4] achieved only a 37% success rate on data extraction and loading and a mere 1% on data transformation. These figures suggested that current AI agents are far from practical utility in real-world data engineering tasks. We revisit these findings and show that this assessment was premature, driven by two compounding factors.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Even after reassessment, transformation tasks remain challenging, indicating a persistent difficulty in building effective agentic ELT systems.",
+      "evidence": "While transformation remains challenging—67.5% of data models still fail—our error taxonomy and analysis of recurring failure patterns provide actionable guidance for building more effective agentic ELT systems.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 90.42,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1714,
+    "context_similarity": 0.7714,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf",
+    "title": "ГГТУ",
+    "authors": [
+      "Пользователь"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Остается неясным, как оптимально адаптировать модели трансформеров для различных типов текстовых данных и задач классификации без переобучения на больших наборах размеченных данных.",
+      "evidence": "Остаётся неясным, как оптимально адаптировать модели для различных типов текстовых данных и задач классификации без переобучения на больших наборах размеченных данных.",
+      "section": "ТРАНСФОРМЕРЫ В ОБРАПОВКЕ ЕСТЕСТВЕННОГО ЯЗЫКА",
+      "type": "primary",
+      "marker": "остаётся неясным",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 41.4,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0964,
+    "context_similarity": 0.9708,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

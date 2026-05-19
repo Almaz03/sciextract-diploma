@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29077v1.pdf",
+    "title": "Dual Perspectives in Emotion Attribution: A Generator-Interpreter Framework for Cross-Cultural Analysis of Emotion in LLMs",
+    "authors": [
+      "Aizirek Turdubaeva; Uichin Lee"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Prior work has focused mainly on emotion interpretation, neglecting the cultural background of emotion generators, which may lead to cultural misalignment in emotion attribution.",
+      "evidence": "However, prior work on emotion attribution has focused mainly on interpretation, overlooking the cultural background of emotion generators. This assumption of universality neglects variation in how emotions are expressed and perceived across nations.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing studies have largely assumed that emotion recognition is a one-way process, overlooking how cross-cultural dynamics between the generator and interpreter may shape emotion attribution.",
+      "evidence": "In other words, prior work has largely assumed that emotion recognition is a one-way process, overlooking how cross-cultural dynamics between the generator and interpreter may shape emotion attribution.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "No systematic study has examined Generator x Interpreter country pairings on emotion attribution.",
+      "evidence": "To the best of our knowledge, no systematic study has examined Generator x Interpreter country pairings on emotion attribution.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The need for culture-awareness by design when building social-emotional support systems and cross-cultural support agents.",
+      "evidence": "Our results underscore the need for culture-awareness by design when we build social-emotional support systems and cross-cultural support agents.",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The ISEAR dataset may fail to capture fine-grained, nuanced emotion categories, and may not generalize to underrepresented or excluded regions.",
+      "evidence": "The ISEAR dataset covers only seven basic emotion categories based on Ekman’s theory, which may fail to capture fine-grained, nuanced emotion categories. Further, our findings may not generalize to underrepresented or excluded regions from the dataset.",
+      "section": "Limitations",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The reliance on English-only prompts and translations may not fully capture culturally nuanced emotional expressions.",
+      "evidence": "Due to the limited dataset, our study relied exclusively on English-only prompts and translations, which may not fully capture culturally nuanced emotional expressions as reported in the prior studies.",
+      "section": "Limitations",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 44.01,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0332,
+    "context_similarity": 0.9285,
+    "avg_confidence": 0.7083,
+    "problem_count": 6
+  }
+}

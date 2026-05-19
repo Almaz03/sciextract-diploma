@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие воспроизводимых и систематически применимых руководств для лабовианского анализа нарративов на японском языке",
+      "evidence": "In contrast to English and other European languages, there are no reproducible guidelines for Japanese narrative data. Kodama (2000) made several suggestions for applying this model to Japanese, but since then, no subsequent study has produced a systematically annotated dataset or developed reproducible guidelines for applying the Labovian categories to Japanese interview data.",
+      "section": "Introduction / Related Work (Section 3.3)",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Трудоёмкость лабовианского анализа и отсутствие инструментов поддержки (полу-)автоматизации структурного подхода",
+      "evidence": "Despite their significance, structural analysis and the Labovian approach lack adequate annotation tools and support for (semi-)automation. This contrasts with thematic analysis, which benefits from qualitative data analysis (QDA) software such as NVivo, MAXQDA, ATLAS.ti, and Prodigy, all of which offer auto-coding and visualization features. [...] clause segmentation, clause-by-clause tagging, and coding require a holistic interpretation of the data, making it difficult for existing tools to alleviate the labor-intensive procedures inherent in Labovian analysis.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существующие лабовианские корпуса доступны только на английском языке, который принципиально отличается от японского по грамматике и дискурсивным конвенциям",
+      "evidence": "Existing Labovian datasets are available only in English, which differs markedly from Japanese in terms of grammar and discourse conventions.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Предшествующие работы по разметке нарративов сворачивают шесть категорий Лабова до трёх, игнорируют микроструктурный уровень и не публикуют руководства по разметке",
+      "evidence": "However, prior work is limited in three respects: it often collapses Labov's six categories into three, largely ignores micro-structure, and rarely makes annotation guidelines public. [...] (i) they tend to collapse Labov's six-way scheme into three, (ii) ignore micro-level classification, or (iii) do not publicize the annotation guideline.",
+      "section": "Introduction / Related Work (Section 3.1)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Специфические трудности сегментации клауз в японском языке: встроенные придаточные, формальные имена существительные (toki, koro, baai, tokoro), цитируемая речь и неопределённость границ предложений в устном дискурсе",
+      "evidence": "Kodama (2000) examined the feasibility of applying Labov's framework to Japanese oral narratives, identifying key challenges such as the embedding of subordinate and quoted clauses, the complexity of verb forms and clause-linking particles, and the indeterminacy of sentence boundaries in spoken discourse. [...] Although modifying clauses should not be segmented according to Kodama (2000)'s proposal, this prescription appears inadequate in some cases where such clauses modify formal nouns such as toki ('time/when'), koro ('around the time/when'), baai ('case/situation'), and tokoro ('point/moment/place').",
+      "section": "Related Work (Section 3.3) / Dataset and Guideline (Section 4.3.1)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Низкое межэкспертное согласие при определении границ и типов нарративных отрезков (narrative span detection)",
+      "evidence": "Furthermore, due to the intrinsic complexity of narrative span detection, inter-annotator agreement remained low: Fleiss's κ for Boundary Similarity was approximately 0.17.",
+      "section": "Dataset and Guideline (Section 4.3.2)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Трудность последовательной идентификации категорий Restricted clause на микроуровне и Resolution/Coda на макроуровне аннотаторами",
+      "evidence": "Restricted clauses at the micro level (0.08), as well as Resolution (0.10) and Coda (0.08) at the macro level, exhibit low exact-match rates, indicating that these categories are more difficult to identify consistently. This may reflect both their relative scarcity in the dataset and the inherent ambiguity involved in distinguishing them from neighboring functions.",
+      "section": "Dataset and Guideline (Section 4.4.2) / Discussion (Section 5.1)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Операционализация разграничения Resolution и Coda через понятия reference time и narration time в японском устном дискурсе",
+      "evidence": "The classification of Coda may be improved by incorporating tense–aspect theory into our guidelines. [...] Codas could be characterized as clauses that shift the reference time forward to the time of utterance. [...] However, this proposal has a limitation. Codas can occur in the simple past tense; for example, 'And that was that' constitutes a Coda. When the verb appears in the simple past tense, the reference time coincides with the time of the past event. Therefore, in this case, the reference time is not shifted forward to the present.",
+      "section": "Discussion (Section 5.1)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Неясность применимости лабовианских микро- и макроуровневых категорий к гипотетическим нарративам",
+      "evidence": "The status of hypothetical narratives, however, remains less clear. Therefore, we did not apply micro- or macro-level labels to hypothetical narratives. Future work will need to examine whether such narratives can assume a structure analogous to that of stories or habitual narratives.",
+      "section": "Dataset and Guideline (Section 4.3.4)",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Несистематизированность связи между лабовианской нарративной клаузой и отношением Narration в SDRT применительно к японским дискурсивным корпусам",
+      "evidence": "One of the most salient parallels lies in the correspondence between the Labovian narrative clause and the Narration discourse relation in SDRT. Several Japanese discourse relation corpora have also been developed. However, the relationship between these two models has not yet been systematically investigated. To facilitate such an investigation, it would be beneficial to develop reliable annotation guidelines for the Labovian model.",
+      "section": "Related Work (Section 3.3)",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Недостаточный масштаб и ограниченная переиспользуемость существующего набора данных для структурного анализа нарративов на японском языке",
+      "evidence": "It concludes by discussing the challenges encountered during the annotation process and the prospects for developing a larger dataset for structural narrative analysis in Japanese qualitative research. [...] Future work will refine the guidelines, expand the dataset with more shareable data, and explore tools for scaling structural narrative analysis in Japanese.",
+      "section": "Abstract / Conclusions and Future Work (Section 6)",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Трудность разграничения вставок, парафраз и цитируемых сегментов при сегментации клауз в устных транскриптах интервью",
+      "evidence": "One challenge specific to spoken interview transcripts involved distinguishing insertions from paraphrases and identifying quoted segments. Annotators often had to rely on contextual cues to infer slashes and quotation marks that were absent from the transcripts, which increased ambiguity in clause segmentation.",
+      "section": "Discussion (Section 5.1)",
+      "type": "secondary",
+      "confidence": 0.93
+    }
+  ],
+  "paper": "2603.29347v1",
+  "title": "Developing a Guideline for the Labovian-Structural Analysis of Oral Narratives in Japanese",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 453.75,
+  "timestamp": "2026-04-12T01:28:51",
+  "authors": "Amane Watahiki, Tomoki Doi, Akari Kikuchi, Hiroshi Ohata, Yuki I. Nakata, Takuya Niikawa, Taiga Shinozaki, Hitomi Yanaka"
+}

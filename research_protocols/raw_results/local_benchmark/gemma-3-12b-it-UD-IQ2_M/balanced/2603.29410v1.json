@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29410v1.pdf",
+    "title": "AGFT: Alignment-Guided Fine-Tuning for Zero-Shot Adversarial Robustness of Vision-Language Models",
+    "authors": [
+      "Yubo Cui; Xianchao Guan; Zijun Xiong; Zheng Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Pre-trained vision-language models (VLMs) are vulnerable to adversarial perturbations, and existing fine-tuning methods disrupt pre-trained crossmodal alignment, degrading zero-shot performance.",
+      "evidence": "In this paper, we propose an Alignment-Guided Fine-Tuning (AGFT) framework that enhances zero-shot adversarial robustness while preserving the cross-modal semantic structure.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Label-based adversarial fine-tuning methods fail to maintain the relative relationships between image and text, hindering zero-shot adversarial robustness.",
+      "evidence": "Unlike label-based methods that rely on hard labels and fail to maintain the relative relationships between image and text...",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 35.45,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0235,
+    "context_similarity": 0.7907,
+    "avg_confidence": 0.75,
+    "problem_count": 2
+  }
+}

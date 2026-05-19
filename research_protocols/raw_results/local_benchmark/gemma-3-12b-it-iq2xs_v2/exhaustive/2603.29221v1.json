@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29221v1.pdf",
+    "title": "SiPaKosa: A Comprehensive Corpus of Canonical and Classical Buddhist Texts in Sinhala and Pali",
+    "authors": [
+      "Ranidu Gurusinghe; Nevidu Jayatilleke"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop structured religious corpora for Sinhala and Pali, which are currently under-resourced.",
+      "evidence": "While the importance of the universal sharing of knowledge is highlighted, the field of computational linguistics remains significantly under-resourced in terms of structured religious corpora (Hutchinson, 2024).",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To address the challenges of OCR on degraded copies, inconsistency of spelling and orthography over the centuries, and limited research on OCR for scanned documents written in the Sinhala script.",
+      "evidence": "The digitisation of historical texts presents several significant challenges. These include the difficulty of OCR on degraded copies, the inconsistency of spelling and orthography over the centuries (Jayatilleke and de Silva, 2025a), and the limited research that has been conducted on OCR for scanned documents and images featuring text written in the Sinhala script (De Silva, 2026).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "To create a large-scale corpus combining classical Sinhala Buddhist texts from historical archives with complete canonical scriptures from web sources.",
+      "evidence": "We introduce SiPaKosa2, a large-scale corpus combining classical Sinhala Buddhist texts from historical archives with complete canonical scriptures from web sources.",
+      "section": "Contributions",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To evaluate the performance of language models using ten pretrained models, with perplexity scores ranging from 1.09 to 189.67 on our corpus.",
+      "evidence": "We evaluate the performance of language models using ten pretrained models, with perplexity scores ranging from 1.09 to 189.67 on our corpus.",
+      "section": "Evaluation",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To address the challenges of mixed Sinhala and Pali text, indicating opportunities for specialised model development targeting classical Buddhist literature.",
+      "evidence": "All models struggle with Sinhala-Pali mixed text, indicating opportunities for specialised model development targeting classical Buddhist literature.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To address the limitations of copyright restrictions excluding scholarly works published after the 1950s, potentially missing modern interpretations and contemporary Buddhist scholarship.",
+      "evidence": "Copyright restrictions exclude scholarly works published after the 1950s, potentially missing modern interpretations and contemporary Buddhist scholarship.",
+      "section": "Limitations",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 82.06,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0318,
+    "context_similarity": 0.8782,
+    "avg_confidence": 0.7333,
+    "problem_count": 6
+  }
+}

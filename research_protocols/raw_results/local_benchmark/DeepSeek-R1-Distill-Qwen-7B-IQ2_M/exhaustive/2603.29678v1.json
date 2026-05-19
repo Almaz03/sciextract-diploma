@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29678v1.pdf",
+    "title": "View-oriented Conversation Compiler for Agent Trace Analysis",
+    "authors": [
+      "Lvmin Zhang; Maneesh Agrawala"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Context learning systems have focused on architectural choices like role decomposition and memory organization, but the format of messages used to represent agent traces is underexplored.",
+      "evidence": "The format of the messages themselves—how an agent trace is represented and presented to an LLM for analysis—has largely been treated as a trivial engineering detail.",
+      "section": "Context learning infrastructure",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The current evaluation is limited to AppWorld; extending to other agent benchmarks—SWE-bench, TAU-bench, WebArena, AgentBench—and additional trajectory-learning methods remains an open direction.",
+      "evidence": "For simple user–assistant exchanges, these conventions may suffice. Contemporary traces, however, carry a different kind of complexity.",
+      "section": "Evaluation limitations",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 34.46,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2459,
+    "context_similarity": 0.8925,
+    "avg_confidence": 0.65,
+    "problem_count": 2
+  }
+}

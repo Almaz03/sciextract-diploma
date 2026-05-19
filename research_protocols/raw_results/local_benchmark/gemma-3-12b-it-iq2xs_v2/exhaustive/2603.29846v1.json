@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29846v1.pdf",
+    "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+    "authors": [
+      "Adar Avsian; Larry Heck"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How can language models balance informativeness and secrecy when communicating with other agents?",
+      "evidence": "In such settings, an agent may need to signal information to collaborators while preventing an adversary from inferring sensitive details.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can language models communicate information that is useful for an intended recipient while controlling how much of the underlying concept becomes identifiable?",
+      "evidence": "This challenge arises in many real-world settings.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can language models control how much information they reveal when communicating with other agents?",
+      "evidence": "They do not test whether models can control how much information they reveal when communicating with other agents.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 45.6,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0243,
+    "context_similarity": 0.8232,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

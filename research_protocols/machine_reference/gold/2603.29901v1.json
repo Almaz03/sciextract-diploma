@@ -1,0 +1,87 @@
+{
+  "problems": [
+    {
+      "problem": "Существующие мультимодальные модели для суммаризации радиологических отчётов не превосходят сильные текстовые базовые линии в задаче трансформации FINDINGS→IMPRESSION",
+      "evidence": "existing multimodal models often struggle with visual noise and fail to meaningfully improve over strong text-only baselines in the FINDINGS→IMPRESSION transformation",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Некритически принятое допущение «чем больше визуального ввода, тем лучше» систематически не проверялось в области суммаризации радиологических отчётов",
+      "evidence": "many works implicitly follow a 'the more, the better' heuristic: the more visual input provided to the model (full images, multiple views, higher resolution), the better the summarization performance... This assumption has rarely been systematically challenged in the radiology domain",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Ошибочное допущение об ограниченной ценности мультимодальных моделей при наличии детальных текстовых находок (секция FINDINGS)",
+      "evidence": "several studies argue that multimodal models add limited value when transforming richly detailed FINDINGS sections (already written by radiologists with comprehensive image interpretation) into concise IMPRESSION sections... the primary limitation of multimodal models lies in their failure to learn meaningful cross-modal interactions between text and visual representations",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Визуальный шум от нерелевантных регионов изображения ухудшает межмодальное выравнивание и фактическую точность генерируемых клинических заключений",
+      "evidence": "irrelevant regions frequently introduce visual noise that can dilute cross-modal alignment and degrade factual accuracy",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Избирательная визуальная важность (selective visual importance) в мультимодальной суммаризации радиологических отчётов остаётся недостаточно изученной",
+      "evidence": "While textual saliency has been explored, selective visual importance in multimodal radiology summarization remains under-investigated",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Прямая конкатенация патчей изображений для суммаризации теряет важную структурную информацию: пространственное положение, принадлежность к кластеру и вид проекции",
+      "evidence": "directly concatenating these patches for report summarization introduces two limitations. First, independent patch extraction discards important structural information such as spatial position, cluster membership, and source view",
+      "section": "Method (Section 3.4)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Патчи, отобранные на основе значимости для задачи классификации, могут быть субоптимальными для последующей задачи суммаризации",
+      "evidence": "Second, patches selected solely based on classification saliency may not be optimal for the downstream summarization task",
+      "section": "Method (Section 3.4)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Неэффективное использование комплементарной диагностической информации из нескольких проекционных видов рентгенограмм (фронтальный и латеральный) в существующих мультимодальных моделях",
+      "evidence": "segmented chest X-ray views are grouped into two complementary categories: frontal (AP, PA) and lateral (L, LL)... To enable interaction between the two views while preserving view-specific representations, we perform mid-level fusion using bidirectional spatial cross-attention",
+      "section": "Method (Section 3.2)",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Предшествующие мультимодальные системы для суммаризации радиологических отчётов страдают от использования полных необработанных изображений без учёта клинически значимых областей, что приводит к «плато» производительности",
+      "evidence": "Unlike prior multimodal approaches that fed full uncurated images (or naive ROI patches) directly into LVLMs and domain-specific fusion layers—thereby suffering from visual noise and failing to learn meaningful cross-modal interactions during summarization",
+      "section": "Experiment and Result (Section 4.2)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие проверки обобщаемости методов суммаризации на многомодальные, многоорганные или внедоменные наборы данных за пределами MIMIC-CXR",
+      "evidence": "The current implementation is evaluated only on MIMIC-CXR (single-institution, chest X-rays); generalization to multi-modal, multi-organ, or out-of-domain datasets remains untested",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Зависимость качества отбора патчей от точности сегментации лёгких и карт внимания замороженного классификатора Swin Transformer V2 — ошибки на этих стадиях распространяются на весь пайплайн",
+      "evidence": "Our approach relies on accurate lung segmentation and attention heatmaps from a frozen Swin Transformer V2 classifier; errors in either stage may propagate to patch selection",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.91
+    }
+  ],
+  "paper": "2603.29901v1",
+  "title": "Less Is More? Selective Visual Attention to High-Importance Regions for Multimodal Radiology Summarization",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 936.65,
+  "timestamp": "2026-04-12T01:37:15",
+  "authors": "Mst. Fahmida Sultana Naznin, Adnan Ibney Faruq, Mushfiqur Rahman, Niloy Kumar Mondal, Md. Mehedi Hasan Shawon, Md Rakibul Hasan"
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28304v1.pdf",
+    "title": "The Necessity of Setting Temperature in LLM-as-a-Judge",
+    "authors": [
+      "Lujun Li; Lama Sleem; Yangjie Xu; Yewei Song; Aolin Jia; Jerome Francois; Radu State"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is investigating the direct causal effect of temperature on judge performance in LLM-centric evaluation. The authors aim to systematically investigate the relationship between temperature and judge performance through controlled experiments and causal inference analysis.",
+      "evidence": "This raises a critical research question: does temperature influence judge performance in LLM-centric evaluation? To address this, we systematically investigate the relationship between temperature and judge performance through a series of controlled experiments, and further adopt a causal inference framework within our empirical statistical analysis to rigorously examine the direct causal effect of temperature on judge behavior.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "A secondary problem is the lack of systematic, causal evidence regarding how temperature affects judging decisions, agreement with human annotations, and evaluation stability across different configurations. The authors aim to fill this gap by providing a comprehensive causal analysis.",
+      "evidence": "In particular, across different judge setups, prompting strategies, and evaluation models, there is little causal evidence showing whether temperature consistently affects judging decisions, agreement with human annotations, and evaluation stability.",
+      "section": "Paragraph 2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A background problem is the reliance on fixed, empirical temperature configurations (like 0.1 and 1.0) without a principled justification, which is a limitation of current research practice. The authors seek to move beyond this empirical convention.",
+      "evidence": "Prior studies have shown substantial agreement between LLM judges and human experts, even on tasks that are difficult to assess automatically. In practice, researchers commonly employ fixed temperature configurations during the evaluation process — with values of 0.1 and 1.0 being the most prevalent choices — a convention that is largely empirical rather than principled.",
+      "section": "Paragraph 1",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 101.14,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1803,
+    "context_similarity": 0.8378,
+    "avg_confidence": 0.7833,
+    "problem_count": 3
+  }
+}

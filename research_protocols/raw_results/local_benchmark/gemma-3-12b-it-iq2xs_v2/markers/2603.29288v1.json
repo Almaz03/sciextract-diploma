@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29288v1.pdf",
+    "title": "Sima AIunty: Caste Audit in LLM-Driven Matchmaking",
+    "authors": [
+      "Atharva Naik; Shounok Kar; Varnika Sharma; Ashwin Rajadesingan; Koustuv Saha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "There is a lack of understanding regarding how LLMs perform comparative social evaluation across caste categories in relational domains such as marriage. This gap in knowledge is particularly salient given the historical inequalities and dominant cultural narratives encoded in the training data used to build these models.",
+      "evidence": "Although caste is sometimes discussed using analogies to race or ethnicity, such comparisons risk obscuring caste’s distinct characteristics as a hereditary and endogamous system of hierarchy that operates through both explicit labeling and implicit social cues.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "risk obscuring",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 30.58,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0951,
+    "context_similarity": 0.8326,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

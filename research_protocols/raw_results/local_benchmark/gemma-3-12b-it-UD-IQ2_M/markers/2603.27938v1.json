@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27938v1.pdf",
+    "title": "Top-down string-to-dependency Neural Machine Translation",
+    "authors": [
+      "Shuhei Kondo; Katsuhito Sudoh; Yuji Matsumoto"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a significant challenge in Neural Machine Translation (NMT): the translation of long sentences. Conventional Sequence-to-Sequence (S2S) models struggle with sentences substantially longer than those encountered during training, and this issue has been largely overlooked due to the lack of such long sentences in standard test datasets.",
+      "evidence": "In this paper, we show that despite the recent improvements in NMT, translation of long sentences is still difficult for conventional S2S models especially when the input is substantially longer than sentences in the training data. This problem has been largely overlooked because the test data in the standard setting does not contain enough amounts of such long sentences to capture it.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "largely overlooked",
+      "id": 1,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 37.51,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0488,
+    "context_similarity": 0.8694,
+    "avg_confidence": 0.9,
+    "problem_count": 1
+  }
+}

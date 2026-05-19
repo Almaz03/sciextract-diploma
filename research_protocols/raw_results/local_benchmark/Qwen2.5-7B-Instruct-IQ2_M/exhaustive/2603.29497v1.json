@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29497v1.pdf",
+    "title": "Distilling Human-Aligned Privacy Sensitivity Assessment from Large Language Models",
+    "authors": [
+      "Gabriel Loiseau; Damien Sileo; Damien Riquet; Maxime Meyer; Marc Tommasi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Deploying frontier LLMs for privacy assessment poses two central challenges: high computational and financial costs, and additional privacy concerns when evaluating sensitive text through third-party APIs.",
+      "evidence": "Yet, deploying frontier LLMs for privacy assessment poses two central challenges. First, their computational and financial costs limit large-scale use. Second, evaluating sensitive text through thirdparty APIs introduces additional privacy concerns, as the very data being assessed may not be shareable. This creates a paradox: using powerful external LLMs to evaluate privacy may itself compromise privacy constraints.",
+      "section": "1. Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of transferring the privacy reasoning capabilities of LLMs to smaller models without sacrificing alignment with human judgments.",
+      "evidence": "Our central research question is whether the privacy reasoning capabilities of LLMs can be transferred to smaller models without sacrificing alignment with human judgments.",
+      "section": "1. Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The problem of validating the distilled models on human-annotated test data to ensure they match the agreement of their teacher model with aggregated human ratings.",
+      "evidence": "We validate the distilled models on human-annotated test data and show that they can match the agreement of their teacher model with aggregated human ratings.",
+      "section": "1. Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Demonstrating that distilled privacy evaluators can serve as scalable automatic metrics for assessing privacy reduction in text de-identification systems.",
+      "evidence": "Beyond benchmark validation, we demonstrate that distilled privacy evaluators can serve as scalable automatic metrics for assessing privacy reduction in text de-identification systems, and outline how compact privacy models open new research directions for privacy-aware NLP evaluation and system design.",
+      "section": "1. Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Quantifying privacy in textual data remains an open challenge due to the absence of a unified definition and the inherently contextual nature of privacy.",
+      "evidence": "Quantifying privacy in textual data remains an open challenge due to the absence of a unified definition and the inherently contextual nature of privacy (Bambauer et al., 2022; Tesfay et al., 2016).",
+      "section": "1. Introduction",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 49.13,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0315,
+    "context_similarity": 0.9539,
+    "avg_confidence": 0.7,
+    "problem_count": 5
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Уязвимость предобученных визуально-языковых моделей (VLM) к состязательным возмущениям, несмотря на сильную zero-shot генерализацию",
+      "evidence": "Pre-trained vision-language models (VLMs) exhibit strong zero-shot generalization but remain vulnerable to adversarial perturbations. Small and imperceptible perturbations can cause severe prediction errors, raising concerns about reliability in practical applications, such as image classification, semantic segmentation, and image captioning.",
+      "section": "Abstract / Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие методы adversarial fine-tuning, основанные на классификационных метках, разрушают предобученное кросс-модальное выравнивание, что ослабляет визуально-текстовое соответствие и снижает zero-shot производительность",
+      "evidence": "Existing classification-guided adversarial fine-tuning methods often disrupt pre-trained cross-modal alignment, weakening visual-textual correspondence and degrading zero-shot performance.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Особая сложность достижения Zero-Shot Adversarial Robustness (ZSAR): необходимость одновременно противостоять состязательным возмущениям и сохранять кросс-модальное выравнивание для обобщения на невидимые категории",
+      "evidence": "achieving Zero-Shot Adversarial Robustness (ZSAR) is particularly challenging. VLMs typically recognize by aligning visual features with textual embeddings in a shared space. A robust zero-shot VLM must resist adversarial perturbations while preserving the cross-modal alignment learned during pre-training, which places semantically related image and text representations close together and enables the model to associate unseen categories with their descriptions, generalizing beyond supervised classes.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Существующие ZSAR-подходы рассматривают VLM как обычный классификатор, игнорируя богатое кросс-модальное сходство, приобретённое при контрастивном предобучении",
+      "evidence": "These methods treat the pre-trained VLM as a conventional classifier, pushing feature representations toward the target class and suppressing competing classes. While such an approach strengthens class discrimination, it neglects the rich cross-modal similarity correspondence acquired during contrastive pre-training, disrupting the visual-textual alignment. Consequently, semantic interactions in the shared embedding space are weakened, degrading zero-shot generalization.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Hard-label супервизия при adversarial fine-tuning не сохраняет относительные отношения между изображением и множеством текстовых концептов, что приводит к искажению тонкой семантической корреспонденции",
+      "evidence": "Traditional adversarial fine-tuning relies on hard-label supervision, aligning images with a single target text while neglecting the relative similarity across other textual concepts. As a result, the fine-grained semantic correspondence may be severely distorted, particularly under adversarial perturbations.",
+      "section": "Methodology (3.2)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Прямое использование предобученного распределения в качестве цели adversarial training является субоптимальным: оно смешивает семантическую структуру сходства и масштаб уверенности чистой модели, несовместимый с формирующимся robust feature space",
+      "evidence": "directly matching the pre-trained distribution remains suboptimal. The reason is that porig entangles two factors: the relative image-text similarity structure and the confidence scale inherited from the clean pre-trained model... Directly using porig as the target in adversarial training therefore forces the robust model to inherit not only the desired semantic relations but also the pre-trained confidence scale, and the latter may be mismatched to the evolving robust feature space, thereby interfering with the preservation of the original cross-modal structure.",
+      "section": "Methodology (3.2)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Adversarial fine-tuning вносит структурные смещения (structural biases), приводящие к рассогласованию распределений предсказаний и дополнительному нарушению внутренних кросс-модальных семантических отношений",
+      "evidence": "adversarial fine-tuning introduces structural biases, leading to a mismatch in prediction distributions and further disrupting the intrinsic cross-modal semantic relationships.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Компромисс между adversarial robustness и чистой точностью (clean accuracy): улучшение устойчивости к атакам традиционно сопровождается деградацией обобщения на чистых данных",
+      "evidence": "we further analyze how different adversarial fine-tuning methods influence the trade-off between clean accuracy and adversarial robustness... By adjusting its hyperparameters, AGFT offers flexible control over the trade-off. Compared to the baselines, AGFT achieves a superior Pareto frontier, consistently delivering a better robustness-accuracy trade-off across a broad range of operating points.",
+      "section": "Experiments (4.4)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Недостаточная генерализация adversarial robustness на невидимые атаки и данные с выходом за пределы обучающего распределения (out-of-distribution generalization)",
+      "evidence": "To assess generalizability against unseen threats, we further include several attack methods: MI-FGSM, DI2-FGSM, TI-FGSM, NI-FGSM, PI-FGSM, and PI-FGSM++... We further evaluate out-of-distribution generalization on two ImageNet variants: ImageNet-R and ImageNet-S.",
+      "section": "Experiments (4.1, 4.2)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Вычислительная неэффективность существующих методов adversarial fine-tuning для VLM: дополнительные проходы вперёд/назад для вспомогательных модулей существенно увеличивают время обучения",
+      "evidence": "computational efficiency is an important consideration... PMG-AFT and TGA-ZSR introduce additional supervision from clean images and pre-trained models, requiring extra forward and backward passes. TGA-ZSR is particularly costly due to the computation of attention maps.",
+      "section": "Experiments (4.4)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Ограниченная применимость существующих ZSAR-методов к различным архитектурам VLM: некоторые подходы зависят от специфических архитектурных компонентов (например, patch-level attention maps в ViT), что исключает их использование с ResNet-based моделями",
+      "evidence": "Note that TGA-ZSR relies on patch-level attention maps in ViT models and is therefore not applicable to ResNet-based architectures.",
+      "section": "Experiments (4.2)",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Семантическое разрушение (logit collapse) при adversarial fine-tuning с hard-label супервизией: жёсткое подавление non-target сходств искажает реляционную топологию предобученного семантического пространства",
+      "evidence": "Conventional classification-guided adversarial training uses hard labels, which severely penalize non-target similarities and distort the original relational topology... AGFT effectively prevents the logit collapse typical of hard-label methods, retaining a high distribution overlap of 62.48% on clean images and 56.12% on adversarial examples, markedly outperforming the baseline TeCoA (48.01% and 42.98%, respectively).",
+      "section": "Experiments (4.4)",
+      "type": "secondary",
+      "confidence": 0.95
+    }
+  ],
+  "paper": "2603.29410v1",
+  "title": "AGFT: Alignment-Guided Fine-Tuning for Zero-Shot Adversarial Robustness of Vision-Language Models",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 562.21,
+  "timestamp": "2026-04-12T01:30:44",
+  "authors": "Yubo Cui, Xianchao Guan, Zijun Xiong, Zheng Zhang"
+}

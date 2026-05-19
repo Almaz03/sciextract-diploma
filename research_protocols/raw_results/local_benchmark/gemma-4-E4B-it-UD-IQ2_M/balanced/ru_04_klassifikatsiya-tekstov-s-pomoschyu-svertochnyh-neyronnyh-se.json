@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se.pdf",
+    "title": "№6(9) 2017",
+    "authors": [
+      "пользователь Microsoft Office"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To build a model (classifier) using convolutional neural networks (CNN) to determine the type of new messages sent by a user to a chatbot, thereby solving the problem of text classification.",
+      "evidence": "Цель данной работы ― построить модель (классификатор) с помощью сверточных нейронных сетей для определения типа новых сообщений, которые пользователь посылает чатботу.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To compare the quality of text classification results achieved by the implemented classifier against results obtained from other methods (SVM and LSTM).",
+      "evidence": "CNN LSTM SVM Word2Vec Macro=0,54 Micro=",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.5
+    },
+    {
+      "problem": "To demonstrate that the use of convolutional neural networks (CNN) provides better computational efficiency for processing large amounts of text compared to LSTM.",
+      "evidence": "Так как создание чат-бота связано с обработкой большой количества текстов, применение сверточных нейронных сетей будет эффективнее с точки зрения вычислительной сложности, чем LSTM.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 91.01,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2515,
+    "context_similarity": 0.4301,
+    "avg_confidence": 0.6167,
+    "problem_count": 3
+  }
+}

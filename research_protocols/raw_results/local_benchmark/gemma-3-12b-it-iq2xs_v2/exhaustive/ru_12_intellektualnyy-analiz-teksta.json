@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigation of the fundamentals, methods and uses of text intelligent analysis.",
+      "evidence": "Необходимо исследовать основы, методы и варианты использования интеллектуального анализа текста.",
+      "section": "Full Document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Comparison of text analysis and data analysis.",
+      "evidence": "Рассмотреть перспективные направления исследований в направлении анализа текста. Сравнить текстовый анализ и анализ данных.",
+      "section": "Full Document",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The challenge of processing large volumes of text data, which exceeds human capabilities.",
+      "evidence": "Ручной анализ текста это трудоемкий процесс, который превышает человеческую способность читать, маркировать или сортировать терабайты текстовых данных по различным критериям.",
+      "section": "Full Document",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need for automated analytical processes to extract new and potentially useful knowledge from textual documents.",
+      "evidence": "Интеллектуальный анализ текста описывает методы получения новой информации из потока текста и текстовых данных, которые появляются каждый день.",
+      "section": "Full Document",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The challenge of converting unstructured text into a format suitable for analysis.",
+      "evidence": "Анализ текста имеет дело с неструктурированными данными, поэтому, прежде чем можно будет применить какую-либо функцию моделирования данных или распознавания образов, неструктурированные данные должны быть организованы и структурированы.",
+      "section": "Full Document",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 63.52,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0491,
+    "context_similarity": 0.2397,
+    "avg_confidence": 0.66,
+    "problem_count": 5
+  }
+}

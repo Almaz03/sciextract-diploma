@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27938v1.pdf",
+    "title": "Top-down string-to-dependency Neural Machine Translation",
+    "authors": [
+      "Shuhei Kondo; Katsuhito Sudoh; Yuji Matsumoto"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The implication of excluding long sentences from training data in NMT models is largely overlooked, which results in difficulties when translating long sentences.",
+      "evidence": "While such technique is prevalent, its implication for translation of long sentences has been largely overlooked.",
+      "section": "Introduction/Problem Statement",
+      "type": "primary",
+      "marker": "largely overlooked",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 65.4,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2296,
+    "context_similarity": 0.8332,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

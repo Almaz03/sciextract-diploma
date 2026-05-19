@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02156v1.pdf",
+    "title": "AstroConcepts: A Large-Scale Multi-Label Classification Corpus for Astrophysics",
+    "authors": [
+      "Atilla Kaan Alkan; Felix Grezes; Sergi Blanco-Cuaresma; Jennifer Lynn Bartlett; Daniel Chivvis; Anna Kelbert; Kelly Lockhart; Alberto Accomazzi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of extreme class imbalance in scientific multi-label text classification, where specialized terminology exhibits severe power-law distributions, hindering standard classification approaches.",
+      "evidence": "Scientific multi-label text classification suffers from extreme class imbalance, where specialized terminology exhibits severe power-law distributions that challenge standard classification approaches.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 27.43,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0221,
+    "context_similarity": 0.9779,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "problems": [
+    {
+      "problem": "Ограничения практического развёртывания систем автоматического видеоанализа для обеспечения общественной безопасности в условиях граничных вычислений (латентность, конфиденциальность, ресурсы)",
+      "evidence": "practical deployment remains constrained by latency, privacy, and resource limitations, particularly under edge-computing conditions.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие открытых, развёртываемых на граничных устройствах подходов, систематически сравнивающих скелетный анализ и визуально-языковые модели в рамках единой агентно-ориентированной архитектуры для обеспечения общественной безопасности",
+      "evidence": "there is still a lack of open-source, edge-deployable approaches that systematically compare motion-based skeleton analysis and semantic vision-language models and integrate both within a controlled, agent-based workflow for public safety applications.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Невозможность развёртывания облачной обработки видео в приложениях с требованиями безопасности и конфиденциальности, мотивирующая переход к граничным вычислениям",
+      "evidence": "Cloud-based processing is often unsuitable for security-sensitive applications, which has increased interest in edge-based video analysis, where data is processed locally close to the camera.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "«Контекстная слепота» скелетных систем: неспособность различать кинематически схожие, но семантически различные действия (например, передача кошелька vs рукопожатие, танец vs драка)",
+      "evidence": "They suffer from inherent 'context blindness.' By abstracting humans into coordinate points, these systems discard critical visual information. They struggle to distinguish actions that are kinematically similar but contextually distinct—such as handing over a wallet (theft) versus shaking hands (greeting) or dancing vs fighting.",
+      "section": "IV. Limitations of Skeleton + GCN",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Ограничение скелетных GCN-моделей замкнутым множеством классов: неспособность обнаруживать новые или эволюционирующие угрозы без переобучения",
+      "evidence": "Most critically, they are bound by closed-set supervision, incapable of detecting undefined or evolving threats.",
+      "section": "IV. Limitations of Skeleton + GCN",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Сложность развёртывания визуально-языковых моделей в условиях реального времени на граничных устройствах с ограниченными ресурсами",
+      "evidence": "vision-language models (VLMs) enable semantic scene understanding and explanation but remain challenging to deploy under real-time edge constraints.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Несовместимость форматов скелетных данных при построении сквозного конвейера: YOLO-Pose даёт 2D COCO-17, MotionBERT — H36M-17, а ProtoGCN ожидает 3D NTU-25",
+      "evidence": "A critical challenge in using pretrained GCN models is that they expect 3D skeleton input (trained on NTU RGB+D, which uses Kinect depth sensors), while YOLO-Pose produces only 2D keypoints.",
+      "section": "III-E. 2D-to-3D Pose Lifting (Stage 4a)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Деградация качества скелетного анализа в условиях частичного перекрытия, теней и сложных фоновых структур в реальных сценах",
+      "evidence": "Skeleton quality can degrade in crowded scenes, under partial occlusion, or in the presence of strong shadow effects. In some cases, shadows cast by persons are incorrectly detected as additional skeletons.",
+      "section": "IV. Limitations of Skeleton + GCN",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Ограниченность ранних граничных платформ (Jetson Nano) для одновременного запуска нескольких процессов вывода в реальном времени, включая VLM",
+      "evidence": "We observed limitations when running multiple real-time processes simultaneously. These limitations are primarily due to the Jetson Nano's limited memory and low computational power, which effectively prevent it from running most VLMs.",
+      "section": "II-A. Edge Device",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Регуляторные и этические ограничения на проведение реальных испытаний систем видеоанализа в общественных местах, вынуждающие использовать демонстраторный подход к валидации",
+      "evidence": "the experimental evaluation of such systems is constrained by regulatory and ethical requirements, which often limit real-world testing in public environments and motivate controlled, demonstrator-based validation.",
+      "section": "I. INTRODUCTION",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Проблема краткосрочной памяти у VLM при анализе видео: модель рассматривает события изолированно, не отслеживая эволюцию ситуации во времени",
+      "evidence": "To reduce short-term forgetting, the system provides an optional memory loop. When enabled, the summary generated for the previous moment is fed back into the model as input for the current moment. This gives the VLM short-term memory, enabling it to track the progression of an event—such as identifying that a verbal argument is escalating into physical violence—rather than seeing it as a disconnected incident.",
+      "section": "V-B. Narrative Understanding Beyond Frame-Based Analysis",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Сложность координации между компонентами гибридной агентной архитектуры: некорректное срабатывание триггеров, задержка активации и конфликтующие выходные данные могут приводить к пропущенным событиям или ложным тревогам",
+      "evidence": "the coordination between these components introduces additional complexity. Incorrect triggering, delayed activation, or conflicting outputs may still lead to missed events or false alarms.",
+      "section": "VII. Discussion and Practical Challenges",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Проблема межустройственного взаимодействия при развёртывании агентов на нескольких граничных узлах: синхронизация, задержки, надёжность и безопасность обмена метаданными событий",
+      "evidence": "When agents are deployed on multiple edge devices, inter-device communication becomes a further challenge... This communication improves global situation awareness but introduces dependencies related to synchronisation, latency, reliability, and security. Designing communication protocols that are robust, privacy-aware, and resilient to partial failures remains an open challenge.",
+      "section": "VII. Discussion and Practical Challenges",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Ложные срабатывания из-за сенсорного шума, смазывания движения и повторяющихся паттернов поведения в системах AI-видеоанализа в реальных условиях",
+      "evidence": "AI-based systems are also sensitive to noise and behaviour patterns. Sensor noise, motion blur, and small input changes can affect model outputs. In addition, repetitive movements or structured behaviour may trigger false alarms.",
+      "section": "VII. Discussion and Practical Challenges",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Недостаточность каждого из подходов (скелетного и VLM) в отдельности для решения задач общественной безопасности: необходимость гибридной архитектуры",
+      "evidence": "The analysis indicates that neither approach is sufficient in isolation. Skeleton-based detection is limited by its lack of contextual awareness, whereas vision-language models introduce higher computational cost and operational complexity.",
+      "section": "VIII. Conclusion and Outlook",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Незрелость правовой базы для автоматизированного поведенческого анализа в общественных местах, ограничивающая операционное развёртывание систем",
+      "evidence": "In many regions, the legal basis for automated behaviour analysis in public spaces is still evolving... Even when models are open, run locally on edge devices, and do not transmit raw video externally, acceptance may depend on model transparency, governance, auditability, and the nature of inter-device information exchange.",
+      "section": "VII. Discussion and Practical Challenges",
+      "type": "secondary",
+      "confidence": 0.9
+    }
+  ],
+  "paper": "2603.29777v1",
+  "title": "Microsoft Word - IEEEAccessSethupathyDumkaSchagen_final_arXiv.docx",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 885.39,
+  "timestamp": "2026-04-12T01:36:21",
+  "authors": "SETHUPATHY Ganen"
+}

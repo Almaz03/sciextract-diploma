@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Недостаточная изученность способности LLM идентифицировать разговорные диалекты на основе фонетических транскрипций",
+      "evidence": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored. [...] whether modern LLMs can differentiate between dialects using phonetic representations is under-explored.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Дефицит размеченных диалектных речевых данных, делающий аудио-классификацию диалектов сложной задачей",
+      "evidence": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Недостаточность базовых знаний LLM для классификации швейцарских немецких диалектов без дополнительной лингвистической информации",
+      "evidence": "The LLM baseline shows results around 50%, suggesting it does not have adequate previous knowledge for this task.",
+      "section": "Discussion on Linguistic Approaches",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Сопоставление производительности LLM-агентов и моделей на основе энкодеров (HuBERT) при классификации диалектов",
+      "evidence": "We find that, for binary classification of dialects, fine-tuning an encoder-based model still outperforms the LLM approaches. However, the agentic approach considerably improves upon a single LLM model.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Неопределённость относительно того, может ли аугментация LLM лингвистическими ресурсами (карты диалектных признаков, история гласных, правила) улучшить классификацию диалектов",
+      "evidence": "Our findings indicate that, when linguistic information is provided, the LLM predictions improve. [...] we provide the model with linguistic information to enable it to go beyond its pretrained knowledge.",
+      "section": "Abstract / Methodology",
+      "type": "primary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Сложность многоклассовой (8-классовой) классификации диалектов из-за нечётких лингвистических границ и недостатка данных",
+      "evidence": "Since the eight classes in the SwissDial dataset (8-class problem) were found to be too challenging and not all linguistically defined, we define a 2-class problem. [...] Faced with lower accuracies and higher overfitting for this problem than expected, we developed a simpler classification problem.",
+      "section": "Dataset Preparation / Classification Setup",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Влияние качества ASR-моделей (высокий Phone Error Rate) на точность последующей диалектной классификации",
+      "evidence": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3% [...] The dialect recognition with linguistic resources was likely affected by ASR performance.",
+      "section": "Methodology / Discussion",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Дисбаланс предсказаний LLM-агента при бинарной классификации диалектов",
+      "evidence": "A prediction imbalance was also observed which was that for an 80 sample dataset with an even 40/40 split for a 2-class problem, the model predicted 57 instances of 'Highest' and only 23 instances of 'High'.",
+      "section": "LangGraph Findings",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Различия в качестве фонетического выравнивания между GPT-4o mini и GPT-5, влияющие на лингвистический анализ",
+      "evidence": "It can be summarized that GPT-4o mini fails in ways that are difficult to conceive for a human, even in normal cases, while ChatGPT showed surprising skill even in challenging situations. [...] GPT-4o mini hallucinated the transcriptions.",
+      "section": "Comparative Analysis with GPT-5",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Интерференция стандартнонемецких заимствований в швейцарском немецком, затрудняющая диалектную классификацию",
+      "evidence": "Standard German loan words into Swiss German made the classification more difficult since they don't fit the dialect's sound changes.",
+      "section": "Other Challenges",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Наличие диалектно-нейтральных предложений, не содержащих однозначных диалектных маркеров",
+      "evidence": "Lastly, some sentences may not contain any words with the potential to identify a dialect without ambiguity.",
+      "section": "Other Challenges",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Неэффективное использование инструментов агентом LangGraph, вынуждающее компенсировать это за счёт prompt engineering",
+      "evidence": "ineffective tool use of the agent necessitated more focus on prompt engineering, something that can be investigated more for an improved framework.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.87
+    },
+    {
+      "problem": "Несправедливость прямого сравнения LLM-агента (текстовый ввод) и HuBERT (аудиовход) из-за различия входных модальностей",
+      "evidence": "it is worth noting that the input formats of the Agentic framework and the HuBERT model are different, with the latter taking audio as input and the former using phonetic transcriptions. [...] For a fair comparison of HuBERT and the agentic framework, one could opt for audio-language models instead of LLMs.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Установление человеческого базового уровня точности диалектной классификации на основе автоматически сгенерированных фонетических транскрипций",
+      "evidence": "The human baseline shows that automatically generated transcriptions can be beneficial for such classifications, but also presents opportunities for improvement.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Проблема картирования и согласования диалектных меток между разными корпусами (SwissDial и STT4SG-350) для создания единой классификационной схемы",
+      "evidence": "To make the classes more consistent across both datasets, we mapped the labels from STT to the 8 SwissDial labels. [...] We expect that this class cannot easily be predicted since multiple dialect regions occur in the canton Aargau.",
+      "section": "Label Creation for STT Dataset",
+      "type": "secondary",
+      "confidence": 0.89
+    }
+  ],
+  "paper": "2603.29541v1",
+  "title": "Can LLM Agents Identify Spoken Dialects like a Linguist?",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 696.39,
+  "timestamp": "2026-04-12T01:33:02",
+  "authors": "Tobias Bystrich, Lukas Hamm, Maria Hassan, Lea Fischbach, Lucie Flek, Akbar Karimi"
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29466v1.pdf",
+    "title": "An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms",
+    "authors": [
+      "Nils Grünefeld; Jes Frellsen; Christian Hardmeier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a gap in quantifying predictive uncertainty in neural networks for large language models, as existing methods are computationally intractable or require unavailable training data. The authors propose a lightweight alternative, but acknowledge limitations in the interpretability of the estimates and their generalization across model architectures.",
+      "evidence": "We derive a lightweight alternative through two approximations: a first-order Taylor expansion that expresses uncertainty in terms of the gradient of the prediction and the parameter covariance, and an isotropy assumption on the parameter covariance.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "however",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 37.09,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0817,
+    "context_similarity": 0.9286,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

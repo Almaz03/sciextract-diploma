@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02200v1.pdf",
+    "title": "Towards Position-Robust Talent Recommendation via Large Language Models",
+    "authors": [
+      "Silin Du; Hongyan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How to accurately recommend a limited number of suitable talents from a candidate pool, given the challenges of high recruitment costs and long hiring cycles.",
+      "evidence": "Therefore, a recommender system is necessary to recommend a small number of suitable candidates to the company’s human resources (HR) staff for efficient screening.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 19.7,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0872,
+    "context_similarity": 0.8713,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

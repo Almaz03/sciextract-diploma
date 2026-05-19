@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29915v1.pdf",
+    "title": "Uncertainty Gating for Cost-Aware Explainable Artificial Intelligence",
+    "authors": [
+      "Georgii Mikriukov; Grégoire Montavon; Marina M. -C. Höhne"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The generation of explanations for black-box models is often computationally expensive and unreliable.",
+      "evidence": "We propose epistemic uncertainty as a low-cost proxy for explanation reliability...black-box predictions, but their generation is often computationally expensive and their reliability is not guaranteed.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing evaluation criteria for XAI (faithfulness and stability) are impractical at runtime due to high computational cost.",
+      "evidence": "Existing evaluation criteria such as faithfulness and stability [35,2] can detect unreliable explanations, but only retrospectively and at high computational cost, making them impractical at runtime.",
+      "section": "2",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Current XAI lacks a low-cost mechanism to decide how much computational effort to invest in an explanation before generating it.",
+      "evidence": "Thus, current XAI lacks a low-cost mechanism to decide how much computational effort to invest in an explanation before generating it.",
+      "section": "2",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Prior work has not framed uncertainty-guided XAI resource allocation as a cost-benefit problem, where deferring explanations yields computational savings or prevents misleading attributions.",
+      "evidence": "Most closely related, [38] uses uncertainty to guide explanation type selection or reject unreliable explanations. However, no prior work frames uncertainty-guided XAI resource allocation as a cost-benefit problem, where deferring explanations yields computational savings or prevents misleading attributions.",
+      "section": "2",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "There is a need to improve worst-case explanations by routing samples to appropriate XAI methods based on expected explanation reliability.",
+      "evidence": "improving worst-case explanations (routing samples to cheap or expensive XAI methods based on expected explanation reliability)",
+      "section": "2",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a need to recall high-quality explanations by deferring explanation generation for uncertain samples under a constrained budget.",
+      "evidence": "recalling high-quality explanations (deferring explanation generation for uncertain samples under constrained budget)",
+      "section": "2",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a need to systematically explore the relationship between epistemic uncertainty and explanation reliability across multiple datasets, architectures, and XAI methods.",
+      "evidence": "In this paper, we systematically explore the relationship between epistemic uncertainty and explanation reliability across multiple datasets, architectures, and XAI methods.",
+      "section": "2",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 83.55,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0151,
+    "context_similarity": 0.8781,
+    "avg_confidence": 0.6571,
+    "problem_count": 7
+  }
+}

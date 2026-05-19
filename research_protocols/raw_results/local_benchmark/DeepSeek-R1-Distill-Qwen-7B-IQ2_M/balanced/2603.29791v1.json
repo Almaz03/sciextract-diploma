@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29791v1.pdf",
+    "title": "Reasoning-Driven Synthetic Data Generation and Evaluation",
+    "authors": [
+      "Tim R. Davidson; Benoit Seguin; Enrico Bacis; Cesar Ilharco; Hamza Harkous"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How can synthetic data be generated in a scalable, explainable, and controllable manner for AI applications?",
+      "evidence": "The paper addresses the challenge of generating synthetic data that is scalable, explainable, and controllable for AI applications, highlighting the need for mechanisms that ensure scalability while maintaining explainability and control.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "What mechanisms are needed to define the quality and diversity of synthetic data for AI applications?",
+      "evidence": "The paper discusses the challenges of defining 'good' synthetic data, which involves quality, diversity, and complexity, and the need for mechanisms that meet realistic requirements.",
+      "section": "Challenges in Synthetic Data Generation",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "How can the effectiveness of synthetic data generation mechanisms be evaluated in real-world scenarios?",
+      "evidence": "The paper emphasizes the importance of evaluating synthetic data generation mechanisms in diverse, recent datasets to improve generalization and minimize potential upstream contagion.",
+      "section": "Evaluation Challenges",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 52.17,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2544,
+    "context_similarity": 0.8475,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

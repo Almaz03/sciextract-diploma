@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29418v1.pdf",
+    "title": "Adversarial Prompt Injection Attack on Multimodal Large Language Models",
+    "authors": [
+      "Meiwen Ding; Song Xia; Chenqi Kong; Xudong Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Current prompt injection attacks against MLLMs are limited to explicit instruction payloads that are visually or textually apparent to human users. This restricts the expressivity of malicious prompts, meaning complex attacker goals cannot be precisely specified using only visible semantics.",
+      "evidence": "While such attacks can partially bypass alignment safeguards, they typically rely on explicit instruction payloads that are visually or textually apparent to human users",
+      "section": "Main body of the text",
+      "type": "primary",
+      "marker": "typically rely on explicit instruction payloads",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 68.07,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2427,
+    "context_similarity": 0.7727,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

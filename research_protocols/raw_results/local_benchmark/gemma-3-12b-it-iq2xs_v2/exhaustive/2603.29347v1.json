@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29347v1.pdf",
+    "title": "Developing a Guideline for the Labovian-Structural Analysis of Oral Narratives in Japanese",
+    "authors": [
+      "Amane Watahiki; Tomoki Doi; Akari Kikuchi; Hiroshi Ohata; Yuki I. Nakata; Takuya Niikawa; Taiga Shinozaki; Hitomi Yanaka"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To address the gap in systematic guidelines for Labovian narrative analysis of Japanese narrative data.",
+      "evidence": "To address this gap, we introduce the first systematic guidelines for Labovian narrative analysis of Japanese narrative data.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "To develop guidelines that retain all six Labovian categories and extend the framework by providing explicit rules for clause segmentation tailored to Japanese constructions.",
+      "evidence": "Our guidelines retain all six Labovian categories and extend the framework by providing explicit rules for clause segmentation tailored to Japanese constructions.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To develop annotation tools and support for (semi-)automation for Labovian analysis.",
+      "evidence": "Although it may, in principle, be possible to apply the Labovian model using these tools, clause segmentation, clause-by-clause tagging, and coding require a holistic interpretation of the data, making it difficult for existing tools to alleviate the labor-intensive procedures inherent in Labovian analysis.",
+      "section": "Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 42.96,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0237,
+    "context_similarity": 0.9191,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

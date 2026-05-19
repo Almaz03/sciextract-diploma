@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28515v1.pdf",
+    "title": "EarlySciRev: A Dataset of Early-Stage Scientific Revisions Extracted from LaTeX Writing Traces",
+    "authors": [
+      "Léane Jourdan; Julien Aubert-Béduchaud; Yannis Chupin; Marah Baccari; Florian Boudin"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing research on revision modeling is limited because publicly available resources typically only expose final or near-final versions of papers. This lack of access to early-stage revisions limits the ability to study authentic writing dynamics and evaluate the role of LLMs in scientific writing.",
+      "evidence": "Early drafting stages, where substantial conceptual and structural changes occur, remain underexored.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "remain underexored",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 58.58,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2016,
+    "context_similarity": 0.8853,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

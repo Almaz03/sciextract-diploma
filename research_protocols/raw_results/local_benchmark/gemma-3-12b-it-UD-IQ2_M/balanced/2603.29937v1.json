@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29937v1.pdf",
+    "title": "Rewrite the News: Tracing Editorial Reuse Across News Agencies",
+    "authors": [
+      "Soveatin Kuntur; Nina Smirnova; Anna Wroblewska; Philipp Mayr; Sebastijan Razboršek Maček"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigating sentence-level text reuse in multilingual journalism, specifically analyzing where reused content occurs within articles.",
+      "evidence": "This paper investigates sentence-level text reuse in multilingual journalism, analyzing where reused content occurs within articles.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Understanding how journalistic content is reused and merged from multiple sources across languages within real-world news agency workflows.",
+      "evidence": "This paper investigates how journalistic content is reused and merged across languages within real-world news agency workflows.",
+      "section": "1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Identifying which article parts (lead paragraphs, middle, or end) are being reused more frequently, and where reused material is situated within articles.",
+      "evidence": "Specifically, we address the following research questions. For English-language news articles published by the Slovenian Press Agency (STA)1, we examine: (1) How is content merged from multiple sources? (2) Is text reuse more common in lead paragraphs, the middle of the article or at the end? (3) Which article parts are being reused more frequently?",
+      "section": "1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 48.88,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0189,
+    "context_similarity": 0.9139,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

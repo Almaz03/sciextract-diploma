@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29901v1.pdf",
+    "title": "Less Is More? Selective Visual Attention to High-Importance Regions for Multimodal Radiology Summarization",
+    "authors": [
+      "Mst. Fahmida Sultana Naznin; Adnan Ibney Faruq; Mushfiqur Rahman; Niloy Kumar Mondal; Md. Mehedi Hasan Shawon; Md Rakibul Hasan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigate the impact of visual input quantity on radiology report summarization, challenging the assumption that more visual input is always better.",
+      "evidence": "We challenge two prevailing assumptions: (1) that more visual input is always better, and (2) that multimodal models add limited value when findings already contain rich image-derived detail.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Determine if selective focus on pathology-relevant visual patches improves performance compared to full images.",
+      "evidence": "Through controlled ablations on MIMIC-CXR benchmark, we show that selectively focusing on pathology-relevant visual patches rather than full images yields substantially better performance.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Evaluate the effectiveness of multimodal models in radiology report summarization, considering the richness of existing textual findings.",
+      "evidence": "Several studies argue that multimodal models add limited value when transforming richly detailed FINDINGS sections (already written by radiologists with comprehensive image interpretation) into concise IMPRESSION sections.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 42.55,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.048,
+    "context_similarity": 0.8049,
+    "avg_confidence": 0.7833,
+    "problem_count": 3
+  }
+}

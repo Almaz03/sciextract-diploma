@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30032v1.pdf",
+    "title": "Covertly improving intelligibility with data-driven adaptations of speech timing",
+    "authors": [
+      "Paige Tuttösí; Angelica Lim; H. Henny Yeung; Yue Wang; Jean-Julien Aucouturier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Whether global slowing of speech actually makes speech more intelligible remains unclear.",
+      "evidence": "Here, we take advantage of recent advancements in machine-generated speech allowing more precise control of speech rate in order to systematically examine how targeted speech-rate adjustments may improve comprehension.",
+      "section": "Section 1",
+      "type": "primary",
+      "marker": "remains unclear",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 39.56,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3444,
+    "context_similarity": 0.7329,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28845v1.pdf",
+    "title": "OneComp: One-Line Revolution for Generative AI Model Compression",
+    "authors": [
+      "Yuma Ichikawa; Keiji Kimura; Akihiro Yoshida; Yudai Fujimoto; Hiroki Tokura; Yamato Arai; Yoshiyuki Ishii; Yusei Kawakami; Genki Shikada; Achille Jacquemond; Yoshihiko Fujisawa; Katsuki Fujisawa; Takumi Honda; Akira Sakai"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the significant gap between theoretical advances in model compression and their practical deployment, stemming from the fragmented nature of existing compression methods, which lack a universal, automated, and resource-adaptive workflow.",
+      "evidence": "The optimal combination of algorithms, compression ratios, and configurations varies across models, tasks, and hardware [Hubara et al., 2021, Zhao et al., 2025], with no single recipe applicable universally. Consequently, the latest advances in compression research often take considerable time to reach practitioners, creating a significant gap between what is theoretically achievable and what is practically deployed.",
+      "section": "Introduction/Background",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 62.21,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2018,
+    "context_similarity": 0.7454,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

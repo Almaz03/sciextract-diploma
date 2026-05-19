@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29247v1.pdf",
+    "title": "MemRerank: Preference Memory for Personalized Product Reranking",
+    "authors": [
+      "Zhiyuan Peng; Xuyang Wu; Huaixiao Tou; Yi Fang; Yi Gong"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How to effectively compress long and noisy historical behavior into a concise, query-independent preference memory for downstream reranking?",
+      "evidence": "LLM-based shopping agents increasingly rely on long purchase histories and multi-turn interactions for personalization, yet naively appending raw history to prompts is often ineffective due to noise, length, and relevance mismatch.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How to train an LLM-based memory extractor to generate preference memory that maximizes reranking utility?",
+      "evidence": "We train the memory extractor using GRPO, treating preference memory generation as a policy optimization problem.",
+      "section": "3.3 RL Training with GRPO",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "How to evaluate the effectiveness of preference memory in improving reranking accuracy?",
+      "evidence": "To support this study, we construct a benchmark consisting of purchase histories, candidate product sets, and relevance labels, and show that MEMRERANK improves reranking accuracy by up to 10.61 percentage points over strong baselines.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 26.54,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0474,
+    "context_similarity": 0.7435,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

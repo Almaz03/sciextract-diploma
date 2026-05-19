@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29493v1.pdf",
+    "title": "MemFactory: Unified Inference & Training Framework for Agent Memory",
+    "authors": [
+      "Ziliang Guo; Ziheng Li; Zhiyu Li"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The current landscape of Memory-RL research is fragmented, with implementations often customized, task-specific, and scattered across isolated repositories. This makes reproducing memory strategies and combining different modules a difficult and redundant engineering effort, and a unified infrastructure tailored for the complex lifecycle of memory-augmented agents is lacking.",
+      "evidence": "Despite these rapid advancements, the ecosystem for Memory-RL research remains heavily fragmented.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "heavily fragmented",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 27.68,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0749,
+    "context_similarity": 0.7473,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

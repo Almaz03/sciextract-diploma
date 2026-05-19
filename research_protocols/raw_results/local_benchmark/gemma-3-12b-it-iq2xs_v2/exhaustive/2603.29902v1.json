@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29902v1.pdf",
+    "title": "ATP-Bench: Towards Agentic Tool Planning for MLLM Interleaved Generation",
+    "authors": [
+      "Yinuo Liu; Zi Qian; Heng Zhou; Jiahao Zhang; Yajie Zhang; Zhihang Li; Mengyu Zhou; Erchao Zhao; Xiaoxi Jiang; Guanjun Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The work aims to develop methods for interleaved generation, which involves producing coherent sequences of text and images.",
+      "evidence": "Interleaved generation, which aims to jointly produce coherent sequences of text and images, represents a burgeoning frontier for multimodal large language models",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The work addresses the challenge of agentic tool planning for interleaved generation.",
+      "evidence": "We identify Agentic Tool Planning as a key next step for interleaved generation",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The work aims to evaluate and advance agentic multimodal systems that unify factuality and creativity through structured tool orchestration.",
+      "evidence": "We hope ATP-Bench and MAM provide a principled foundation for evaluating and advancing agentic multimodal systems",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The work investigates the limitations of current systems in coherent tool planning.",
+      "evidence": "Experiments on 10 state-of-the-art MLLMs show that current systems still struggle with coherent tool planning",
+      "section": "Results",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 40.04,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0413,
+    "context_similarity": 0.837,
+    "avg_confidence": 0.75,
+    "problem_count": 4
+  }
+}

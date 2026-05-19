@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28304v1.pdf",
+    "title": "The Necessity of Setting Temperature in LLM-as-a-Judge",
+    "authors": [
+      "Lujun Li; Lama Sleem; Yangjie Xu; Yewei Song; Aolin Jia; Jerome Francois; Radu State"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To determine if temperature influences the evaluative performance of LLM judges, and to establish the direct causal effect of temperature on judge behavior.",
+      "evidence": "This raises a critical research question: does temperature influence judge performance in LLM-centric evaluation? To address this, we systematically investigate the relationship between temperature and judge performance through a series of controlled experiments, and further adopt a causal inference framework within our empirical statistical analysis to rigorously examine the direct causal effect of temperature on judge behavior.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To provide actionable engineering insights for the design of LLM-centric evaluation pipelines.",
+      "evidence": "This... offering actionable engineering insights for the design of LLM-centric evaluation pipelines.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 106.48,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2091,
+    "context_similarity": 0.9257,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

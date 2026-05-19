@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29387v1.pdf",
+    "title": "Extend3D: Town-Scale 3D Generation",
+    "authors": [
+      "Seungwoo Yoon; Jinmo Kim; Jaesik Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is to develop a training-free pipeline for generating 3D scenes from a single image, overcoming the limitations of existing methods in generating large-scale 3D scenes.",
+      "evidence": "In this paper, we propose Extend3D, a training-free pipeline for 3D scene generation from a single image, built upon an object-centric 3D generative model.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "How to represent wide scenes without fixed-size latent spaces, leading to blurry outputs due to limited dimensionality.",
+      "evidence": "To overcome the limitations of fixed-size latent spaces in object-centric models for representing wide scenes.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "How to address the sub-optimality of object-centric models for subscene generation.",
+      "evidence": "To address the sub-optimality of object-centric models for subscene generation, we optimize the extended latent during denoising, ensuring that the denoising trajectories remain consistent with the sub-scene dynamics.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 45.61,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0352,
+    "context_similarity": 0.812,
+    "avg_confidence": 0.8333,
+    "problem_count": 3
+  }
+}

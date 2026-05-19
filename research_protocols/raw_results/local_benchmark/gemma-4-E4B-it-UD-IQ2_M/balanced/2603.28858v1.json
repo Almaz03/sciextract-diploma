@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28858v1.pdf",
+    "title": "OptiMer: Optimal Distribution Vector Merging Is Better than Data Mixing for Continual Pre-Training",
+    "authors": [
+      "Haiyue Song; Masao Utiyama"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central challenge is the high cost and inflexibility associated with tuning data mixture ratios, which must be fixed before training begins, leading to wasted compute if the choice is suboptimal.",
+      "evidence": "the mixture ratio of training data remains a sensitive hyperparameter that is expensive to tune: they must be fixed before training begins, and a suboptimal choice can waste weeks of compute.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is the need to produce target-tailored models on demand by reusing a single vector pool and re-optimizing it for different objectives without requiring retraining.",
+      "evidence": "the same vector pool can be re-optimized for a given objective without any retraining, producing targettailored models on demand.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 111.38,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2147,
+    "context_similarity": 0.7788,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

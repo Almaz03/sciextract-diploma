@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy.pdf",
+    "title": "Шаблон оформления статьи для публикации в электронном научно-образовательном и прикладном журнале «Инженерный вестник Дона»",
+    "authors": [
+      "Инженерный вестник Дона"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem involves the development of bidirectional recurrent neural networks, focusing on vector representations and conditional random fields.",
+      "evidence": "The paper discusses vector representations in models like ELMo and the application of bidirectional language models with CRF.",
+      "section": "The paper addresses the development of bidirectional recurrent neural networks, particularly focusing on vector representations and conditional random fields.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary research problem is the fine-tuning of bidirectional language models and integrating them into larger systems for natural language processing.",
+      "evidence": "The paper mentions the need for fine-tuning and integrating bidirectional recurrent neural networks into larger systems.",
+      "section": "The paper addresses the fine-tuning of bidirectional language models and integrating them into larger systems for natural language processing.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 36.03,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2709,
+    "context_similarity": 0.6349,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

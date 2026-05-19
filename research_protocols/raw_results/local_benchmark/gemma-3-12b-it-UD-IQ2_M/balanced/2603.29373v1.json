@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29373v1.pdf",
+    "title": "Beyond Idealized Patients: Evaluating LLMs under Challenging Patient Behaviors in Medical Consultations",
+    "authors": [
+      "Yahan Li; Xinyi Jie; Wanjia Ruan; Xubei Zhang; Huaijie Zhu; Yicheng Gao; Chaohao Du; Ruishan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigate how large language models (LLMs) respond to challenging patient behaviors in medical consultations, specifically focusing on behaviors like information contradiction, factual inaccuracy, self-diagnosis, and care resistance.",
+      "evidence": "In this paper, we study challenging patient behaviors that commonly arise in real medical consultations and complicate safe clinical reasoning. We define four clinically grounded categories of such behaviors: information contradiction, factual inaccuracy, self-diagnosis, and care resistance.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Develop and evaluate a benchmark (CPB-Bench) of 692 multi-turn dialogues annotated with these challenging patient behaviors, to assess LLM performance in handling these behaviors.",
+      "evidence": "We introduce CPB-Bench (Challenging Patient Behaviors Benchmark), a bilingual (English and Chinese) benchmark of 692 multi-turn dialogues annotated with these behaviors.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Analyze intervention strategies (e.g., clarification, verification, de-escalation) to improve LLM responses to challenging patient behaviors, and assess whether these strategies yield consistent improvements.",
+      "evidence": "We also study four intervention strategies and find that they yield inconsistent improvements and can introduce unnecessary corrections.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 50.33,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0282,
+    "context_similarity": 0.7586,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

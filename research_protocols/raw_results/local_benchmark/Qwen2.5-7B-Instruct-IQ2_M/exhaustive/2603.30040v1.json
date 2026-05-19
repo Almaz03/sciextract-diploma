@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30040v1.pdf",
+    "title": "Automatic Identification of Parallelizable Loops Using Transformer-Based Source Code Representations",
+    "authors": [
+      "Izavan dos S. Correia; Henrique C. T. Santos; Tiago A. E. Ferreira"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Automatic parallelization remains a challenging problem in software engineering, particularly in identifying code regions where loops can be safely executed in parallel on modern multi-core architectures.",
+      "evidence": "Automatic parallelization remains a challenging problem in software engineering, particularly in identifying code regions where loops can be safely executed in parallel on modern multi-core architectures.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Traditional static analysis techniques, such as dependence analysis and polyhedral models, often struggle with irregular or dynamically structured code.",
+      "evidence": "Traditional static analysis techniques, such as dependence analysis and polyhedral models, often struggle with irregular or dynamically structured code.",
+      "section": "full_document",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The proposed approach aims to classify the parallelization potential of source code, focusing on distinguishing independent (parallelizable) loops from undefined ones.",
+      "evidence": "We propose a Transformer-based approach to classify the parallelization potential of source code, focusing on distinguishing independent (parallelizable) loops from undefined ones.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The study highlighted the importance of considering application-specific evaluation criteria, particularly for scenarios where incorrect classification may lead to undesirable consequences.",
+      "evidence": "Beyond overall performance, the study highlighted the importance of considering application-specific evaluation criteria. While validation error proved effective for identifying models with strong generalization behavior, the analysis of the False Positive Rate revealed complementary insights, particularly for scenarios where incorrect classification of non-parallelizable code as parallelizable may lead to undesirable consequences.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The scope of the study is restricted to loop-level analysis and does not account for more advanced loop transformations, such as fusion, unrolling, or tiling.",
+      "evidence": "Despite these promising results, some limitations should be acknowledged. The scope of this study is restricted to loop-level analysis and does not account for more advanced loop transformations, such as fusion, unrolling, or tiling.",
+      "section": "full_document",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 39.21,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0241,
+    "context_similarity": 0.9099,
+    "avg_confidence": 0.67,
+    "problem_count": 5
+  }
+}

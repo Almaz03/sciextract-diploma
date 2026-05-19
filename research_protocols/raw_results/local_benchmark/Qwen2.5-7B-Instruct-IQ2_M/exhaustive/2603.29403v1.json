@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29403v1.pdf",
+    "title": "Security in LLM-as-a-Judge: A Comprehensive SoK",
+    "authors": [
+      "Aiman Almasoud; Antony Anju; Marco Arazzi; Mert Cihangiroglu; Vignesh Kumar Kembu; Serena Nicolazzo; Antonino Nocera; Vinod P.; Saraga Sakthidharan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "LLM-based judges can become targets of adversarial manipulation and may be exploited as tools to facilitate attacks.",
+      "evidence": "Empirical studies have highlighted inherent reliability issues in LLM-as-a-Judge systems, such as position bias, where evaluation outcomes are influenced by the order of candidate solutions rather than their true quality [45].",
+      "section": "In particular, LLM-based judges can become targets of adversarial manipulation, may be exploited as tools to facilitate attacks, or can be leveraged as mechanisms to support defensive analysis and security evaluation.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "There is a need for more robust, transparent, and trustworthy evaluation mechanisms based on LLMs.",
+      "evidence": "Overall, our study highlights several limitations of existing approaches, including the vulnerability of LLM-based judges to adversarial manipulation, the lack of standardized evaluation methodologies, and the limited availability of robust benchmarks for assessing the security and reliability of LaaJ frameworks. These findings reveal significant research gaps and emphasize the need for more robust, transparent, and trustworthy evaluation mechanisms based on LMs.",
+      "section": "Overall, our study highlights several limitations of existing approaches, including the vulnerability of LLM-based judges to adversarial manipulation, the lack of standardized evaluation methodologies, and the limited availability of robust benchmarks for assessing the security and reliability of LaaJ frameworks. These findings reveal significant research gaps and emphasize the need for more robust, transparent, and trustworthy evaluation mechanisms based on LMs.",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The use of LLM-as-a-Judge systems raises important security concerns, particularly in critical evaluation pipelines.",
+      "evidence": "While the benefits of LaaJ have been widely recognized, its integration into critical evaluation pipelines also raises important security concerns. Empirical studies have highlighted inherent reliability issues in LLM-as-a-Judge systems, such as position bias, where evaluation outcomes are influenced by the order of candidate solutions rather than their true quality [45].",
+      "section": "In particular, LLM-based judges can become targets of adversarial manipulation, may be exploited as tools to facilitate attacks, or can be leveraged as mechanisms to support defensive analysis and security evaluation.",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The rapid evolution of publications related to LLM-as-a-Judge security indicates a growing interest in the field.",
+      "evidence": "The trend observed in early 2026 already suggests a continued expansion of research activity in this domain. In addition, the distribution of the selected papers across venues provides further insights into the maturity of the field.",
+      "section": "The analysis of the publication trends further highlights the novelty and rapid evolution of this research area. The line chart in Figure 7 shows the evolution of publications related to LLM-as-a-Judge security from 2024 to March 2026. In particular, there is a sharp increase in publications from 2024 (3 papers) to 2025 (33 papers), indicating a rapidly growing interest in the field.",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a need for further research on secure and reliable LLM-as-a-Judge systems, including the development of standardized benchmarks.",
+      "evidence": "Future research directions include the development of standardized benchmarks for evaluating the robustness of LLM-as-a-Judge systems.",
+      "section": "Overall, our study highlights several limitations of existing approaches, including the vulnerability of LLM-based judges to adversarial manipulation, the lack of standardized evaluation methodologies, and the limited availability of robust benchmarks for assessing the security and reliability of LaaJ frameworks. These findings reveal significant research gaps and emphasize the need for more robust, transparent, and trustworthy evaluation mechanisms based on LMs.",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 63.26,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0252,
+    "context_similarity": 0.878,
+    "avg_confidence": 0.69,
+    "problem_count": 5
+  }
+}

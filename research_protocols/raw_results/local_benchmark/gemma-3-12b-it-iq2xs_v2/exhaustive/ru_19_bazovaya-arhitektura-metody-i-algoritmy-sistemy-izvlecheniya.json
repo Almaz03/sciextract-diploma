@@ -1,0 +1,23 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf",
+    "title": "Basic architecture, methods and algorithms of system for temporal information extraction from natural language texts",
+    "authors": [
+      "Yury Serdyuk"
+    ]
+  },
+  "problems": [],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 31.13,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0506,
+    "context_similarity": null,
+    "avg_confidence": null,
+    "problem_count": 0
+  }
+}

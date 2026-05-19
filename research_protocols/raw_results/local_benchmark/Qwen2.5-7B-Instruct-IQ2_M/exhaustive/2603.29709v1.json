@@ -1,0 +1,104 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29709v1.pdf",
+    "title": "Symphony for Medical Coding: A Next-Generation Agentic System for Scalable and Explainable Medical Coding",
+    "authors": [
+      "Joakim Edin; Andreas Motzfeldt; Simon Flachs; Lars Maaløe"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Medical coding remains largely manual, slow, and error-prone.",
+      "evidence": "It is central to billing, clinical research, and quality reporting, yet remains largely manual, slow, and error-prone.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing automated approaches are limited in their ability to adapt to new codes or different coding systems without retraining.",
+      "evidence": "Existing automated approaches learn to predict a fixed set of codes from labeled data, thereby preventing adaptation to new codes or different coding systems without retraining on different data.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Automated approaches lack transparency, which is crucial in safety-critical settings.",
+      "evidence": "They also provide no explanation for their predictions, limiting trust in safety-critical settings.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need for a system that can operate across any coding system and provide span-level evidence linking each predicted code to the text that supports it.",
+      "evidence": "We introduce Symphony for Medical Coding, a system that approaches the task the way expert human coders do: by reasoning over the clinical narrative with direct access to the coding guidelines. This design allows Symphony to operate across any coding system and to provide span-level evidence linking each predicted code to the text that supports it.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The challenge of benchmarking performance on public medical coding benchmarks.",
+      "evidence": "We demonstrate state-of-the-art results on major public medical coding benchmarks, outperforming leading foundation models and healthcare software providers.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need for a system that can be systematically adapted to subspecialty-specific contexts.",
+      "evidence": "We show that Symphony can be systematically adapted to subspecialty-specific contexts, yielding further performance improvements without retraining.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The need for high-precision operation in safety-sensitive environments.",
+      "evidence": "We demonstrate that the system maintains state-of-the-art precision, a critical requirement in safety-sensitive environments.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The need for a system that can provide evidence-grounded explainability.",
+      "evidence": "We provide span-level evidence linking each predicted code to the text that supports it, enabling transparent and auditable decision support.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 8,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The need for a system that can integrate into larger multi-agent systems.",
+      "evidence": "We illustrate how Symphony functions as a modular component within larger multi-agent systems, supporting long-running and autonomous clinical workflows.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 9,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The need for a system that can be rapidly onboarded and adapted to new coding systems without retraining.",
+      "evidence": "We demonstrate rapid onboarding of new coding systems and seamless adaptation to updates without retraining, enabling continuous alignment with evolving medical standards.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 10,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 58.09,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0286,
+    "context_similarity": 0.7037,
+    "avg_confidence": 0.75,
+    "problem_count": 10
+  }
+}

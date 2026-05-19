@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29801v1.pdf",
+    "title": "ENEIDE: A High Quality Silver Standard Dataset for Named Entity Recognition and Linking in Historical Italian",
+    "authors": [
+      "Cristian Santini; Sebastian Barzaghi; Paolo Sernani; Emanuele Frontoni; Laura Melosi; Mehwish Alam"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the lack of widely adopted community standards for annotation schemas and guidelines, limiting interoperability and reusability across projects, and the scarcity of annotated corpora for training historical NERL systems.",
+      "evidence": "Historical Italian exemplifies this challenge: currently, only one dataset, i.e., MHERCL (Graciotti et al., 2025), provides NERL annotations for historical Italian texts. However, this resource is domain-specific (music periodicals from the 20th century), contains only a test split, and therefore offers limited utility for training purposes.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 30.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0524,
+    "context_similarity": 0.7748,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

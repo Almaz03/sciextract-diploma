@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_15_sistema-izvlecheniya-upominaniy-simptomov-iz-tekstov-na-este.pdf",
+    "title": "Система извлечения упоминаний симптомов из текстов на естественном языке с помощью нейронных сетей",
+    "authors": [
+      "Ю. П. Сердюк; Н. А. Власова; С. Р. Момот"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The challenge of extracting and structuring information from natural language medical texts to support clinical decision making.",
+      "evidence": "«...извлечение и структурирование необходимых сведений из текстов на ЕЯ является критически важной задачей, от качества решения которой во многом зависит эффективность работы всей системы поддержки принятия клинических решений.»",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The complex task of extracting medical entities (diseases, symptoms, procedures, medications, body parts) from natural language texts.",
+      "evidence": "«В данной работе мы предлагаем комплексный подход к извлечению упоминаний симптомов болезней из текстов на ЕЯ, включающий в себя все три отмеченных выше этапа — само извлечение, нормализацию и отождествление.» В общем случае возможны два подхода к извлечению симптомов: (1) извлечение упоминаний симптомов и (2) извлечение (названий) симптомов с их значениями.»",
+      "section": "...",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to normalize and categorize extracted symptoms to ensure consistency and facilitate their use in clinical decision support systems.",
+      "evidence": "«Извлечение каждой такой сущности из текста на ЕЯ является достаточно сложной задачей, в состав которой включается не только сам этап извлечения, но и этапы нормализации (приведения к стандартной форме) и отнесения извлеченной сущности к предопределенному словарю (тезаурусу) или категории.»",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The difficulty of distinguishing between simple symptom mentions and lists of symptoms.",
+      "evidence": "«...Более подробные сведения о корпусе предложений для извлечения упоминаний симптомов, принципах и правилах их аннотирования приведены в разделе 1. Для более формальной трактовки понятий «симптом» и «упоминание симптома» нами были введены понятия «симптом-отклонение» и «симптом-характеристика». Кроме того, мы проводим различия между «простым симптомом» и «перечислением симптомов».»",
+      "section": "...",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The limitations of traditional rule-based methods for normalizing medical text, which require a large number of rules and are prone to inconsistencies.",
+      "evidence": "«До недавнего времени для решения этой задачи применялись методы на основе морфо-синтаксического анализа... Данный подход обладает тем недостатком, что для качественного выполнения нормализации требуется очень большое количество правил, составление которых является трудоемкой задачей. Кроме того, увеличение количества правил неизбежно приводит к появлению противоречий между ними.»",
+      "section": "...",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 109.03,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0293,
+    "context_similarity": 0.1516,
+    "avg_confidence": 0.67,
+    "problem_count": 5
+  }
+}

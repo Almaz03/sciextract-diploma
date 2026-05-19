@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29694v1.pdf",
+    "title": "Exploring the Impact of Skin Color on Skin Lesion Segmentation",
+    "authors": [
+      "Kuniko Paxton; Medina Kapo; Amila Akagić; Koorosh Aslansefat; Dhavalkumar Thakker; Yiannis Papadopoulos"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a significant gap in quantifying the nuanced impact of skin tone on segmentation, particularly in datasets with underrepresented darker skin tones. Current methods rely on coarse categories, failing to capture individual variations. The authors highlight that this gap persists despite advancements in AI-driven dermatology systems.",
+      "evidence": "In this work, we evaluate three strong segmentation architectures ... introduce a continuous pigment/contrast analysis that treats pixel-wise ITA values as distributions. Using Wasserstein distances ... we quantify lesion–skin contrast and relate it to segmentation performance across multiple metrics.",
+      "section": "Section 3",
+      "type": "primary",
+      "marker": "limitation markers",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 45.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3248,
+    "context_similarity": 0.7595,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

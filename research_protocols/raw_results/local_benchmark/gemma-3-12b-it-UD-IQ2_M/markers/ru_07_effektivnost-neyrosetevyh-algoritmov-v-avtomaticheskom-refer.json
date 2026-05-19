@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_07_effektivnost-neyrosetevyh-algoritmov-v-avtomaticheskom-refer.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a challenge in the field of automatic abstracting and summarization: accurately interpreting neural network models and establishing reliable quality metrics. This stems from the complexity of language, including context, idiomatic expressions, and cultural allusions, which hinders precise interpretation and evaluation of these models.",
+      "evidence": "Из-за сложности языка, в том числе особенностей контекста, идиоматических выражений и культурных аллюзий, возникают проблемы с точной интерпретацией моделей и определением качественных показателей оценки.",
+      "section": "Unspecified",
+      "type": "primary",
+      "marker": "возникают проблемы",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 42.63,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0882,
+    "context_similarity": 0.7117,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29077v1.pdf",
+    "title": "Dual Perspectives in Emotion Attribution: A Generator-Interpreter Framework for Cross-Cultural Analysis of Emotion in LLMs",
+    "authors": [
+      "Aizirek Turdubaeva; Uichin Lee"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Identifying the gap in emotion attribution across cultures and how generator origin affects performance in large language models.",
+      "evidence": "The authors propose a Generator-Interpreter framework that addresses the gap in understanding how cultural differences affect emotion generation and interpretation in large language models.",
+      "section": "Identifying the main research problem",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 31.88,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3091,
+    "context_similarity": 0.8033,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

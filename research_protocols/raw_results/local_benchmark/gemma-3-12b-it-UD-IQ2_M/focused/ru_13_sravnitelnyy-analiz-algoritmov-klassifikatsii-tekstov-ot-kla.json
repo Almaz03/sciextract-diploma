@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the challenge of understanding the evolution of text document classification methods, comparing traditional machine learning algorithms with modern deep neural networks to highlight their respective strengths and limitations.",
+      "evidence": "В данной статье представлен сравнительный обзор методов машинного обучения для классификации документов.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 29.28,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0834,
+    "context_similarity": 0.2248,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02156v1.pdf",
+    "title": "AstroConcepts: A Large-Scale Multi-Label Classification Corpus for Astrophysics",
+    "authors": [
+      "Atilla Kaan Alkan; Felix Grezes; Sergi Blanco-Cuaresma; Jennifer Lynn Bartlett; Daniel Chivvis; Anna Kelbert; Kelly Lockhart; Alberto Accomazzi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the creation of a comprehensive corpus for studying extreme label imbalance in scientific domains, particularly in astrophysics classification.",
+      "evidence": "The corpus, AstroConcepts, provides the community with essential resources for investigating extreme multi-label classification in scientific domains.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The secondary research problem is the comparison of traditional, neural, and vocabulary-constrained LLM approaches for handling extreme label imbalance in scientific classification.",
+      "evidence": "Our evaluation reveals three key patterns that provide new insights into scientific text classification.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The secondary research problem is the investigation of how domain-specific pretraining affects performance across frequency bins in scientific classification.",
+      "evidence": "By releasing this resource, we enable systematic study of extreme class imbalance in scientific domains and establish strong baselines across traditional, neural, and vocabulary-constrained LLM methods.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 39.97,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2356,
+    "context_similarity": 0.7884,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

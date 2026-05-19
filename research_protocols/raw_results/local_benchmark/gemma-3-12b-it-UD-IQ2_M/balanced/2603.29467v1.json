@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29467v1.pdf",
+    "title": "M-MiniGPT4: Multilingual VLLM Alignment via Translated Data",
+    "authors": [
+      "Seung Hun Han; Youssef Mohamed; Mohamed Elhoseiny"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop and benchmark a massively multilingual Vision Large Language Model (VLLM) that exhibits strong vision-language understanding (VLU) across multiple languages, addressing the limited multilingual capabilities of existing VLLMs.",
+      "evidence": "In this work, we explore the development and benchmarking of massively multilingual VLLMs using both synthetic and human-translated data.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To improve multilingual VLLM performance by leveraging parallel text corpora, addressing the limitations of relying solely on translated data which may not capture cultural and linguistic nuances.",
+      "evidence": "To address this, we leverage parallel text corpora used for training machine translation models, as well as multilingual nonparallel text-only data, to improve the multilingual alignment of our models.",
+      "section": "To summarize, our contributions are:",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To address the scarcity of high-quality multilingual multimodal data for training VLLMs, utilizing state-of-the-art translation models to translate popular vision-language datasets.",
+      "evidence": "We utilize state-of-the-art translation models to translate popular vision-language datasets.",
+      "section": "To summarize, our contributions are:",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 48.91,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0364,
+    "context_similarity": 0.8421,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

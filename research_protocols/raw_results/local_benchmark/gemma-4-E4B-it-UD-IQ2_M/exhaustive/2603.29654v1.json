@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29654v1.pdf",
+    "title": "Concept frustration: Aligning human concepts and machine representations",
+    "authors": [
+      "Enrico Parisini; Christopher J. Soelistyo; Ahab Isaac; Alessandro Barp; Christopher R. S. Banerji"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Aligning human-interpretable concepts with the internal representations learned by modern machine learning systems remains a central challenge for interpretable AI.",
+      "evidence": "Aligning human-interpretable concepts with the internal representations learned by modern machine learning systems remains a central challenge for interpretable AI.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Existing interpretability methods (such as post-hoc attribution and SAE features) provide inaccurate or incomplete interpretations due to inherent limitations.",
+      "evidence": "Since post-hoc methods construct local surrogates of a complex black-box model, there is no guarantee they will provide accurate or holistic interpretations of model behaviour [1], conversely SAE derived features often exhibit polysemanticity and feature superposition, degrading interpretability [10, 11, 12].",
+      "section": "Paragraph 4",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Current methods for optimizing concept sets (ontologies) rely on restrictive assumptions (e.g., statistical independence, task-agnostic geometry) that are often violated in practice.",
+      "evidence": "While foundational, such approaches rely on restrictive assumptions: that supervised concepts are statistically independent, that alignment should be assessed in a task-agnostic geometry and that particular parameter constraints (such as non-negativity of concept codes) are preserved. These assumptions are often violated in practice.",
+      "section": "Paragraph 6",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Identifying incomplete concept ontologies, manifested as 'concept frustration,' requires a dedicated diagnostic framework to address limitations of prior work.",
+      "evidence": "Here we introduce a diagnostic framework for incomplete concept ontologies that addresses limitations of prior work. We identify a phenomenon we term concept frustration, in which information that is predictive of the task but absent from the supervised concept set induces contradictions between known concepts, revealing that the ontology is incomplete.",
+      "section": "Paragraph 7",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 121.57,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1472,
+    "context_similarity": 0.8001,
+    "avg_confidence": 0.7,
+    "problem_count": 4
+  }
+}

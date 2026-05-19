@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29979v1.pdf",
+    "title": "Structural Feature Engineering for Generative Engine Optimization: How Content Structure Shapes Citation Behavior",
+    "authors": [
+      "Junwei Yu; Mufeng Yang; Yepeng Ding; Hiroyuki Sato"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How can content visibility be maximized across generative engines while preserving semantic integrity?",
+      "evidence": "Given a content corpus C and query distribution Q, learn a structural transformation function T : C →C′ such that the transformed content C′ = {T (c)|c ∈C} achieves maximal visibility across generative engines while preserving semantic integrity: T ∗= arg maxT P c∈C P q∈Q Vis(T (c), fGE(q)) s.t. Sem(T (c)) = Sem(c)",
+      "section": "2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can content structure be decomposed into hierarchical levels (macro, meso, micro) to establish quantifiable metrics for structural optimization?",
+      "evidence": "By decomposing content structure into three hierarchical levels, including macro-structure (document architecture), meso-structure (information chunking), and micro-structure (visual emphasis), we establish quantifiable metrics for structural optimization independent of semantic content modifications.",
+      "section": "3",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can the proposed GEO-SFE framework be generalized across diverse content domains and architectural paradigms?",
+      "evidence": "Ablation analysis reveals independent contributions from each structural level, underscoring the practical applicability and generalizability of the proposed framework across diverse content domains and architectural paradigms.",
+      "section": "4",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 44.44,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0183,
+    "context_similarity": 0.6204,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

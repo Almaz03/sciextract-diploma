@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the need to automate the analysis of text data due to the overwhelming volume of text and the limitations of manual analysis.",
+      "evidence": "Ручной анализ текста это трудоемкий процесс, который превышает человеческую способность читать, маркировать или сортировать терабайты текстовых данных по различным критериям.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper explores the differences between text analysis and data analysis, highlighting the need for specialized methods to transform unstructured text into a structured format suitable for analysis.",
+      "evidence": "Напротив, текстовые документы в контексте интеллектуального анализа текста обычно понимаются как неструктурированная основа анализа.",
+      "section": "Анализ текста и анализ данных",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 52.99,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0504,
+    "context_similarity": 0.2491,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

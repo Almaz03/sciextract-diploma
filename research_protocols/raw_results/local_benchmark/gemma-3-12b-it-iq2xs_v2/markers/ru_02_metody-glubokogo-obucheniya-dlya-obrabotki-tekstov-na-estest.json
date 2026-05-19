@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_02_metody-glubokogo-obucheniya-dlya-obrabotki-tekstov-na-estest.pdf",
+    "title": "Секция систем автоматического управления",
+    "authors": [
+      "Алексей-Наталия"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The author identifies a gap in the existing approaches to deep learning for natural language processing, suggesting that existing architectures may not always be suitable for solving tasks effectively.",
+      "evidence": "Исследование пригодности подходов DL для задач NLP привлекло большое внимание со стороны исследовательских сообщещ",
+      "section": "Conclusion",
+      "type": "primary",
+      "marker": "привлекло",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 43.93,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2098,
+    "context_similarity": 0.7387,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29535v1.pdf",
+    "title": "Quantization with Unified Adaptive Distillation to enable multi-LoRA based one-for-all Generative Vision Models on edge",
+    "authors": [
+      "Sowmya Vajrala; Aakash Parmar; Prasanna R; Sravanth Kodavanti; Manjunath Arveti; Srinivas Soumitri Miriyala; Ashok Senapati"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The challenge of deploying Large Vision Models (LVMs) for Generative AI tasks on resource-constrained devices, such as smartphones.",
+      "evidence": "While Low-Rank Adapters (LoRAs) enable parameter-efficient task adaptation, existing Mobile deployment pipelines typically compile separate model binaries for each LoRA + a copy of the foundation model, resulting in redundant storage and increased runtime overhead.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need for a unified deployment framework that enables shared quantization parameters across multiple LoRA adapters, supporting dynamic runtime injection of LoRA parameters without recompilation.",
+      "evidence": "Given a pretrained diffusion backbone and a set of task-specific LoRA adapters, our objective is to design a unified deployment framework that (i) enables shared quantization parameters across multiple LoRAs, (ii) supports dynamic runtime injection of LoRA parameters, eliminating the need for multiple task-specific binaries and graphs, and (iii) preserves generative quality under low-bit inference on edge accelerators.",
+      "section": "Objective",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The problem of efficiently switching between different task-specific LoRA adapters on edge hardware, avoiding the need for multiple calibration states and static inference graphs.",
+      "evidence": "This prevents efficient runtime switching between tasks, increases memory overhead due to multiple calibration states, and complicates deployment on NPUs where fixed quantization parameters are typically required.",
+      "section": "Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 50.27,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0457,
+    "context_similarity": 0.7227,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

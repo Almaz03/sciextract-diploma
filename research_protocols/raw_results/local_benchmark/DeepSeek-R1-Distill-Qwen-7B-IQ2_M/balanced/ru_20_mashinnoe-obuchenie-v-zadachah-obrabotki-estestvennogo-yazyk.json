@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_20_mashinnoe-obuchenie-v-zadachah-obrabotki-estestvennogo-yazyk.pdf",
+    "title": "Íåâçîðîâà.dvi",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper discusses the application of machine learning methods in natural language processing tasks, specifically focusing on morphological and syntactic tasks.",
+      "evidence": "Various tasks of natural language processing are considered, including the tasks of morphological and syntactic.",
+      "section": "X.A.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 40.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3103,
+    "context_similarity": 0.8086,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

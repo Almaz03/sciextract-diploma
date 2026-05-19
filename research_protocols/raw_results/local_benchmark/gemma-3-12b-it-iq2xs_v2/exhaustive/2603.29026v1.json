@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29026v1.pdf",
+    "title": "On the limited utility of parallel data for learning shared multilingual representations",
+    "authors": [
+      "Julius Leino; Jörg Tiedemann"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigate the impact of parallel data on cross-lingual alignment in language models.",
+      "evidence": "We train reference models with different proportions of parallel data and show that parallel data seem to have only a minimal effect on the crosslingual alignment.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Assess the assumption that including parallel data in the pretraining corpus increases the level of representation sharing across languages.",
+      "evidence": "To this end, we train from scratch four 1.4 billion-parameter transformer language models on a 200 billion token multilingual corpus with varying amounts of parallel data.",
+      "section": "Methods",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Determine the extent to which parallel data helps in representation sharing.",
+      "evidence": "Contrary to general belief, parallel data appears to have little effect on overall cross-lingual alignment in language models.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Identify factors that encourage shared representations between languages, even in the absence of parallel data.",
+      "evidence": "It is also possible that, despite the language filtering steps, the monolingual corpora still contain parallel data similar to some other training corpora.",
+      "section": "Discussion",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 51.61,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0352,
+    "context_similarity": 0.8735,
+    "avg_confidence": 0.6875,
+    "problem_count": 4
+  }
+}

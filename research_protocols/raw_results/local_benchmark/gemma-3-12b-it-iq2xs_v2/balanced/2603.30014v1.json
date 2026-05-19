@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30014v1.pdf",
+    "title": "Scalable AI-assisted Workflow Management for Detector Design Optimization Using Distributed Computing",
+    "authors": [
+      "Derek Anderson; Amit Bashyal; Markus Diefenthaler; Cristiano Fanelli; Wen Guan; Tanja Horn; Alex Jentsch Meifeng Lin; Tadashi Maeno; Kei Nagai; Hemalata Nayak; Connor Pecar; Karthik Suresh; Fang-Ying Tsai; Anselm Vossen; Tianle Wang; Torre Wenaus"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central problem is the efficient exploration of high-dimensional parameter spaces inherent in modern detector design.",
+      "evidence": "Detector design represents a particularly demanding application domain, characterized by high-dimensional parameter spaces, complex constraints, and competing optimization objectives.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The challenge of integrating machine learning-driven optimization with distributed computing infrastructures.",
+      "evidence": "However, integrating ML-driven optimization with distributed computing infrastructures remains a significant challenge, especially when coordinating large numbers of simulation and reconstruction tasks.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The development of a scalable framework for AI-driven detector design.",
+      "evidence": "We present a scalable framework developed within the AI-assisted Detector Design for the Electron–Ion Collider (AID(2)E) project.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 38.32,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0455,
+    "context_similarity": 0.8391,
+    "avg_confidence": 0.7833,
+    "problem_count": 3
+  }
+}

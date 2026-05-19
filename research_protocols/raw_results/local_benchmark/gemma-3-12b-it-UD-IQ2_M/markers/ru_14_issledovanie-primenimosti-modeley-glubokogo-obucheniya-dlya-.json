@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf",
+    "title": "Microsoft Word - Будыльский_Подвесовский",
+    "authors": [
+      "Артур"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a lack of practical evaluation for recurrent neural networks (RNNs), specifically GRU and LSTM models, in the task of sentiment analysis of textual data in Russian. While these models have been successfully applied to non-fixed input sequences, their effectiveness in this specific application remains to be empirically tested.",
+      "evidence": "Четыре описанные модели (простая рекуррентная нейронная сеть, GRU, LSTM, сверточная нейронная сеть) необходимо проверить на практике, оценив их возможность решать задачу аспектного анализа тональности текстовых данных на русском языке.",
+      "section": "Вестник Брянского государственного технического университета. 2015. № 3(47)",
+      "type": "primary",
+      "marker": "необходимо проверить на практике",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 61.28,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0738,
+    "context_similarity": 0.5514,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

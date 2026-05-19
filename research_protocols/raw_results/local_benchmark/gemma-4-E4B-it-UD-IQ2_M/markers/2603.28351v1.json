@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The core research gap is the lack of a universally agreed-upon definition for subjective concepts (such as offensiveness or hate speech) in certain NLP tasks, meaning that the 'truth' depends on context or individual interpretation, which limits the ability to establish objective ground truth.",
+      "evidence": "There is no universally agreed notion of offensiveness or hate speech (Vidgen et al., 2019; Fortuna et al., 2020; Leonardelli et al., 2021; Khurana et al., 2022).",
+      "section": "Contextual Interpretation",
+      "type": "primary",
+      "marker": "There is no universally agreed notion",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 76.49,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1506,
+    "context_similarity": 0.3997,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

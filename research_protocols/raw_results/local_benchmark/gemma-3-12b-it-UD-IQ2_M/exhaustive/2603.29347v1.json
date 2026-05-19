@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29347v1.pdf",
+    "title": "Developing a Guideline for the Labovian-Structural Analysis of Oral Narratives in Japanese",
+    "authors": [
+      "Amane Watahiki; Tomoki Doi; Akari Kikuchi; Hiroshi Ohata; Yuki I. Nakata; Takuya Niikawa; Taiga Shinozaki; Hitomi Yanaka"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing Labovian datasets are only available in English, which differs markedly from Japanese in terms of grammar and discourse conventions.",
+      "evidence": "Existing Labovian datasets are available only in English, which differs markedly from Japanese in terms of grammar and discourse conventions.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Structural analysis and the Labovian approach lack adequate annotation tools and support for (semi-)automation.",
+      "evidence": "Despite their significance, structural analysis and the Labovian approach lack adequate annotation tools and support for (semi-)automation.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Clause segmentation, clause-by-clause tagging, and coding require a holistic interpretation of the data, making it difficult for existing tools to alleviate the labor-intensive procedures inherent in Labovian analysis.",
+      "evidence": "Clause segmentation, clause-by-clause tagging, and coding require a holistic interpretation of the data, making it difficult for existing tools to alleviate the labor-intensive procedures inherent in Labovian analysis.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Future work will refine the guidelines, expand the dataset with more shareable data, and explore tools for scaling structural narrative analysis in Japanese.",
+      "evidence": "Future work will refine the guidelines, expand the dataset with more shareable data, and explore tools for scaling structural narrative analysis in Japanese.",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 55.17,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0057,
+    "context_similarity": 0.9961,
+    "avg_confidence": 0.7375,
+    "problem_count": 4
+  }
+}

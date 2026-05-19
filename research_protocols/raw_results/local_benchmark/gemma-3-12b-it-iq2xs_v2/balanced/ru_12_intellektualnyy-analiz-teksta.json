@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To investigate the fundamentals, methods, and uses of text analysis.",
+      "evidence": "Необходимо исследовать основы, методы и варианты использования интеллектуального анализа текста.",
+      "section": "Full Document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To compare textual analysis and data analysis.",
+      "evidence": "Рассмотреть перспективные направления исследований в направлении анализа текста. Сравнить текстовый анализ и анализ данных.",
+      "section": "Full Document",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To identify the challenges in automated analysis of text, particularly the difficulty in reading and understanding texts by computers.",
+      "evidence": "В отличие от компьютеров, людям довольно легко читать и понимать тексты.",
+      "section": "Full Document",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 42.78,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0695,
+    "context_similarity": 0.274,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

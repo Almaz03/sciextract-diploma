@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf",
+    "title": "Microsoft Word - Будыльский_Подвесовский",
+    "authors": [
+      "Артур"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The core challenge lies in developing machine learning models capable of handling data with a variable number of input features. Specifically, the textual fragment, with length 'n' tokens, represents a matrix of ℝn×w, where 'n' varies across different examples. This necessitates a shift away from models requiring a fixed number of input features.",
+      "evidence": "Классом моделей, успешно решающих проблему нефиксированной последовательности входных данных, являются рекуррентные нейронные сети (Recurrent Neural Network, RNN) [4; 7].",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "является",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 53.2,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1276,
+    "context_similarity": 0.2936,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

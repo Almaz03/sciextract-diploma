@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29846v1.pdf",
+    "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+    "authors": [
+      "Adar Avsian; Larry Heck"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The core challenge of communicating information under heterogeneous information states: how to convey useful information to intended recipients while controlling how much of the underlying concept becomes identifiable more broadly.",
+      "evidence": "This creates a central challenge for language models: how to communicate information that is useful for an intended recipient while controlling how much of the underlying concept becomes identifiable more broadly.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The lack of existing language model benchmarks that measure strategic communication under asymmetric information, meaning current evaluations only measure knowledge or reasoning, not selective information sharing.",
+      "evidence": "However, existing LLM benchmarks primarily evaluate capabilities such as reasoning, factual knowledge, or instruction following, and do not directly measure strategic communication under asymmetric information.",
+      "section": "...",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The difficulty of modern LLMs in balancing the competing objectives of informative communication (utility) and information leakage (secrecy) when communicating with other agents.",
+      "evidence": "Our experiments show that modern LLMs often struggle to balance these competing objectives: messages that are highly informative for collaborators frequently reveal substantial information to adversaries.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 94.26,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1888,
+    "context_similarity": 0.7094,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

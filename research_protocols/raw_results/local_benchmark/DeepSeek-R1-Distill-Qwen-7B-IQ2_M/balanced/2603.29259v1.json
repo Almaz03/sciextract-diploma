@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29259v1.pdf",
+    "title": "Aligning Multimodal Sequential Recommendations via Robust Direct Preference Optimization with Sparse MoE",
+    "authors": [
+      "Hejin Huang; Jusheng Zhang; Kaitong Cai; Jian Wang; Rong Pan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is identifying how Direct Preference Optimization (DPO) behaves under implicit feedback, particularly the role of false negatives in causing brittleness in DPO under such conditions.",
+      "evidence": "The authors conduct systematic experiments on multimodal sequential recommendation to compare common negative-selection strategies and their interaction with DPO training. Our central finding is that a simple modification—replacing deterministic hard negatives with stochastic sampling from a dynamic top-K candidate pool—consistently improves ranking performance.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Existing attempts to import preference optimization into recommendation systems often face confounding factors such as backbone capacity, auxiliary objectives, and training schedules, which obscure the critical factors governing DPO’s efficacy under implicit feedback.",
+      "evidence": "This motivates a careful disentanglement: Do performance gains stem from architectural complexity, or from rectifying DPO’s negative sampling mechanism amid false negatives? In this work, we answer this question by systematically examining negative-selection strategies and proposing RoDPO, which addresses these issues.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The limitations of RoDPO include evaluation primarily on e-commerce datasets (Amazon) and generalization to other domains (e.g., short-video recommendation). These are secondary problems that highlight the need for broader applicability.",
+      "evidence": "While RoDPO achieves robust performance, there are limitations. First, our evaluation is primarily conducted on e-commerce datasets (Amazon), and the generalization to other multimodal domains (e.g., short-video recommendation) remains to be verified.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 59.16,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2266,
+    "context_similarity": 0.8863,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

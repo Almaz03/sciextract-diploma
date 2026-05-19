@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29915v1.pdf",
+    "title": "Uncertainty Gating for Cost-Aware Explainable Artificial Intelligence",
+    "authors": [
+      "Georgii Mikriukov; Grégoire Montavon; Marina M. -C. Höhne"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of improving explainable AI (XAI) by proposing a low-cost mechanism to decide how much computational effort to invest in explanations before generating them. Specifically, it highlights the need for a cost-benefit framework that routes samples to low-cost or high-cost XAI methods based on expected explanation reliability.",
+      "evidence": "The authors propose epistemic uncertainty as a low-cost proxy for explanation reliability, enabling two complementary use cases: improving worst-case explanations (routing samples to low- or high-cost XAI methods based on expected reliability) and recalling high-quality explanations (deferring explanation generation for uncertain samples under constrained budget).",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper introduces two complementary use cases for improving explanations: (1) improving worst-case explanations by routing samples to low- or high-cost XAI methods based on expected reliability, and (2) recalling high-quality explanations by deferring generation for uncertain samples under constrained budget.",
+      "evidence": "The paper hypothesizes that explanations are inherently unstable and unfaithful in high epistemic uncertainty regions, enabling two complementary use cases: (1) improving worst-case explanations, where epistemic uncertainty routes samples to low- or high-cost XAI methods depending on expected reliability, and (2) recalling high-quality explanations, where explanation generation is deferred for uncertain samples under constrained budget.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The paper proposes a framework that routes explanation effort based on epistemic uncertainty and quantifies the resulting cost-quality trade-offs across XAI methods and deferral regimes.",
+      "evidence": "The authors propose a framework that routes explanation effort based on epistemic uncertainty and quantify the resulting cost-quality trade-offs across XAI methods and deferral regimes.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 58.98,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1885,
+    "context_similarity": 0.8952,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

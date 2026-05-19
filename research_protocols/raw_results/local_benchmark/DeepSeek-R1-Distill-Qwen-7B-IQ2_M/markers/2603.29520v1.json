@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29520v1.pdf",
+    "title": "TrafficMoE: Heterogeneity-aware Mixture of Experts for Encrypted Traffic Classification",
+    "authors": [
+      "Qing He; Xiaowei Fu; Lei Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "encrypted traffic classification faces inherent limitations due to the one-size-fits-all static modeling approach.",
+      "evidence": "However, encrypted traffic is inherently heterogeneous. A typical flow comprises two distinct modalities: headers, which encapsulate deterministic protocol logic, and encrypted payloads, which exhibit high-entropy and stochastic characteristics. Moreover, the discriminative properties of these components are not uniform, which fluctuates depending on the application type and encryption settings. Modeling such dynamic data with static architectures creates a misalignment in inductive bias.",
+      "section": "1",
+      "type": "primary",
+      "marker": "one-size-fits-all static modeling approach",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 50.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2471,
+    "context_similarity": 0.8054,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen.pdf",
+    "title": "",
+    "authors": [
+      "-"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The article addresses the challenge of understanding and interpreting implicit, internalized knowledge embedded within pretrained language models.",
+      "evidence": "Автор обосновывает актуальность вопроса о содержании в предобученных языковых моделях имплицитных, интернализированных знаний, извлеченных из текстовых корпусов, использовавшихся для предобучения (pretraining) или переноса обучения (transfer learning) языковых моделей.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The article investigates the use of pretrained language models for knowledge search, extraction, and formalization.",
+      "evidence": "В этом контексте возник значительный исследовательский интерес как к использованию предобученных языковых моделей в задачах поиска, извлечения и формализации знаний, так и к их эксплицитной аугментации дополнительными знаниями для решения определенных категорий задач.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The article explores the potential of pretrained language models as alternatives to traditional knowledge bases.",
+      "evidence": "исходя из обоснованных предположений о способностях этих моделей, во-первых, к захвату (извлечению) знаний, и, во-вторых, к рассуждениям.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The article examines the question of applying pretrained language models for real-time tasks, particularly word completion.",
+      "evidence": "Автором настоящего исследования были рассмотрены вопросы применения композитных языковых моделей с использованием векторных представлений (включая BERT) в задачах, чувствительных к актуальности модели и ко времени (в том числе word completion – автодополнение).",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The article addresses the need for continuous fine-tuning and augmentation of pretrained language models to maintain their relevance in specific tasks.",
+      "evidence": "В этом контексте особый интерес представляет вопрос модификации и разработки методов непрерывной тонкой настройки и аугментации внешними данными предобученных языковых моделей для поддержания их актуальности в релевантных задачах с наименьшими временными затратами.",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The article investigates the insufficient development of methods and tools for applying language models in real-world conditions.",
+      "evidence": "Также, исходя из рассмотренных в рамках настоящей статьи работ, следует отметить недостаточное развитие вопроса применения таких, в настоящий момент непрерывно развивающихся, методов, моделей и инструментов для решения практических задач в реальных условиях.",
+      "section": "Conclusion",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The article considers the need to address the computational resource requirements of pretrained language models like BERT.",
+      "evidence": "Однако, предобучение языковых моделей вроде BERT требует слишком значительных вычислительных ресурсов, таким образом, эти инструменты не всегда могут использоваться (развертываться) непосредственно на местах для решения реальных задач.",
+      "section": "Conclusion",
+      "type": "background",
+      "id": 7,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 133.61,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0308,
+    "context_similarity": 0.6619,
+    "avg_confidence": 0.7929,
+    "problem_count": 7
+  }
+}

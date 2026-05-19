@@ -1,0 +1,46 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_05_metody-izvlecheniya-informatsii-iz-teksta.pdf",
+    "title": "ВЕС ТНИ К П ЕР МСК О ГО  У НИ ВЕР СИ Т ЕТ А",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is the unsolved challenge of automatically building knowledge bases from unstructured text, despite the existing diversity of information extraction methods.",
+      "evidence": "Despite the variety of existing methods for extracting information from unstructured data, namely text corpora, key problems of information retrieval related to the automatic construction of knowledge bases have still not been solved.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary problem is the difficulty in identifying named entities, particularly due to their infrequent occurrence in large corpora and the open nature of their categories.",
+      "evidence": "The problem of extracting named entities is primarily related to the fact that even in a large corpus, they occur rarely.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Another secondary problem involves accurately determining temporal boundaries for facts, especially when these boundaries are expressed vaguely in text.",
+      "evidence": "The problem lies in the automatic determination of these temporal boundaries. There are fairly good solutions in the case of precise indication of dates, as well as in the presence of mutually exclusive facts. But in real texts, temporal boundaries are often specified vaguely.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 47.94,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0518,
+    "context_similarity": 0.7546,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

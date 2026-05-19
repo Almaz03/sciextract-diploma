@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29828v1.pdf",
+    "title": "Owl-AuraID 1.0: An Intelligent System for Autonomous Scientific Instrumentation and Scientific Data Analysis",
+    "authors": [
+      "Han Deng; Anqi Zou; Hanling Zhang; Ben Fei; Chengyu Zhang; Haobo Wang; Xinru Guo; Zhenyu Li; Xuzhu Wang; Peng Yang; Fujian Zhang; Weiyu Guo; Xiaohong Shao; Zhaoyang Liu; Shixiang Tang; Zhihui Wang; Wanli Ouyang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the gap between in silico scientific discoveries and laboratory verification, particularly in the automation of characterization in heterogeneous laboratory settings.",
+      "evidence": "Recent advances in AI for Science (AI4Science) have dramatically expanded our ability to generate scientific hypotheses and explore vast candidate spaces in biology, chemistry, and materials science. Breakthroughs such as AlphaFold [1], AlphaFold 3 [2], and large-scale materials discovery exemplified by GNoME [3] have demonstrated that machine intelligence can capture complex physical and biological constraints at unprecedented scale. Yet the experimental side of scientific discovery has not progressed at the same pace. In practice, the validation of computational hypotheses still depends on labor-intensive laboratory workflows, creating a widening gap between rapid in silico discovery and slow wet-lab verification.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Characterization is a major bottleneck in this gap, as it is one of the least standardized stages of laboratory automation, particularly when dealing with heterogeneous instruments and vendor-specific software.",
+      "evidence": "Characterization is essential for connecting experimental outcomes to material structures, chemical states, and functional properties, but it remains one of the least standardized stages of laboratory automation [4]. Compared with robotic synthesis and reaction optimization [5, 6], characterization is substantially harder to automate in real laboratories because it depends on heterogeneous instruments, vendor-specific software, and expert-driven interpretation.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Existing approaches rely on pre-integrated device APIs, custom middleware, or tightly engineered hardware-software stacks, which are effective in purpose-built automation settings but are considerably harder to deploy in real-world heterogeneous laboratory environments.",
+      "evidence": "Existing autonomous laboratory systems have achieved impressive progress in robotic synthesis, reaction optimization, and closed-loop experimentation [4], including integrated materials platforms [7–9], mobile laboratory agents [10], and workflow orchestration stacks [11, 12]. However, most current approaches still rely on pre-integrated device APIs, custom middleware, or tightly engineered hardware-software stacks, a pattern also reflected in programmatic scientific agents [13, 14]. Such designs are effective in purpose-built automation settings, but are considerably harder to deploy in real-world laboratories populated by heterogeneous, vendor-specific, and often closed-source instruments that lack programmable interfaces. For characterization in particular, many key decisions are made through visual interaction with spectra, microscopy images, parameter panels, and real-time instrument feedback. These properties make GUI-native interaction a more natural foundation than API-only abstraction for practical characterization automation.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 64.86,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1515,
+    "context_similarity": 0.7321,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

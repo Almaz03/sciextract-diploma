@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29617v1.pdf",
+    "title": "Convergent Representations of Linguistic Constructions in Human and Artificial Neural Systems",
+    "authors": [
+      "Pegah Ramezani; Thomas Kinfe; Andreas Maier; Achim Schilling; Patrick Krauss"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper investigates whether human brain activity differentiates between linguistic constructions, specifically Argument Structure Constructions (ASCs), and whether these neural signatures align with predictions derived from computational language models. It aims to bridge neurolinguistics and artificial intelligence by directly comparing human electrophysiology with computational models.",
+      "evidence": "What remains unclear is whether human neural activity mirrors these computational representations...By directly comparing human electrophysiology with computational models, this work aims to bridge neurolinguistics and artificial intelligence, providing converging evidence for the neural reality of constructions.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 31.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0521,
+    "context_similarity": 0.7819,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

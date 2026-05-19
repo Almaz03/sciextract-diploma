@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29247v1.pdf",
+    "title": "MemRerank: Preference Memory for Personalized Product Reranking",
+    "authors": [
+      "Zhiyuan Peng; Xuyang Wu; Huaixiao Tou; Yi Fang; Yi Gong"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "We address the inefficiency of naively appending raw purchase histories to prompts in LLM-based shopping agents, which leads to noise, length, and relevance mismatch.",
+      "evidence": "we propose MEMRERANK, a preference memory framework that distills user purchase history into concise, query-independent signals for personalized product reranking.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "We propose a preference memory module that explicitly compresses long and noisy historical behavior into a concise, query-independent preference memory.",
+      "evidence": "We propose MEMRERANK, a preference-memory module that distills a user’s purchase history into structured shopping preferences.",
+      "section": "Proposed Solution",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing memory frameworks such as Mem0 (Chhikara et al., 2025) and MemAgent (Yu et al., 2025) show that retrieving large chunks of raw history can introduce noise relative to compact, salient memory representations, while selectively retaining important information and discarding irrelevant details is crucial in long-context settings.",
+      "evidence": "These motivate the need for preference memory: a compact and structured representation of user preferences that captures both within-category and cross-category shopping patterns and can be directly consumed by downstream ranking models.",
+      "section": "Background Challenges",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing approaches for memory-augmented agents are limited in their ability to capture short-term context, episodic experiences, and semantic knowledge, and they often rely on ineffective methods for memory representation.",
+      "evidence": "Recent surveys on agentic recommender systems emphasize that balancing autonomy with controllability, incorporating external knowledge, and evaluating dynamic multimodal settings remain open challenges (Huang et al., 2025a).",
+      "section": "Background Challenges",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 58.98,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2107,
+    "context_similarity": 0.7828,
+    "avg_confidence": 0.7,
+    "problem_count": 4
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27844v1.pdf",
+    "title": "Model Capability Dominates: Inference-Time Optimization Lessons from AIMO 3",
+    "authors": [
+      "Natapong Nitarach"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Majority voting over multiple LLM attempts improves mathematical reasoning, but correlated errors limit the effective sample size.",
+      "evidence": "Majority voting over multiple LLM attempts improves mathematical reasoning, but correlated errors limit the effective sample size.",
+      "section": "1",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Assigning structurally different reasoning strategies to different voters to decorrelate errors is a potential fix for correlated errors in majority voting, but this approach (Diverse Prompt Mixer) fails to improve performance.",
+      "evidence": "The natural fix: assign different reasoning strategies to different voters to decorrelate errors. ... The idea is intuitive. It is also wrong.",
+      "section": "1",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Model capability dominates inference-time optimizations in mathematical reasoning competitions.",
+      "evidence": "Across a 17-point model capability gap and every inference-time optimization we tried, model capability dominates by an order of magnitude.",
+      "section": "1",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 50.99,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0262,
+    "context_similarity": 0.8609,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

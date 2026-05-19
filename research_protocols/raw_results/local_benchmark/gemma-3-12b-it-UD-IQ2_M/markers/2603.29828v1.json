@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29828v1.pdf",
+    "title": "Owl-AuraID 1.0: An Intelligent System for Autonomous Scientific Instrumentation and Scientific Data Analysis",
+    "authors": [
+      "Han Deng; Anqi Zou; Hanling Zhang; Ben Fei; Chengyu Zhang; Haobo Wang; Xinru Guo; Zhenyu Li; Xuzhu Wang; Peng Yang; Fujian Zhang; Weiyu Guo; Xiaohong Shao; Zhaoyang Liu; Shixiang Tang; Zhihui Wang; Wanli Ouyang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a significant bottleneck in scientific discovery stemming from the slow pace of experimental validation compared to rapid in silico hypothesis generation. This gap arises from the challenges in automating scientific characterization, which relies on heterogeneous instruments, vendor-specific software, and expert-driven interpretation.",
+      "evidence": "In practice, the validation of computational hypotheses still depends on labor-intensive laboratory workflows, creating a widening gap between rapid in silico discovery and slow wet-lab verification.",
+      "section": "Scientific discovery",
+      "type": "primary",
+      "marker": "widening gap",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 29.5,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0618,
+    "context_similarity": 0.7443,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

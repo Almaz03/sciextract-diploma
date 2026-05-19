@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29535v1.pdf",
+    "title": "Quantization with Unified Adaptive Distillation to enable multi-LoRA based one-for-all Generative Vision Models on edge",
+    "authors": [
+      "Sowmya Vajrala; Aakash Parmar; Prasanna R; Sravanth Kodavanti; Manjunath Arveti; Srinivas Soumitri Miriyala; Ashok Senapati"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "We propose a unified deployment framework that enables shared quantization parameters across multiple LoRAs for efficient multitask inference on edge devices, addressing the challenge of dynamic task switching without recompilation and reducing memory overhead.",
+      "evidence": "Despite their effectiveness, LVMs are computationally expensive and memory-intensive, limiting their deployment on resource-constrained devices such as smartphones. As a result, most GenAI services today rely on cloud-based inference. In such systems, user inputs are transmitted to remote servers where the model performs inference and returns the generated result. However, this approach introduces latency due to network communication, raises privacy concerns related to user data transmission, and requires a reliable internet connection. These limitations have motivated growing interest in on-device GenAI, where models execute directly on edge hardware. Deploying LVMs on mobile devices presents several challenges due to limited compute, memory, and storage resources. Moreover, many applications require task-specific adaptations of a shared base model. A widely adopted solution is the use of Low-Rank Adapters (LoRAs), which enable parameter-efficient fine-tuning while keeping the base model frozen. While the LoRA paradigm enables rapid specialization, it introduces significant deployment challenges on edge hardware. In particular, when each LoRA adapter is quantized independently, the resulting adapters often require different quantization parameters (e.g., scale and zero-point), making them incompatible with a single static inference graph.",
+      "section": "Main research problem",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 50.93,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2079,
+    "context_similarity": 0.8479,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

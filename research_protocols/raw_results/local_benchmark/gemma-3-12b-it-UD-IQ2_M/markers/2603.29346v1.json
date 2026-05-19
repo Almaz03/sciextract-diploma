@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29346v1.pdf",
+    "title": "Paper Title (use style: paper title)",
+    "authors": [
+      "IEEE"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a critical gap in the development of comprehensive and trustworthy knowledge bases for underrepresented languages like Moroccan Darija. This gap forces editors to rely on ad-hoc methods for terminology creation, leading to inconsistencies, edit conflicts, and hindering the development of robust knowledge bases.",
+      "evidence": "Editors working in languages such as Moroccan Darija—our paper’s case study—are forced to rely on ad-hoc methods for terminology creation, leading to widespread inconsistencies, frustrating edit conflicts, and ultimately, hampering the development of comprehensive and trustworthy knowledge bases.",
+      "section": "Within the Wikimedia ecosystem",
+      "type": "primary",
+      "marker": "forced to rely on ad-hoc methods",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 32.38,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0349,
+    "context_similarity": 0.8566,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

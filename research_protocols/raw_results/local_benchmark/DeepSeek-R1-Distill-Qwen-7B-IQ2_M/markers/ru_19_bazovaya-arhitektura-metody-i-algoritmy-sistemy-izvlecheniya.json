@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf",
+    "title": "Basic architecture, methods and algorithms of system for temporal information extraction from natural language texts",
+    "authors": [
+      "Yury Serdyuk"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research gap identified in the paper is the unresolved problem of integrating extracted temporal information into a coherent system.",
+      "evidence": "However, almost immediately became obvious that the problem of integrating this information into a coherent system remains unresolved.",
+      "section": "Section 2",
+      "type": "primary",
+      "marker": "however",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 41.69,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3521,
+    "context_similarity": 0.6136,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

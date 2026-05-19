@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "Несмотря на успехи нейросетей, классические алгоритмы машинного обучения не теряют актуальности и часто служат базовыми линиями для сравнения и в составе гибридных решений.",
+      "evidence": "Несмотря на успехи нейросетей, классические алгоритмы не теряют актуальности: они часто служат базовыми линиями (baseline) для сравнения, входят в состав гибридных решений и применяются там, где критичны быстрота и простота модели.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "не теряют актуальности",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 26.31,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0566,
+    "context_similarity": 0.8463,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

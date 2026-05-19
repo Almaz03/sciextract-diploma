@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya.pdf",
+    "title": "Самигулин Т.Р., Джурабаев А.Э.У. Анализ тональности текста методами",
+    "authors": [
+      "Светлана"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the limitations of existing approaches to text sentiment analysis, particularly the difficulty in scaling linguistic approaches to different domains and the need for careful manual preparation of dictionaries.",
+      "evidence": "Основной недостаток данного подхода в большой сложности подготовки словарей, надо хорошо знать предметную область, для которой составляется словарь.",
+      "section": "Обсуждение",
+      "type": "primary",
+      "marker": "недостаток",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 24.14,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0925,
+    "context_similarity": 0.2818,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

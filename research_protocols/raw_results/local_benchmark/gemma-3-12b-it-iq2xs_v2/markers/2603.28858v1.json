@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28858v1.pdf",
+    "title": "OptiMer: Optimal Distribution Vector Merging Is Better than Data Mixing for Continual Pre-Training",
+    "authors": [
+      "Haiyue Song; Masao Utiyama"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap is the need for a more flexible paradigm for continual pre-training, where data mixture ratio selection can be reformulated as a post-hoc optimization problem over distribution vectors, offering a more flexible paradigm for continual pre-training.",
+      "evidence": "Our work establishes that data mixture ratio selection, traditionally a pre-training decision, can be reformulated as a post-hoc optimization over distribution vectors, offering a more flexible paradigm for continual pre-training.",
+      "section": "Conclusion",
+      "type": "primary",
+      "marker": "gap",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 41.74,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0833,
+    "context_similarity": 0.8997,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

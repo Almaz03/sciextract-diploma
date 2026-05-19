@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29765v1.pdf",
+    "title": "Training-Free Dynamic Upcycling of Expert Language Models",
+    "authors": [
+      "Eros Fanì; Oğuzhan Ersoy"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research addresses the challenge of optimizing the routing mechanism in Mixture-of-Experts (MoE) models to avoid the need for further training and mitigate privacy concerns, while improving performance across multiple domains.",
+      "evidence": "Our main contributions can be summarized as follows: • We propose DUME, an embarrassingly parallel method that aggregates existing dense experts into a single, multi-domain MoE model, requiring no further training. • We demonstrate, with experiments in various domains and with 115M and 3B LLama models (Touvron et al., 2023), that DUME outperforms the baselines in both the causal language modeling and the reasoning scenarios.",
+      "section": "main contributions",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 17.9,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0499,
+    "context_similarity": 0.6448,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

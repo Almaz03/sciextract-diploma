@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29450v1.pdf",
+    "title": "Few-shot Writer Adaptation via Multimodal In-Context Learning",
+    "authors": [
+      "Tom Simon; Stephane Nicolas; Pierrick Tranouez; Clement Chatelain; Thierry Paquet"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the limitation that current writer adaptation methods require computationally expensive gradient updates or offline fine-tuning, which hinders real-world deployment. The authors aim to address this by proposing a novel context-driven framework that enables inference-time writer adaptation using only a few examples without requiring any parameter updates.",
+      "evidence": "Leading writer adaptation methods require either offline fine-tuning or parameter updates at inference time, both involving gradient computation and backpropagation, which increase computational costs and demand careful hyperparameter tuning. In this work, we propose a novel context-driven HTR framework... enabling inference-time writer adaptation using only a few examples from the target writer without any parameter updates.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 61.44,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2524,
+    "context_similarity": 0.8677,
+    "avg_confidence": 0.9,
+    "problem_count": 1
+  }
+}

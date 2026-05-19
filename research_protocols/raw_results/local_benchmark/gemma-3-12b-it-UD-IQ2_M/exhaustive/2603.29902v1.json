@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29902v1.pdf",
+    "title": "ATP-Bench: Towards Agentic Tool Planning for MLLM Interleaved Generation",
+    "authors": [
+      "Yinuo Liu; Zi Qian; Heng Zhou; Jiahao Zhang; Yajie Zhang; Zhihang Li; Mengyu Zhou; Erchao Zhao; Xiaoxi Jiang; Guanjun Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of developing agentic tool planning for interleaved generation in multimodal large language models (MLLMs), where MLLMs autonomously coordinate tools to produce interleaved tool plans.",
+      "evidence": "We identify Agentic Tool Planning as a key next step for interleaved generation, where MLLMs autonomously coordinate tools to produce interleaved tool plans.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Current systems struggle with coherent tool planning in interleaved generation, and exhibit notable differences in tool-use behavior.",
+      "evidence": "Experiments on 10 state-of-the-art MLLMs show that current systems still struggle with coherent tool planning, and display notable differences in tool-use behavior.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing approaches to evaluating interleaved generation lack a unified benchmark that incorporates hybrid image sourcing and dual query types under expert-annotated visual-critical intents.",
+      "evidence": "We introduce ATP-Bench, the first benchmark that unifies hybrid image sourcing and dual query types under expert-annotated visual-critical intents.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "There is a need for a framework to disentangle tool-call precision, missed images, and response quality in interleaved generation without requiring ground truth or end-to-end execution.",
+      "evidence": "We further propose MAM, a Multi-Agent MLLM-as-a-Judge framework that disentangles tool-call precision, missed images, and response quality without requiring ground truth or end-to-end execution.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 53.92,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.022,
+    "context_similarity": 0.7085,
+    "avg_confidence": 0.775,
+    "problem_count": 4
+  }
+}

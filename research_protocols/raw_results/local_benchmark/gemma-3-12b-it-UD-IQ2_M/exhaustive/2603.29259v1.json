@@ -1,0 +1,88 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29259v1.pdf",
+    "title": "Aligning Multimodal Sequential Recommendations via Robust Direct Preference Optimization with Sparse MoE",
+    "authors": [
+      "Hejin Huang; Jusheng Zhang; Kaitong Cai; Jian Wang; Rong Pan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing work rarely examines how Direct Preference Optimization (DPO) behaves under implicit feedback, where unobserved items are not reliable negatives.",
+      "evidence": "Yet, existing work rarely examines how Direct Preference Optimization (DPO) behaves under implicit feedback, where unobserved items are not reliable negatives.",
+      "section": "1",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Standard DPO practices such as mining hard negatives can mistakenly choose unobserved positives and then aggressively suppress them.",
+      "evidence": "Consequently, standard DPO practices such as mining hard negatives (Figure 1, Middle) can mistakenly choose unobserved positives and then aggressively suppress them.",
+      "section": "3",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing attempts to import preference optimization into recommendation are often confounded by multiple design choices, obscuring the critical factors that govern DPO’s efficacy under implicit feedback.",
+      "evidence": "Importantly, existing attempts to import preference optimization into recommendation are often confounded by multiple design choices—backbone capacity, auxiliary objectives, and training schedules—obscuring the critical factors that govern DPO’s efficacy under implicit feedback.",
+      "section": "3",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Do performance gains stem from architectural complexity, or from rectifying DPO’s negative sampling mechanism amid false negatives?",
+      "evidence": "This motivates a careful disentanglement: Do performance gains stem from architectural complexity, or from rectifying DPO’s negative sampling mechanism amid false negatives?",
+      "section": "3",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The key source of DPO brittleness under implicit feedback is false negatives, and negative selection is critical.",
+      "evidence": "We identify false negatives as the key source of DPO brittleness under implicit feedback, and show that negative selection is critical.",
+      "section": "4",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The effectiveness of DPO in recommendation hinges critically on the negative selection strategy.",
+      "evidence": "Our central finding is that the effectiveness of DPO in recommendation hinges critically on the negative selection strategy.",
+      "section": "4",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To address the False Negative dilemma, we propose RoDPO, which incorporates a Stochastic Top-K Negative Sampling strategy and a Sparse Mixture-of-Experts backbone to balance optimization stability with model capacity.",
+      "evidence": "To address this, we propose RoDPO, which incorporates a Stochastic Top-K Negative Sampling strategy and a Sparse Mixture-of-Experts backbone to balance optimization stability with model capacity.",
+      "section": "5",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The generalization of RoDPO to other multimodal domains (e.g., short-video recommendation) remains to be verified.",
+      "evidence": "While RoDPO achieves robust performance, there are limitations. First, our evaluation is primarily conducted on e-commerce datasets (Amazon), and the generalization to other multimodal domains (e.g., short-video recommendation) remains to be verified.",
+      "section": "7",
+      "type": "background",
+      "id": 8,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 104.75,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0124,
+    "context_similarity": 0.9569,
+    "avg_confidence": 0.6625,
+    "problem_count": 8
+  }
+}

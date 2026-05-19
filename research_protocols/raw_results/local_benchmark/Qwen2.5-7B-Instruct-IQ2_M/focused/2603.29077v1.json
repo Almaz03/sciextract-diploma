@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29077v1.pdf",
+    "title": "Dual Perspectives in Emotion Attribution: A Generator-Interpreter Framework for Cross-Cultural Analysis of Emotion in LLMs",
+    "authors": [
+      "Aizirek Turdubaeva; Uichin Lee"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the gap in prior work that has focused on emotion interpretation but neglected the cultural background of emotion generators, leading to potential biases in emotion attribution across different cultural contexts.",
+      "evidence": "However, current LLMs have been reported to be biased towards mainstream culture while ignoring others. The model’s generative capacity is tightly linked to the training data, which appears to be disproportionately Western and Anglocentric (Havaldar et al., 2023).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 16.29,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0677,
+    "context_similarity": 0.907,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf",
+    "title": "ГГТУ",
+    "authors": [
+      "Пользователь"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigating the application of transformers for classifying unstructured textual information.",
+      "evidence": "Целью данной статьи является исследование применения трансформеров для классификации неструктурированной текстовой информации.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Evaluating the effectiveness of transformer models (BERT and RoBERTa) using metrics like accuracy, precision, recall, and F1-score.",
+      "evidence": "По результатам проведенного исследования можно будет оценить эффективность моделей и определить возможность для дальнейшего применения в задаче классификации текстов.",
+      "section": "Experimental Part",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Adapting pre-trained transformer models to a specific classification task using fine-tuning.",
+      "evidence": "При файн-тюнинге модель дообучается на меньшем наборе размеченных данных, содержащих тексты и соответствующие классы.",
+      "section": "Fine-tuning Transformers for Classification",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 56.24,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0283,
+    "context_similarity": 0.3236,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

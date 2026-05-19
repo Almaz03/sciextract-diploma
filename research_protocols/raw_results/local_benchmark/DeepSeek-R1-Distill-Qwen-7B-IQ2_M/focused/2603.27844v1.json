@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27844v1.pdf",
+    "title": "Model Capability Dominates: Inference-Time Optimization Lessons from AIMO 3",
+    "authors": [
+      "Natapong Nitarach"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "In constrained environments, models exhibit a significant capability gap when using majority voting across multiple LLM attempts, necessitating strategies to address this gap.",
+      "evidence": "The paper explains why high-temperature sampling provides sufficient diversity but weaker prompt strategies reduce correlation more than they reduce per-attempt accuracy.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 36.27,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3349,
+    "context_similarity": 0.627,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

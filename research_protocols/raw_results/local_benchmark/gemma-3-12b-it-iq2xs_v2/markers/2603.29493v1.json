@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29493v1.pdf",
+    "title": "MemFactory: Unified Inference & Training Framework for Agent Memory",
+    "authors": [
+      "Ziliang Guo; Ziheng Li; Zhiyu Li"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "There is a lack of a unified infrastructure for developing and researching memory-augmented agents, hindering the integration, training, and evaluation of complex pipelines.",
+      "evidence": "To bridge this crucial gap, we introduce MemFactory, an open-source, modular, and unified training and inference framework designed to streamline the development of memory-augmented agents.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "gap",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 26.14,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.048,
+    "context_similarity": 0.7778,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

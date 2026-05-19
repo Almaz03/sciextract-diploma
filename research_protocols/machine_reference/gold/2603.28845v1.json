@@ -1,0 +1,129 @@
+{
+  "problems": [
+    {
+      "problem": "Фрагментированный ландшафт методов квантизации, препятствующий практическому развёртыванию: практики вынуждены самостоятельно ориентироваться среди несовместимых алгоритмов, бюджетов точности, стратегий калибровки и аппаратно-зависимых режимов исполнения",
+      "evidence": "its practical implementation remains challenging as practitioners navigate a fragmented landscape of quantization algorithms, precision budgets, data-driven calibration strategies, and hardware-dependent execution regimes",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Значительный разрыв между теоретическими достижениями в области сжатия моделей и их практическим применением: новые алгоритмы долго не доходят до специалистов-практиков",
+      "evidence": "the latest advances in compression research often take considerable time to reach practitioners, creating a significant gap between what is theoretically achievable and what is practically deployed. What is needed is not another algorithm but a principled end-to-end workflow that manages complexity related to algorithm selection, bit-width planning, and multi-stage sequencing on behalf of the user",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Чрезмерные требования к памяти и вычислительным ресурсам при развёртывании крупных языковых моделей: модели с десятками и сотнями миллиардов параметров превышают объём памяти коммерческого оборудования",
+      "evidence": "Models with tens to hundreds of billions of parameters greatly exceed the memory capacity of commodity hardware, making it prohibitive for most organizations to serve them at full precision",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие автоматизированного сквозного рабочего процесса квантизации, адаптирующегося к доступным аппаратным ресурсам без ручной настройки",
+      "evidence": "In many areas of machine learning, the shift from manual configuration to automated pipelines has facilitated broad adoption... It is time for model quantization to follow a similar paradigm shift",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Накопление ошибок при послойной квантизации (error propagation): поскольку вышележащие слои уже квантизованы, текущий слой получает искажённые активации, и ошибки накапливаются с глубиной сети",
+      "evidence": "The central challenge in layer-wise PTQ, however, is 'error propagation'. Since upstream layers have already been quantized, layer l receives perturbed inputs b_Xl ≠ Xl, causing the errors introduced early in the network to accumulate as they pass through subsequent layers",
+      "section": "Section 4.3 (Layer-wise PTQ)",
+      "type": "secondary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Неоптимальность равномерного распределения битовой ширины между слоями: разные слои Transformer имеют существенно различную чувствительность к квантизации, что делает равномерное назначение бит неэффективным",
+      "evidence": "Transformer layers differ markedly in their sensitivity to quantization... As a result, assigning a uniform bit-width across all layers, as many existing tools do, misallocates precision: it overprovisions robust layers while underprovisioning the most sensitive ones",
+      "section": "Section 4.1 (AutoBit)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Выбросы в распределениях весов и активаций Transformer-моделей, приводящие к резкому увеличению шага квантизации и потере эффективного разрешения для большинства значений",
+      "evidence": "Transformer models often exhibit heavy-tailed distributions in both weights and activations, with a small subset of channels containing values that are orders of magnitude larger than the rest. These outliers increase the quantization step size s, effectively reducing the resolution available for typical values and degrading the overall model accuracy",
+      "section": "Section 4.2 (Preprocessing via Equivalent Transformations)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Недостаточная выразительность равномерной квантизации в экстремально малобитовом режиме (1–2 бита): стандартные сетки квантизации не способны точно представить распределение весов при столь низкой разрядности",
+      "evidence": "At such extreme bit widths, uniform quantization grids often lack the expressive power needed to accurately represent the underlying weight distribution",
+      "section": "Section 4.3.2 (DBF and MDBF)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Межслоевые несоответствия при независимой квантизации функционально связанных слоёв (Q/K/V/O и MLP): независимая оптимизация взаимозависимых слоёв приводит к деградации субмодуля в целом",
+      "evidence": "quantizing these coupled layers independently can introduce cross-layer inconsistencies that degrade the overall performance of the submodule... independently quantizing interacting layers can be suboptimal, because the optimal quantized value for one layer generally depends on the quantized values of its coupled modules",
+      "section": "Section 4.3.1 (LPCD)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Структурное ограничение формата DBF: ранг-одиночная огибающая величин (rank-one envelope) ограничивает выразительную способность формата при увеличении числа бинарных базисов, приводя к насыщению точности",
+      "evidence": "DBF has a fundamental structural limitation. After factoring out the binary sign bases, the demodulated envelopes... are each constrained to rank one. Consequently, all R columns of a factor share the same magnitude profile, up to a scalar multiplier. Increasing R primarily enhances the diversity of sign patterns while providing limited additional capacity for modeling magnitudes, which can lead to accuracy saturation",
+      "section": "Section 4.3.2 (MDBF)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Компромисс между областью оптимизации (послойная / поблочная / глобальная) и объёмом видеопамяти: более мощные режимы оптимизации требуют значительно больше GPU-ресурсов, недоступных большинству пользователей",
+      "evidence": "In principle, the strongest formulation would optimize all quantization parameters over the entire model at once. In practice, the feasible scope of optimization is limited by available GPU memory during calibration and optimization",
+      "section": "Section 2.6 (Practical PTQ Regimes)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Раздельная оптимизация масштабов и целочисленных весов в стандартном GPTQ является субоптимальной: поочерёдная оптимизация не учитывает взаимозависимость этих параметров",
+      "evidence": "A key design choice of JointQ is to jointly optimize the scales and integer weights rather than optimizing them in separate alternating subproblems",
+      "section": "Section 4.3.2 (JointQ)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблема дифференцирования через дискретную операцию округления при градиентной оптимизации квантованных параметров в поблочном PTQ",
+      "evidence": "The main technical challenge in block-wise quantization is that rounding is discrete and therefore has zero derivative almost everywhere. To enable gradient-based optimization of quantized parameters, OneComp uses a Smooth Straight-Through Estimator (Smooth STE)",
+      "section": "Section 4.4.2 (Block-wise Quantization)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Сложность оптимизации глобального PTQ: малый размер калибровочного набора данных создаёт риск переобучения, нестабильности градиентов и сложности навигации по дискретному пространству параметров",
+      "evidence": "Global PTQ is significantly more challenging to optimize than layer-wise or block-wise PTQ. The parameter space encompasses the entire model, gradients navigate through numerous quantized operations, and the calibration set is limited. Consequently, stable optimization benefits from several complementary techniques",
+      "section": "Section 4.5.2 (Global PTQ Optimization Techniques)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Качество калибровочных данных существенно влияет на результат квантизации, однако их подготовка традиционно является ручным и трудоёмким этапом для практиков",
+      "evidence": "Since quantization quality strongly depends on how well the calibration data reflect the target activation distribution, OneComp treats calibration as part of the default workflow rather than a manual preprocessing burden",
+      "section": "Section 3.1.1 (Calibration Data Sampling)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Несоответствие между логарифмом перплексии и точностью нулевого выстрела (zero-shot accuracy) как метриками качества квантизации: методы могут давать лучшую перплексию, но худшую точность задач и наоборот",
+      "evidence": "This discrepancy between perplexity and accuracy suggests that the two methods preserve different aspects of model behavior. Nonetheless, the consistent accuracy improvements obtained by JointQ indicate that jointly optimizing scales and integer weights better maintains task-relevant structure than the standard alternating procedure",
+      "section": "Section 5.4 (JointQ versus Standard GPTQ)",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Активации KV-кеша при авторегрессионной генерации требуют значительного объёма памяти, линейно растущего с длиной контекста, что ограничивает возможности развёртывания при длинных последовательностях",
+      "evidence": "The key point is that KV-cache memory grows linearly with sequence length T. For long contexts or large batch sizes, the cache can therefore become comparable to, or even larger than, the model weights themselves",
+      "section": "Section 2.4.4 (KV Cache Quantization)",
+      "type": "secondary",
+      "confidence": 0.87
+    }
+  ],
+  "paper": "2603.28845v1",
+  "title": "OneComp: One-Line Revolution for Generative AI Model Compression",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 256.07,
+  "timestamp": "2026-04-12T01:25:24",
+  "authors": "Yuma Ichikawa, Keiji Kimura, Akihiro Yoshida, Yudai Fujimoto, Hiroki Tokura, Yamato Arai, Yoshiyuki Ishii, Yusei Kawakami, Genki Shikada, Achille Jacquemond, Yoshihiko Fujisawa, Katsuki Fujisawa, Takumi Honda, Akira Sakai"
+}

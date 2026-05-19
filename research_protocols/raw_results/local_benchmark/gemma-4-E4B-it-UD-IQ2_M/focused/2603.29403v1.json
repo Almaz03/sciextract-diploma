@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29403v1.pdf",
+    "title": "Security in LLM-as-a-Judge: A Comprehensive SoK",
+    "authors": [
+      "Aiman Almasoud; Antony Anju; Marco Arazzi; Mert Cihangiroglu; Vignesh Kumar Kembu; Serena Nicolazzo; Antonino Nocera; Vinod P.; Saraga Sakthidharan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of systematic knowledge regarding the security risks and reliability concerns associated with using LLM-as-a-Judge systems, which can compromise the trustworthiness of evaluation pipelines.",
+      "evidence": "In particular, LLM-based judges can become both targets of adversarial manipulation and instruments through which attacks are conducted, potentially compromising the trustworthiness of evaluation pipelines.",
+      "section": "Introduction/Abstract",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 46.75,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.234,
+    "context_similarity": 0.6981,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

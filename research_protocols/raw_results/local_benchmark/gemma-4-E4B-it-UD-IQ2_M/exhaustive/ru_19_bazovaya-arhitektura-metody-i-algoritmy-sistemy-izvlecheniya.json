@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf",
+    "title": "Basic architecture, methods and algorithms of system for temporal information extraction from natural language texts",
+    "authors": [
+      "Yury Serdyuk"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is solving the general task of extracting temporal information from natural language texts, specifically determining the temporal ordering of temporal elements (events and time references) on a timeline.",
+      "evidence": "извлечения темпоральной информации из текстов на естественном языке.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "A secondary challenge is establishing temporal dependencies between temporal elements, which involves determining the temporal order (t(e1) ⩽ t(e2)) between them.",
+      "evidence": "Под зависимостью между темпоральными элементами понимается отношение (темпорального) порядка t(e1) ⩽ t(e2)",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary challenge is the initial extraction of information about events and temporal links from the text.",
+      "evidence": "Основными сущностями, которые важны при извлечении темпоральной информации из ЕЯ-текстов, являются ∙события и ∙темпоральные ссылки (указатели).",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 128.94,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1623,
+    "context_similarity": 0.2451,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

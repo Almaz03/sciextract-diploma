@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "LLM-системы клинической диагностики не проводят явного тестирования гипотез против альтернативных объяснений, что ограничивает прозрачность, надёжность и клиническое доверие к их выводам",
+      "evidence": "most existing LLM-based diagnostic agents reason over fixed clinical evidence without explicitly testing how individual findings support or weaken competing diagnoses, limiting the transparency, reliability, and clinical trust of their outputs",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Диагностические ошибки остаются серьёзным источником вреда для пациентов, приводя к задержкам лечения, неправильным вмешательствам и предотвратимой заболеваемости и смертности",
+      "evidence": "Despite extensive medical training, diagnostic errors remain a major source of patient harm, leading to delayed treatment, inappropriate interventions, and, in severe cases, preventable morbidity and mortality",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Якорная предвзятость (anchoring bias) в клинической диагностике — чрезмерная опора врачей на первоначальные впечатления и недостаточный пересмотр гипотез при поступлении новых данных",
+      "evidence": "A key contributor is anchoring bias, where clinicians over-rely on initial impressions and insufficiently revise their hypotheses in light of new evidence",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существующие LLM-подходы рассуждают над фиксированными клиническими данными без явной проверки гипотез при альтернативных допущениях, что не соответствует стандартам клинического обучения",
+      "evidence": "First, most approaches reason over fixed clinical evidence without explicitly testing whether a diagnosis remains valid under alternative assumptions. In contrast, clinical training emphasizes counterfactual reasoning to rule out competing hypotheses—for example, asking how the diagnosis would change if key findings were absent or different",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Мультиагентные фреймворки используют фиксированные протоколы взаимодействия и не верифицируют явно вклад отдельных клинических находок в диагностические решения, что делает рассуждения трудными для аудита",
+      "evidence": "although multi-agent frameworks introduce structured discussion, they typically rely on fixed interaction protocols and do not explicitly verify how individual clinical findings contribute to diagnostic decisions. As a result, their reasoning remains difficult to audit and may fail to detect unsupported or inconsistent hypotheses",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Зависимость существующих диагностических подходов от проприетарных LLM ограничивает их применимость в клинических условиях, требующих локального развёртывания, конфиденциальности данных и интерпретируемости",
+      "evidence": "many existing approaches depend mainly on proprietary LLMs, limiting their applicability in clinical settings where local deployment, data privacy, and interpretability are essential",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие количественной меры, отражающей, насколько сильно отдельные клинические находки поддерживают или опровергают конкретный диагноз",
+      "evidence": "we introduce the Counterfactual Probability Gap (CPG), which quantifies how strongly individual findings support a diagnosis by measuring confidence shifts under these edits",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Стандартные методы подсказок (chain-of-thought, zero-shot) и существующие мультиагентные системы рано фиксируются на ведущей гипотезе и редко пересматривают альтернативные объяснения",
+      "evidence": "standard prompting, even when combined with chain-of-thought reasoning, often commits to a leading hypothesis early and rarely revisits alternative explanations",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Существующие мультиагентные системы направляют агентов к консенсусу через неструктурированный диалог без механизма проверки того, что рассуждения основаны на клинических данных",
+      "evidence": "these approaches typically guide agents toward consensus through open-ended dialogue without providing a structured mechanism to verify whether their reasoning is grounded in clinical evidence",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Контрфактическое рассуждение как явный механизм верификации доказательств для текстовой клинической диагностики остаётся неисследованной областью",
+      "evidence": "While these advancements demonstrate the value of counterfactual editing in the visual domain, the role of counterfactual reasoning as an explicit evidence-checking mechanism for text-based clinical diagnosis remains underexplored",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Предыдущие подходы к оценке клинических рассуждений фокусируются на точности предсказанных диагнозов и не охватывают качество самого процесса рассуждения (логическую согласованность, фактические ошибки, клиническую полезность)",
+      "evidence": "Previous studies mainly focus on evaluating the correctness of model-predicted diagnoses or overall diagnostic performance, which do not fully capture the quality of the underlying reasoning process",
+      "section": "Results (2.6 Human Evaluation)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Вычисление Counterfactual Probability Gap требует доступа к логарифмическим вероятностям токенов модели, что ограничивает применимость метода к закрытым API-моделям",
+      "evidence": "the CPG score requires access to model log probabilities, which limits the method to models that expose token-level probability outputs. Many closed-source API models do not provide such access, and alternative confidence estimation methods may be needed for broader deployment",
+      "section": "Discussion (Limitations)",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Текущий модуль контрфактического редактирования случаев рассчитан только на текстовые клинические отчёты и не поддерживает мультимодальные входные данные (изображения, временны́е ряды), что ограничивает его применимость в реальной клинической практике",
+      "evidence": "our counterfactual case editing module is currently designed for text-based clinical case reports. In real-world clinical practice, diagnosis often relies on multi-modal information, including imaging data and time-series vital signs. Extending the framework to support multi-modal clinical inputs would be an important direction for future research",
+      "section": "Discussion (Limitations)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Существующие мультиагентные диагностические системы требуют дорогостоящих проприетарных LLM, длительных раундов обсуждения или фиксированных команд агентов, что делает их труднодоступными для ресурсно-ограниченных клинических условий",
+      "evidence": "Many prior systems rely on fixed agent teams, long discussion rounds, or computationally expensive LLMs. In contrast, our method is designed to operate with smaller open-source language models that can be deployed locally",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Необходимость обеспечения интерпретируемости рекомендаций LLM-систем поддержки принятия клинических решений, которая критически важна по мере их широкого распространения",
+      "evidence": "As large language model (LLM)–based systems are increasingly used for diagnostic support and second opinions, ensuring the interpretability of their recommendations becomes critical",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.98
+    }
+  ],
+  "paper": "2603.27820v1",
+  "title": "Improving Clinical Diagnosis with Counterfactual Multi-Agent Reasoning",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 94.1,
+  "timestamp": "2026-04-12T01:22:36",
+  "authors": "Zhiwen You, Xi Chen, Aniket Vashishtha, Simo Du, Gabriel Erion-Barner, Hongyuan Mei, Hao Peng, Yue Guo"
+}

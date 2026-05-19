@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29291v1.pdf",
+    "title": "MELT: Improve Composed Image Retrieval via the Modification Frequentation-Rarity Balance Network",
+    "authors": [
+      "Guozhi Qiu; Zhiwei Chen; Zixu Li; Qinlei Huang; Zhiheng Fu; Xuemeng Song; Yupeng Hu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is to accurately localize and amplify infrequent yet critical image tokens during cross-modal interaction.",
+      "evidence": "Crucially, rare semantics affecting high-precision regions often reside in minimal image areas that easily overwhelmed by high-frequency backgrounds.",
+      "section": "6",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The task is to address the susceptibility of similarity scores to interference from hard negative samples and noise.",
+      "evidence": "Nevertheless, addressing the above limitations remains nontrivial due to two challenges: (1) asymmetric rare semantic localization.",
+      "section": "6",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The task is to address frequency bias leading to 'Rare Sample Neglect'.",
+      "evidence": "However, existing CIR methods face two limitations: (1) frequency bias leading to “Rare Sample Neg?”",
+      "section": "6",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 37.13,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.043,
+    "context_similarity": 0.7122,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29336v1.pdf",
+    "title": "CADEL: A Corpus of Administrative Web Documents for Japanese Entity Linking",
+    "authors": [
+      "Shohei Higashiyama; Masao Ideuchi; Masao Utiyama"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central problem is developing a corpus for Japanese entity linking that addresses the limited resources and evaluation methods for Japanese systems.",
+      "evidence": "Language resources for this task have primarily been developed for English, and the resources available for evaluating Japanese systems remain limited.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "A secondary problem is identifying and classifying mentions and their types.",
+      "evidence": "Design choices concerning entity types and mentions can be determined according to the intended purpose. By contrast, non-trivial issues remain in entry selection.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Another secondary problem is handling cases of conceptual overlap in entry selection.",
+      "evidence": "Difficult cases of entry selection such as those discussed above can be understood as cases of conceptual overlap between the referent of a mention and available KB entries.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 30.59,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0896,
+    "context_similarity": 0.7514,
+    "avg_confidence": 0.8333,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30032v1.pdf",
+    "title": "Covertly improving intelligibility with data-driven adaptations of speech timing",
+    "authors": [
+      "Paige Tuttösí; Angelica Lim; H. Henny Yeung; Yue Wang; Jean-Julien Aucouturier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "It remains unclear whether globally slowing down speech actually makes it more intelligible.",
+      "evidence": "However, it remains unclear whether this strategy actually makes speech more intelligible.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The exact temporal mechanisms by which speech rate information is used to make speech clearer are unknown.",
+      "evidence": "Determining the temporal characteristics of information intake during the perception of arbitrary connected speech is methodologically challenging.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "There is a lack of an 'algorithmic theory' of how rate information is used to make speech clearer.",
+      "evidence": "A key breakthrough would be to determine what parametric temporal contours of rate information may be causal for speech perception, in a way that can then be algorithmically 'synthesized' to generate novel speech.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 22.54,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0321,
+    "context_similarity": 0.8529,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

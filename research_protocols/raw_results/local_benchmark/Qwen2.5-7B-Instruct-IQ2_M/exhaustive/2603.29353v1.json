@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29353v1.pdf",
+    "title": "Nomad: Autonomous Exploration and Discovery",
+    "authors": [
+      "Bokang Jia; Samta Kamboj; Satheesh Katipomu; Seung Hun Han; Neha Sengupta; Andrew Jackson"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The value extracted from a corpus is often bounded by the analyst’s initial framing rather than by the information present in the corpus itself.",
+      "evidence": "A user may know some of the questions to ask, but rarely knows the full space of useful questions, hidden connections, or contradictions in advance.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How to build a system that autonomously explores a corpus, expands the space of candidate research directions, and produces many distinct, evidence-backed insights.",
+      "evidence": "We therefore study a different problem: how to build a system that autonomously explores a corpus, expands the space of candidate research directions, and produces many distinct, evidence-backed insights (Figure 1).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The first core challenge is coverage, which involves exploring the combinatorial space of possible topics, hypotheses, and cross-document connections.",
+      "evidence": "The first is coverage. The space of possible topics, hypotheses, and cross-document connections is combinatorial, so naive sampling does not explore it well.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The second core challenge is verifiability, which involves generating interesting claims and filtering unsupported or weakly grounded ones.",
+      "evidence": "The second is verifiability. A discovery system must not only generate interesting claims; it must also filter unsupported or weakly grounded ones.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The third core challenge is evaluation, which involves evaluating a system for diversity across runs, trustworthiness of its evidence, and the quality of the reports it produces.",
+      "evidence": "The third is evaluation. A system designed for repeated discovery cannot be judged only by whether one report looks plausible. It must also be evaluated for diversity across runs, trustworthiness of its evidence, and the quality of the reports it produces.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How to construct an Exploration Map to balance breadth and depth under fixed compute budgets.",
+      "evidence": "We introduce the Exploration Map, together with topic selection, hypothesis generation, and web-based expansion mechanisms that balance breadth and depth under fixed compute budgets.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How to evaluate autonomous discovery systems based on trustworthiness, quality, distinctness, and diversity.",
+      "evidence": "We propose an evaluation framework for autonomous discovery systems that measures trustworthiness, diversity, report quality, and redundancy at both section and report levels.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 57.6,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0238,
+    "context_similarity": 0.8141,
+    "avg_confidence": 0.7857,
+    "problem_count": 7
+  }
+}

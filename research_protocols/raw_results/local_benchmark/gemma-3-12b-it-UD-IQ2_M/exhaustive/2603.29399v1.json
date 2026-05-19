@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29399v1.pdf",
+    "title": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+    "authors": [
+      "Christopher Zanoli; Andrea Giovannini; Tengjun Jin; Ana Klimovic; Yotam Perlitz"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "AI agents struggle to construct end-to-end ELT pipelines, achieving low success rates on ELT-Bench.",
+      "evidence": "These figures suggested that current AI agents are far from practical utility in real-world data engineering tasks.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The initial assessment of AI agent capabilities on ELT-Bench was premature due to benchmark quality issues and model improvement.",
+      "evidence": "We presented a comprehensive reassessment of ELT-Bench revealing that model improvement (SRDEL: 37%→96%, SRDT: 1%→22.66%) and benchmark quality issues (SRDT: 22.66%→32.51% after correction) jointly led the original evaluation to substantially underestimate agent capabilities.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The ground truth calculation in ELT-Bench contains errors, particularly regarding the definition of 'most influential user'.",
+      "evidence": "The term “most influential user” is inherently ambiguous… Table 8 highlights this contrast.",
+      "section": "A.1 Ground Truth Error",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Transformation remains a challenging aspect of ELT pipeline construction, with a significant portion of data models still failing.",
+      "evidence": "While transformation remains challenging—67.5% of data models still fail...",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Format mismatches, such as scaling issues in GNP_GROWTH_RATE, contribute to pipeline failures.",
+      "evidence": "Table 9: Format mismatch for GNP_GROWTH_RATE. The agent’s formula is correct; only the output scale differs.",
+      "section": "A.2",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 67.79,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0323,
+    "context_similarity": 0.7209,
+    "avg_confidence": 0.71,
+    "problem_count": 5
+  }
+}

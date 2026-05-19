@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27960v1.pdf",
+    "title": "Efficient Inference of Large Vision Language Models",
+    "authors": [
+      "Surendra Pathak"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The massive computational requirements and scalability issues of Large Vision Language Models (LVLMs) due to the quadratic complexity of attention mechanisms and the high influx of visual input sequences.",
+      "evidence": "their scalability and deployment are constrained by massive computational requirements. In particular, the massive amount of visual tokens from high-resolution input data aggravates the situation due to the quadratic complexity of attention mechanisms.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The limitations of current optimization frameworks in efficiently managing memory and computational demands, particularly in the decode phase.",
+      "evidence": "Similarly, the massive influx of visual input sequences from high-resolution images and long videos increases the KV cache footprint. This scenario worsens during the decode phase, where the model repeatedly reads large context from the Key Value (KV) cache, incurring a large latency.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need for algorithmic enhancements and system-level optimizations to address the computational and memory constraints of LVLMs.",
+      "evidence": "In response to these critical bottlenecks, the research community has explored different mechanisms to utilize compute resources efficiently. These strategies encompass algorithmic enhancements, such as visual token compression, as well as system-level optimizations like KV cache management and LVLM serving.",
+      "section": "Introduction and Methodology",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The limitations of current optimization frameworks and the need for future research directions in efficient multimodal systems.",
+      "evidence": "Thus, mitigating these memory and computational bottlenecks through efficient inference optimizations has become imperative to enable scalable and real-time application of LVLMs. Furthermore, this work outlines open problems in the visual context inference domain to inspire future research directions.",
+      "section": "Introduction and Conclusion",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 36.07,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0483,
+    "context_similarity": 0.7799,
+    "avg_confidence": 0.7625,
+    "problem_count": 4
+  }
+}

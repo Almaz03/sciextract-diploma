@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29892v1.pdf",
+    "title": "FLEURS-Kobani: Extending the FLEURS Dataset for Northern Kurdish",
+    "authors": [
+      "Daban Q. Jaff; Mohammad Mohammadamini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of readily available, high-quality speech data and standardized evaluation benchmarks for Northern Kurdish (Kurdish variety) hinders the development and fair comparison of automatic speech recognition (ASR), speech-to-text translation (S2TT), and Speech-to-Speech Translation (S2ST) technologies.",
+      "evidence": "FLEURS offers n-way parallel speech for 100+ languages, but Northern Kurdish is not one of them, which limits benchmarking for automatic speech recognition and speech translation tasks in this language.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The need to improve ASR performance for Northern Kurdish, specifically addressing the WER and CER scores, and evaluating the effectiveness of different fine-tuning strategies (Common Voice → FLEURS-Kobani).",
+      "evidence": "A two-stage fine-tuning strategy (Common Voice→FLEURS-Kobani) yields the best ASR performance (WER 28.11, CER 9.84 on test)",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To evaluate the performance of speech-to-text translation (KMR→EN) for Northern Kurdish, and to assess the utility of pivot-derived targets and cascaded S2TT approaches.",
+      "evidence": "For E2E S2TT (KMR→EN), Whisper achieves 8.68 BLEU on test; we additionally report pivot-derived targets and a cascaded S2TT",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 54.67,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0534,
+    "context_similarity": 0.7713,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29399v1.pdf",
+    "title": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+    "authors": [
+      "Christopher Zanoli; Andrea Giovannini; Tengjun Jin; Ana Klimovic; Yotam Perlitz"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing benchmarks (like ELT-Bench) yield low success rates for AI agents in end-to-end ELT pipeline construction, leading to a substantial underestimation of the practical utility and capabilities of these agents in real-world data engineering tasks.",
+      "evidence": "On ELT-Bench, the first and only benchmark for evaluating AI agents on end-to-end ELT pipeline construction, agents achieved low success rates that suggested they are far from practical utility.",
+      "section": "Introduction/Background",
+      "type": "primary",
+      "marker": "suggested they are far from practical utility",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 70.8,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1881,
+    "context_similarity": 0.9263,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

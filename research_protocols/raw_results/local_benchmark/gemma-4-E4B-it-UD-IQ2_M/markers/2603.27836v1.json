@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27836v1.pdf",
+    "title": "Q-Bridge: Code Translation for Quantum Machine Learning via LLMs",
+    "authors": [
+      "Runjia Zeng; Priyabrata Senapati; Ruixiang Tang; Dongfang Liu; Qiang Guan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Despite the promise of quantum computing, contemporary devices are constrained by the noisy intermediate scale quantum (NISQ) regime, characterized by limited qubit counts, short coherence times, restricted connectivity, and imperfect control. This limitation necessitates specialized expertise in both quantum information and systems engineering for practical algorithm design.",
+      "evidence": "Despite this promise, contemporary devices remain in the noisy intermediate scale quantum (NISQ) regime, with limited qubit counts, short coherence times, restricted connectivity, and imperfect control.",
+      "section": "Introduction/Context",
+      "type": "primary",
+      "marker": "Despite this promise, contemporary devices remain in the noisy intermediate scale quantum (NISQ) regime",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 75.33,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2099,
+    "context_similarity": 0.8691,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

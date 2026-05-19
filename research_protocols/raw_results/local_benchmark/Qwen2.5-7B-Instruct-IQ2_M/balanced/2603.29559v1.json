@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29559v1.pdf",
+    "title": "When Can We Trust LLM Graders? Calibrating Confidence for Automated Assessment",
+    "authors": [
+      "Robinson Ferrer; Damla Turgut; Zhongzhou Chen; Shashank Sonkar"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "When can we trust an LLM’s grading decision?",
+      "evidence": "These limitations raise a fundamental question: when can we trust an LLM’s grading decision?",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Predicting when an LLM grader is likely to be correct.",
+      "evidence": "Rather than attempting to improve grading accuracy directly, we address a complementary problem: predicting when an LLM grader is likely to be correct.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 18.44,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0356,
+    "context_similarity": 0.8912,
+    "avg_confidence": 0.825,
+    "problem_count": 2
+  }
+}

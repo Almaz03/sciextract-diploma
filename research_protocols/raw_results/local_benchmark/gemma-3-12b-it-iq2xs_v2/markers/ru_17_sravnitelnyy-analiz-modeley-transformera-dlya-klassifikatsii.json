@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf",
+    "title": "ГГТУ",
+    "authors": [
+      "Пользователь"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research explores the application of transformer models for text classification, but acknowledges the need for further research to optimize these models for specific tasks and data.",
+      "evidence": "Трансформеры, такие как BERT или RoBERTa, предобучены на больших вырезках текста и имеют хорошие знания о языке и контексте.",
+      "section": "Экспериментальная часть",
+      "type": "primary",
+      "marker": "предобучены",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 40.44,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1438,
+    "context_similarity": 0.2875,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

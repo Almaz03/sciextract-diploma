@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29777v1.pdf",
+    "title": "Microsoft Word - IEEEAccessSethupathyDumkaSchagen_final_arXiv.docx",
+    "authors": [
+      "SETHUPATHY Ganen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the challenge of enabling timely detection of violent behavior and physical confrontations in public environments, where automated video analysis is constrained by latency, privacy, and resource limitations.",
+      "evidence": "A key challenge is the timely detection of violent behaviour and physical confrontations in public environments. Video camera systems are widely used in these environments, but the scale and complexity of modern scenes exceed the capacity of continuous human monitoring.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 24.9,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0414,
+    "context_similarity": 0.8379,
+    "avg_confidence": 0.9,
+    "problem_count": 1
+  }
+}

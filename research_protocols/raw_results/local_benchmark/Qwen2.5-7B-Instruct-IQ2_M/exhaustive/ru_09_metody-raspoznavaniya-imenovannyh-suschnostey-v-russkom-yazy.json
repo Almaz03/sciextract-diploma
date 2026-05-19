@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy.pdf",
+    "title": "Шаблон оформления статьи для публикации в электронном научно-образовательном и прикладном журнале «Инженерный вестник Дона»",
+    "authors": [
+      "Инженерный вестник Дона"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Решение задач распознавания именованных сущностей в обработке естественного языка.",
+      "evidence": "двунаправленные рекуррентные нейронные сети. Также описано условное случайное поле.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Использование векторных представлений слов для улучшения точности распознавания именованных сущностей.",
+      "evidence": "векторное представление в виде модели ELMo",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.5
+    },
+    {
+      "problem": "Интеграция двунаправленной языковой модели и ее тонкой настройки для улучшения обработки естественного языка.",
+      "evidence": "двунаправленная языковая модель и ее тонкая настройка",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 27.14,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0411,
+    "context_similarity": 0.7357,
+    "avg_confidence": 0.5667,
+    "problem_count": 3
+  }
+}

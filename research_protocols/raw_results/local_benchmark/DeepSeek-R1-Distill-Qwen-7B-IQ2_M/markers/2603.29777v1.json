@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29777v1.pdf",
+    "title": "Microsoft Word - IEEEAccessSethupathyDumkaSchagen_final_arXiv.docx",
+    "authors": [
+      "SETHUPATHY Ganen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a gap in the deployment of edge-based systems for real-time video analysis in public safety, highlighting the limitations imposed by latency, privacy, and resource constraints. It suggests a need for a hybrid architecture that combines motion-based detection with semantic reasoning to address these challenges.",
+      "evidence": "This paper presents a hybrid edge-based action detection system that combines skeleton-based motion analysis with vision-language models for semantic scene interpretation. While skeleton-based processing enables continuous, privacy-aware monitoring with low computational overhead, vision-language models provide contextual understanding and zero-shot reasoning capabilities for complex and previously unseen situations. Rather than proposing new recognition models, the contribution focuses on a system-level comparison of both paradigms under realistic edge constraints.",
+      "section": "Discussion on Deployment Challenges",
+      "type": "primary",
+      "marker": "lack of, underexplored",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 33.74,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2369,
+    "context_similarity": 0.7841,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

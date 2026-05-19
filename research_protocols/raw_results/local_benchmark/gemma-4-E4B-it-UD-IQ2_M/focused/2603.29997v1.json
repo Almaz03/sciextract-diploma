@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29997v1.pdf",
+    "title": "Enhancing Structural Mapping with LLM-derived Abstractions for Analogical Reasoning in Narratives",
+    "authors": [
+      "Mohammadhossein Khojasteh; Yifan Jiang; Stefano De Giorgis; Frank van Harmelen; Filip Ilievski"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the challenge of enabling machines to perform analogical reasoning on narrative structures, as current structural mapping methods are insufficient for LLMs, which are sensitive to surface similarity and require abstract representations. The paper aims to address this by investigating how LLM-derived abstractions can enhance structural mapping and improve analogical reasoning ability in narratives.",
+      "evidence": "Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs’ performance is sensitive to prompt format and the degree of surface similarity between narratives. This gap motivates a key question: What is the impact of enhancing structural mapping with LLM-derived abstractions on their analogical reasoning ability in narratives?",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 81.72,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1738,
+    "context_similarity": 0.8884,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

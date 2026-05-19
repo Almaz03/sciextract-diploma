@@ -1,0 +1,129 @@
+{
+  "problems": [
+    {
+      "problem": "Согласование человеко-интерпретируемых концептов с внутренними представлениями систем машинного обучения",
+      "evidence": "Aligning human-interpretable concepts with the internal representations learned by modern machine learning systems remains a central challenge for interpretable AI.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Ограничения пост-хок методов интерпретируемости: отсутствие гарантий точности и целостности интерпретации поведения модели",
+      "evidence": "Since post-hoc methods construct local surrogates of a complex black-box model, there is no guarantee they will provide accurate or holistic interpretations of model behaviour.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Полисемантичность и суперпозиция признаков в разреженных автоэнкодерах, снижающие интерпретируемость",
+      "evidence": "SAE derived features often exhibit polysemanticity and feature superposition, degrading interpretability.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Ограничение выразительности моделей с концептуальным узким местом (CBM): бутылочное горлышко снижает производительность при неполном наборе концептов",
+      "evidence": "In CBMs, the bottleneck constraint that ensures interpretability also limits model expressivity, undermining performance when task-relevant features are excluded from the supervised concepts.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие надёжной диагностики неполноты концептуальной онтологии: невозможность установить, когда текущая онтология недостаточна",
+      "evidence": "constructing an adequate ontology first requires a reliable diagnostic for cases when the current ontology is inadequate.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Ограничения существующих подходов к геометрическому выравниванию концептов: нереалистичные допущения о независимости концептов, задаче-агностической геометрии и ненегативности кодов",
+      "evidence": "such approaches rely on restrictive assumptions: that supervised concepts are statistically independent, that alignment should be assessed in a task-agnostic geometry and that particular parameter constraints (such as non-negativity of concept codes) are preserved. These assumptions are often violated in practice.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Невозможность обнаружения концептуальной фрустрации в евклидовой геометрии: евклидово выравнивание не отражает задаче-релевантных отношений между концептами",
+      "evidence": "this geometry is not anchored to the predictive task. Many SAE features may be irrelevant to Y, and Euclidean alignment need not reflect task-relevant relationships. Consequently, Euclidean similarity does not guarantee semantically meaningful concept comparisons with respect to the outcome.",
+      "section": "Results — 2.3",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Феномен концептуальной фрустрации: ненаблюдаемый концепт индуцирует противоречия между известными концептами, делая онтологию несогласованной",
+      "evidence": "We identify a phenomenon we term concept frustration, in which information that is predictive of the task but absent from the supervised concept set induces contradictions between known concepts, revealing that the ontology is incomplete.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Деградация предсказательной точности CBM под воздействием концептуальной фрустрации",
+      "evidence": "Frustration significantly reduced CBM task accuracy. CBM accuracy was significantly lower under α = +1 compared to both α = −1 and α = 0 (paired Wilcoxon p < 10−4; Figure 4A). In contrast, black-box model accuracy did not differ between α = +1 and α = −1 (paired Wilcoxon p = 0.13, Figure 4B), and was slightly worse when α = 0, indicating that frustration limits CBM performance without increasing intrinsic task difficulty.",
+      "section": "Results — 2.8",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Нарушение семантической интерпретируемости CBM при наличии фрустрирующих концептов: искажение ковариационной структуры предсказанных концептов",
+      "evidence": "Under frustration, β increased markedly (paired Wilcoxon p < 10−4, Figure 4D), indicating distortion of the learned inter-concept relationships. Thus, frustration degrades both predictive and structural interpretability of CBMs.",
+      "section": "Results — 2.9",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Компромисс между выразительностью и интерпретируемостью в моделях с боковым каналом концептов (concept side-channel models)",
+      "evidence": "These 'concept side-channel models' increase expressivity but at the expense of interpretability.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Необходимость задаче-ориентированной геометрии для корректного сравнения супервизированных и несупервизированных концептов",
+      "evidence": "We show that detecting frustration requires a task-aligned geometry, rather than a Euclidean geometry, and that frustration degrades both performance and interpretability in CBMs.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие аналитически выводимого выражения для оптимальной байесовской точности классификатора на основе концептов с явной декомпозицией вклада известных и неизвестных концептов",
+      "evidence": "Under a linear–Gaussian generative model we derive a closed-form expression for Bayes-optimal concept-based classifier accuracy, decomposing predictive signal into known–known, known–unknown and unknown–unknown contributions and identifying analytically where frustration affects performance.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Реорганизация геометрии представлений концептов при включении фрустрирующего концепта в онтологию: необходимость проверки гипотезы о том, что устранение фрустрации восстанавливает согласованность",
+      "evidence": "These results indicate that when a task-relevant frustrating concept is omitted, the model learns representations of the remaining concepts that are geometrically inconsistent with the fixed unsupervised feature basis. When the frustrating concept is incorporated into the supervised ontology, the learned representation of the shared concepts reorganises and becomes less frustrated with the same SAE directions in the task-aligned geometry.",
+      "section": "Results — 2.11",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Проверка обнаружимости концептуальной фрустрации в реальных задачах обработки естественного языка и компьютерного зрения на основе эмбеддингов фундаментальных моделей",
+      "evidence": "We next evaluated whether concept frustration can be detected in real-world language and vision tasks... Across both tasks, FrustFA(1, 2) was significantly higher in CBM1 than in CBM2 (paired Wilcoxon tests p = 0.0488, Figures 6A&B). In contrast, the Euclidean analogue FrustE(1, 2) did not differ between models.",
+      "section": "Results — 2.11",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Ограниченность теоретического анализа линейно-гауссовыми моделями и необходимость распространения фреймворка на нелинейные пространства представлений",
+      "evidence": "our theoretical analysis relies on a linear–Gaussian generative model which enables analytical tractability... However, real-world representation spaces may exhibit more complex associations.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Разработка принципиальной системы диагностики неполных концептуальных онтологий с применением к безопасному и интерпретируемому ИИ в высокорисковых областях",
+      "evidence": "These results suggest a principled framework for diagnosing incomplete concept ontologies and aligning human and machine conceptual reasoning, with implications for the development and validation of safe interpretable AI for high-risk applications.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.98
+    }
+  ],
+  "paper": "2603.29654v1",
+  "title": "Concept frustration: Aligning human concepts and machine representations",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 790.42,
+  "timestamp": "2026-04-12T01:34:42",
+  "authors": "Enrico Parisini, Christopher J. Soelistyo, Ahab Isaac, Alessandro Barp, Christopher R. S. Banerji"
+}

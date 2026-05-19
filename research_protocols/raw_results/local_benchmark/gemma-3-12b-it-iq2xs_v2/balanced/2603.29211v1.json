@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29211v1.pdf",
+    "title": "Xuanwu: Evolving General Multimodal Models into an Industrial-Grade Foundation for Content Ecosystems",
+    "authors": [
+      "Zhiqian Zhang; Xu Zhao; Xiaoqing Xu; Guangdong Liang; Weijia Wang; Xiaolei Lv; Bo Li; Jun Gao"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is to develop an industrial-grade foundation model for content ecosystems, balancing fine-grained visual perception, language-semantic alignment, and deployment cost within a limited parameter budget.",
+      "evidence": "In recent years, multimodal large models have continued to improve on general benchmarks. However, in real-world content moderation and adversarial settings, mainstream models still suffer from degraded generalization and catastrophic forgetting because of limited fine-grained visual perception and insufficient modeling of long-tail noise.",
+      "section": "Introduction",
+      "id": 1,
+      "confidence": 0.8,
+      "type": "primary"
+    },
+    {
+      "problem": "To address the challenges of Inference Cost Bottlenecks and Long-Tail Knowledge Forgetting in Content Understanding.",
+      "evidence": "• Inference Cost Bottlenecks and Long-Tail Knowledge Forgetting in Content Understanding: Very large models bring high inference latency and compute overhead, making it difficult to meet the concurrency demands of large-scale social platforms.",
+      "section": "4.1",
+      "id": 2,
+      "confidence": 0.75,
+      "type": "primary"
+    },
+    {
+      "problem": "To address the insufficient granularity in moderation knowledge.",
+      "evidence": "• Insufficient Granularity in Moderation Knowledge: To preserve broad open-domain capabilities, mainstream models usually have limited awareness of business-specific context, such as regional regulations, community slang, and fine-grained legal or ethical boundaries.",
+      "section": "4.1",
+      "id": 3,
+      "confidence": 0.7,
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 65.13,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0243,
+    "context_similarity": 0.7149,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

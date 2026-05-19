@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29387v1.pdf",
+    "title": "Extend3D: Town-Scale 3D Generation",
+    "authors": [
+      "Seungwoo Yoon; Jinmo Kim; Jaesik Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Generating large-scale 3D scenes remains challenging due to the limitations of current 3D datasets, which primarily consist of object-centric data and lack complex arrangements of multiple objects and a background.",
+      "evidence": "Despite recent advances in 3D generative models, which have enabled the creation of production-ready high-quality 3D objects, generating large-scale 3D scenes remains challenging. One of the main challenges is that most current 3D datasets [3, 4, 8] consist of object-centric data, and lack cases with complex arrangements of multiple objects and a background.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Existing latent generative models represent 3D data with a fixed latent size, limiting the level of detail of generated results, and leading to blurry outputs when generating large scenes.",
+      "evidence": "Moreover, existing latent generative models [44, 47] represent 3D data with a fixed latent size, thereby limiting the level of detail of generated results. As the 3D scene grows in size, the output becomes blurry due to the limited latent dimensionality, resembling a low-resolution image.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Previous outpainting methods for 3D scene generation degrade block consistency, particularly in large-scale scenes, making seams visible.",
+      "evidence": "However, results from these approaches indicate that outpainting can degrade block consistency, particularly in large-scale scenes, making seams visible.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Addressing the challenges of 2D-3D spatial alignment and the object-centrality of pretrained models in 3D scene generation.",
+      "evidence": "To overcome this, we used the input image and the point cloud extracted from the monocular depth estimator [39] as priors to initialize and optimize the extended latents.",
+      "section": "Methods",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Treating the incompleteness of 3D structure as noise during 3D refinement to enable 3D completion via under-noising.",
+      "evidence": "We discovered that treating the incompleteness of 3D structure as noise during 3D refinement enables 3D completion via a concept, which we term under-noising.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Optimizing the extended latent during denoising to ensure that the denoising trajectories remain consistent with the sub-scene dynamics.",
+      "evidence": "Furthermore, to address the sub-optimality of object-centric models for subscene generation, we optimize the extended latent during denoising, ensuring that the denoising trajectories remain consistent with the sub-scene dynamics.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Addressing limitations in occluded region completion, high computational cost for SLAT optimization, and limited performance on street-level images due to scale mismatches.",
+      "evidence": "We found three limitations in our method. Firstly, occluded region completion is sometimes incomplete... Secondly, SLAT optimization requires considerable memory... Lastly, our framework shows limited performance on street-level images.",
+      "section": "Limitations",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 106.58,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0213,
+    "context_similarity": 0.874,
+    "avg_confidence": 0.7786,
+    "problem_count": 7
+  }
+}

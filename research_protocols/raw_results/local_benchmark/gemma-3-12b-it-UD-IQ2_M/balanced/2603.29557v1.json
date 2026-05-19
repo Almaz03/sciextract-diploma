@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29557v1.pdf",
+    "title": "FlowPIE: Test-Time Scientific Idea Evolution with Flow-Guided Literature Exploration",
+    "authors": [
+      "Qiyao Wang; Hongbo Wang; Longze Chen; Zhihao Yang; Guhong Chen; Hamid Alinejad-Rokny; Hui Li; Yuan Lin; Min Yang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Addressing the limitations of static literature retrieval in scientific idea generation (SIG), the paper aims to develop a dynamic and adaptive framework that integrates literature exploration and idea generation as a co-evolving process.",
+      "evidence": "Specifically, we focus on the following two research questions (RQs): RQ1: How can literature retrieval be a dynamic, adaptive component within the idea generation, instead of a static stage? RQ2: How can LLMs leverage retrieved literature and their relationships to generate novel and divergent ideas and continuous refinement?",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.9
+    },
+    {
+      "problem": "Developing a method for iteratively evolving ideas through selection, crossover, and mutation, guided by an LLM-based generative reward model (GRM), to incorporate cross-domain knowledge and mitigate information cocoons.",
+      "evidence": "FlowPIE models idea generation as a test-time idea evolution process, applying selection, crossover, and mutation with the isolation island paradigm and GRM-based fitness computation to incorporate cross-domain knowledge.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 44.2,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0273,
+    "context_similarity": 0.7465,
+    "avg_confidence": 0.825,
+    "problem_count": 2
+  }
+}

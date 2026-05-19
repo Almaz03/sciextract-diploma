@@ -1,0 +1,46 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the comparative analysis and evaluation of machine learning methods for text classification, spanning from traditional algorithms (like Naive Bayes and SVM) to modern deep learning models (like BERT), to assess the evolution of classification quality.",
+      "evidence": "В данной статье представлен сравнительный обзор методов машинного обучения для классификации документов. Кратко описаны математические основы ключевых алгоритмов – наивного Байеса, SVM, случайного леса, трансформеров (BERT) – а также упомянуты другие подходы. Описываются способы представления текстовых данных для моделей и обсуждаются преимущества и недостатки методов применительно к задачам текстовой классификации.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary challenge is addressing the limitations of classical algorithms, which often fail to capture contextual information, contrasting with the high accuracy achieved by modern deep learning models.",
+      "evidence": "Классические алгоритмы относительно просты в реализации и интерпретации... С другой стороны, современные глубокие нейросетевые модели (например, BERT от Google) достигли рекордной точности на ряде сложных NLP-задач. Такие модели учитывают контекст и порядок слов.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Another challenge involves managing data representation issues, specifically the high dimensionality and sparsity resulting from vectorization methods (like Bag-of-Words or TF-IDF), and mitigating the negative impact of class imbalance.",
+      "evidence": "Классический подход – модель «мешок слов» (Bag-of-Words) и ее улучшенная версия TF-IDF. В этой модели каждому уникальному слову из словаря соответствует признак... Этот дисбаланс классов может приводить к тому, что модель “выучивает” преимущественно частые классы и игнорирует редкие, что снижает качество классификации.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 105.25,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2309,
+    "context_similarity": 0.2311,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29765v1.pdf",
+    "title": "Training-Free Dynamic Upcycling of Expert Language Models",
+    "authors": [
+      "Eros Fanì; Oğuzhan Ersoy"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How can we effectively combine multiple specialized models into a single, general-purpose model?",
+      "evidence": "Recent works on model merging seek to construct unified models with multi-domain and multi-task capabilities by combining multiple specialized experts.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "What are the challenges associated with combining specialized models, such as negative transfer and catastrophic forgetting?",
+      "evidence": "optimization difficulties (Yu et al., 2020), like negative transfer among heterogeneous tasks, catastrophic forgetting (McCloskey and Cohen, 1989)",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How can we mitigate destructive interference when merging models trained on different domains?",
+      "evidence": "naïve aggregation can lead to destructive interference (Yadav et al., 2023), as experts trained on different domains may correspond to distinct loss landscapes",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can we address the computational cost and privacy challenges associated with aggregating large, multi-domain datasets?",
+      "evidence": "To address issues about additional computational cost and domain data privacy, we propose Dynamic Upcycling MoE (DUME).",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 48.04,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0352,
+    "context_similarity": 0.6939,
+    "avg_confidence": 0.8,
+    "problem_count": 4
+  }
+}

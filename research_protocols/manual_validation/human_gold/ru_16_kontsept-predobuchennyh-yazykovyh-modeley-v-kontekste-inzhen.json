@@ -1,0 +1,55 @@
+{
+  "paper_id": "ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen",
+  "language": "ru",
+  "title": "Концепт предобученных языковых моделей в контексте инженерии знаний",
+  "authors": "Понкин Д.И.",
+  "source": "КиберЛенинка",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "непонятно, какие implicit/internalized knowledge реально содержатся в параметрах PLM.",
+      "problem_type": "method_limitation",
+      "evidence": "несмотря на то, как предобучение языковых моделей позволяет захватывать значительное количество знаний о мире, эти знания имплицитно содержатся в параметрах нейронной сети, что затрудняет установление того, какие знания хранятся в сети и где они хранятся.",
+      "section": "IV. АУГМЕНТАЦИЯ ЯЗЫКОВЫХ МОДЕЛЕЙ ЗНАНИЯМИ",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "локализация знаний в параметрах непрозрачна.",
+      "problem_type": "method_limitation",
+      "evidence": "С 2019 г. активно изучаемым вопросом стало содержание в предобученных языковых моделях интернализированных знаний, извлечённых из текстовых корпусов, использовавшихся для предобучения (pretraining) или переноса обучения (transfer learning).",
+      "section": "I. ВВЕДЕНИЕ",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "capacity и compute ограничивают хранение world knowledge.",
+      "problem_type": "efficiency",
+      "merged_from": "P4, P5",
+      "evidence": "объём «памяти» для хранения таких знаний ограничен размером нейронной сети, из чего следует, что для захвата большего количества знаний о мире, потребуется обучить ещё большую сеть, что может оказаться чрезмерно медленным или затратным.",
+      "section": "IV. АУГМЕНТАЦИЯ ЯЗЫКОВЫХ МОДЕЛЕЙ ЗНАНИЯМИ",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

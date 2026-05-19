@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27820v1.pdf",
+    "title": "Improving Clinical Diagnosis with Counterfactual Multi-Agent Reasoning",
+    "authors": [
+      "Zhiwen You; Xi Chen; Aniket Vashishtha; Simo Du; Gabriel Erion-Barner; Hongyuan Mei; Hao Peng; Yue Guo"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Most existing LLM-based diagnostic agents lack transparency and reliability because they reason only over fixed clinical evidence, failing to explicitly test how individual findings support or weaken competing diagnoses. This limits the clinical trust in their outputs.",
+      "evidence": "most existing LLM-based diagnostic agents reason over fixed clinical evidence without explicitly testing how individual findings support or weaken competing diagnoses, limiting the transparency, reliability, and clinical trust of their outputs.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 111.58,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2782,
+    "context_similarity": 0.8807,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

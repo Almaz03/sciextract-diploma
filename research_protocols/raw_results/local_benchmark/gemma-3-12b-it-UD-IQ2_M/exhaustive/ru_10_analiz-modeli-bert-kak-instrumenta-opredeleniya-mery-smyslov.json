@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+    "title": "3509",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Analyzing BERT as a tool for determining the measure of semantic similarity of natural language sentences.",
+      "evidence": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+      "section": "Цель работы",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Developing methods and algorithms for establishing and formally describing the meaning of natural language entities and subsequently evaluating their pairwise semantic similarity.",
+      "evidence": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости [2].",
+      "section": "Одной из наиболее заметных современных технологических тенденций...",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Representing text as a set of numerical characteristics reflecting its semantics.",
+      "evidence": "Центральным элементом в обработке ЕЯ является представление текста в виде отражающей его семантику набора численных характеристик [4].",
+      "section": "Центральным элементом...",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Addressing the limitations of existing models and the need for improved methods for semantic similarity assessment.",
+      "evidence": "BERT является автоэнкодером, что обуславливает недостатки модели, в том числе индивидуальное предсказание каждого скрытого слова, приводящее к потере информации о возможных связях между замаскированными словами [12].",
+      "section": "В отличие от прочих подобных моделей...",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Improving the accuracy and efficiency of natural language processing models.",
+      "evidence": "Также, несмотря на очень высокий процент верных решений серии различных задач, продемонстрированный моделью BERT, исследования показали, что после обучения данная система ориентируется в том числе на ложные эвристики, которые обусловлены неудачным подбором данных в используемых датасетах [13]. Это свидетельствует о необходимости дальнейшего совершенствования рассматриваемой языковой модели.",
+      "section": "В отличие от прочих подобных моделей...",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 85.29,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0219,
+    "context_similarity": 0.6312,
+    "avg_confidence": 0.67,
+    "problem_count": 5
+  }
+}

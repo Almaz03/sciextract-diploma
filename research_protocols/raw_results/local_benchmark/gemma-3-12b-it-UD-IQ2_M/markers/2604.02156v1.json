@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02156v1.pdf",
+    "title": "AstroConcepts: A Large-Scale Multi-Label Classification Corpus for Astrophysics",
+    "authors": [
+      "Atilla Kaan Alkan; Felix Grezes; Sergi Blanco-Cuaresma; Jennifer Lynn Bartlett; Daniel Chivvis; Anna Kelbert; Kelly Lockhart; Alberto Accomazzi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a significant gap in the scientific NLP landscape: the lack of comprehensive controlled vocabularies and datasets that enable systematic study of extreme class imbalance in scientific text classification. Existing resources either are computationally prohibitive or focus on limited terminology subsets, hindering the investigation of how different approaches address learning from severely imbalanced specialized terminologies.",
+      "evidence": "This limitation is particularly problematic for comprehensive scientific text classification, where controlled vocabularies organize thousands of specialized concepts with naturally occurring power-law distributions.",
+      "section": "1",
+      "type": "primary",
+      "marker": "limitation",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 31.54,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0617,
+    "context_similarity": 0.715,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

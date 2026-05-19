@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley.pdf",
+    "title": "ВЕСТНИК ЮГОРСКОГО ГОСУДАРСТВЕННОГО УНИВЕРСИТЕТА",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The application of neural network models (word2vec, fasttext, paragraph2vec, GloVe) to information extraction tasks in specific subject areas remains under-explored, despite advancements in information extraction and the improved performance of these models in semantic proximity and lexical ambiguity resolution.",
+      "evidence": "Хотя данные подходы к векторизации текстов показывают лучшие результаты в задачах определения семантической близости и разрешения лексической многозначности, в том числе и для русского языка [26, 27].",
+      "section": "Обзор методов извлечения информации",
+      "type": "primary",
+      "marker": "Хотя",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 52.33,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0575,
+    "context_similarity": 0.2126,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

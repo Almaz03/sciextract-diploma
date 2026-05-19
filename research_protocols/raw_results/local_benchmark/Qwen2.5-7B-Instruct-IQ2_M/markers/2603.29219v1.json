@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29219v1.pdf",
+    "title": "Paper Title (use style: paper title)",
+    "authors": [
+      "IEEE"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The Deaf and Hard-of-Hearing (DHH) community in Syria faces substantial challenges in accessing local news, as the majority of news is delivered in spoken Arabic, which is often inaccessible to the deaf community. This work aims to reduce these communication barriers by introducing SyriSign, a novel Syrian Arabic Sign Language (SyArSL) dataset, and evaluating three distinct approaches to Arabic text-to-SyArSL translation.",
+      "evidence": "The Deaf and Hard-of-Hearing (DHH) community in Syria faces substantial challenges in accessing local news. A study in 2021 [1] estimates that approximately 8% of Syrians over the age of 17 suffer from partial or complete hearing loss. As the majority of local news is delivered in spoken Arabic, DHH individuals are often excluded unless captions are provided.",
+      "section": "I.",
+      "type": "primary",
+      "marker": "faces substantial challenges",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 20.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0583,
+    "context_similarity": 0.8144,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30032v1.pdf",
+    "title": "Covertly improving intelligibility with data-driven adaptations of speech timing",
+    "authors": [
+      "Paige Tuttösí; Angelica Lim; H. Henny Yeung; Yue Wang; Jean-Julien Aucouturier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "It remains unclear whether the strategy of globally slowing down speech to improve intelligibility for listeners with language comprehension challenges actually makes speech more intelligible.",
+      "evidence": "However, it remains unclear whether this strategy actually makes speech more intelligible.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper addresses the challenge of understanding how targeted speech-rate adjustments may improve comprehension.",
+      "evidence": "We first use reverse-correlation experiments to show...Second, we show that this speech rate structure not only facilitates L2 listeners’ comprehension...",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The paper investigates the temporal influence of speech rate prior to a target vowel contrast (e.g., peel–pill) and whether it manifests in a scissor-like pattern.",
+      "evidence": "We first use reverse-correlation experiments to show that the temporal influence of speech rate prior to a target vowel contrast...",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Existing research struggles to establish the causal influence of speech rate effects in the comprehension of ecological speech.",
+      "evidence": "Yet, despite a wealth of laboratory studies, the causal influence of speech rate effects in the comprehension of ecological speech (i.e., speech with diverse lexical content and in varied listening conditions) has been difficult to establish...",
+      "section": "Background",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Speech-rate effects observed in the laboratory contradict the pragmatics of how fluent speakers manipulate speed to optimize speech comprehension.",
+      "evidence": "Speech-rate effects observed in the laboratory strikingly contradict the pragmatics of how fluent speakers manipulate speed...",
+      "section": "Background",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The exact temporal mechanisms by which the speech perception system may take in rate information remains mostly unknown when extended to sentences of arbitrary length.",
+      "evidence": "The exact temporal mechanisms by which the speech perception system may take in rate information remains mostly unknown...",
+      "section": "Background",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a lack of an 'algorithmic theory' of how rate information is used to make speech clearer.",
+      "evidence": "In short, we are lacking an ’algorithmic theory’ of how rate information is used to make speech clearer.",
+      "section": "Background",
+      "type": "background",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Determining the temporal characteristics of information intake during the perception of arbitrary connected speech is methodologically challenging.",
+      "evidence": "Determining the temporal characteristics of information intake during the perception of arbitrary connected speech is methodologically challenging.",
+      "section": "Background",
+      "type": "background",
+      "id": 8,
+      "confidence": 0.65
+    },
+    {
+      "problem": "A key breakthrough would be to determine what parametric temporal contours of rate information may be causal for speech perception, in a way that can then be algorithmically ‘synthesized’ to generate novel speech.",
+      "evidence": "A key breakthrough would be to to determine what parametric temporal contours of rate information may be causal for speech perception...",
+      "section": "Background",
+      "type": "background",
+      "id": 9,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 105.12,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0199,
+    "context_similarity": 0.9202,
+    "avg_confidence": 0.7,
+    "problem_count": 9
+  }
+}

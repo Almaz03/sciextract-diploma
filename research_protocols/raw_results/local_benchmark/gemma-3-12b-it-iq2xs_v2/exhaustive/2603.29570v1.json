@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29570v1.pdf",
+    "title": "Generating Key Postures of Bharatanatyam Adavus with Pose Estimation",
+    "authors": [
+      "Jagadish Kashinath Kamble; Jayanta Mukhopadhyay; Debaditya Roy; Partha Pratim Das"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To accurately generate postures for Bharatanatyam dance, the system must maintain anatomical symmetry and cultural authenticity.",
+      "evidence": "Among these, Bharatanatyam, a classical Indian dance form, stands out for its emphasis on codified adavus and precise key postures.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The absence of high-quality datasets specifically curated for classical dance postures presents a challenge.",
+      "evidence": "A key bottleneck is the absence of high-quality datasets specifically curated for classical dance postures.",
+      "section": "Challenges",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To ensure anatomical precision, the system must enforce pixel-level accuracy of joint placement.",
+      "evidence": "Keypoint Alignment Loss (Lkp) enforces pixel-level accuracy of joint placement.",
+      "section": "Pose-Aware Supervision",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 46.96,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0759,
+    "context_similarity": 0.7869,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

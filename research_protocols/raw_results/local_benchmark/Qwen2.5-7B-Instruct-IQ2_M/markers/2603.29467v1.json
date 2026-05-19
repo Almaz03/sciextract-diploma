@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29467v1.pdf",
+    "title": "M-MiniGPT4: Multilingual VLLM Alignment via Translated Data",
+    "authors": [
+      "Seung Hun Han; Youssef Mohamed; Mohamed Elhoseiny"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap in this paper is the limited availability of high-quality multilingual multimodal data, which can lead to sub-optimal multilingual VLLMs. The paper highlights that translated data does not fully capture cultural and linguistic nuances present in natively collected multilingual data.",
+      "evidence": "However, translated data does not account for the cultural and linguistic nuances that manifest only in natively collected datasets. As a result, relying solely on translation can result in sub-optimal multilingual VLLMs.",
+      "section": "Limitations",
+      "type": "primary",
+      "marker": "manifest only in natively collected datasets",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 16.17,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0745,
+    "context_similarity": 0.8114,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

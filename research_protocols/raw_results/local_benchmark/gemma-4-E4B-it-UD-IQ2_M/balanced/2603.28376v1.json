@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28376v1.pdf",
+    "title": "Marco DeepResearch: Unlocking Efficient Deep Research Agents via Verification-Centric Design",
+    "authors": [
+      "Bin Zhu; Qianghuai Jia; Tian Lan; Junyang Ren; Feng Gu; Feihu Jiang; Longyue Wang; Zhao Xu; Weihua Luo"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of explicit verification mechanisms in existing deep research agents, which leads to error propagation and overall performance degradation during long-horizon tasks.",
+      "evidence": "A major bottleneck in existing paradigms stems from the lack of explicit verification mechanisms in QA data synthesis, trajectory construction, and test-time scaling.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A secondary problem is the issue of data quality during QA synthesis, where techniques like entity obfuscation often yield non-unique or incorrect answers, undermining supervision quality.",
+      "evidence": "entity obfuscation—the most widely adopted technique in existing pipelines—often yields non-unique or incorrect answers [Team et al., 2026c], undermining supervision quality and propagating errors to downstream trajectory construction",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Another secondary problem is the lack of explicit verification in trajectory construction, causing agents to accept early low-quality results because the generated trajectories lack verification.",
+      "evidence": "most existing works rely on strong teacher models to generate ReAct-style trajectories that can directly reach correct final answers, but these trajectories usually lack explicit verification [Yao et al., 2023]; as a result, trained agents tend to accept early low-quality results",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 119.18,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.183,
+    "context_similarity": 0.6467,
+    "avg_confidence": 0.8167,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29259v1.pdf",
+    "title": "Aligning Multimodal Sequential Recommendations via Robust Direct Preference Optimization with Sparse MoE",
+    "authors": [
+      "Hejin Huang; Jusheng Zhang; Kaitong Cai; Jian Wang; Rong Pan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The core challenge of applying Direct Preference Optimization (DPO) to multimodal sequential recommendation (MSR) systems under implicit feedback, specifically the 'False Negative' dilemma.",
+      "evidence": "In implicit-feedback recommendation, by contrast, an unclicked item is not necessarily disliked—it may simply be unobserved. Consequently, standard DPO practices such as mining hard negatives... can mistakenly choose unobserved positives and then aggressively suppress them. This introduces erroneous preference gradients, distorts ranking space, and leads to severe performance degradation.",
+      "section": "Multimodal Sequential Recommendation (MSR)",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The general limitation of existing MSR methods that rely on pointwise objectives (like Cross-Entropy) which fail to explicitly enforce relative preference rankings, leading to suboptimal ranking boundaries.",
+      "evidence": "While effective, pointwise training primarily optimizes likelihood estimation and does not explicitly enforce relative preference rankings: it implicitly treats all non-target items as equally negative, thereby overlooking nuanced “better-than” relations that are essential for decoding complex user intent, often leading to suboptimal ranking boundaries.",
+      "section": "Multimodal Sequential Recommendation (MSR)",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The lack of systematic examination into how DPO performs when operating under implicit feedback, where unobserved items are not reliable negatives.",
+      "evidence": "Yet existing work rarely examines how Direct Preference Optimization (DPO) behaves under implicit feedback, where unobserved items are not reliable negatives.",
+      "section": "Multimodal Sequential Recommendation (MSR)",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The difficulty of determining whether performance gains in preference optimization stem from architectural complexity or from rectifying the negative sampling mechanism amid false negatives.",
+      "evidence": "Importantly, existing attempts to import preference optimization into recommendation are often confounded by multiple design choices—backbone capacity, auxiliary objectives, and training schedules—obscuring the critical factors that govern DPO’s efficacy under implicit feedback. This motivates a careful disentanglement: Do performance gains stem from architectural complexity, or from rectifying DPO’s negative sampling mechanism amid false negatives?",
+      "section": "Multimodal Sequential Recommendation (MSR)",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 104.22,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1314,
+    "context_similarity": 0.7395,
+    "avg_confidence": 0.675,
+    "problem_count": 4
+  }
+}

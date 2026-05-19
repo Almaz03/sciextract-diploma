@@ -1,0 +1,259 @@
+{
+  "paper": "ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka",
+  "title": "Применение нейронных сетей в обработке естественного языка",
+  "evaluations": {
+    "gemma-3-12b-it-iq2xs_v2/focused": {
+      "avg_similarity": 0.8094269633293152,
+      "max_similarity": 0.8094269633293152,
+      "precision": 1.0,
+      "recall": 0.4286,
+      "f1": 0.6,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.8094
+      ]
+    },
+    "gemma-3-12b-it-iq2xs_v2/balanced": {
+      "avg_similarity": 0.8684481382369995,
+      "max_similarity": 0.8684481382369995,
+      "precision": 1.0,
+      "recall": 0.5714,
+      "f1": 0.7273,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.8684
+      ]
+    },
+    "gemma-3-12b-it-iq2xs_v2/exhaustive": {
+      "avg_similarity": 0.8558967709541321,
+      "max_similarity": 0.8558967709541321,
+      "precision": 1.0,
+      "recall": 0.2857,
+      "f1": 0.4444,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.8559
+      ]
+    },
+    "gemma-3-12b-it-iq2xs_v2/markers": {
+      "avg_similarity": 0.6850717663764954,
+      "max_similarity": 0.6850717663764954,
+      "precision": 1.0,
+      "recall": 0.1429,
+      "f1": 0.25,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.6851
+      ]
+    },
+    "gemma-3-12b-it-UD-IQ2_M/focused": {
+      "avg_similarity": 0.7576552629470825,
+      "max_similarity": 0.7576552629470825,
+      "precision": 1.0,
+      "recall": 0.2857,
+      "f1": 0.4444,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.7577
+      ]
+    },
+    "gemma-3-12b-it-UD-IQ2_M/balanced": {
+      "avg_similarity": 0.6558262705802917,
+      "max_similarity": 0.6732214093208313,
+      "precision": 1.0,
+      "recall": 0.4286,
+      "f1": 0.6,
+      "model_count": 2,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.6732,
+        0.6384
+      ]
+    },
+    "gemma-3-12b-it-UD-IQ2_M/exhaustive": {
+      "avg_similarity": 0.6806869506835938,
+      "max_similarity": 0.7415339350700378,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "model_count": 6,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.7363,
+        0.698,
+        0.7415,
+        0.678,
+        0.5654,
+        0.6648
+      ]
+    },
+    "gemma-3-12b-it-UD-IQ2_M/markers": {
+      "avg_similarity": 0.6834526062011719,
+      "max_similarity": 0.6834526062011719,
+      "precision": 1.0,
+      "recall": 0.7143,
+      "f1": 0.8333,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.6835
+      ]
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/focused": {
+      "avg_similarity": 0.7476599216461182,
+      "max_similarity": 0.7476599216461182,
+      "precision": 1.0,
+      "recall": 0.4286,
+      "f1": 0.6,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.7477
+      ]
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/balanced": {
+      "avg_similarity": 0.7023403644561768,
+      "max_similarity": 0.7023403644561768,
+      "precision": 1.0,
+      "recall": 0.5714,
+      "f1": 0.7273,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.7023
+      ]
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/exhaustive": {
+      "avg_similarity": 0.6908397674560547,
+      "max_similarity": 0.8365210294723511,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "model_count": 5,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.8365,
+        0.7512,
+        0.5546,
+        0.5985,
+        0.7133
+      ]
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/markers": {
+      "avg_similarity": 0.5120869874954224,
+      "max_similarity": 0.5120869874954224,
+      "precision": 1.0,
+      "recall": 0.1429,
+      "f1": 0.25,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.5121
+      ]
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/focused": {
+      "avg_similarity": 0.8818362951278687,
+      "max_similarity": 0.8818362951278687,
+      "precision": 1.0,
+      "recall": 0.2857,
+      "f1": 0.4444,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.8818
+      ]
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/balanced": {
+      "avg_similarity": 0.8189102411270142,
+      "max_similarity": 0.8189102411270142,
+      "precision": 1.0,
+      "recall": 0.2857,
+      "f1": 0.4444,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.8189
+      ]
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/exhaustive": {
+      "avg_similarity": 0.505520224571228,
+      "max_similarity": 0.6542425751686096,
+      "precision": 0.5,
+      "recall": 0.2857,
+      "f1": 0.3636,
+      "model_count": 2,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.6542,
+        0.3568
+      ]
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/markers": {
+      "avg_similarity": 0.0,
+      "max_similarity": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "model_count": 0,
+      "gold_count": 7
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/focused": {
+      "avg_similarity": 0.5899677872657776,
+      "max_similarity": 0.5899677872657776,
+      "precision": 1.0,
+      "recall": 0.5714,
+      "f1": 0.7273,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.59
+      ]
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/balanced": {
+      "avg_similarity": 0.7115013003349304,
+      "max_similarity": 0.8242870569229126,
+      "precision": 1.0,
+      "recall": 0.5714,
+      "f1": 0.7273,
+      "model_count": 3,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.5219,
+        0.8243,
+        0.7883
+      ]
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/exhaustive": {
+      "avg_similarity": 0.7528738975524902,
+      "max_similarity": 0.858307957649231,
+      "precision": 1.0,
+      "recall": 0.7143,
+      "f1": 0.8333,
+      "model_count": 4,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.7797,
+        0.8583,
+        0.6567,
+        0.7168
+      ]
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/markers": {
+      "avg_similarity": 0.5899677872657776,
+      "max_similarity": 0.5899677872657776,
+      "precision": 1.0,
+      "recall": 0.5714,
+      "f1": 0.7273,
+      "model_count": 1,
+      "gold_count": 7,
+      "per_problem_similarity": [
+        0.59
+      ]
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Экстремальный дисбаланс классов при многоклассовой классификации научных текстов с использованием специализированной терминологии, подчиняющейся степенному закону распределения",
+      "evidence": "Scientific multi-label text classification suffers from extreme class imbalance, where specialized terminology exhibits severe power-law distributions that challenge standard classification approaches.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие научных корпусов с полноценным контролируемым словарём, охватывающим тысячи специализированных концептов, пригодных для систематического изучения экстремального дисбаланса",
+      "evidence": "Existing scientific corpora lack comprehensive controlled vocabularies, focusing instead on broad categories and limiting systematic study of extreme imbalance. Existing datasets that provide controlled-vocabulary coverage either operate at prohibitive computational scales (Toney and Dunham, 2022) or focus on limited subsets of domain terminology, thereby preventing systematic investigation of how different approaches address the fundamental challenge of learning from severely imbalanced specialized terminologies.",
+      "section": "Abstract / Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Неизвестность сравнительной эффективности традиционных методов, нейронных моделей и LLM с ограничением словаря при работе с экстремальным дисбалансом меток в научной классификации (RQ1)",
+      "evidence": "RQ1 How do traditional methods, supervised neural models, and vocabulary-constrained LLMs compare for handling extreme label imbalance in scientific classification?",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Неравномерность эффекта доменной адаптации: неясно, обеспечивает ли специализированное предобучение равномерный прирост качества для всех частотных диапазонов меток или же улучшения концентрируются в отдельных частях распределения (RQ2)",
+      "evidence": "RQ2 Does domain-specific pretraining provide uniform benefits across frequency bins, or do improvements concentrate in specific regions of the label distribution?",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Конкурентоспособность LLM с ограничением словаря по сравнению с доменно-адаптированными моделями в задаче классификации астрофизических концептов без полного дообучения (RQ3)",
+      "evidence": "RQ3 Can vocabulary-constrained LLMs achieve competitive performance with domain-adapted models in astrophysics classification?",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Сокрытие критически важных закономерностей производительности агрегированными метриками и отсутствие инструментов для оценки устойчивости модели к дисбалансу частот меток",
+      "evidence": "We propose frequency-stratified evaluation to reveal performance patterns that are hidden by aggregate scores, thereby making robustness assessment central to scientific multi-label evaluation.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Неприменимость прямого промптинга LLM к задаче с большим пространством меток из-за ограничений контекстного окна и сложности словаря",
+      "evidence": "Prompting an LLM directly to select from all 2,367 UAT concepts is infeasible due to context length limitations and label complexity. Preliminary experiments on a small subset yielded very poor results when using the complete label list, as the model hallucinated concepts or became overwhelmed by the extensive vocabulary.",
+      "section": "Section 4.2.3",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Проблема неполноты аннотаций: авторы при публикации назначают только наиболее значимые им концепты, создавая реалистичный, но сложный сценарий с неполным набором меток",
+      "evidence": "However, authors naturally focus on what they consider most important rather than providing comprehensive coverage. This means some relevant concepts might be missing, creating a realistic yet challenging evaluation scenario that mirrors real-world conditions in which systems operate with an incomplete set of annotations.",
+      "section": "Section 3.3",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Трудность классификации «хвостовых» (редких) концептов при крайне малом числе обучающих примеров (менее 50), составляющих 76% всего словаря",
+      "evidence": "Tail labels (frequency < 50): 1,418 labels (76.1%) covering 18,451 assignments (19.7%). These represent specialized phenomena, emerging research areas, and niche methodologies with limited training examples, creating the zero-shot challenge we investigate in Section 4.",
+      "section": "Section 3.5",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Сложность классификации при межветвевых паттернах совместной встречаемости концептов: авторы выбирают концепты из разных таксономических ветвей, а не родительско-дочерние пары, что затрудняет обучение моделей",
+      "evidence": "Concepts from unrelated subtrees show 2.3× higher average PMI than parent-child pairs, indicating that authors typically choose concepts spanning multiple taxonomic branches rather than selecting both general and specific terms from the same hierarchy. This cross-branch annotation behavior represents a challenge for classification systems, which must learn to predict conceptually diverse label combinations spanning the entire taxonomic structure.",
+      "section": "Section 3.7",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Неравномерное распределение концептов по уровням специфичности в таксономии: недостаточная представленность как очень общих (уровни 1–2), так и узкоспециализированных (уровни 6+) концептов создаёт дополнительные трудности помимо частотного дисбаланса",
+      "evidence": "Both very general concepts (levels 1-2) and highly specialized terminology (levels 6+) are underrepresented relative to mid-level concepts. This concentration around moderate specificity creates additional challenges for classification systems beyond frequency imbalance. Models must handle vocabularies in which training examples cluster around mid-level concepts, with limited examples at both ends of the taxonomic spectrum, requiring systems to predict across varying specificity levels with highly imbalanced training signals.",
+      "section": "Section 3.6",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Феномен «пика торса»: все исследованные методы достигают наилучших результатов на концептах средней частоты, что указывает на фундаментальные ограничения обучения при экстремальном дисбалансе, не зависящие от архитектуры модели",
+      "evidence": "The torso peak phenomenon, in which all methods perform best on mid-frequency concepts, suggests fundamental limits to learning from extreme imbalance that transcend architectural choices. This finding has immediate implications for resource allocation in scientific NLP: optimization efforts should target the frequency regions where improvement is most feasible, rather than aiming for uniform performance gains across all concepts.",
+      "section": "Section 6",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Невозможность систематического методологического исследования при запретительно больших вычислительных масштабах существующих датасетов с контролируемым словарём",
+      "evidence": "Existing datasets that provide controlled-vocabulary coverage either operate at prohibitive computational scales (Toney and Dunham, 2022) or focus on limited subsets of domain terminology, thereby preventing systematic investigation of how different approaches address the fundamental challenge of learning from severely imbalanced specialized terminologies.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Необходимость валидации аннотаций через экспертный аудит и анализ межаннотаторского согласия для оценки шума в метках, особенно для хвостовых концептов, где неполные авторские аннотации могут искусственно завышать видимую сложность задачи",
+      "evidence": "An important validation step is to audit a stratified sample of the corpus through expert review and inter-annotator agreement analysis, which would quantify annotation noise and its downstream effect on recall-based metrics, particularly for tail concepts where incomplete author-assigned labels may inflate the apparent difficulty.",
+      "section": "Section 6",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Неизвестность обобщаемости выявленных закономерностей (феномена пика торса, асимметричных преимуществ доменной адаптации, эффективности LLM с ограничением словаря) за пределами астрофизики на другие научные домены",
+      "evidence": "Our findings are domain-specific and require validation across other scientific fields before broader claims about scientific NLP can be established. Extending this methodology to other scientific domains is essential to establish whether the torso-peak phenomenon, asymmetric domain adaptation benefits, and the effectiveness of vocabulary-constrained approaches generalize beyond astrophysics.",
+      "section": "Section 6",
+      "type": "secondary",
+      "confidence": 0.91
+    }
+  ],
+  "paper": "2604.02156v1",
+  "title": "AstroConcepts: A Large-Scale Multi-Label Classification Corpus for Astrophysics",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 1046.84,
+  "timestamp": "2026-04-12T01:39:10",
+  "authors": "Atilla Kaan Alkan, Felix Grezes, Sergi Blanco-Cuaresma, Jennifer Lynn Bartlett, Daniel Chivvis, Anna Kelbert, Kelly Lockhart, Alberto Accomazzi"
+}

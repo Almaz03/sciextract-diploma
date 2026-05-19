@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29937v1.pdf",
+    "title": "Rewrite the News: Tracing Editorial Reuse Across News Agencies",
+    "authors": [
+      "Soveatin Kuntur; Nina Smirnova; Anna Wroblewska; Philipp Mayr; Sebastijan Razboršek Maček"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigate sentence-level text reuse in multilingual journalism, analyzing where reused content occurs within articles.",
+      "evidence": "This paper investigates sentence-level text reuse in multilingual journalism, analyzing where reused content occurs within articles.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Detect sentence-level cross-lingual reuse without requiring full translations.",
+      "evidence": "We present a weakly supervised method for detecting sentence-level cross-lingual reuse without requiring full translations.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Determine how content is merged from multiple sources in English-language news articles.",
+      "evidence": "Specifically, we address the following research questions. For English-language news articles published by the Slovenian Press Agency (STA)1, we examine: (1) How is content merged from multiple sources?",
+      "section": "Research Questions",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Identify which article parts are being reused more frequently.",
+      "evidence": "Specifically, we address the following research questions. For English-language news articles published by the Slovenian Press Agency (STA)1, we examine: (2) Is text reuse more common in lead paragraphs, the middle of the article or at the end?",
+      "section": "Research Questions",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Determine the distribution of reused content across article sections.",
+      "evidence": "Specifically, we address the following research questions. For English-language news articles published by the Slovenian Press Agency (STA)1, we examine: (3) Which article parts are being reused more frequently?",
+      "section": "Research Questions",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Develop a weakly supervised framework for identifying and classifying sentence-level reuse in multilingual newswire corpora.",
+      "evidence": "To answer these questions, we propose a weakly supervised framework for identifying and classifying sentence-level reuse in multilingual newswire corpora.",
+      "section": "Research Questions",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 75.91,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0261,
+    "context_similarity": 0.8776,
+    "avg_confidence": 0.75,
+    "problem_count": 6
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29346v1.pdf",
+    "title": "Paper Title (use style: paper title)",
+    "authors": [
+      "IEEE"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia.",
+      "evidence": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia, often forcing editors to rely on inconsistent, ad-hoc methods to create new words in their language.",
+      "section": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia, often forcing editors to rely on inconsistent, ad-hoc methods to create new words in their language.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The deficiency of formal, structured lexical resources for underrepresented languages hinders the articulation of modern scientific and technical concepts.",
+      "evidence": "This challenge is particularly acute for underrepresented, unstandardized languages, which often lack the formal, structured lexical resources necessary to articulate modern scientific and technical concepts.",
+      "section": "This challenge is particularly acute for underrepresented, unstandardized languages, which often lack the formal, structured lexical resources necessary to articulate modern scientific and technical concepts.",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need for a technical pipeline to standardize and grow knowledge bases in low-resource languages, without requiring subject matter expertise.",
+      "evidence": "Our primary goal is to empower linguistic volunteer communities with the foundational tools needed for language standardization and digital growth, without needing to be experts in linguistics.",
+      "section": "Our primary goal is to empower linguistic volunteer communities with the foundational tools needed for language standardization and digital growth, without needing to be experts in linguistics.",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The challenge of working with low-resource data, including source identification and utilizing Optical Character Recognition (OCR) despite its bias towards Modern Standard Arabic.",
+      "evidence": "We systematically address the difficulties of working with low-resource data, including source identification, utilizing Optical Character Recognition (OCR) despite its bias towards Modern Standard Arabic, and rigorous post-processing to correct errors and standardize the data model.",
+      "section": "We systematically address the difficulties of working with low-resource data, including source identification, utilizing Optical Character Recognition (OCR) despite its bias towards Modern Standard Arabic, and rigorous post-processing to correct errors and standardize the data model.",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The need for a technical framework to address the linguistic disparity and support the growth of knowledge bases in low-resource languages.",
+      "evidence": "To address this critical gap, we introduce L-ReLF (Low-Resource Lexical Framework), a novel, reproducible, and accessible methodology for generating high-quality lexical datasets for underserved languages.",
+      "section": "To address this critical gap, we introduce L-ReLF (Low-Resource Lexical Framework), a novel, reproducible, and accessible methodology for generating high-quality lexical datasets for underserved languages.",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The need for a structured dataset compatible with Wikidata Lexemes for future computational work, such as Machine Translation and Morphological Analysis.",
+      "evidence": "Finally, Section IV discusses the technical utility of the resulting dataset for future computational work (e.g., Machine Translation and Morphological Analysis) and emphasizes that the full methodology, including the developed scripts and data model, is publicly available and reproducible by other low-resource language (LRL) communities.",
+      "section": "Finally, Section IV discusses the technical utility of the resulting dataset for future computational work (e.g., Machine Translation and Morphological Analysis) and emphasizes that the full methodology, including the developed scripts and data model, is publicly available and reproducible by other low-resource language (LRL) communities.",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 69.93,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0372,
+    "context_similarity": 0.7872,
+    "avg_confidence": 0.6917,
+    "problem_count": 6
+  }
+}

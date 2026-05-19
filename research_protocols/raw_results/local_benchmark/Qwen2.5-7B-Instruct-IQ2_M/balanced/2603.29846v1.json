@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29846v1.pdf",
+    "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+    "authors": [
+      "Adar Avsian; Larry Heck"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How to balance informativeness and secrecy in language models for strategic communication under asymmetric information.",
+      "evidence": "In many of these settings, communication occurs under heterogeneous information states: different participants possess different knowledge, expertise, or access to underlying information. This creates a central challenge for language models: how to communicate information that is useful for an intended recipient while controlling how much of the underlying concept becomes identifiable more broadly.",
+      "section": "Large language models are increasingly deployed in settings that require interaction with other agents, including collaborative assistants, multi-agent systems, and strategic dialogue environments.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Evaluating whether models can generate messages that are informative to collaborators while remaining ambiguous to observers.",
+      "evidence": "In SNEAK, a model is given a semantic category, a candidate set of words, and a secret word, and must generate a message that indicates knowledge of the secret without revealing it too clearly.",
+      "section": "We introduce SNEAK, a benchmark for evaluating selective information sharing in language models.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Quantifying the utility of a message for allies and the information leakage to adversaries.",
+      "evidence": "Our benchmark measures both the utility of a message for allies and the information leakage to adversaries.",
+      "section": "Using this framework, we analyze the trade-off between informativeness and secrecy in modern language models and show that strategic communication under asymmetric information remains a challenging capability for current systems.",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 28.37,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.047,
+    "context_similarity": 0.9147,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

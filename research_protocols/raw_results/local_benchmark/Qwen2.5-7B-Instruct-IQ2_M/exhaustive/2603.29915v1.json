@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29915v1.pdf",
+    "title": "Uncertainty Gating for Cost-Aware Explainable Artificial Intelligence",
+    "authors": [
+      "Georgii Mikriukov; Grégoire Montavon; Marina M. -C. Höhne"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Explainable AI methods often come with substantial computational costs and unreliable outputs, making it impractical to generate explanations in real-time.",
+      "evidence": "In particular, ‘model-agnostic’ explanations [18,27] have proven flexible across a wide range of models, but this comes with substantial computational cost and unreliable outputs: explanations may inherit uncertainty from the model or arise from biases intrinsic to the explanation technique, often in an input-dependent manner.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a need for a low-cost mechanism to decide how much computational effort to invest in an explanation before generating it.",
+      "evidence": "Thus, current XAI lacks a low-cost mechanism to decide how much computational effort to invest in an explanation before generating it.",
+      "section": "1",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Uncertainty quantification (UQ) can identify regions where predictions are poorly supported by training data, but existing works still require generating explanations first.",
+      "evidence": "Most closely related, [38] uses uncertainty to guide explanation type selection or reject unreliable explanations. However, no prior work frames uncertainty-guided XAI resource allocation as a cost-benefit problem, where deferring explanations yields computational savings or prevents misleading attributions.",
+      "section": "1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The relationship between epistemic uncertainty and explanation reliability needs to be systematically explored across multiple datasets, architectures, and XAI methods.",
+      "evidence": "In this paper, we systematically explore the relationship between epistemic uncertainty and explanation reliability across multiple datasets, architectures, and XAI methods.",
+      "section": "1",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a need to improve worst-case explanations by routing samples to low- or high-cost XAI methods depending on expected reliability.",
+      "evidence": "We hypothesize that explanations are inherently unstable and unfaithful in high epistemic uncertainty regions, enabling two complementary use cases: (1) improving worst-case explanations, where epistemic uncertainty routes samples to low- or high-cost XAI methods depending on expected reliability, and (2) recalling high-quality explanations, where explanation generation is deferred for high-uncertainty samples under constrained computational budget.",
+      "section": "1",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a need to recall high-quality explanations by deferring explanation generation for high-uncertainty samples under constrained computational budget.",
+      "evidence": "We hypothesize that explanations are inherently unstable and unfaithful in high epistemic uncertainty regions, enabling two complementary use cases: (1) improving worst-case explanations, where epistemic uncertainty routes samples to low- or high-cost XAI methods depending on expected reliability, and (2) recalling high-quality explanations, where explanation generation is deferred for high-uncertainty samples under constrained computational budget.",
+      "section": "1",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 51.05,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0289,
+    "context_similarity": 0.8369,
+    "avg_confidence": 0.6583,
+    "problem_count": 6
+  }
+}

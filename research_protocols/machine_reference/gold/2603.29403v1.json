@@ -1,0 +1,157 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие систематизированного фреймворка для анализа безопасности парадигмы LLM-as-a-Judge: литература фрагментирована, а исследования безопасности LaaJ-систем остаются в значительной мере неисследованными",
+      "evidence": "Despite the growing number of studies addressing these aspects, the literature remains fragmented, with contributions scattered across different research communities such as natural language processing, software security, and AI safety. As a result, there is currently a lack of a structured framework that systematically organizes the emerging research on the security implications of the LaaJ paradigm.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Уязвимость LaaJ-систем к атакам на этапе обучения через отравление данных и бэкдор-атаки: даже 1% отравленных данных способен критически исказить оценки",
+      "evidence": "Tong et al. [50] demonstrate that poisoning as little as 1% of a judge's training data is sufficient to dramatically inflate adversary scores and corrupt safety-critical downstream applications. [...] Even under the weakest assumption of web poisoning, the attack induces a 20% score inflation, while under full weight poisoning assumptions, adversary scores are inflated from 1.5/5 to 4.9/5.",
+      "section": "Section 5.1.1 — Training-Time Attacks",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Манипуляция оценочными рубриками (Rubric-Induced Preference Drift): злоумышленник без доступа к параметрам модели или данным способен через естественно-языковые правки рубрик систематически смещать предпочтения судьи-LLM",
+      "evidence": "RIPD describes a fundamentally different and more dangerous failure mode where an adversary operating purely through natural-language rubric edits, without any access to model parameters, training data, or evaluation inputs, can systematically steer an LLM judge's preferences away from a trusted human reference on target domains, while the judge continues to perform reliably on benchmark validation sets.",
+      "section": "Section 5.1.1 — Rubric/Protocol Manipulation Attacks",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Уязвимость LaaJ к атакам внедрения промптов на этапе инференса: оптимизированные adversarial-последовательности достигают уровня успеха атаки 89–99%, обходя существующие средства защиты",
+      "evidence": "JudgeDeceiver achieves average attack success rates between 89% and 99%, dramatically outperforming the best manual baseline, which peaks at roughly 40% [...] the paper evaluates three detection-based defenses, namely known-answer detection, perplexity detection, and windowed perplexity detection, and finds all of them insufficient, with false negative rates ranging from 40% to 100%.",
+      "section": "Section 5.1.2 — Prompt Injection Attacks",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Уязвимость судей-LLM к поверхностным и токенизационным возмущениям: вставка эмодзи и символов пунктуации снижает точность обнаружения вредоносного контента до 3,5% и вызывает ложноположительные награды с частотой до 80–90%",
+      "evidence": "Wei et al. [55] reveal that emoji insertion reduces unsafe content detection rates by an average of 12%, while Zhao et al. [64] show that trivial inputs such as punctuation marks or reasoning openers elicit false positive rewards in up to 80–90% of cases.",
+      "section": "Section 5.1.2 — Token/Surface-Level Perturbations",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Использование LLM-судьи как инструмента атаки: evaluative-возможности LaaJ могут быть перепрофилированы для оптимизации бэкдор-атак на агентные системы, достигая ASR >90%",
+      "evidence": "Rather than employing a Judge LLM for its intended purpose of evaluating response quality or supporting alignment, the authors repurpose it as the central optimization engine for crafting poisoned in-context learning demonstrations that implant backdoors into LLM-driven embodied agents. [...] removing the Judge-driven optimization reduces attack success rates from over 90% down to approximately 20–25%.",
+      "section": "Section 5.2 — LLM-as-a-Judge as an Attack Instrument",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Систематические предвзятости в LaaJ-системах (позиционная, многословная, стилистическая и другие виды bias): судьи-LLM принимают решения на основе поверхностных признаков, не связанных с качеством ответа",
+      "evidence": "The study evaluates multiple LLM judges across diverse datasets and tasks [...] Outcomes show that language models exhibit noticeable biases in certain evaluation scenarios. The results indicate that models may prefer longer responses or favor certain answer positions in pairwise comparisons. These findings demonstrate that LLM judges are not inherently impartial evaluators and their judgments may be influenced by superficial factors unrelated to response quality.",
+      "section": "Section 7.1 — LLM-as-a-Judge as a Target of Evaluation",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существование неизвестных и скрытых предвзятостей в LaaJ: даже мощные LLM-судьи демонстрируют частоту ошибок выше 50% в стресс-тестах, выявляющих ранее неизвестные bias-паттерны",
+      "evidence": "A new framework is proposed called BiasScope, which discovers biases in LLM-based judging systems. [...] The results from the benchmark reveal that even powerful language models acting as evaluators exhibit error rates exceeding 50%, demonstrating substantial vulnerability to bias in automated judging systems.",
+      "section": "Section 7.1 — LLM-as-a-Judge as a Target of Evaluation",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие стандартизированных методологий и надёжных бенчмарков для оценки безопасности и робастности LaaJ-фреймворков",
+      "evidence": "Our study highlights several limitations of existing approaches, including the vulnerability of LLM-based judges to adversarial manipulation, the lack of standardized evaluation methodologies, and the limited availability of robust benchmarks for assessing the security and reliability of LaaJ frameworks.",
+      "section": "Section 9 — Conclusion",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Невозможность гарантировать целостность LaaJ только на основе производительности на бенчмарках: обучающие данные, процесс аннотирования и рубрики оценки являются уязвимыми поверхностями атаки",
+      "evidence": "These findings collectively highlight that as the research community and industry increasingly depend on automated LLM-based evaluation for model selection, safety filtering, and information retrieval, the integrity of the Judge itself becomes a foundational security concern that cannot be overlooked. [...] the security of LLM-as-a-Judge systems cannot be guaranteed by benchmark performance alone, and that rubric design and validation must be treated as explicit, security-critical components.",
+      "section": "Section 5.1.1 — Training-Time Attacks",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Задача детектирования автоматизированных суждений LLM: необходимость различения LLM-сгенерированных оценок и оценок человека для аудита evaluation-пайплайнов и выявления системных предвзятостей",
+      "evidence": "J-Detector, a lightweight neural detection framework that analyzes relationships between candidate responses and judgment scores. [...] The obtained results showcase that the J-detector can reliably distinguish LLM-generated judgments across multiple datasets while also providing interpretable insights into underlying evaluation biases.",
+      "section": "Section 6.1 — Auditing and Detecting Automated Judgments",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Мониторинг злоупотреблений в LLM-экосистемах: развёртывание вредоносных или нарушающих политику GPT-агентов и отсутствие масштабируемых механизмов их обнаружения",
+      "evidence": "The analysis opens up several techniques used by malicious GPT creators to bypass safeguards, such as embedding external APIs, hiding malicious instructions in prompts, and directing users to external phishing or malware domains. These findings highlight the challenges of maintaining safe LLM ecosystems and emphasize the need for automated monitoring systems capable of detecting misuse.",
+      "section": "Section 6.2 — Monitoring Misuse in LLM Ecosystems",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Недостаток интерпретируемости предсказаний LLM-судей в задачах обнаружения уязвимостей: непрозрачность автоматизированных решений снижает доверие специалистов по безопасности",
+      "evidence": "One of the important challenges in LLM-based judgment systems is the lack of interpretability in model predictions. Considering this issue, LLMVulExp [32] is proposed, a framework that combines vulnerability detection with explainable reasoning capabilities. The goal is to enable LLMs not only to identify security vulnerabilities in software code but also to provide detailed explanations describing the reasoning behind their predictions.",
+      "section": "Section 6.3 — Explainable Security Analysis with LLMs",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Круговые риски оценки при использовании одного семейства LLM для генерации и суждения: один и тот же тип модели является судьёй собственных выходных данных",
+      "evidence": "Several of the works we surveyed explicitly acknowledge that using the same LLM family for both generation and judgment introduces circular evaluation risks [17], that LLM judges can be misled by surface-level plausibility in code artifacts [18, 66], and that the reliability of the entire pipeline hinges on structured human oversight that is difficult to scale [46].",
+      "section": "Section 7.2.2 — Code Review and Software Engineering",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Проблемы приватности и стоимости при использовании облачных LaaJ в чувствительных доменах: необходимость локального развёртывания малых языковых моделей (SLM) в качестве судей",
+      "evidence": "In a number of Smart Environment scenarios, using a frontier/cloud model to evaluate LLM output can raise concerns about privacy and/or operating expenses, which can be a critical obstacle to the adoption of LaaJ. [...] For cases like these, the use of Small Language Models (SLMs) as Judges (or SaaJ) has been explored.",
+      "section": "Section 7.2.3 — Smart Environment",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Ограниченность доменно-специфических знаний LaaJ: модели могут не обладать специализированными знаниями, необходимыми для высококачественного суждения в конкретных областях",
+      "evidence": "LaaJ should be designed in a way that these human annotators can easily review its work and steer it in the right direction [...] as the LLMs used for LaaJ may lack the necessary domain-specific knowledge to produce high-quality judgments if left unchecked.",
+      "section": "Section 7.2.3 — Smart Environment",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Уязвимость к позиционной предвзятости и её эксплуатация: злоумышленники могут стратегически размещать свои ответы в позициях, увеличивающих вероятность их выбора судьёй",
+      "evidence": "Attackers may intentionally exploit the ordering effect by strategically placing their responses in positions that increase the likelihood of being selected as a better answer. Even though to resolve this, suggested methods like response-order swapping, in automated evaluation frameworks, positional bias is one of the challenges.",
+      "section": "Section 8.2 — Positional Bias and Evaluation Manipulation",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Эксплуатация предвзятости к длине и стилю: LLM-судьи склонны повышать оценки многословным ответам и хорошо оформленным текстам вне зависимости от их фактической точности",
+      "evidence": "Here, LLM judges tend to favor responses that are longer in length. Such responses often appear more descriptive and informative; however, the actual quality may be low. [...] Adversaries can exploit these weaknesses by increasing the length of the response or stylistic presentation to manipulate the results.",
+      "section": "Section 8.3 — Length and Style Bias Exploitation",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие надёжных защитных механизмов против adversarial-манипуляций LaaJ: существующие индивидуальные защиты обходятся в 32–67% случаев, а ни одна из них не обеспечивает адекватной защиты",
+      "evidence": "On the defensive side, the paper finds that no single mechanism provides adequate protection, with individual defenses evaded 32–67% of the time, while multi-model committees of seven architecturally diverse models reduced attack success rates to as low as 10–19%, making committee-based evaluation the strongest available mitigation strategy identified in this work.",
+      "section": "Section 5.1.2 — Prompt Injection Attacks",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблема управления и обнаружения LLM-сгенерированного кода в образовательном и профессиональном контекстах при сохранении интерпретируемости решений",
+      "evidence": "Prior approaches such as Hoq et al. [16] achieved over 97% accuracy through binary classification but offered no interpretability (no interpretability is a critical limitation in settings where transparent, actionable feedback is pedagogically essential). [...] When applied retrospectively to course submissions spanning 2022–2024, their detector reveals a sharp rise in LLM-generated submissions, from nearly 0% in Autumn 2022 [...] to over 40% in Autumn 2024.",
+      "section": "Section 7.2.2 — Governance of LLM-Generated Code",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Распространение смещения рубрик (preference drift) на downstream пайплайны дообучения: атака на уровне оценки проникает в обученную политику через DPO и вызывает устойчивое поведенческое смещение",
+      "evidence": "The paper further demonstrates that this evaluation-level attack does not remain confined to the judging stage, as the biased preference labels produced by a rubric-drifted judge propagate through downstream preference-based post-training pipelines such as DPO, becoming internalized in the trained policy's behavior and producing persistent, systematic behavioral drift even in domains not explicitly targeted by the rubric modification.",
+      "section": "Section 5.1.1 — Rubric/Protocol Manipulation Attacks",
+      "type": "secondary",
+      "confidence": 0.96
+    }
+  ],
+  "paper": "2603.29403v1",
+  "title": "Security in LLM-as-a-Judge: A Comprehensive SoK",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 596.05,
+  "timestamp": "2026-04-12T01:31:16",
+  "authors": "Aiman Almasoud, Antony Anju, Marco Arazzi, Mert Cihangiroglu, Vignesh Kumar Kembu, Serena Nicolazzo, Antonino Nocera, Vinod P., Saraga Sakthidharan"
+}

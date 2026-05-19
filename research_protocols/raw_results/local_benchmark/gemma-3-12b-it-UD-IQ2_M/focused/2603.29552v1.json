@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29552v1.pdf",
+    "title": "Bringing Up a Bilingual BabyLM: Investigating Multilingual Language Acquisition Using Small-Scale Models",
+    "authors": [
+      "Linda Zeng; Steven Y. Feng; Michael C. Frank"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the difficulty in obtaining definitive answers about multilingual acquisition due to limitations in correlational studies, which cannot randomly assign children to language exposure conditions or control linguistic input. It aims to overcome this limitation by using language model training to simulate controlled exposure conditions and investigate how different multilingual exposure structures influence language learning.",
+      "evidence": "“Existing evidence comes from correlational studies of natural language environments, where experimental control is inherently limited: children cannot be randomly assigned to language exposure conditions, and it is impossible to control the quantity, content, and social context of linguistic input across individuals and languages.”",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 32.15,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0586,
+    "context_similarity": 0.7788,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

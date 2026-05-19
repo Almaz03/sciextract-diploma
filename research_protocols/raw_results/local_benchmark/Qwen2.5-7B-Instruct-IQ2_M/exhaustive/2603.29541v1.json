@@ -1,0 +1,88 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29541v1.pdf",
+    "title": "Can LLM Agents Identify Spoken Dialects like a Linguist?",
+    "authors": [
+      "Tobias Bystrich; Lukas Hamm; Maria Hassan; Lea Fischbach; Lucie Flek; Akbar Karimi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Can LLMs and LLM agents use phonetic patterns to infer dialect identity, and how does this capability compare to that of human linguists?",
+      "evidence": "Specifically, we ask: Can LLMs and LLM agents use phonetic patterns to infer dialect identity, and how does this capability compare to that of human linguists?",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Whether modern LLMs can differentiate between dialects using phonetic representations remains under-explored.",
+      "evidence": "While some have utilized acoustic modeling or text-based methods for dialect analysis, whether modern LLMs can differentiate between dialects using phonetic representations is under-explored.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How far current models approximate human experts when grounded in phonetic representations?",
+      "evidence": "These contributions shed light on the limits of LLMs in dialect identification and how far current models approximate human experts when grounded in phonetic representations.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can LLMs be improved to show human-level capabilities in dialect analysis?",
+      "evidence": "However, given the difficulty of the task and the quality of the ASR models, it would need more supervision to show human-level capabilities.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can the agentic system be optimized to enhance the performance of LLMs in dialect analysis?",
+      "evidence": "The performance of the LLM in dialect analysis can be enhanced, to some extent, with an agentic system that uses linguistic information and phonetic transcriptions.",
+      "section": "Methodology",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can the limitations of LLMs in low-resource and linguistically grounded tasks be addressed?",
+      "evidence": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.85
+    },
+    {
+      "problem": "How can the input formats of the Agentic framework and HuBERT model be standardized for fair comparison?",
+      "evidence": "For a fair comparison of HuBERT and the agentic framework, one could opt for audio-language models instead of LLMs.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can the agent's tool use be optimized for improved framework performance?",
+      "evidence": "In addition, ineffective tool use of the agent necessitated more focus on prompt engineering, something that can be investigated more for an improved framework.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 8,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 52.33,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0445,
+    "context_similarity": 0.7757,
+    "avg_confidence": 0.7188,
+    "problem_count": 8
+  }
+}

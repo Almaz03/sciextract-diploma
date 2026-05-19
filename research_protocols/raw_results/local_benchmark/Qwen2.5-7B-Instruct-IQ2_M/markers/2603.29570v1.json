@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29570v1.pdf",
+    "title": "Generating Key Postures of Bharatanatyam Adavus with Pose Estimation",
+    "authors": [
+      "Jagadish Kashinath Kamble; Jayanta Mukhopadhyay; Debaditya Roy; Partha Pratim Das"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the limited availability of high-quality datasets specifically curated for classical dance postures, which is a significant challenge for generating accurate and culturally faithful Bharatanatyam key postures.",
+      "evidence": "A key bottleneck is the absence of high-quality datasets specifically curated for classical dance postures. While many pose datasets focus on contemporary actions or dance genres (e.g., AIST++ or NTU RGB+D) [31, 48], they lack the annotated precision and cultural granularity needed for traditional forms like Bharatanatyam. Building and using such a dataset requires expert input to accurately label mudras, body symmetry, and pose correctness according to classical norms.",
+      "section": "Challenges",
+      "type": "primary",
+      "marker": "absence of high-quality datasets",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 22.32,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0396,
+    "context_similarity": 0.8281,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

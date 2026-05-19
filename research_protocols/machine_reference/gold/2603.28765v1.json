@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "NVFP4 страдает от неравномерного распределения ошибок квантования, что приводит к большим ошибкам для значений, близких к максимальным в каждой группе из 16 элементов",
+      "evidence": "recent work has shown that NVFP4 suffers from its error distribution, resulting in large amounts of quantization error on near-maximal values in each group of 16 values",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "4-битные форматы крайне ограничены в точности представления значений (всего 16 различных значений), что делает обучение на 4-битных числах особенно сложным",
+      "evidence": "training with 4-bit numbers particularly challenging, as a 4-bit format can only represent 16 values. For FP4, these are ±{0, 0.5, 1, 1.5, 2, 3, 4, 6}.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Дополнительные операции в рецептах FP4-обучения (случайное преобразование Адамара, стохастическое округление, сохранение слоёв в высокой точности) создают накладные расходы, нивелирующие прирост производительности от низкоточных матричных умножений",
+      "evidence": "Each operation adds overhead, cutting into the performance gains that were offered by low-precision matrix multiplication in the first place. As a result, each operation needs to be extremely efficient. For 4-bit training to be viable, the combined overhead from all of these operations must be less than the time saved by using FP4 rather than FP8",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Метод Four Over Six (4/6) при масштабировании к максимуму 4 теряет два из 15 полезных FP4-значений (6 и −6), что критично при наличии лишь 16 значений в формате",
+      "evidence": "Using M FP4 = 4 prevents the group from using -6 and 6, giving up two of only 15 useful FP4 values.",
+      "section": "Section 3 (Adaptive Block-Scaled Data Types)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Метод Four Over Six (4/6) сокращает динамический диапазон квантованного тензора на 42,9% из-за уменьшения глобального масштабного коэффициента FP32",
+      "evidence": "In order to allow the group with the tensor's largest values to select a maximum value of 4, 4/6 reduces the FP32 tensor scale from max(|X|)/(6×448) to max(|X|)/(6×256), reducing the quantized tensor's dynamic range by 42.9%.",
+      "section": "Section 3 (Adaptive Block-Scaled Data Types)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "NVFP4 уступает альтернативным форматам (например, NVINT4) при квантовании более равномерно распределённых входных данных, таких как прошедшие преобразование Адамара",
+      "evidence": "recent works have found that when the distribution of values to quantize is more uniform, such as after undergoing a Hadamard transformation, NVFP4 can underperform relative to other proposed data types such as NVINT4",
+      "section": "Section 2 (Related Work)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Парадигма W4A4G4 (обучение с 4-битным квантованием весов, активаций и градиентов) не позволяет достичь качества высокоточных моделей, что ограничивает её широкое распространение",
+      "evidence": "These operations add overhead and may still be unable to match the performance of models trained in high precision, limiting the widespread adoption of W4A4G4. More capable numerical formats may be needed to make this paradigm viable.",
+      "section": "Section 2 (Related Work)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Существующие блочно-масштабированные 4-битные форматы не обеспечивают достаточной точности для практичного квантованного обучения и инференса с минимальной деградацией производительности",
+      "evidence": "Block-scaled 4-bit numerical formats hold the promise of faster quantized training and inference with minimal performance degradation relative to high-precision models. However, it remains unclear whether existing formats will be able to deliver these promises due to the lack of precision available when limited to 4 bits per parameter.",
+      "section": "Section 6 (Conclusion)",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Адаптивный выбор типа квантования (IF4) при использовании со стохастическим округлением вносит смещение (bias) в оценку градиентов, аналогично методу 4/6",
+      "evidence": "Due to its reliance on a similar selection rule, IF4 also features quantization bias when combined with stochastic rounding... we find that both 4/6 and IF6 bias larger values toward becoming slightly larger",
+      "section": "Appendix B (Quantization Bias with Stochastic Rounding)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Аппаратная реализация нового формата IF4 требует дополнительных ресурсов (площадь, мощность, задержка) по сравнению с NVFP4, и необходимо оценить, является ли эта реализация практически эффективной для будущих аппаратных ускорителей",
+      "evidence": "To evaluate the hardware feasibility of IF4, we implement an IF4 multiply accumulate (MAC) block in SystemVerilog and synthesize it in 28nm CMOS technology... The latency of IF4 MAC is 4.7% higher relative to the NVFP4 baseline... IF4 shows a 27.8% increase in power and a 66.6% increase in area",
+      "section": "Section 5.2 (Hardware Support for IF4)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие единого формата квантования, способного адаптироваться как к данным с выбросами (outliers), так и к равномерно распределённым данным в рамках одного блочно-масштабированного подхода",
+      "evidence": "Adaptive Block-Scaled Data Types offer each group the choice between standard FP4 and an even more uniform distribution of error in the form of scaled INT4 values... IF4 is able to adapt to raw or transformed inputs, delivering an advantage in both cases.",
+      "section": "Section 3 / Figure 5 caption",
+      "type": "primary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Неиспользуемый знаковый бит в масштабном коэффициенте FP8 формата NVFP4 представляет собой потенциальный ресурс для кодирования дополнительной информации без увеличения объёма памяти",
+      "evidence": "since each value has its own sign bit, in NVFP4 all scale factors are positive and the scale factor's sign bit is never used. We repurpose this bit into an indicator which reflects whether the group's values are stored as FP4 or scaled INT4.",
+      "section": "Abstract / Figure 1 caption",
+      "type": "secondary",
+      "confidence": 0.93
+    }
+  ],
+  "paper": "2603.28765v1",
+  "title": "Adaptive Block-Scaled Data Types",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 226.37,
+  "timestamp": "2026-04-12T01:24:54",
+  "authors": "Jack Cook, Hyemin S. Lee, Kathryn Le, Junxian Guo, Giovanni Traverso, Anantha P. Chandrakasan, Song Han"
+}

@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29259v1.pdf",
+    "title": "Aligning Multimodal Sequential Recommendations via Robust Direct Preference Optimization with Sparse MoE",
+    "authors": [
+      "Hejin Huang; Jusheng Zhang; Kaitong Cai; Jian Wang; Rong Pan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How Direct Preference Optimization (DPO) behaves under implicit feedback in recommendation systems, where unobserved items are not reliable negatives.",
+      "evidence": "Yet, existing work rarely examines how Direct Preference Optimization (DPO) behaves under implicit feedback, where unobserved items are not reliable negatives.",
+      "section": "1.1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The false negative dilemma in recommendation systems, where standard DPO practices can mistakenly choose unobserved positives and then aggressively suppress them, leading to erroneous preference gradients and performance degradation.",
+      "evidence": "Consequently, standard DPO practices such as mining hard negatives (Figure 1, Middle) can mistakenly choose unobserved positives and then aggressively suppress them. This introduces erroneous preference gradients, distorts ranking space, and leads to severe performance degradation.",
+      "section": "1.1",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How to rectify DPO’s negative sampling mechanism amid false negatives in recommendation systems.",
+      "evidence": "This motivates a careful disentanglement: Do performance gains stem from architectural complexity, or from rectifying DPO’s negative sampling mechanism amid false negatives?",
+      "section": "1.1",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How to balance optimization stability with model capacity in recommendation models.",
+      "evidence": "To further ensure sufficient capacity for resolving fine-grained preference conflicts, we optionally incorporate a sparse Mixture-of-Experts (MoE) encoder (Shazeer et al., 2017) for efficient scaling, and adopt a two-stage warm-up protocol to stabilize optimization by anchoring the reference policy on a reliable latent space.",
+      "section": "1.1",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The limitations of RoDPO, including its evaluation primarily on e-commerce datasets and higher training costs compared to lightweight ID-based models.",
+      "evidence": "First, our evaluation is primarily conducted on e-commerce datasets (Amazon), and the generalization to other multimodal domains (e.g., short-video recommendation) remains to be verified. Second, although the Sparse MoE reduces inference latency, the training cost is still higher than lightweight ID-based models due to the additional reference model forward pass. Future work will address efficiency in larger-scale foundation model adaptation.",
+      "section": "1.1",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 43.83,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0342,
+    "context_similarity": 0.7288,
+    "avg_confidence": 0.67,
+    "problem_count": 5
+  }
+}

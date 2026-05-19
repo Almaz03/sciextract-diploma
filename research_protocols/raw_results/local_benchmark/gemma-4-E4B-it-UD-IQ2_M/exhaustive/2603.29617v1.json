@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29617v1.pdf",
+    "title": "Convergent Representations of Linguistic Constructions in Human and Artificial Neural Systems",
+    "authors": [
+      "Pegah Ramezani; Thomas Kinfe; Andreas Maier; Achim Schilling; Patrick Krauss"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To investigate whether human neural activity mirrors the computational representations observed in language models, thereby providing evidence for the cognitive reality of constructions.",
+      "evidence": "What remains unclear is whether human neural activity mirrors these computational representations.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To test whether construction-specific neural signatures can be detected in human EEG signals and whether their discriminability parallels the representational structure observed in language models.",
+      "evidence": "The present study addresses this gap by investigating whether human EEG signals differentiate between four ASCs — transitive, ditransitive, caused-motion, and resultative — during naturalistic auditory sentence comprehension. Using time-frequency analysis, statistical feature extraction, and machine learning classification, we test whether constructionspecific neural signatures can be detected and whether their discriminability parallels the representational structure observed in language models.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "To address the scarcity of direct neural evidence regarding the neural representation of constructions as theorized in Construction Grammar (CxG).",
+      "evidence": "However, despite extensive work on morphosyntax, agreement, and phrase structure, surprisingly little is known about the neural representation of constructions as theorized in Construction Grammar. Direct neural evidence for this claim remains scarce.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 84.45,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1456,
+    "context_similarity": 0.8029,
+    "avg_confidence": 0.8,
+    "problem_count": 3
+  }
+}

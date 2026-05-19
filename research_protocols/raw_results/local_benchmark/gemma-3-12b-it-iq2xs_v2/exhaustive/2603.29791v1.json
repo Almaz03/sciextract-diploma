@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29791v1.pdf",
+    "title": "Reasoning-Driven Synthetic Data Generation and Evaluation",
+    "authors": [
+      "Tim R. Davidson; Benoit Seguin; Enrico Bacis; Cesar Ilharco; Hamza Harkous"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The need for specialized multi-modal models requires data to train them, but this data is inherently scarce or inaccessible.",
+      "evidence": "Although many AI applications of interest require specialized multi-modal models, relevant data to train such models is inherently scarce or inaccessible.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing synthetic data generation methods often rely on manual prompts, evolutionary algorithms, or extensive seed data – limiting their scalability, explainability, and control.",
+      "evidence": "existing synthetic data generation methods often rely on manual prompts, evolutionary algorithms, or extensive seed data – limiting their scalability, explainability, and control.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How to best balance the various desiderata of synthetic data generation at scale remains an open question.",
+      "evidence": "Beyond limiting AI’s progress to data-rich domains, e.g., coding and creative writing, the field’s reliance on real-world data imposes significant structural, safety, and operational costs.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "What are the mechanism criteria for generating good data?",
+      "evidence": "We posit that realistic deployment conditions require a mechanism that works at scale while maintaining explainability and control.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How well does the generated data intrinsically approximate a target distribution and how effective is it to train a model for a specialized downstream use case?",
+      "evidence": "For the latter, the most common approach is to generate data that simulates an existing benchmark, train a model on the synthetic data, and measure the trained model’s performance on the benchmark’s hold-out test set.",
+      "section": "Discussion",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 69.81,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0225,
+    "context_similarity": 0.8465,
+    "avg_confidence": 0.72,
+    "problem_count": 5
+  }
+}

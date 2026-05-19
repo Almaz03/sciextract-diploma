@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29366v1.pdf",
+    "title": "AI-Generated Prior Authorization Letters: Strong Clinical Content, Weak Administrative Scaffolding",
+    "authors": [
+      "Moiz Sadiq Awan; Maryam Raza"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is determining if LLM systems can provide the necessary administrative precision required by payer workflows, rather than just generating clinically adequate letters.",
+      "evidence": "These findings reframe the question: the challenge for clinical deployment is not whether LLMs can write clinically adequate letters, but whether the systems built around them can supply the administrative precision that payer workflows require.",
+      "section": "Prior authorization remains one of the most burdensome administrative processes in U.S. healthcare...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary problem is the lack of systematic, structured evaluation of LLM performance when generating prior authorization letters across multiple models and specialties.",
+      "evidence": "However, a secondary analysis of real-world administrative requirements revealed consistent gaps that clinical scoring alone did not capture... systematic evaluation of LLM performance on this specific task remains absent.",
+      "section": "Prior authorization remains one of the most burdensome administrative processes in U. healthcare...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The background problem is the significant administrative burden and financial cost associated with prior authorization processes in U.S. healthcare.",
+      "evidence": "Prior authorization remains one of the most burdensome administrative processes in U.S. healthcare, consuming billions of dollars and thousands of physician hours each year.",
+      "section": "Prior authorization remains one of the most burdensome administrative processes in U. healthcare...",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 92.31,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1703,
+    "context_similarity": 0.7132,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

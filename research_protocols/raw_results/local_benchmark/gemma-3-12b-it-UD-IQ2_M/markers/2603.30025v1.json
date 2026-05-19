@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30025v1.pdf",
+    "title": "ContextClaim: A Context-Driven Paradigm for Verifiable Claim Detection",
+    "authors": [
+      "Yufeng Li; Rrubaa Panchendrarajan; Arkaitz Zubiaga"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing approaches to verifiable claim detection are limited by their reliance solely on the claim text, hindering their ability to leverage external knowledge about entities and events. This gap prevents the incorporation of crucial information needed to determine verifiability, such as identifying the entities and events referenced in a claim and assessing the availability of supporting information.",
+      "evidence": "However, across both check-worthiness and verifiable claim detection, existing approaches share a common limitation in that they rely solely on the claim text itself, whether through linguistic heuristics and surface-level features [13]–[16] or, more recently, large language models (LLMs) using in-context learning and fine-tuning [12], [17], [18]. For verifiable claim detection specifically, this leaves a notable gap.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "leaves a notable gap",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 44.03,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0422,
+    "context_similarity": 0.8579,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

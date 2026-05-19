@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02194v1.pdf",
+    "title": "Neuro-RIT: Neuron-Guided Instruction Tuning for Robust Retrieval-Augmented Language Model",
+    "authors": [
+      "Jaemin Kim; Jae O Lee; Sumyeong Ahn; Seo Yeon Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing methods typically operate at a coarse-grained level (layer or module updates) and fail to leverage the inherent neuron-level sparsity of Large Language Models (LLMs). This limitation means that current approaches are suboptimal for enhancing the robustness of Retrieval-Augmented Language Models (RALMs) because they overlook the specific, neuron-level mechanisms responsible for processing relevant versus irrelevant contexts.",
+      "evidence": "However, existing works typically perform parameter updates at the layer or module level, or low-rank adaptation. While effective, these approaches may not fully leverage the inherent neuron-level sparsity of LLMs, overlooking the observation that only a limited subset of neurons is active for any given task or input (Li et al., 2022; Xu et al., 2025).",
+      "section": "Retrieval-Augmented Language Models",
+      "type": "primary",
+      "marker": "may not fully leverage",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 82.25,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1613,
+    "context_similarity": 0.7958,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

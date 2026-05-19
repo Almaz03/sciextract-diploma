@@ -1,0 +1,55 @@
+{
+  "paper_id": "2603.29112v1",
+  "language": "en",
+  "title": "GISTBench: Evaluating LLM User Understanding via Evidence-Based Interest Verification",
+  "authors": "Iordanis Fostiropoulos, Muhammad Rafay Azhar, Abdalaziz Sawwan, Boyu Fang, Yuchen Liu, Jiayi Liu, Hanchao Yu, Qi Guo, Jianyu Wang, Fei Liu, Xiangjun Fan",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "нет benchmark'ов для оценки способности LLM извлекать interests пользователя из behavioral history.",
+      "problem_type": "benchmark_gap",
+      "evidence": "Despite rapid growth in LLM benchmarks for reasoning, coding, and knowledge retrieval, none evaluate whether LLMs can accurately extract user interests from behavioral interaction histories.",
+      "section": "Introduction",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "recommender metrics оценивают item prediction, а не качество user understanding.",
+      "problem_type": "method_limitation",
+      "evidence": "Traditional RecSys evaluation typically measures single-item engagement prediction (e.g., click-through rate, next-item ranking). Such evaluations conflate user interest with confounding factors like positional bias in ranked lists, temporal context such as time of day, and variation in content production quality.",
+      "section": "Introduction",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "текстовые профили пользователей не проверяются на factual grounding в истории поведения.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "No existing metric verifies textual explanations against behavioral data. We introduce IG to fill this role: it checks whether a predicted interest is supported by specific engagement signals in the User Interaction History (UIH), separating plausible hallucinations from grounded inferences.",
+      "section": "Related Work",
+      "evidence_page_start": 3,
+      "evidence_page_end": 3,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

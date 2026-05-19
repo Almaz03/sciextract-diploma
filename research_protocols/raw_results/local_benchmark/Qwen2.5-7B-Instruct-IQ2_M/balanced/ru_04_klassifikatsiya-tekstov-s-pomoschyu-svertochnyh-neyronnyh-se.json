@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se.pdf",
+    "title": "№6(9) 2017",
+    "authors": [
+      "пользователь Microsoft Office"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Цель данной работы — построить модель классификатора с помощью сверточных нейронных сетей для определения типа новых сообщений, которые пользователь посылает чатботу.",
+      "evidence": "Цель данной работы ― построить модель (классификатор) с помощью сверточных нейронных сетей для определения типа новых сообщений, которые пользователь посылает чатботу.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Проведено сравнение качества работы построенного классификатора с результатами, полученными с помощью SVM и LSTM.",
+      "evidence": "Проведено сравнение качества работы построенного классификатора с результатами, полученными с помощью SVM и LSTM.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 31.13,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0313,
+    "context_similarity": 0.9907,
+    "avg_confidence": 0.65,
+    "problem_count": 2
+  }
+}

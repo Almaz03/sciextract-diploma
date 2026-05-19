@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28407v1.pdf",
+    "title": "MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome",
+    "authors": [
+      "Fangda Ye; Yuxin Hu; Pengxiang Zhu; Yibo Li; Ziqi Jin; Yao Xiao; Yibo Wang; Lei Wang; Zhen Zhang; Lu Wang; Yue Deng; Bin Wang; Yifan Zhang; Liangcai Su; Xinyu Wang; He Zhao; Chen Wei; Qiang Ren; Bryan Hooi; An Bo; Shuicheng Yan; Lidong Bing"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing benchmarks are insufficient because they primarily evaluate only the final report, neglecting the underlying, multi-step research process and failing to adequately support complex, real-world multimodal queries.",
+      "evidence": "In particular, the majority of existing benchmarks evaluate only the final report, without assessing the underlying research process that produced it [14, 16, 17].",
+      "section": "Introduction/Limitations",
+      "type": "primary",
+      "marker": "limited",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 63.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1995,
+    "context_similarity": 0.6773,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

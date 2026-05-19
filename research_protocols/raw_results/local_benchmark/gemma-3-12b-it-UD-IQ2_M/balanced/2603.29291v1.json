@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29291v1.pdf",
+    "title": "MELT: Improve Composed Image Retrieval via the Modification Frequentation-Rarity Balance Network",
+    "authors": [
+      "Guozhi Qiu; Zhiwei Chen; Zixu Li; Qinlei Huang; Zhiheng Fu; Xuemeng Song; Yupeng Hu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is addressing the limitations of Composed Image Retrieval (CIR) methods, specifically frequency bias leading to 'Rare Sample Neglect' and susceptibility to interference from hard negative samples and noise. The goal is to achieve accurate retrieval of target images that satisfy modification instructions, despite the challenges of asymmetric rare semantic localization and robust similarity estimation.",
+      "evidence": "To address these limitations, we confront two key challenges: asymmetric rare semantic localization and robust similarity estimation under hard negative samples.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "A secondary problem is the challenge of asymmetric rare semantic localization, where infrequent but critical image tokens are often overwhelmed by high-frequency backgrounds in multimodal queries. The need is to precisely localize and amplify these rare semantics during cross-modal interaction.",
+      "evidence": "Crucially, rare semantics affecting high-precision regions often reside in minimal image areas that easily overwhelmed by high-frequency backgrounds. The primary challenge is to precisely localize and amplify these infrequent yet critical image tokens during cross-modal interaction.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Another secondary problem is the need for robust similarity estimation under hard negative samples, requiring sequential denoising mechanisms to iteratively refine the similarity matrix and achieve precise semantic matching.",
+      "evidence": "Estimating cross-modal similarity robustly amidst hard negative samples poses difficulties, demanding sequential denoising mechanisms that iteratively refine the initial similarity matrix toward progressive convergence, thus achieving robust composed matching.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 54.37,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0393,
+    "context_similarity": 0.7513,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

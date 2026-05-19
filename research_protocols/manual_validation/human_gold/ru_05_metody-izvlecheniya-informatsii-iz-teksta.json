@@ -1,0 +1,55 @@
+{
+  "paper_id": "ru_05_metody-izvlecheniya-informatsii-iz-teksta",
+  "language": "ru",
+  "title": "Методы извлечения информации из текста",
+  "authors": "Ермакова Л.М.",
+  "source": "КиберЛенинка",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "нужно извлекать structured information из unstructured text.",
+      "problem_type": "method_limitation",
+      "evidence": "Наибольшие трудности возникают при извлечении знаний из открытых областей, а также при обработке \"временных\" знаний.",
+      "section": "Введение",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "open IE требует масштабируемости и работы с heterogeneous web data.",
+      "problem_type": "method_limitation",
+      "evidence": "Большинство проблем, возникающих при автоматическом построении базы знаний по вебу, связано с количеством и неоднородностью данных. На сегодняшний день в вебе можно найти миллионы сущностей, сотни тысяч классов, сотни типов отношений и сотни тысяч фактов.",
+      "section": "Введение",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "есть trade-off precision/recall при relation extraction.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "Извлечение информации (information extraction) – это разновидность информационного поиска, при которой из неструктурированного текста выделяется структурированная информация.",
+      "section": "Введение",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29026v1.pdf",
+    "title": "On the limited utility of parallel data for learning shared multilingual representations",
+    "authors": [
+      "Julius Leino; Jörg Tiedemann"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The impact of parallel data on cross-lingual alignment in multilingual language models.",
+      "evidence": "However, intuitively attractive, it is still unclear to what extent parallel data actually helps in representation sharing.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The effectiveness of parallel data in accelerating cross-lingual representation sharing during the early phases of pretraining.",
+      "evidence": "Instead, the effects of parallel data are limited to potentially accelerating the representation sharing during the early phase of the pretraining and to decreasing the number of language-specific neurons in the models.",
+      "section": "Introduction and Method",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The role of parallel data in reducing language-specific neurons in multilingual language models.",
+      "evidence": "Instead, the effects of parallel data are limited to potentially accelerating the representation sharing during the early phase of the pretraining and to decreasing the number of language-specific neurons in the models.",
+      "section": "Introduction and Method",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Generalizing the findings to other language pairs.",
+      "evidence": "A primary limitation of this study is the restriction of our experiments to a single language pair, English and Finnish, which could limit the ability to generalize the findings to typologically closer pairs or other distant pairs.",
+      "section": "Discussion",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 30.23,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0371,
+    "context_similarity": 0.8262,
+    "avg_confidence": 0.6875,
+    "problem_count": 4
+  }
+}

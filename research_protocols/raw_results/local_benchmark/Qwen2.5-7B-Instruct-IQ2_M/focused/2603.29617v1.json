@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29617v1.pdf",
+    "title": "Convergent Representations of Linguistic Constructions in Human and Artificial Neural Systems",
+    "authors": [
+      "Pegah Ramezani; Thomas Kinfe; Andreas Maier; Achim Schilling; Patrick Krauss"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the gap between computational models and human neural activity by testing whether construction-specific neural signatures can be detected during sentence comprehension, and whether their discriminability parallels the representational structure observed in language models.",
+      "evidence": "The present study tests these predictions in human neural activity using electroencephalography (EEG).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 14.97,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0761,
+    "context_similarity": 0.7326,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

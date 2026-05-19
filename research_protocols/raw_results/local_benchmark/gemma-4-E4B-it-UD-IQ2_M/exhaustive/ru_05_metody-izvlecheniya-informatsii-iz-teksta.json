@@ -1,0 +1,54 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_05_metody-izvlecheniya-informatsii-iz-teksta.pdf",
+    "title": "ВЕС ТНИ К П ЕР МСК О ГО  У НИ ВЕР СИ Т ЕТ А",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The core challenge of automatically constructing knowledge bases from unstructured data (text) remains unsolved, despite the variety of existing information extraction methods.",
+      "evidence": "до сих пор не решены ключевые проблемы информационного поиска, связанные с автоматическим построением баз знаний.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Key difficulties arise when extracting knowledge from open domains and when processing 'temporal' knowledge, indicating a gap in current methods.",
+      "evidence": "Наибольшие трудности возникают при извлечении знаний из открытых областей, а также при обработке \"временных\" знаний.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of named entity identification and coreference resolution (resolving anaphoric links) is a significant focus area, highlighting the need for better entity identification.",
+      "evidence": "Особое место в извлечении сущностей занимают проблемы идентификации именованных сущностей и кореференции (разрешение анафорических связей).",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Specific challenges related to named entity extraction include the rarity of entities in large corpora, the openness of the class, and the difficulty of resolving homonymy.",
+      "evidence": "Проблема извлечения именованных сущностей связана, прежде всего, с тем, что даже в большом корпусе они встречаются редко. Вторая трудность заключается в открытости класса. Третья проблема сводится к проблеме снятия омонимии.",
+      "section": "...",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 110.84,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.214,
+    "context_similarity": 0.2865,
+    "avg_confidence": 0.7125,
+    "problem_count": 4
+  }
+}

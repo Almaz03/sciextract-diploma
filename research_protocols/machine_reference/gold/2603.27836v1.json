@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие стандартизированных высококачественных датасетов и надёжных фреймворков для перевода кода классического машинного обучения в квантовое",
+      "evidence": "the lack of standardized, high-quality datasets and robust translation frameworks limits progress in this domain",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Высокий порог вхождения в квантовое программирование для специалистов в области классического МО",
+      "evidence": "The steep learning curve of quantum programming reversible logic, measurement semantics, hardware aware transpilation forms a barrier for the classical ML community",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Ограничения современных квантовых устройств в NISQ-режиме, препятствующие практическому применению квантовых алгоритмов",
+      "evidence": "contemporary devices remain in the noisy intermediate scale quantum (NISQ) regime, with limited qubit counts, short coherence times, restricted connectivity, and imperfect control. Programming such hardware requires circuit depth minimization, device aware compilation, and noise robust evaluation strategies",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Проблема \"барренных плато\" — экспоненциально затухающих градиентов, препятствующих обучению вариационных квантовых алгоритмов",
+      "evidence": "trainability issues such as barren plateaus where regions of exponentially vanishing gradients that impede learning have been documented and partially characterized",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие воспроизводимого фреймворка и датасета для LLM-управляемого перевода квантового кода",
+      "evidence": "This work establishes the first reproducible framework and dataset for LLM-driven quantum code translation, offering a foundation for scalable quantum AI development",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Быстрое устаревание API квантовых библиотек, приводящее к несовместимости сгенерированного кода с новыми версиями фреймворков",
+      "evidence": "One of the major challenges in QML code translation lies in the rapidly evolving library APIs. Unlike classical ML, where frameworks such as PyTorch maintain relatively stable and backward-compatible APIs, QML libraries are updated frequently, often introducing breaking changes within a few months. This instability raises concerns about model adaptability, as translated code may become incompatible with newer library versions",
+      "section": "Methodology / Future Direction / PEFT Adaptation",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Ограниченный масштаб обучающих данных для задач перевода CML→QML вследствие незрелости квантового сообщества",
+      "evidence": "Compared to large-scale datasets such as Wikipedia and The Pile, which contain millions of samples, the CML-2-QML dataset is of a smaller scale, comprising thousands of examples. This limitation primarily reflects the current stage of the quantum computing community, which is still in development and lacks abundant high-quality open-source QML resources",
+      "section": "Methodology / Future Direction / Scalable Dataset",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Необходимость ресурсоэффективного развёртывания больших LLM-моделей для перевода квантового кода на устройствах с ограниченными аппаратными ресурсами",
+      "evidence": "We will employ knowledge distillation to transfer the capabilities of the large Q-Bridge model into smaller student models while maintaining comparable performance... This approach reduces computational overhead during training and inference, making the model more adaptable for real-world applications with limited hardware resources",
+      "section": "Methodology / Future Direction / Distillation",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Проверяемость (верификация) корректности сгенерированного QML-кода — большинство пар датасета не поддаётся автоматической верификации",
+      "evidence": "Since our model is trained on the CML-2-QML dataset, which primarily consists of unverifiable code pairs, we conduct a detailed case study to qualitatively assess the translation behavior of our proposed Q-Bridge model",
+      "section": "Study / Study of Q-Bridge Model",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Установление структурного соответствия между классическими и квантовыми парадигмами программирования и feasibility прямого перевода CML→QML",
+      "evidence": "Empirical analysis confirms the feasibility of direct CML-to-QML translation and reveals consistent structural alignment between classical and quantum paradigms",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Недостаточное качество существующих LLM-решений для перевода квантового кода: проблемы с архитектурной точностью, модульностью и воспроизводимостью генерируемых цепей",
+      "evidence": "Baseline models underperform on fidelity, modularity, or reproducibility. GPT-5-Thinking... hard-codes a 2-class head... These choices impede extensibility and blur interpretability... GPT-OSS-20B explicitly rejects non 2-D inputs and hard wires parameter shapes to a fixed qubit count constraining scalability... Qwen3-1.7B provides only narrative text with no runnable circuit, failing all four criteria outright",
+      "section": "Study / Study of Q-Bridge Model",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Высокие вычислительные затраты при обучении LLM на квантовых задачах: необходимость масштабируемого и памятеэффективного файн-тюнинга",
+      "evidence": "The Q-Bridge model is fine-tuned using supervised LoRA adaptation for scalable and memory-efficient training, achieving faithful and interpretable quantum code generation across diverse architectures",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Проблема баланса между детерминизмом (воспроизводимостью) и творческой вариативностью при генерации квантового кода с помощью LLM",
+      "evidence": "To systematically examine the stochasticity and determinism of generation, we vary the temperature parameter, which controls the randomness of token sampling... This controlled temperature sweep allows us to analyze Q-Bridge's adaptability under varying creativity–consistency trade-offs and to benchmark how its output quality and code correctness evolve relative to general-purpose large language models",
+      "section": "Study / Study of Q-Bridge Model",
+      "type": "secondary",
+      "confidence": 0.9
+    }
+  ],
+  "paper": "2603.27836v1",
+  "title": "Q-Bridge: Code Translation for Quantum Machine Learning via LLMs",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 95.04,
+  "timestamp": "2026-04-12T01:22:38",
+  "authors": "Runjia Zeng, Priyabrata Senapati, Ruixiang Tang, Dongfang Liu, Qiang Guan"
+}

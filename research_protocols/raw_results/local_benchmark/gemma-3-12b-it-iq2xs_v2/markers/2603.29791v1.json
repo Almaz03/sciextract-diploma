@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29791v1.pdf",
+    "title": "Reasoning-Driven Synthetic Data Generation and Evaluation",
+    "authors": [
+      "Tim R. Davidson; Benoit Seguin; Enrico Bacis; Cesar Ilharco; Hamza Harkous"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a research gap concerning the creation of specialized datasets for AI applications, particularly focusing on the challenges of scalability, explainability, and control when using synthetic data. It states that existing methods often rely on manual prompts, evolutionary algorithms, or extensive seed data, which limits their scalability and control.",
+      "evidence": "Although many AI applications of interest require specialized multi-modal models, relevant data to train such models is inherently scarce or inaccessible.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "however",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 33.92,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1113,
+    "context_similarity": 0.752,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

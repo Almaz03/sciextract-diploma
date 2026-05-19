@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya.pdf",
+    "title": "Самигулин Т.Р., Джурабаев А.Э.У. Анализ тональности текста методами",
+    "authors": [
+      "Светлана"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is determining the most effective methods for sentiment analysis in text, considering both traditional machine learning and deep learning approaches.",
+      "evidence": "В статье рассматриваются основные методы и подходы к задаче анализа тональности текста на естественном языке.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is evaluating the limitations of rule-based and dictionary-based approaches to sentiment analysis, particularly their difficulty in preparation and scalability.",
+      "evidence": "Основной недостаток данного подхода в большой сложности подготовки словарей, надо хорошо знать предметную область, для которой составляется словарь. Второй недостаток — это плохая масштабируемость, нельзя использовать один и тот же словарь для разных предметных областей.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 36.8,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.035,
+    "context_similarity": 0.2923,
+    "avg_confidence": 0.725,
+    "problem_count": 2
+  }
+}

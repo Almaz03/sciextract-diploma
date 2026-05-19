@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29950v1.pdf",
+    "title": "Physiological and Semantic Patterns in Medical Teams Using an Intelligent Tutoring System",
+    "authors": [
+      "Xiaoshan Huang; Conrad Borchers; Jiayi Zhang; Susanne P. Lajoie"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How do physiological synchrony peaks and semantic shifts in dialogue correlate with SSRL interactions during collaborative learning?",
+      "evidence": "We investigate the physiological and conversational dynamics of four medical dyads diagnosing a virtual patient case using an intelligent tutoring system. Semantic shifts in dialogue were correlated with transient physiological synchrony peaks.",
+      "section": "1.1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "How do transient physiological synchrony peaks indicate significant shifts in collaborative dialogue?",
+      "evidence": "High physiological synchrony was associated with lower semantic similarity, suggesting that such moments involve exploratory and varied language use.",
+      "section": "1.2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 42.3,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2204,
+    "context_similarity": 0.891,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

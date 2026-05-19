@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29651v1.pdf",
+    "title": "Semantic Interaction for Narrative Map Sensemaking: An Insight-based Evaluation",
+    "authors": [
+      "Brian Felipe Keith-Norambuena; Fausto German; Eric Krokos; Sarah Joseph; Chris North"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the limited empirical evaluation of semantic interaction (SI) frameworks for narrative extraction, specifically focusing on their effectiveness in supporting narrative map sensemaking.",
+      "evidence": "While SI frameworks for narrative extraction have been proposed, empirical evaluations of their effectiveness remain limited.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The paper investigates how analysts utilize SI capabilities in narrative map sensemaking, identifying strategies they develop and assessing whether SI leads to better analytical outcomes.",
+      "evidence": "Understanding how analysts actually use SI capabilities, what strategies they develop and whether SI leads to better analytical outcomes requires user studies.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The paper aims to understand the effect of SI on exploration behavior, specifically whether it serves as an alternative to parameter-based refinement in model improvement.",
+      "evidence": "SI serves as an alternative pathway for model refinement.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 39.92,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0421,
+    "context_similarity": 0.8494,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28643v1.pdf",
+    "title": "The Ultimate Tutorial for AI-driven Scale Development in Generative Psychometrics: Releasing AIGENIE from its Bottle",
+    "authors": [
+      "Lara Russell-Lasalandra; Hudson Golino; Luis Eduardo Garrido; Alexander P. Christensen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Scale development traditionally requires extensive expert involvement, iterative revision, and large-scale pilot testing before psychometric evaluation can begin.",
+      "evidence": "Psychological scale development has traditionally required extensive expert involvement, iterative revision, and large-scale pilot testing before psychometric evaluation can begin.",
+      "section": "1",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The considerable cost of traditional scale development.",
+      "evidence": "Given the considerable cost of traditional scale development (see Boateng et al. Boateng et al., 2018 & Clark and Watson Clark and Watson, 2016), researchers have begun leveraging LLMs to streamline this process.",
+      "section": "1",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Researchers need a way to streamline scale development using LLMs.",
+      "evidence": "Given the considerable cost of traditional scale development (see Boateng et al. Boateng et al., 2018 & Clark and Watson Clark and Watson, 2016), researchers have begun leveraging LLMs to streamline this process.",
+      "section": "1",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To accelerate scale development, there is a need for a method that integrates large language model (LLM) text generation with network psychometric methods.",
+      "evidence": "The AIGENIE R package implements the AI-GENIE framework (Automatic Item Generation with Network-Integrated Evaluation), which integrates large language model (LLM) text generation with network psychometric methods to automate the early stages of this process.",
+      "section": "1",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a need for a toolkit that integrates artificial intelligence and network psychometrics to automate labor-intensive stages of scale development.",
+      "evidence": "The AIGENIE R package is an open-source toolkit that integrates artificial intelligence and network psychometrics.",
+      "section": "3",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 77.02,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0248,
+    "context_similarity": 0.8096,
+    "avg_confidence": 0.65,
+    "problem_count": 5
+  }
+}

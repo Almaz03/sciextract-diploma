@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29450v1.pdf",
+    "title": "Few-shot Writer Adaptation via Multimodal In-Context Learning",
+    "authors": [
+      "Tom Simon; Stephane Nicolas; Pierrick Tranouez; Clement Chatelain; Thierry Paquet"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To handle unseen and atypical writers, writer adaptation techniques personalize HTR models to individual handwriting styles.",
+      "evidence": "To handle unseen and atypical writers, writer adaptation techniques personalize HTR models to individual handwriting styles.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The sensitivity of HTR models to previously unseen writers represents a significant limitation in real-world scenarios.",
+      "evidence": "The sensitivity of HTR models to previously unseen writers represents a significant limitation in real-world scenarios, highlighting the necessity of writer adaptation strategies.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How can we achieve inference-time writer adaptation without parameter updates?",
+      "evidence": "We further demonstrate the impact of context length, design a compact 8M-parameter CNN-Transformer that enables few-shot in-context adaptation, and show that combining context-driven and standard OCR training strategies leads to complementary improvements.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can we leverage multimodal in-context learning to achieve writer adaptation?",
+      "evidence": "In this work, we propose a novel context-driven HTR framework inspired by recent advances in multimodal in-context learning [1, 34, 44].",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 56.97,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0299,
+    "context_similarity": 0.9242,
+    "avg_confidence": 0.7375,
+    "problem_count": 4
+  }
+}

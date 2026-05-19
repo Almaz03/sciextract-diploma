@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29570v1.pdf",
+    "title": "Generating Key Postures of Bharatanatyam Adavus with Pose Estimation",
+    "authors": [
+      "Jagadish Kashinath Kamble; Jayanta Mukhopadhyay; Debaditya Roy; Partha Pratim Das"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a significant research gap in the lack of prior work attempting to generate Bharatanatyam key postures due to their complexity and cultural specificity, highlighting the need for accurate and culturally faithful key postures in the context of Bharatanatyam's intricate movement systems.",
+      "evidence": "We identify various challenges for the tasks at hand, including: • Spatial Accuracy and Classical Complexity: Classical dance key postures demand precise spatial relationships between body parts to maintain anatomical symmetry and cultural authenticity. Unlike general pose generation, these poses follow strict rules involving complex limb coordination and symbolic gestures, where even minor misalignments can distort their traditional meaning.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "no prior work has attempted to generate these postures",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 53.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2599,
+    "context_similarity": 0.7014,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

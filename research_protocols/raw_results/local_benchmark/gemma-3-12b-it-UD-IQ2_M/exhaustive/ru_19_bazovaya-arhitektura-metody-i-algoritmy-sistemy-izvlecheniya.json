@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf",
+    "title": "Basic architecture, methods and algorithms of system for temporal information extraction from natural language texts",
+    "authors": [
+      "Yury Serdyuk"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is to develop an architecture and algorithms for extracting temporal information from natural language texts, specifically identifying temporal elements (events and temporal references).",
+      "evidence": "Определяются основные структурные компоненты такой архитектуры, а также методы и алгоритмы, которые в них реализуются. В частности, выделяется этап извлечения информации о темпоральных элементах — событиях и темпоральных ссылках в тексте.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Establishing relationships between temporal elements (events and temporal references) to determine their temporal order is a key challenge.",
+      "evidence": "Под зависимостью между темпоральными элементами понимается отношение (темпорального) порядка 𝑡(𝑒1) ⩽𝑡(𝑒2), где 𝑡(𝑒𝑖) есть время начала или время окончания темпорального элемента 𝑒𝑖, 𝑖= 1, 2.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need for machine learning methods and linguistic data corpora (like WordNet, SemCor, TimeBank, etc.) to successfully solve the overall task of temporal information extraction.",
+      "evidence": "Соответственно, показывается необходимость использования методов машинного обучения и различных корпусов лингвистических данных (аналогичных WordNet, SemCor, TimeBank и др.) для успешного решения общей задачи.",
+      "section": "...",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The lack of readily available and well-developed components for Russian language processing, such as syntactic analyzers and semantic role determination systems, compared to English.",
+      "evidence": "В данной статье, были выделены три этапа решения общей задачи извлечения темпоральной информации из ЕЯ-текста: извлечение событий и времен, установление (синтаксических) зависимостей между ними и их упорядочение во времени. Для решения каждой из этих подзадач, ориентированных на тексты на русском языке, понадобятся соответствующие компоненты: синтаксический анализатор, система определения семантических ролей и др. Изучение возможностей использования уже существующих компонент с соответствующим функционалом одновременно с разработкой собственных — также есть одно из направлений нашей будущей работы. В заключение отметим, что, в отличие от английского языка, для которого уже разработаны очень мощные и свободно доступные упомянутые компоненты (в том числе, большое количество разнообразных лингвистических банков данных), для русского языка, состав и степень развитости соответствующих компонентов, на настоящий момент, очень ограничены.",
+      "section": "...",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 101.38,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.026,
+    "context_similarity": 0.2922,
+    "avg_confidence": 0.675,
+    "problem_count": 4
+  }
+}

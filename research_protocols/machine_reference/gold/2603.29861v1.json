@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Недостаточная доступность ESG-отчётов для потребителей-неспециалистов: неясно, написаны ли они достаточно понятно для широкой аудитории",
+      "evidence": "another challenge is ensuring the reports' accessibility to their diverse audiences. This is even more important for layperson consumers than for other stakeholder groups such as economic auditors or financial analysts. The latter know exactly what they are looking for and, in case of unclear language, can consult with legal or public relations experts. This is usually not the case for consumers, who may be on their own and may read exploratorily, to gather information from scratch.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие автоматических методов оценки читаемости на уровне предложений для немецких ESG-отчётов, согласующихся с суждениями людей-непрофессионалов",
+      "evidence": "We consider a previously unaddressed requirement for such a system, namely to maximize the clarity of the presented content: systems should (a) prefer easily readable sentences for direct extraction and (b) if a sentence is highly relevant but difficult to read, it should be simplified. Rather than trying to replicate coarse document-level scores like Flesch, we thus propose to model readability at the sentence level.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Недостаточность традиционных формул читаемости для специализированных доменов: формулы разработаны для образовательных текстов и не учитывают специфику немецких ESG-отчётов",
+      "evidence": "Traditional formulae like Flesch Reading Ease involve coefficients finetuned to the educational domain, which we account for by training a new regressor on our German ESG data. And while ESG reports are likely authored by trained writers who ensure high readability standards for expert readers, expectations may be different for the average consumer.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Субъективность читаемости: значительная вариабельность оценок между читателями, что затрудняет формирование единого эталона и снижает межаннотаторское согласие",
+      "evidence": "we find that, in general, native speakers perceive sentences in ESG reports as easy to read, but also that readability is subjective... we see a high level of subjectivity in the annotations as seen in the mediocre agreement on the readability ratings.",
+      "section": "Abstract / Limitations",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Дисбаланс классов в аннотационных данных: сильный перекос в сторону высоких оценок читаемости, что осложняет обучение моделей и оценку их качества",
+      "evidence": "Our data shows a strong class imbalance towards easier-to-read sentences... This bias towards very easy sentences is in contrast to existing research that describes ESG reports as ambiguous (Bingler et al., 2024) and more complex than financial reports (Smeuninx et al., 2020).",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Информационная асимметрия между людьми-аннотаторами и автоматическими моделями: аннотаторы видят контекстные предложения, тогда как модели оценивают предложение изолированно",
+      "evidence": "complex context sentences can influence the perception of readability of consecutive sentences. Although the human annotators were tasked to only rate the target sentence, they were able to see the context sentences which might have impacted their ratings. However, our readability models were not able to see the context, leading to an information asymmetry. This poses a general problem to the task of sentence-level readability assessment.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Компромисс между интерпретируемостью и точностью предсказания: прозрачные (whitebox) модели уступают в точности «чёрным ящикам» (LLM, трансформеры), но дают лингвистически содержательные объяснения",
+      "evidence": "In line with our goal to predict sentence-wise readability in ESG reports in a transparent and interpretable manner, we explore a simple but effective whitebox model, where input features can be controlled, parameter sizes are small, and runtimes are fast... On the other hand, state-of-the-art language models may be more powerful than we need and their large blackbox architectures restrict the linguistic insight they may provide.",
+      "section": "Whitebox Readability Models",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Систематическое смещение LLM при оценке читаемости: LLM хорошо ранжируют предложения по читаемости, но присваивают численно заниженные оценки по сравнению с людьми",
+      "evidence": "as the LLM was not specifically tuned to the task like the other models, it performs the worst according to the MSE. Specifically, it assigns lower scores on average than most other models and humans.",
+      "section": "Discussion / Results",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие чётко определённой целевой аудитории для оценки читаемости: без конкретного профиля читателя сложно установить критерии понятности текста",
+      "evidence": "In contrast to similar research that analyzes specific demographics like second language learners, we have no clearly defined target audience. Our approach allows us to analyze how an average German speaker might perceive the readability of German texts. However, without a clearly defined audience, defining rules for what makes a text readable is difficult. We see this reflected in imperfect agreement among annotators.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Ограниченность существующих исследований по читаемости немецких ESG-отчётов: предшествующие работы либо анализируют английские тексты, либо не предсказывают читаемость на уровне предложений",
+      "evidence": "Bonn and Gaida-Albers (2024) investigate how report readability, among other parameters, correlates with the overall sustainability of German companies ('ESG-Score' assigned by auditors), but they do not predict readability and the reports they analyze are written in English.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Проблема агрегации краудсорсинговых аннотаций: разногласия аннотаторов и нарушение анонимности делают невозможным применение стандартных метрик согласия (Cohen's κ, Krippendorff's α)",
+      "evidence": "Due to the lack of annotator identities in the data, we were not able to compute chance-corrected agreement metrics such as Cohen's κ or Krippendorff's α. To gain a more comprehensive measure of agreement, we introduce Mode Agreement, which cleanly handles anonymity and varying numbers of annotations per sentence.",
+      "section": "Data",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Компромисс между скоростью инференса и точностью предсказания читаемости при выборе архитектуры модели для практического применения",
+      "evidence": "Some models can rate the readability of a sentence faster while making larger prediction errors than others... Any combination with an LLM has higher computational cost, slower speed, and larger score deviations.",
+      "section": "Experimental Results",
+      "type": "secondary",
+      "confidence": 0.9
+    }
+  ],
+  "paper": "2603.29861v1",
+  "title": "Towards Empowering Consumers through Sentence-level Readability Scoring in German ESG Reports",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 934.92,
+  "timestamp": "2026-04-12T01:37:13",
+  "authors": "Benjamin Josef Schüßler, Jakob Prange"
+}

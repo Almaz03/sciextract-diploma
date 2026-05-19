@@ -1,0 +1,46 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "To evaluate and compare the evolution of machine learning methods for text classification, from traditional algorithms to modern deep neural network models.",
+      "evidence": "Ключевые слова: классификация текста, машинное обучение, наивный Байес, метод опорных векторов, случайный лес, трансформеры.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To understand the mathematical foundations, application characteristics, advantages, and limitations of different methods for text classification.",
+      "evidence": "Для каждого метода кратко рассмотрены математические основы, особенности применения к текстовым данным, преимущества и ограничения.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To analyze the impact of text data representation and class imbalance on text classification.",
+      "evidence": "Представление текстовых данных и дисбаланс классов.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 47.3,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0542,
+    "context_similarity": 0.2855,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

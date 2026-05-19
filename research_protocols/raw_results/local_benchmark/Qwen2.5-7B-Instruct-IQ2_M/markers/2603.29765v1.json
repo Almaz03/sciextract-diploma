@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29765v1.pdf",
+    "title": "Training-Free Dynamic Upcycling of Expert Language Models",
+    "authors": [
+      "Eros Fanì; Oğuzhan Ersoy"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the optimization difficulties and computational costs associated with training a single expert model that generalizes across multiple domains, as well as the limitations of naive aggregation and the need for effective routing mechanisms.",
+      "evidence": "However, in practice, this can be challenging due to optimization difficulties, like negative transfer among heterogeneous tasks, catastrophic forgetting, or the prohibitive computational cost of scaling such models, and the communication costs or potential privacy challenges associated with aggregating large, multi-domain datasets.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "however",
+      "id": 1,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 16.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0562,
+    "context_similarity": 0.6249,
+    "avg_confidence": 0.9,
+    "problem_count": 1
+  }
+}

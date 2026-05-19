@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30025v1.pdf",
+    "title": "ContextClaim: A Context-Driven Paradigm for Verifiable Claim Detection",
+    "authors": [
+      "Yufeng Li; Rrubaa Panchendrarajan; Arkaitz Zubiaga"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How can we improve verifiable claim detection by integrating external knowledge sources into the detection stage?",
+      "evidence": "This leads us to reframe the task so that a claim is considered verifiable if it makes specific factual statements that can be checked against evidence.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "What conditions influence the effectiveness of context augmentation for verifiable claim detection?",
+      "evidence": "A central question guiding our analysis is whether and under what conditions such context augmentation improves verifiable claim detection, as its effectiveness may vary depending on factors such as domain characteristics, model architecture, and the quality of retrieved information.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 54.39,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0398,
+    "context_similarity": 0.8378,
+    "avg_confidence": 0.75,
+    "problem_count": 2
+  }
+}

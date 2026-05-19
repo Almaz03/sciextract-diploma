@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29901v1.pdf",
+    "title": "Less Is More? Selective Visual Attention to High-Importance Regions for Multimodal Radiology Summarization",
+    "authors": [
+      "Mst. Fahmida Sultana Naznin; Adnan Ibney Faruq; Mushfiqur Rahman; Niloy Kumar Mondal; Md. Mehedi Hasan Shawon; Md Rakibul Hasan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing multimodal models struggle to meaningfully improve over strong text-only baselines in the FINDINGS →IMPRESSION transformation, primarily due to visual noise and the limited value of adding visual input.",
+      "evidence": "existing multimodal models often struggle with visual noise and fail to meaningfully improve over strong text-only baselines in the FINDINGS →IMPRESSION transformation.",
+      "section": "Automated radiology report summarization",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The prevailing assumption that increased visual input (such as full images or multiple views) always leads to better summarization performance, which is rarely systematically challenged.",
+      "evidence": "many works implicitly follow a “the more, the better” heuristic: the more visual input provided to the model (full images, multiple views, higher resolution), the better the summarization performance.",
+      "section": "Two influential assumptions have shaped recent research in this area.",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The limited value of multimodal models when transforming richly detailed FINDINGS sections, where the text already contains comprehensive image interpretation.",
+      "evidence": "Second, several studies argue that multimodal models add limited value when transforming richly detailed FINDINGS sections (already written by radiologists with comprehensive image interpretation) into concise IMPRESSION sections.",
+      "section": "Two influential assumptions have shaped recent research in this area.",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 81.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1674,
+    "context_similarity": 0.8573,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

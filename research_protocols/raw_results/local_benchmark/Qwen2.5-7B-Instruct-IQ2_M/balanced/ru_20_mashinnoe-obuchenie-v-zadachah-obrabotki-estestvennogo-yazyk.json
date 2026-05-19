@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_20_mashinnoe-obuchenie-v-zadachah-obrabotki-estestvennogo-yazyk.pdf",
+    "title": "Íåâçîðîâà.dvi",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper aims to discuss contemporary methods of machine learning used for natural language processing tasks.",
+      "evidence": "Various class tasks of natural language processing are considered, including the tasks of morphological and syntactic analysis.",
+      "section": "X.A. Naidenova, O.A. Nevzorova. Machine Learning for Natural Language Processing: Contemporary State.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 8.54,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0511,
+    "context_similarity": 0.5907,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29318v1.pdf",
+    "title": "PSPA-Bench: A Personalized Benchmark for Smartphone GUI Agent",
+    "authors": [
+      "Hongyi Nie; Xunyuan Liu; Yudong Bai; Yaqing Wang; Yang Liu; Quanming Yao; Zhen Wang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The problem of personalization in smartphone GUI agents is systematically formalized, highlighting the scarcity of personalized user data and the lack of evaluation metrics as core challenges.",
+      "evidence": "• The problem of personalization in smartphone GUI agents is systematically formalized, highlighting the scarcity of personalized user data and the lack of evaluation metrics as core challenges.",
+      "section": "Contributions",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing benchmarks overlook the personalization dimension due to limited user-specific data and the lack of fine-grained evaluation.",
+      "evidence": "Existing benchmarks overlook this personalization dimension due to limited user-specific data and the lack of fine-grained evaluation.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The systematic assessment of GUI agents’ personalization capabilities remains largely unexplored.",
+      "evidence": "Considering both the sparsity of user data and the absence of suitable metrics for personalized evaluation, the systematic assessment of GUI agents’ personalization capabilities remains largely unexplored.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The current benchmark is primarily designed for Android devices, limiting its direct applicability to other platforms such as iOS.",
+      "evidence": "the current benchmark is primarily designed for Android devices, limiting its direct applicability to other platforms such as iOS, where UI conventions and interaction patterns differ.",
+      "section": "Limitations",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 56.98,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0145,
+    "context_similarity": 0.9668,
+    "avg_confidence": 0.725,
+    "problem_count": 4
+  }
+}

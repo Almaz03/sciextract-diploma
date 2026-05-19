@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29288v1.pdf",
+    "title": "Sima AIunty: Caste Audit in LLM-Driven Matchmaking",
+    "authors": [
+      "Atharva Naik; Shounok Kar; Varnika Sharma; Ashwin Rajadesingan; Koustuv Saha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper investigates how Large Language Models (LLMs) perpetuate caste-based hierarchies when evaluating relational compatibility in matchmaking contexts.",
+      "evidence": "As AI and algorithmic evaluators are increasingly used in social and personal decision-making, an important question emerges: how might such systems reproduce or reconfigure inherited social hierarchies when assessing relational compatibility?",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 30.07,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.02,
+    "context_similarity": 0.7709,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

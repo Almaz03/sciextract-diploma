@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29552v1.pdf",
+    "title": "Bringing Up a Bilingual BabyLM: Investigating Multilingual Language Acquisition Using Small-Scale Models",
+    "authors": [
+      "Linda Zeng; Steven Y. Feng; Michael C. Frank"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Does multilingual acquisition lead to delays in learning?",
+      "evidence": "Historically, multilingualism was considered negative (often on the basis of studies that confounded language exposure with other population risk factors), and concerns persist that simultaneous exposure to multiple languages may lead to developmental delays, language confusion, or other learning difficulties (Byers-Heinlein & Lew-Williams, 2013; Hoff et al., 2012).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Are there better and worse ways to structure multilingual input?",
+      "evidence": "Are there better and worse ways to structure multilingual input?",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "How can multilingual environments be simulated to avoid confounding factors?",
+      "evidence": "Neural language models trained on synthetic data provide a potential approach to this problem, providing a setting in which the structure of linguistic input can be manipulated in highly controlled ways while keeping the learner fixed.",
+      "section": "Introduction and Method",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "How can multilingual acquisition be studied under developmentally plausible data constraints?",
+      "evidence": "The BabyLM paradigm, which attempts to model language learning under developmentally plausible data constraints (i.e., using 10M or 100M words of training data), provides a",
+      "section": "Introduction",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 35.02,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0419,
+    "context_similarity": 0.8279,
+    "avg_confidence": 0.725,
+    "problem_count": 4
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27938v1.pdf",
+    "title": "Top-down string-to-dependency Neural Machine Translation",
+    "authors": [
+      "Shuhei Kondo; Katsuhito Sudoh; Yuji Matsumoto"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is the difficulty in translating long sentences using standard neural machine translation (NMT) models, particularly when the input sentences are longer than those seen during training.",
+      "evidence": "As our main concern is to improve translation of long sentences, we focus on models that use syntactic information in the target language.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How can we improve the model's generalization capability to translate long sentences?",
+      "evidence": "To improve the model’s generalization capability to model translation of long sentences, we propose a novel syntactic decoder that generates target dependency trees and word sequences in a top-down, left-to-right order.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 39.34,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0486,
+    "context_similarity": 0.8052,
+    "avg_confidence": 0.775,
+    "problem_count": 2
+  }
+}

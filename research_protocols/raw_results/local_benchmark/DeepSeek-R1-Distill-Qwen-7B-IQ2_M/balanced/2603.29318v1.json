@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29318v1.pdf",
+    "title": "PSPA-Bench: A Personalized Benchmark for Smartphone GUI Agent",
+    "authors": [
+      "Hongyi Nie; Xunyuan Liu; Yudong Bai; Yaqing Wang; Yang Liu; Quanming Yao; Zhen Wang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem addressed in this paper is the lack of systematic evaluation metrics and methods for personalization in smartphone GUI agents. The authors introduce PSPA-BENCH as a benchmark to address this gap.",
+      "evidence": "Existing benchmarks overlook this personalization dimension due to limited user-specific data and the lack of fine-grained evaluation.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The paper identifies limitations such as the limited scope of apps covered, synthetic nature of user personas, and focus on Android devices as secondary research problems.",
+      "evidence": "While PSPA-BENCH provides a broad benchmark for evaluating personalization in smartphone GUI agents, several limitations should be noted. First, although the benchmark covers 22 apps across 10 representative scenarios, this is still a limited subset of the vast mobile application ecosystem, and the findings may not fully generalize to other domains such as healthcare, finance, or specialized professional tools. Second, the user personas and preferences in PSPA-BENCH are synthetically generated based on predefined templates rather than collected from real users, which may not fully capture the complexity, inconsistency, and evolving nature of authentic user behaviors. Third, the current benchmark is primarily designed for Android devices, limiting its direct applicability to other platforms such as iOS, where UI conventions and interaction patterns differ.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 70.97,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2398,
+    "context_similarity": 0.8065,
+    "avg_confidence": 0.775,
+    "problem_count": 2
+  }
+}

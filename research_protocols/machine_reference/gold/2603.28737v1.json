@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Существующие модели выравнивания речи и подписей поддерживают лишь узкий набор стилистических атрибутов, не отражая реального многообразия речевых характеристик",
+      "evidence": "Existing speech-caption alignment models [1] handle only a narrow set of stylistic attributes. Yet, real-world speech varies along many more dimensions: pitch, texture, clarity and beyond [2].",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствует поддержка описания речевых стилей в форме свободных естественно-языковых описаний, выходящих за рамки распознавания эмоций",
+      "evidence": "While emotion recognition has made significant progress [3–5], support for this broader set of speech styles, especially when specified as freeform natural-language descriptions, remains lacking.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Ни одна из существующих dual-encoder моделей не охватывает одновременно как интринсивные (уровня говорящего), так и ситуативные (уровня высказывания) стилистические теги речи",
+      "evidence": "Our models are among the first dual-encoder models to support intrinsic tags and a wider range of situational tags.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существующие модели в речевой области ограничены либо другими модальностями, либо малым набором ситуативных тегов эмоций",
+      "evidence": "In the speech domain, related methods have focused on other modalities or limited style sets; SpeechCLIP [16] aligns speech with images rather than text style descriptions, while ParaCLAP [1] and SSE [17] handle only a small set of situational emotion tags.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствует метод inference-time улучшения стилистической согласованности TTS-систем без дополнительного дообучения",
+      "evidence": "While best-of-N selection with a learned scoring function has been explored in language modeling [14] and image generation [15], to our knowledge this is the first application of a reward model for style-guided TTS selection.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Компромисс между специализированными и унифицированными стратегиями обучения: единая модель не достигает производительности специализированных на отдельных измерениях стиля",
+      "evidence": "We find that specialization yields stronger performance on individual intrinsic and situational style dimensions, while ParaSpeechCLAP-Combined excels on compositional evaluation that requires knowledge of both intrinsic and situational attributes jointly, suggesting the two strategies are complementary.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие существующих бенчмарков, поддерживающих полный спектр богатых стилистических тегов (интринсивных и ситуативных одновременно)",
+      "evidence": "We evaluate on ParaSpeechCaps holdout and test sets because, to our knowledge, no existing benchmark supports the full breadth of rich style tags (23 situational and 28 intrinsic) that ParaSpeechCLAP supports. Standard situational benchmarks such as IEMOCAP [25] and RAVDESS [26] cover only 5–6 emotions.",
+      "section": "Experimental Setup — Evaluation",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблема дисбаланса классов при обучении модели на интринсивных тегах речи (редкие теги недопредставлены)",
+      "evidence": "For ParaSpeechCLAP-Intrinsic, we additionally use class-balanced training by upsampling examples annotated with rare tags, using inverse tag sampling frequencies.",
+      "section": "Experimental Setup — Training",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Неэффективность стандартного контрастивного обучения для интринсивных стилистических тегов: необходимость дополнительной функции потерь классификации без вспомогательной головы",
+      "evidence": "Rather than training the model using an auxiliary classification head, we use the text encoder itself to produce class embeddings that can then be used to create classification logits. The advantage of this approach over a classification head is that it keeps the text encoder active during classification training, reinforcing the alignment between modalities.",
+      "section": "Methodology — Inference-Like Classification Loss",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Практическая проблема специализированных моделей: необходимость выбора нужного варианта модели в момент инференса и разрыв в производительности между специализированными и комбинированной моделями",
+      "evidence": "A practical limitation of the specialized models is that they require selecting the appropriate variant at inference time; closing the gap between ParaSpeechCLAP-Combined and the specialized models remains an open challenge.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Масштабируемость метода best-of-N для guidance TTS: линейный рост вычислительных затрат с числом кандидатов N",
+      "evidence": "Extending the best-of-N guidance strategy (which currently scales linearly with N in inference cost) to more efficient approaches such as guided decoding are also a promising future direction.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Тенденция к избыточному предсказанию частых тегов при классификации интринсивных атрибутов (проблема точности vs. полноты)",
+      "evidence": "Our models are competitive with the VoxProfile [22] classifier baseline, outperforming on UAR (46.58 vs. 41.40) while underperforming on macro F1 (38.27 vs. 40.24) i.e. better per-class recall but worse precision, suggesting that ParaSpeechCLAP-Intrinsic over-predicts certain frequent tags.",
+      "section": "Results and Discussion — Main Results",
+      "type": "secondary",
+      "confidence": 0.89
+    }
+  ],
+  "paper": "2603.28737v1",
+  "title": "ParaSpeechCLAP: A Dual-Encoder Speech-Text Model for Rich Stylistic Language-Audio Pretraining",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 213.7,
+  "timestamp": "2026-04-12T01:24:41",
+  "authors": "Anuj Diwan, Eunsol Choi, David Harwath"
+}

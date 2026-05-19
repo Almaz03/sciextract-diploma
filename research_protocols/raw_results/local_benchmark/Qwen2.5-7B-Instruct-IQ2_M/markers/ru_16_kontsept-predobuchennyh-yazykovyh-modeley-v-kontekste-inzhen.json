@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen.pdf",
+    "title": "",
+    "authors": [
+      "-"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the insufficient understanding of the content in pre-trained language models that has been internalized and is not explicitly stated, which is crucial for the effective use of these models in knowledge extraction and augmentation tasks.",
+      "evidence": "В этом контексте возник значительный исследовательский интерес как к использованию предобученных языковых моделей в задачах поиска, извлечения и формализации знаний, так и к их эксплицитной аугментации дополнительными знаниями для решения определенных категорий задач.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "к как",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 41.97,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1009,
+    "context_similarity": 0.5844,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

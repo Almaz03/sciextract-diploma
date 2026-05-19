@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29665v1.pdf",
+    "title": "Near-Miss: Latent Policy Failure Detection in Agentic Workflows",
+    "authors": [
+      "Ella Rabinovich; David Boaz; Naama Zwerdling; Ateret Anaby-Tavor"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the gap in evaluating whether AI agents perform necessary verification steps before executing actions, which can lead to undetected policy failures.",
+      "evidence": "We introduced a trajectory-level evaluation metric that detects whether necessary verification steps were performed prior to invoking mutating tools.",
+      "section": "Evaluation Methodology",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 25.13,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2742,
+    "context_similarity": 0.5881,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

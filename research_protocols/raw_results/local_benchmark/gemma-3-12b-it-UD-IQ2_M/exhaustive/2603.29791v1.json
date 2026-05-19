@@ -1,0 +1,96 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29791v1.pdf",
+    "title": "Reasoning-Driven Synthetic Data Generation and Evaluation",
+    "authors": [
+      "Tim R. Davidson; Benoit Seguin; Enrico Bacis; Cesar Ilharco; Hamza Harkous"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The scarcity and inaccessibility of specialized multi-modal data to train AI models.",
+      "evidence": "Although many AI applications of interest require specialized multi-modal models, relevant data to train such models is inherently scarce or inaccessible.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing synthetic data generation methods often rely on manual prompts, evolutionary algorithms, or extensive seed data from the target distribution, limiting their scalability, explainability, and control.",
+      "evidence": "However, existing synthetic data generation methods often rely on manual prompts, evolutionary algorithms, or extensive seed data from the target distribution – limiting their scalability, explainability, and control.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How to best balance the various desiderata of synthetic data generation at scale.",
+      "evidence": "Nevertheless, how to best balance the various desiderata of synthetic data generation at scale remains an open question.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The high cost of manual data collection marginalizes contributions from the broader research community and enforces a reactive approach to safety.",
+      "evidence": "The high cost of manual data collection creates an economic threshold that marginalizes contributions from the broader research community… This dependency also enforces a reactive approach to safety; models can only be hardened against rare edge cases after failures are observed in deployment, a practice untenable for safety-critical systems.",
+      "section": "Background",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Defining “good” synthetic data, including aspects of quality, diversity, and complexity.",
+      "evidence": "Generally, “good” synthetic data is discussed along the axes of “quality, diversity, and complexity” (Havrilla et al., 2024).",
+      "section": "Background",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Designing a mechanism that meets realistic requirements, such as scalability, explainability, and control.",
+      "evidence": "We posit that realistic deployment conditions require a mechanism that works at scale while maintaining explainability and control.",
+      "section": "Background",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Conducting generalizable evaluations of synthetic data, accounting for benchmark limitations and potential overfitting.",
+      "evidence": "However, benchmark datasets are incomplete samples of a target domain… naively optimizing the data generative process toward a benchmark dataset can be deceiving.",
+      "section": "Background",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Connecting intrinsic properties of generated data (e.g., complexity, diversity) to extrinsic downstream model performance.",
+      "evidence": "Our contributions are as follows: (1) …we highlight just how idiosyncratic the relation between “good” data and downstream performance is.",
+      "section": "Contributions",
+      "type": "secondary",
+      "id": 8,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Addressing the potential for malicious use of synthetic data generation techniques to reinforce biases or generate harmful content.",
+      "evidence": "We highlight that Simula integrates several mechanisms designed to mitigate these risks from happening inadvertently.",
+      "section": "Broader Impact Statement",
+      "type": "secondary",
+      "id": 9,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 110.85,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0259,
+    "context_similarity": 0.8226,
+    "avg_confidence": 0.7,
+    "problem_count": 9
+  }
+}

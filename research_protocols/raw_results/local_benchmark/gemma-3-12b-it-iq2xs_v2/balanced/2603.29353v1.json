@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29353v1.pdf",
+    "title": "Nomad: Autonomous Exploration and Discovery",
+    "authors": [
+      "Bokang Jia; Samta Kamboj; Satheesh Katipomu; Seung Hun Han; Neha Sengupta; Andrew Jackson"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How to build a system that autonomously explores a corpus, expands the space of candidate research directions, and produces many distinct, evidence-backed insights.",
+      "evidence": "This problem introduces three core challenges. The first is coverage. The space of possible topics, hypotheses, and cross-document connections is combinatorial, so naive sampling does not explore it well.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "How can a discovery system filter unsupported or weakly grounded claims?",
+      "evidence": "The second is verifiability. A discovery system must not only generate interesting claims; it must also filter unsupported or weakly grounded ones.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can a system designed for repeated discovery be evaluated, considering diversity across runs, trustworthiness of its evidence, and the quality of the reports it produces?",
+      "evidence": "The third is evaluation. A system designed for repeated discovery cannot be judged only by whether one report looks plausible. It must also be evaluated for diversity across runs, trustworthiness of its evidence, and the quality of the reports it produces.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 43.04,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0196,
+    "context_similarity": 0.8211,
+    "avg_confidence": 0.7833,
+    "problem_count": 3
+  }
+}

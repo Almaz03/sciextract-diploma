@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29093v1.pdf",
+    "title": "APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Replay",
+    "authors": [
+      "Pratyay Banerjee; Masud Moshtaghi; Ankit Chadha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The knowledge gap remains in the theoretical and practical convergence guarantees of APEX-EM, as the system does not provide formal convergence guarantees, unlike MemRL which offers Bellman contraction guarantees for Q-value convergence.",
+      "evidence": "Finally, the system does not provide formal convergence guarantees—the “online learning” characterization reflects the operational property of improvement through experience accumulation rather than theoretical regret bounds, unlike MemRL which provides Bellman contraction guarantees for Q-value convergence.",
+      "section": "Limitations",
+      "type": "primary",
+      "marker": "does not provide formal convergence guarantees",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 24.5,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0976,
+    "context_similarity": 0.6848,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

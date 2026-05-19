@@ -1,0 +1,54 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "Investigating the evolution of text classification quality from basic approaches to transformers.",
+      "evidence": "Ключевые слова: классификация текста, машинное обучение, наивный Байес, метод опорных векторов, случайный лес, трансформеры.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Comparing and contrasting different machine learning methods for text classification, including naive Bayes, SVM, random forest, and transformers.",
+      "evidence": "Для каждого метода кратко рассмотрены математические основы, особенности применения к текстовым данным, преимущества и ограничения.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Understanding the impact of class imbalance on text classification.",
+      "evidence": "Этот дисбаланс классов может приводить к тому, что модель “выучивает” преимущественно частые классы и игнорирует редкие, что снижает качество классификации.",
+      "section": "...",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Exploring the representation of text data, specifically Bag-of-Words and TF-IDF.",
+      "evidence": "Представление текстовых данных и дисбаланс классов.",
+      "section": "...",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 52.7,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0419,
+    "context_similarity": 0.3305,
+    "avg_confidence": 0.6375,
+    "problem_count": 4
+  }
+}

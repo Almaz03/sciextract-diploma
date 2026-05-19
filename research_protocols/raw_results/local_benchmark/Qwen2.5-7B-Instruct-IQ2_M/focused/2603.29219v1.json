@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29219v1.pdf",
+    "title": "Paper Title (use style: paper title)",
+    "authors": [
+      "IEEE"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research addresses the gap in publicly available datasets for Syrian Arabic Sign Language (SyArSL) and the challenges faced by the deaf and hard-of-hearing community in accessing local news.",
+      "evidence": "To overcome this gap, we introduce SyriSign, a dataset comprising 1500 video samples across 150 unique lexical signs, designed for text-to-SyArSL translation tasks.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.95
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 11.94,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0581,
+    "context_similarity": 0.8313,
+    "avg_confidence": 0.95,
+    "problem_count": 1
+  }
+}

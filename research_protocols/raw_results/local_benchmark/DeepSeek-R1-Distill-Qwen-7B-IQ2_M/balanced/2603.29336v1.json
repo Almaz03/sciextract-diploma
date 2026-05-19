@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29336v1.pdf",
+    "title": "CADEL: A Corpus of Administrative Web Documents for Japanese Entity Linking",
+    "authors": [
+      "Shohei Higashiyama; Masao Ideuchi; Masao Utiyama"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of a Japanese entity linking corpus for the Wikidata knowledge base.",
+      "evidence": "The document mentions that constructing CADEL as an annotated corpus for training and evaluating Japanese entity linking systems remains resource-limited, and there is a need for a corpus that represents real-world entities and can be used for evaluating Japanese entity linking systems.",
+      "section": "1.1",
+      "type": "primary|secondary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Design choices and challenges in entity types and mentions.",
+      "evidence": "The document describes how entity types and mentions were designed based on the intended purpose, but faces challenges such as conceptual overlap and annotation costs.",
+      "section": "3.1, 3.2, 3.3",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Specific challenges in assigning related links due to conceptual overlap.",
+      "evidence": "The document introduces types of related links but faces issues with non-trivial cases, requiring annotation costs.",
+      "section": "4.4, 4.5",
+      "type": "tertiary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 68.58,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2945,
+    "context_similarity": 0.7794,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

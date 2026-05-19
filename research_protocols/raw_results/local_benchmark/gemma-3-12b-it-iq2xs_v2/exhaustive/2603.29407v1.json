@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29407v1.pdf",
+    "title": "Hybrid Quantum-Classical Spatiotemporal Forecasting for 3D Cloud Fields",
+    "authors": [
+      "Fu Wang; Qifeng Lu; Xinyu Long; Meng Zhang; Xiaofei Yang; Weijia Cao; Xiaowen Chu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Accurately forecasting three-dimensional (3D) cloud fields is challenging due to cross-layer interactions, nonlocal dependencies, and multiscale spatiotemporal dynamics.",
+      "evidence": "forecasting of three-dimensional (3D) cloud fields is important for atmospheric analysis and short-range numerical weather prediction, yet it remains challenging because cloud evolution involves cross-layer interactions, nonlocal dependencies, and multiscale spatiotemporal dynamics.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "evidence": "Existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can we model nonlocal correlations and cross-layer interactions in volumetric cloud fields?",
+      "evidence": "Motivated by these observations, we explore a hybrid quantum-classical strategy for 3D cloud forecasting.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 58.69,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0264,
+    "context_similarity": 0.888,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "problems": [
+    {
+      "problem": "Фрагментированность и отсутствие унифицированной инфраструктуры для исследований в области Memory-RL: существующие реализации привязаны к конкретным задачам, разрознены по изолированным репозиториям и не допускают повторного использования компонентов",
+      "evidence": "Despite these rapid advancements, the ecosystem for Memory-RL research remains heavily fragmented. Current implementations are typically highly customized, deeply coupled with specific tasks, and scattered across isolated repositories. For researchers and developers, reproducing these memory strategies, or combining different modules (e.g., swapping a retrieval module in Memory-R1 with an LRM-based reranker) requires non-trivial and redundant engineering efforts.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Неспособность LLM поддерживать долгосрочный контекст, накапливать исторический опыт и персонализировать поведение в ходе непрерывных взаимодействий",
+      "evidence": "However, to evolve from simple conversational interfaces into fully autonomous AI agents, these models must possess the ability to maintain long-term context, accumulate historical experiences, and personalize their behaviors over continuous interactions.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Ограниченность статических подходов к памяти (RAG и эвристические правила обновления): они не справляются с дублированием памяти, конфликтующей информацией и ограничениями контекстного окна при длительном выполнении задач",
+      "evidence": "While early approaches predominantly relied on static Retrieval-Augmented Generation (RAG) paradigms or heuristic-based memory updating rules, these methods often struggle with memory redundancy, conflicting information, and context-limit constraints during prolonged execution.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Несоответствие существующих унифицированных фреймворков (LLaMA-Factory, VERL и др.) требованиям памяти агентов: они ориентированы на stateless seq2seq-моделирование и лишены примитивов для управления сложным жизненным циклом памяти",
+      "evidence": "Despite the success of these frameworks in standardizing LLM alignment, they remain predominantly designed for stateless sequence-to-sequence modeling. They lack the architectural primitives required to manage the complex, stateful lifecycle of memory-augmented AI agents, such as iterative memory extraction, dynamic database updating, or sequential interactions with evolving environments.",
+      "section": "Related Work / 2.1",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Чрезмерные требования к памяти GPU при обучении с подкреплением через PPO: необходимость вспомогательной сети ценности (critic) удваивает потребление памяти, что критично для агентов с памятью, где контекстные окна уже насыщены историями диалогов",
+      "evidence": "While Proximal Policy Optimization (PPO) is the prevailing algorithm, it requires an auxiliary value network (critic) comparable in size to the policy model. This effectively doubles the training memory footprint—a prohibitive overhead for memory-augmented agents, where context windows are already severely saturated by prolonged dialogue histories and retrieved memories.",
+      "section": "Related Work / 2.3",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Хрупкость традиционных эвристических стратегий управления памятью при решении задач с длинным горизонтом: накопление шума и неверная интерпретация конфликтующей информации",
+      "evidence": "Traditional memory-augmented LLMs typically rely on heuristic rules and static pipelines for memory storage and retrieval. These pre-defined strategies struggle with long-horizon tasks, frequently accumulating noise or misinterpreting conflicting information.",
+      "section": "Related Work / 2.2",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Силосированность существующих реализаций Memory-RL (Memory-R1, MemAgent, RMM): каждая из них жёстко привязана к собственным пайплайнам обучения, форматам данных и допущениям о задаче, что препятствует их воспроизведению и комбинированию",
+      "evidence": "Despite demonstrating the efficacy of RL across diverse memory paradigms—from explicit database updating to recurrent state compression and retrieval optimization—these implementations remain heavily siloed. Each is tightly coupled to custom training pipelines, data formats, and task assumptions.",
+      "section": "Related Work / 2.2",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Высокий инженерный барьер для входа в исследования Memory-RL: отсутствие стандартизированной, расширяемой инфраструктуры препятствует воспроизводимости экспериментов и инновациям",
+      "evidence": "Yet, a comparable unified infrastructure specifically tailored for the complex lifecycle of memory-augmented agents remains glaringly absent... By providing a standardized, extensible, and easy-to-use infrastructure, MemFactory significantly lowers the barrier to entry, paving the way for future innovations in memory-driven AI agents.",
+      "section": "Abstract / Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Высокие требования к вычислительным ресурсам при обучении агентов с памятью на длинных контекстах, ограничивающие доступность исследований",
+      "evidence": "By leveraging GRPO's memory efficiency, our framework substantially lowers the hardware barriers for Memory-RL research. It enables researchers to efficiently fine-tune complex, long-context memory policies—spanning extraction, updating, and recurrent state transitions—even under constrained computational resources.",
+      "section": "Related Work / 2.3",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Проблема генерализации обученных политик управления памятью на задачи вне обучающего распределения (out-of-distribution generalization)",
+      "evidence": "For Qwen3-1.7B, the framework achieves a relative increase of 14.8% in the average score. This is driven primarily by strong gains in the main-task settings, although performance on the OOD benchmark slightly decreases. In contrast, the larger Qwen3-4B-Instruct model demonstrates more robust and uniform improvements across all evaluation sets... including consistent gains on the OOD benchmark, indicating that the larger model effectively transfers the learned recurrent memory policy to unseen settings.",
+      "section": "Empirical Study / 4.2",
+      "type": "secondary",
+      "confidence": 0.89
+    }
+  ],
+  "paper": "2603.29493v1",
+  "title": "MemFactory: Unified Inference & Training Framework for Agent Memory",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 636.32,
+  "timestamp": "2026-04-12T01:32:00",
+  "authors": "Ziliang Guo, Ziheng Li, Zhiyu Li"
+}

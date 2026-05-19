@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29318v1.pdf",
+    "title": "PSPA-Bench: A Personalized Benchmark for Smartphone GUI Agent",
+    "authors": [
+      "Hongyi Nie; Xunyuan Liu; Yudong Bai; Yaqing Wang; Yang Liu; Quanming Yao; Zhen Wang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To systematically formalize the problem of personalization in smartphone GUI agents, highlighting the scarcity of personalized user data and the lack of evaluation metrics.",
+      "evidence": "We propose PSPA-BENCH, a benchmark with a data generation method for sparse user data and process-oriented evaluation metrics based on task decomposition graphs.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To develop a benchmark that covers 10 representative daily scenarios, 22 third-party apps, 100 user personas, and 12,855 personalized instructions.",
+      "evidence": "We propose PSPA-BENCH, a benchmark with a data generation method for sparse user data and process-oriented evaluation metrics based on task decomposition graphs.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 49.1,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0443,
+    "context_similarity": 0.8257,
+    "avg_confidence": 0.775,
+    "problem_count": 2
+  }
+}

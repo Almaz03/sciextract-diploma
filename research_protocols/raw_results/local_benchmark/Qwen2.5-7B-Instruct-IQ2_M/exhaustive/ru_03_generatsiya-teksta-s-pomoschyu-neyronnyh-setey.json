@@ -1,0 +1,88 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers_ru/ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey.pdf",
+    "title": "Национальная ассоциация ученых (НАУ) # 90, 2023",
+    "authors": [
+      "Катя Басаранович"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The problem of generating text based on a corpus of texts using language programming.",
+      "evidence": "Цель исследования Реализация модели генерации текста, продолжающей по смыслу фразу на основе корпуса текстов с помощью языка программирования Python.",
+      "section": "Цель исследования",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenge of improving the quality of text generation.",
+      "evidence": "Также к недостаткам можно отнести требования больших массивов текста для обучения модели.",
+      "section": "Обучение нейронных сетей",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The problem of processing natural language to develop artificial intelligence.",
+      "evidence": "Объект нашего исследования выступает NLP (Natural Language Processing), являющаяся областью разработки искусственного интеллекта.",
+      "section": "Объект исследования",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenge of accurately understanding and processing human language.",
+      "evidence": "Отличие естественного языка от формального (формулы, язык программирования и т.д.) заключается в том, что ошибки не сильно влияют на понимание.",
+      "section": "Объект исследования",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of generating text with machine learning.",
+      "evidence": "Целевым направлением является генерация текста с помощью нейронных сетей.",
+      "section": "Объект исследования",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The problem of tokenization for text processing.",
+      "evidence": "Для этого используется токенизация, то есть деление исходного массива текста на семантические единицы.",
+      "section": "Методы исследования",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenge of self-attention mechanism in text generation.",
+      "evidence": "Последовательность, которая подаётся на вход, состоит слов, релевантность которых зависит от запроса пользователя.",
+      "section": "Материал и методы исследования",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of training language models.",
+      "evidence": "Обучение хороших языковых моделей требует невероятных мощностей и большого количества машинного времени.",
+      "section": "Обучение нейронных сетей",
+      "type": "primary",
+      "id": 8,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 54.05,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0615,
+    "context_similarity": 0.348,
+    "avg_confidence": 0.6875,
+    "problem_count": 8
+  }
+}

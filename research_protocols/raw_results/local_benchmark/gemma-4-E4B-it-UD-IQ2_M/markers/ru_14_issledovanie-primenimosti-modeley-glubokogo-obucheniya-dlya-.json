@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf",
+    "title": "Microsoft Word - Будыльский_Подвесовский",
+    "authors": [
+      "Артур"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research highlights that the small size of the training dataset (201 examples) is a critical limitation, preventing the neural network model from adequately learning all the semantic and syntactic relationships of the Russian language, thus requiring larger datasets for improved accuracy.",
+      "evidence": "Кроме того, весьма важным фактором является размер обучающей выборки. Так, использованный в данной работе объем, составляющий 201 пример, является крайне малым для обучения достаточно хорошей нейросетевой модели, на которую возлагается обязанность по распознаванию и обработке всех семантических и синтаксических взаимосвязей русского языка.",
+      "section": "Conclusion/Discussion",
+      "type": "primary",
+      "marker": "крайне малым",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 77.92,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3333,
+    "context_similarity": 0.5647,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29755v1.pdf",
+    "title": "CausalPulse: An Industrial-Grade Neurosymbolic Multi-Agent Copilot for Causal Diagnostics in Smart Manufacturing",
+    "authors": [
+      "Chathurangi Shyalika; Utkarshani Jaimini; Cory Henson; Amit Sheth"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Traditional analytics pipelines fail to provide real-time, trustworthy, and interpretable root-cause insights because they treat anomaly detection, causal inference, and root-cause analysis as isolated stages, limiting scalability and explainability.",
+      "evidence": "Traditional analytics pipelines often treat anomaly detection, causal inference, and root-cause analysis as isolated stages, limiting scalability and explainability.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Current industrial diagnostic platforms lack a unified, standards-based, multi-agent framework that integrates multi-modal data and constrains causal analysis with domain rules.",
+      "evidence": "current industrial copilots and diagnostic platforms lack a unified, standards-based, multi-agent framework that (i) integrates preprocessing and multi-modal data, (ii) constrains causal analysis with domain rules",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a need for systems that produce transparent and explainable results while supporting operator-driven selection, review, and replanning at runtime.",
+      "evidence": "current industrial copilots and diagnostic platforms lack a unified, standards-based, multi-agent framework that ... (iii) produces transparent and explainable results, (iv) supports operator-driven selection, review, and replanning at runtime",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 92.56,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2001,
+    "context_similarity": 0.8347,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

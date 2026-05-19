@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29467v1.pdf",
+    "title": "M-MiniGPT4: Multilingual VLLM Alignment via Translated Data",
+    "authors": [
+      "Seung Hun Han; Youssef Mohamed; Mohamed Elhoseiny"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The limited multilingual capabilities of existing Vision Large Language Models (VLLMs) restrict their benefits to English speakers, leaving approximately 75% of the global population unable to benefit from these advancements.",
+      "evidence": "However, as early LLM development focused primarily on the English language, the derived VLLMs also tended to possess limited multilingual capabilities. Consequently, the benefiting audience has been restricted to English speakers, leaving approximately 75% of the global population1 unable to benefit from advancements in these powerful open-source VLLMs.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The scarcity of high-quality multilingual multimodal data, and particularly parallel multilingual multimodal datasets, hinders the development of effective multilingual VLLMs.",
+      "evidence": "While data for both stages are readily available for English, high-quality multilingual multimodal data is scarce, and parallel multilingual multimodal datasets are virtually nonexistent.",
+      "section": "Background",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Reliance on translated data for multilingual VLLMs may not capture cultural nuances and linguistic subtleties present in natively collected multilingual data.",
+      "evidence": "Reliance on machine translation may not fully capture cultural nuances and linguistic subtleties present in natively collected multilingual data.",
+      "section": "Limitations",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The limited language coverage of existing models (covering only a fraction of the world’s languages) restricts their applicability.",
+      "evidence": "While our model was finetuned on 11 languages, this covers only a fraction of the world’s languages.",
+      "section": "Limitations",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Disparities in translation quality across languages (higher resource vs. lower resource languages) can impact the performance of multilingual VLLMs.",
+      "evidence": "Translation quality varies, with high-resource languages (e.g., Spanish, French) benefiting from better translations compared to lower-resource languages (e.g., Bengali, Urdu).",
+      "section": "Limitations",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 70.83,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0292,
+    "context_similarity": 0.8024,
+    "avg_confidence": 0.66,
+    "problem_count": 5
+  }
+}

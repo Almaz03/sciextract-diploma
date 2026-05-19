@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29937v1.pdf",
+    "title": "Rewrite the News: Tracing Editorial Reuse Across News Agencies",
+    "authors": [
+      "Soveatin Kuntur; Nina Smirnova; Anna Wroblewska; Philipp Mayr; Sebastijan Razboršek Maček"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigating sentence-level text reuse in multilingual journalism, analyzing where reused content occurs within articles.",
+      "evidence": "This paper investigates sentence-level text reuse in multilingual journalism, analyzing where reused content occurs within articles.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Developing a weakly supervised method for detecting sentence-level cross-lingual reuse without requiring full translations, to support automated pre-selection for journalists.",
+      "evidence": "We present a weakly supervised method for detecting sentence-level cross-lingual reuse without requiring full translations, designed to support automated pre-selection to reduce information overload for journalists.",
+      "section": "1",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Analyzing the distribution of reused content within articles (leads vs. middle/end).",
+      "evidence": "Specifically, we address the following research questions. For English-language news articles published by the Slovenian Press Agency (STA)1, we examine: (1) How is content merged from multiple sources? (2) Is text reuse more common in lead paragraphs, the middle of the article or at the end? (3) Which article parts are being reused more frequently?",
+      "section": "1",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Understanding how journalistic content is reused and merged across languages within real-world news agency workflows.",
+      "evidence": "This paper investigates how journalistic content is reused and merged across languages within real-world news agency workflows.",
+      "section": "1",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Identifying likely sources of reused sentences using publication timing.",
+      "evidence": "We analyze 1,037 STA and 237,551 FA articles from two time windows (October 7–November 2, 2023; February 1–28, 2025) and identify 1,087 aligned sentence pairs after filtering to the earliest sources.",
+      "section": "1",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Addressing the challenge of working with multilingual data in seven languages.",
+      "evidence": "In addition to the Webis-Wikipedia-Text-Reuse18 dataset (Alshomary et al., 2018), we evaluated our method on the Webis-CPC-11 dataset (Burrows et al., 2013). These corpora were chosen due to their open availability.",
+      "section": "7",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 86.51,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0162,
+    "context_similarity": 0.8383,
+    "avg_confidence": 0.7,
+    "problem_count": 6
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf",
+    "title": "Basic architecture, methods and algorithms of system for temporal information extraction from natural language texts",
+    "authors": [
+      "Yury Serdyuk"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "На настоящий момент состав и степень развитости соответствующих компонентов для русского языка очень ограничены.",
+      "evidence": "для русского языка, состав и степень развитости соответствующих компонентов, на настоящий момент, очень ограничены.",
+      "section": "В заключении",
+      "type": "primary",
+      "marker": "настоящий момент",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 21.99,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0516,
+    "context_similarity": 0.9756,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The study focuses on comparing machine learning methods for document classification, but it acknowledges a limitation: classical algorithms like Naive Bayes often ignore connections between features.",
+      "evidence": "Наивный Байес обеспечивает быстрое и простое решение, пригодное для базовых задач и небольших данных, хотя игнорирует связи между признаками.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "хотя",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 33.39,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1302,
+    "context_similarity": 0.2348,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

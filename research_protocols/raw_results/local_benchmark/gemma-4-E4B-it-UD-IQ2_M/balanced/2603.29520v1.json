@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29520v1.pdf",
+    "title": "TrafficMoE: Heterogeneity-aware Mixture of Experts for Encrypted Traffic Classification",
+    "authors": [
+      "Qing He; Xiaowei Fu; Lei Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is the inherent limitation of existing homogeneous pipelines, which force structured headers and randomized payloads into a unified processing pipeline. This static, 'one-size-fits-all' design inevitably entangles raw protocol signals with stochastic encryption noise, thereby degrading the fine-grained discriminative features.",
+      "evidence": "by forcing structured headers and randomized payloads into a unified processing pipeline, it inevitably entangles the raw protocol signals with stochastic encryption noise, thereby degrading the fine-grained discriminative features.",
+      "section": "network security. While deep learning has advanced this field, the occlusion of payload semantics by encryption severely challenges standard modeling approaches.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary challenge is the constraint imposed by uniform parameter sharing, which fails to decouple the deterministic syntax of headers from the stochastic patterns of encrypted payloads. This lack of decoupling limits the model's sensitivity to fine-grained features.",
+      "evidence": "First, uniform parameter sharing constrains modeling capacity, failing to decouple the deterministic syntax of headers from the stochastic patterns of payloads.",
+      "section": "network security. While deep learning has advanced this field, the occlusion of payload semantics by encryption severely challenges standard modeling approaches.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A second challenge is the indiscriminate processing of traffic components, which allows inherent encryption noise to propagate and degrade feature quality. This necessitates a mechanism to quantify reliability and selectively suppress high-variance representations.",
+      "evidence": "Second, indiscriminate processing treats all tokens equally, allowing inherent encryption noise to propagate and degrade feature quality.",
+      "section": "network security. While deep learning has advanced this field, the occlusion of payload semantics by encryption severely challenges standard modeling approaches.",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 101.75,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2166,
+    "context_similarity": 0.7678,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

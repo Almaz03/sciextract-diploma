@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "What challenges does class imbalance and text representation pose to different machine learning methods in text classification tasks?",
+      "evidence": "The paper compares various machine learning methods for text classification, focusing on their effectiveness and limitations due to class imbalance and text representation.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 51.1,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3726,
+    "context_similarity": 0.8467,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of developing effective automated summarization methods that balance accuracy and coherence, while choosing between extractive and abstractive approaches based on the specific task and text complexity.",
+      "evidence": "However, жестко заданным алгоритмам, экстрактивные модели часто упускают важные нюансы и создают резюме, которые могут быть несвязными и нелогичными. В свою очередь, абстрактивные технологии используют более сложные лингвистические приемы, таких как перефразирование, синонимическая замена и создание новых синтаксических конструкций, помогающие в генерации более связных и осмысленных резюме.",
+      "section": "section discussing extractive vs. abstractive approaches",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 24.8,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0633,
+    "context_similarity": 0.2506,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

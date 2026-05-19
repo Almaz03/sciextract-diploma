@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие публично доступных аннотированных датасетов для извлечения именованных сущностей из арабской речи",
+      "evidence": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources. [...] To the best of our knowledge, only one prior study has addressed semantic extraction from Tunisian Arabic speech, which differs from our focus and setting.",
+      "section": "Abstract / Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Накопление и распространение ошибок в каскадных пайплайнах ASR→NER при обработке арабской речи",
+      "evidence": "Traditional approaches typically follow a cascaded two-stage pipeline: (i) transcribe speech to text using an Automatic Speech Recognition (ASR) system, and (ii) apply a NER model to the resulting transcription. However, this pipeline suffers from error propagation, where transcription errors negatively impact downstream entity recognition.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Неисследованность сквозных (end-to-end) подходов к извлечению именованных сущностей из арабской речи в противовес их успешному применению в высокоресурсных языках",
+      "evidence": "Such models have shown promising results in high-resource languages, with successful systems reported for English [...], French [...], and Chinese [...]. These studies demonstrate the viability of joint speech-to-entity learning, and motivate extending this paradigm to morphologically rich languages such as Arabic, which remain underexplored due to the limited availability of annotated datasets and standardized benchmarks.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Морфологическая сложность арабского языка и отсутствие кратких гласных как факторы, затрудняющие распознавание именованных сущностей из речи",
+      "evidence": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Несоответствие между качеством транскрипции ASR и качеством извлечения именованных сущностей в каскадных системах",
+      "evidence": "While transcription quality generally influences downstream performance, the results show that lower WER does not necessarily lead to better entity extraction. In particular, Whisper-medium pipelines outperform AraBEST-based pipelines despite higher transcription error rates. [...] This suggests that while ASR quality influences downstream entity extraction, it is not the only factor; the choice of ASR and NER models (and the nature of ASR errors) substantially impacts the final pipeline performance.",
+      "section": "4.2.3. Pipeline Systems Results / 5.1. ASR Quality vs. Downstream Entity Recognition",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Сравнительная эффективность слабо контролируемых мультиязычных моделей (Whisper) и моноязычных самообучаемых моделей (AraBEST-RQ) для сквозного NER из арабской речи",
+      "evidence": "A central contribution of this work is the comparison between Whisper (weakly supervised multilingual training) and AraBEST-RQ (Arabic-specific self-supervised learning). [...] This contrast suggests that: SSL-based encoders trained without paired speech-text supervision adapt well to ASR through CTC fine-tuning, but larger SSL-based models struggle to converge in joint transcription and semantic tagging.",
+      "section": "5.2. Weakly Supervised vs. Self-Supervised Representations",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Деградация производительности NER-систем на редких классах сущностей вследствие дисбаланса классов в датасете",
+      "evidence": "CV-18 NER dataset exhibits a highly imbalanced class distribution, with the PERS category dominating all splits, while several entity types such as LAW, CURR, PERCENT, and PRODUCT are only sparsely represented. [...] Entity imbalance remains the primary bottleneck for Arabic speech NER.",
+      "section": "2.3. CV-18 NER dataset / 5.5. Key Takeaways",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Ухудшение адаптации крупных моделей в условиях ограниченных обучающих данных (low-resource setting)",
+      "evidence": "Whisper-large-v3 does not outperform Whisper-medium in E2E training. This may be attributed to over-parameterization relative to the limited 8-hour training subset, leading to suboptimal adaptation under low-resource fine-tuning conditions. [...] Further analysis shows that [...] larger models may be harder to adapt in this low-resource setting.",
+      "section": "Abstract / 5.2. Weakly Supervised vs. Self-Supervised Representations",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие стандартизированных бенчмарков для оценки систем распознавания именованных сущностей из арабской речи",
+      "evidence": "Arabic [...] remain underexplored due to the limited availability of annotated datasets and standardized benchmarks. [...] Our dataset and models are publicly released, providing the first open benchmark for end-to-end named entity recognition from Arabic speech.",
+      "section": "Introduction / Abstract",
+      "type": "primary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Сложность обеспечения строгого соответствия аннотаций схеме при автоматической разметке с использованием LLM",
+      "evidence": "We opted for supervised BERT-based models rather than large language model (LLM) annotation because the task requires strict adherence to the Wojood annotation schema. Fine-tuned NER models produce structured and schema-consistent predictions, whereas prompting-based approaches with LLMs often generate inconsistent label formats and require substantial post-processing.",
+      "section": "2.2. Data annotation",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Проблема совместного обучения акустических и семантических представлений в сквозных моделях NER из речи",
+      "evidence": "Our end-to-end models [...] are fine-tuned to generate entity-aware transcriptions. [...] The models are trained to generate these enriched transcripts directly from speech, allowing them to learn associations between acoustic patterns and semantic labels while preserving the transcription task. [...] the E2E model can partially recover entity type information from acoustic cues even when lexical realization is imperfect.",
+      "section": "3.3. End-to-End Speech NER / 5.3. End-to-End vs. Pipeline: Error Propagation Revisited",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Неспособность крупных SSL-моделей (AraBEST-RQ 600M) сходиться при совместном обучении транскрипции и семантической разметки",
+      "evidence": "AraBEST-RQ 600M models failed to produce correct outputs in E2E fine-tuning, leading to near-random predictions. [...] larger SSL-based models struggle to converge in joint transcription and semantic tagging, as observed for the AraBEST-RQ 600M variants.",
+      "section": "4.3. End-to-end Speech NER results / 5.2. Weakly Supervised vs. Self-Supervised Representations",
+      "type": "secondary",
+      "confidence": 0.93
+    }
+  ],
+  "paper": "2604.02209v1",
+  "title": "CV-18 NER: Augmented Common Voice for Named Entity Recognition from Arabic Speech",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 1064.86,
+  "timestamp": "2026-04-12T01:39:29",
+  "authors": "Youssef Saidi, Haroun Elleuch, Fethi Bougares"
+}

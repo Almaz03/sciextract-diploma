@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of universally agreed-upon standards or metrics for tasks involving subjective judgment, where the 'truth' depends on context or individual interpretation (e.g., determining if a comment is offensive). The paper aims to address this gap by exploring how subjectivity-sensitive models can be evaluated against these diverse perspectives.",
+      "evidence": "There is no universally agreed notion of offensiveness or hate speech (Vidgen et al., 2019; Fortuna et al., 2020; Leonardelli et al., 2021; Khurana et al., 2022). Instead, the sociocultural",
+      "section": "Subjective Evaluation Practices",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 56.91,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.254,
+    "context_similarity": 0.6236,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

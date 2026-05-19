@@ -1,0 +1,55 @@
+{
+  "paper_id": "2603.29025v1",
+  "language": "en",
+  "title": "The Model Says Walk: How Surface Heuristics Override Implicit Constraints in LLM Reasoning",
+  "authors": "Yubo Li, Lu Zhang, Tianchong Jiang, Ramayya Krishnan, Rema Padman",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "LLM систематически следуют surface heuristic и игнорируют implicit feasibility constraint.",
+      "problem_type": "method_limitation",
+      "evidence": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint. [...] Every model recommended walking; the correct answer is to drive, because you cannot wash a car that is not at the car wash.",
+      "section": "Abstract / Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "existing literature измеряет эвристики только через accuracy, но не объясняет механизм сбоя.",
+      "problem_type": "method_limitation",
+      "evidence": "Yet this literature overwhelmingly measures shortcut reliance through accuracy—a binary signal that reveals that the model fails but not why.",
+      "section": "Introduction",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "нет систематического анализа, какие surface cues запускают heuristic override.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "However, no prior study has provided a systematic analysis that (i) identifies which surface features trigger the heuristic, (ii) measures how robustly it persists under controlled perturbation, or (iii) characterises the reasoning traces that distinguish correct from incorrect responses.",
+      "section": "Introduction",
+      "evidence_page_start": 2,
+      "evidence_page_end": 2,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

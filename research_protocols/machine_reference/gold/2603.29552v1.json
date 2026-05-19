@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Невозможность экспериментально контролировать условия многоязычного воздействия на детей в натуралистических исследованиях",
+      "evidence": "Existing evidence comes from correlational studies of natural language environments, where experimental control is inherently limited: children cannot be randomly assigned to language exposure conditions, and it is impossible to control the quantity, content, and social context of linguistic input across individuals and languages.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Вызывает ли многоязычное обучение интерференцию или даёт преимущества по сравнению с одноязычным обучением (гипотеза «языковой спутанности» и задержек развития)",
+      "evidence": "RQ1. Does multilingual training induce interference or confer advantages relative to monolingual training?",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Влияние различных режимов подачи многоязычного материала (разделение по говорящим, переключение кодов) на результаты обучения языку",
+      "evidence": "RQ2. How do different exposure structures—such as speaker-separated input or code-switching—affect learning outcomes?",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Зависимость эффектов многоязычного обучения от масштаба модели, архитектуры, объёма данных и соотношения языков в обучающей выборке",
+      "evidence": "RQ3. How do these effects vary with model size and architecture, total data scale, and language proportion?",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие согласованных (matched) корпусов между языками в существующих исследованиях многоязычного усвоения",
+      "evidence": "Many correlational studies address these questions, but it is surprisingly difficult to get definitive answers because children cannot be randomly assigned to be multilingual and data are typically not matched between languages.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "«Проклятие многоязычности»: деградация производительности модели на высокоресурсных языках при обучении на многих языках одновременно",
+      "evidence": "prior work has documented the 'curse of multilinguality,' where training on many languages can degrade performance on high-resource languages due to capacity limitations or negative transfer",
+      "section": "Background and Related Work",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Необходимость и эффективность стратегии «один говорящий — один язык» при многоязычном воспитании детей",
+      "evidence": "concerns persist that simultaneous exposure to multiple languages may lead to developmental delays, language confusion, or other learning difficulties... These concerns are often discussed alongside prescriptive strategies such as the 'one-speaker–one-language' approach (Ronjat, 1913), which aims to minimize potential confusion by strictly separating languages across caregivers.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Приводит ли переключение кодов (code-switching) к трудностям усвоения языка или языковой спутанности",
+      "evidence": "Although code-switching was initially discouraged, other experiments in bilingual children show that it does not always lead to difficulties (Byers-Heinlein et al., 2017; Kaushanskaya, 2023; Libersky et al., 2024).",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Влияние соотношения объёмов воздействия двух языков (language proportion) на качество монолингвального и кросс-лингвального обучения",
+      "evidence": "Beyond the standard 50–50 split in the Multilingual (random) condition, we evaluated additional L1–L2 exposure ratios (75–25, 25–75, 90–10, and 10–90). These settings reflect the variability of bilingual exposure observed in real-world environments and allow us to test the robustness of our findings across language mixtures.",
+      "section": "Methods / Additional Experiments",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Проблема токенизации многоязычных корпусов: недостаточный размер словаря ведёт к избыточной фрагментации слов и снижению качества модели",
+      "evidence": "In early experiments, the default vocabulary size of 52k subword units was insufficient for the multilingual datasets, which had substantially greater lexical diversity than monolingual English... the tokenizer resorts to increased word fragmentation into subwords to accommodate the data, leading to lowered performance.",
+      "section": "Methods / Model Training",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Перенос выводов о многоязычном обучении через разные архитектуры языковых моделей (GPT-2 vs. GPT-BERT)",
+      "evidence": "To examine whether findings hold across model architectures, we also ran our experiments on the hybrid LM, GPT-BERT.",
+      "section": "Methods / Additional Experiments",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Ограниченность малых языковых моделей как симуляторов усвоения языка: отсутствие доступа к фонологическим и просодическим различиям между языками",
+      "evidence": "Perhaps most obviously, SLMs process raw text and lack access to the phonological and prosodic differences that make two languages easily distinguishable. Further, the synthetic data trained on is a limited approximation of child-directed input, especially across different multilingual exposure regimes.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Каков характер внутренней репрезентации лексического пространства в многоязычных моделях: смешанная или разделённая организация языков в пространстве эмбеддингов",
+      "evidence": "These patterns suggest that the lexical space of multilingual models is inherently mixed rather than fully separated, and increasing the granularity of bilingual exposure progressively integrates the representational space.",
+      "section": "Results / Qualitative Analysis and Model Interpretation",
+      "type": "secondary",
+      "confidence": 0.89
+    },
+    {
+      "problem": "Влияние уменьшения объёма обучающих данных и размера модели на многоязычные эффекты при крайне ограниченных ресурсах",
+      "evidence": "To examine whether bilingual effects (RQ1-RQ2) emerge under even more extreme resource-constrained conditions (RQ3), we conducted reduced-size experiments. First, we reduced model capacity from GPT-2 Small (124M parameters) to GPT-2 Mini (39M parameters)... Second, we trained models on 20M-word datasets for each condition, simulating reduced linguistic exposure.",
+      "section": "Methods / Additional Experiments",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Влияние наличия или отсутствия меток говорящего при оценке модели на результаты грамматических тестов",
+      "evidence": "Feng et al. (2024) demonstrate the importance of incorporating speaker labels during training. However, whether such labels are required at evaluation time to prevent domain shift remains unclear.",
+      "section": "Appendix E / Impact of Speaker Labels",
+      "type": "secondary",
+      "confidence": 0.87
+    }
+  ],
+  "paper": "2603.29552v1",
+  "title": "Bringing Up a Bilingual BabyLM: Investigating Multilingual Language Acquisition Using Small-Scale Models",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 700.08,
+  "timestamp": "2026-04-12T01:33:07",
+  "authors": "Linda Zeng, Steven Y. Feng, Michael C. Frank"
+}

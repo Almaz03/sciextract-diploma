@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29023v1.pdf",
+    "title": "Human-Like Lifelong Memory: A Neuroscience-Grounded Architecture for Infinite Interaction",
+    "authors": [
+      "Diego C. Lerma-Torres"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Large language models lack persistent, structured memory for long-term interaction and context-sensitive retrieval, and expanding context windows does not solve this issue as recent evidence shows that context length alone degrades reasoning by up to 85%—even with perfect retrieval.",
+      "evidence": "Expanding context windows does not solve this: recent evidence shows that context length alone degrades reasoning by up to 85%—even with perfect retrieval.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "expanding context windows does not solve this",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 12.89,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0272,
+    "context_similarity": 0.8317,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

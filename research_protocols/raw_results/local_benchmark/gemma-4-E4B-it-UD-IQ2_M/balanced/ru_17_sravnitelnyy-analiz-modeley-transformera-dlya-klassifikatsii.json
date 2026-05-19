@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf",
+    "title": "ГГТУ",
+    "authors": [
+      "Пользователь"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To investigate the application of transformer architectures (like BERT and RoBERTa) for classifying unstructured textual information.",
+      "evidence": "Целью данной статьи является исследование применения трансформеров для классификации неструктурированной текстовой информации.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To evaluate the effectiveness of transformer models in classifying unstructured text data using fine-tuning methods.",
+      "evidence": "В данной статье было рассмотрено применение моделей трансформера, в частности BERT и RoBERTa, для задачи классификации неструктурированной текстовой информации.",
+      "section": "Experimental Part",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To assess the performance of transformer models on specific classification tasks by measuring metrics like Accuracy, Precision, and F1-score.",
+      "evidence": "После обучения моделей была проведена оценка их производительности на тестовой выборке, используя метрики Accuracy, Precision, Recall и F1-мера.",
+      "section": "Experimental Part",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 81.0,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2274,
+    "context_similarity": 0.3139,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

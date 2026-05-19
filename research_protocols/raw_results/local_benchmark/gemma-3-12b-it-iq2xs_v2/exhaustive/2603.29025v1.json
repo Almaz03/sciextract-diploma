@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29025v1.pdf",
+    "title": "The Model Says Walk: How Surface Heuristics Override Implicit Constraints in LLM Reasoning",
+    "authors": [
+      "Yubo Li; Lu Zhang; Tianchong Jiang; Ramayya Krishnan; Rema Padman"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigate the systematic failure of large language models when a salient surface cue conflicts with an unstated feasibility constraint.",
+      "evidence": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Characterise heuristic override as a systematic reasoning vulnerability.",
+      "evidence": "Together, these results characterise heuristic override as a systematic reasoning vulnerability",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Measure the influence of distance cues versus goal-based reasoning in LLMs.",
+      "evidence": "The distance cue exerts 8.7–38× more influence than the goal",
+      "section": "Results",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Determine whether models fail due to missing knowledge or constraint inference.",
+      "evidence": "The explicitness gradient suggests the bottleneck is constraint inference rather than missing knowledge",
+      "section": "Results",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Identify the underlying causes of reasoning errors in LLMs.",
+      "evidence": "cases where the model draws an incorrect conclusion from correctly perceived premises—are harder to detect because the output sounds plausible and internally consistent.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 49.94,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0477,
+    "context_similarity": 0.7719,
+    "avg_confidence": 0.69,
+    "problem_count": 5
+  }
+}

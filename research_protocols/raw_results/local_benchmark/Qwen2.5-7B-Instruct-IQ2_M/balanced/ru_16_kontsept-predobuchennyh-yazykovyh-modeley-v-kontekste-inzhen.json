@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen.pdf",
+    "title": "",
+    "authors": [
+      "-"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research problem is to understand the content of implicit, internalized knowledge in pre-trained language models, which is used for fine-tuning or transfer learning.",
+      "evidence": "Автором затрагивается вопрос о содержании в предобученных языковых моделях имплицитных, интернализированных знаний, извлеченных из текстовых корпорусов, использовавшихся для предобучения или переноса обучения языковых моделей.",
+      "section": "концепта и технологий предобученных языковых моделей в контексте инженерии знаний",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The secondary problem is to explore the augmentation of pre-trained language models with external knowledge for solving specific tasks.",
+      "evidence": "рассматриваются новые исследования на тему аугментации языковых моделей внешними знаниями для решения определенных категорий задач.",
+      "section": "аугментации языковых моделей внешними знаниями",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 48.17,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0648,
+    "context_similarity": 0.6067,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

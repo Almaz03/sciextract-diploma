@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28304v1.pdf",
+    "title": "The Necessity of Setting Temperature in LLM-as-a-Judge",
+    "authors": [
+      "Lujun Li; Lama Sleem; Yangjie Xu; Yewei Song; Aolin Jia; Jerome Francois; Radu State"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Does temperature influence judge performance in LLM-centric evaluation?",
+      "evidence": "This raises a critical research question: does temperature influence judge performance in LLM-centric evaluation?",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The extent to which different LLM-as-a-judge configurations are affected represents a still underexplored avenue for industrial scenarios.",
+      "evidence": "Moreover, the extent to which different LLMas-a-judge configurations are affected represents a still underexplored avenue for industrial scenarios.",
+      "section": "Research Question",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is little causal evidence showing whether temperature consistently affects judging decisions, agreement with human annotations, and evaluation stability.",
+      "evidence": "In particular, across different judge setups, prompting strategies, and evaluation models, there is little causal evidence showing whether temperature consistently affects judging decisions, agreement with human annotations, and evaluation stability.",
+      "section": "Research Question",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Although the role of temperature control in the diversity of generation has been extensively investigated, its underlying mechanisms on the 'judging behavior' remain underexplored through a systematic analysis.",
+      "evidence": "Furthermore, aggregate data and case studies uncover benefits of high temperatures, which to some extent expand the depth and breadth of the model’s reasoning as a judge and alter its judging persona. Contrary to assumptions of mere hallucination without logic, high-temperature models do engage in logical thinking but frequently deviate from user instructions, substantially elevating parse errors and thereby degrading performance.",
+      "section": "Research Question",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Even low-temperature settings reveal occasional instruction non-compliance, challenging the notion that “low temperature is invariably optimal for judging.”",
+      "evidence": "Notably, even low-temperature settings reveal occasional instruction non-compliance, challenging the notion that “low temperature is invariably optimal for judging.”",
+      "section": "Research Question",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "We do not further investigate temperature effects on various judge biases, which represents a critically important research direction.",
+      "evidence": "We do not further investigate temperature effects on various judge biases, which represents a critically important research direction.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Due to their opaque operational mechanisms, we exclude closed-source models such as GPT from our test subjects—an avenue warranting future investigation.",
+      "evidence": "Additionally, due to their opaque operational mechanisms, we exclude closed-source models such as GPT from our test subjects—an avenue warranting future investigation.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 100.38,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0067,
+    "context_similarity": 0.9538,
+    "avg_confidence": 0.6857,
+    "problem_count": 7
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02194v1.pdf",
+    "title": "Neuro-RIT: Neuron-Guided Instruction Tuning for Robust Retrieval-Augmented Language Model",
+    "authors": [
+      "Jaemin Kim; Jae O Lee; Sumyeong Ahn; Seo Yeon Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "RALMs remain vulnerable to performance degradation when presented with irrelevant or noisy retrieved contexts.",
+      "evidence": "However, existing approaches to enhance robustness typically operate via coarse-grained parameter updates at the layer or module level, often overlooking the inherent neuron-level sparsity of Large Language Models (LLMs).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing robustness-enhancing methods may inadvertently affect unrelated parameters, which is suboptimal for enhancing the robustness of RALM.",
+      "evidence": "Consequently, these methods might inadvertently affect unrelated parameters, which is suboptimal for enhancing the robustness of RALM.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Neuro-RIT aims to address the limitation of existing robustness-enhancing methods by leveraging neuron-level sparsity.",
+      "evidence": "To address this limitation, we propose Neuro-RIT (Neuron-guided Robust Instruction Tuning), a novel framework that marks a paradigm shift from coarse-grained layer adaptation to precision-driven neuron alignment to enhance the robustness of RALM, where we explicitly disentangle the neural mechanisms responsible for processing relevant versus irrelevant contexts.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Neuro-RIT aims to provide dual capability for noise robustness: direct noise suppression and evidence distillation.",
+      "evidence": "Neuro-RIT equips RALMs with the dual capability of effectively suppressing irrelevant contexts while actively leveraging relevant evidence.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Neuro-RIT aims to improve the robustness of LLMs in knowledge-intensive tasks.",
+      "evidence": "Our contribution is summarized as follows: We propose Neuro-RIT, a novel framework that marks a paradigm shift from coarse-grained layer adaptation to precision-driven neuron alignment to enhance the robustness of RALM, where we explicitly disentangle the neural mechanisms responsible for processing relevant versus irrelevant contexts.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Neuro-RIT aims to mitigate the impact of retrieval noise without compromising generative capability.",
+      "evidence": "We validate Neuro-RIT through extensive experiments on both in-domain and out-of-domain datasets and demonstrate that Neuro-RIT consistently outperforms strong baselines in knowledge-intensive QA tasks, proving its efficacy in mitigating the impact of retrieval noise without compromising generative capability.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 46.44,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.039,
+    "context_similarity": 0.7566,
+    "avg_confidence": 0.7667,
+    "problem_count": 6
+  }
+}

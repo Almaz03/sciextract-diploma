@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29541v1.pdf",
+    "title": "Can LLM Agents Identify Spoken Dialects like a Linguist?",
+    "authors": [
+      "Tobias Bystrich; Lukas Hamm; Maria Hassan; Lea Fischbach; Lucie Flek; Akbar Karimi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Exploring the performance of Large Language Models (LLMs) in low-resource, linguistically grounded tasks, specifically spoken dialect identification, which remains underexplored.",
+      "evidence": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexored.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Investigating whether LLMs and LLM agents can use phonetic patterns to infer dialect identity and comparing this capability to that of human linguists.",
+      "evidence": "Specifically, we ask: Can LLMs and LLM agents use phonetic patterns to infer dialect identity, and how does this capability compare to that of human linguists?",
+      "section": "1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Determining the extent to which an agentic LLM system, when provided with linguistic information (like phonetic transcriptions), can improve dialect classification.",
+      "evidence": "We implemented an LLM agent to see if it can utilize linguist information about dialects as context to classify dialects (of Swiss German) given phonetic transcriptions and translation into the literary language (Standard German).",
+      "section": "2",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 91.23,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2015,
+    "context_similarity": 0.8787,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

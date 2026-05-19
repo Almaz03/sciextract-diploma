@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem revolves around the methods and challenges involved in text analysis, particularly the preprocessing steps required to handle unstructured text data. This includes the use of natural language processing techniques and the extraction of metadata to transform text into a usable format for analysis.",
+      "evidence": "The document discusses how text analysis requires preprocessing steps like NLP and metadata extraction, making it more complex than data analysis.",
+      "section": "Primary",
+      "type": "primary|secondary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The secondary research problem focuses on comparing text analysis with data analysis, highlighting the differences in their approaches due to the nature of their respective data types.",
+      "evidence": "The document highlights that while data analysis deals with structured datasets, text analysis deals with unstructured text data, requiring different methods.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The secondary research problem involves the preprocessing steps necessary for text analysis, such as organizing data into metadata and converting it into a machine-readable format using NLP techniques.",
+      "evidence": "The document mentions that preprocessing steps include organizing data into metadata and converting it into a machine-readable format using NLP techniques.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 178.15,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1752,
+    "context_similarity": 0.7399,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

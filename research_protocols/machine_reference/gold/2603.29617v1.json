@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие прямых нейронных доказательств психологической реальности конструкций как единиц обработки языка в рамках Грамматики конструкций",
+      "evidence": "Unlike traditional syntactic theories, CxG posits that constructions themselves — not only lexemes — are psychologically real units of processing. Direct neural evidence for this claim remains scarce.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Неизвестность того, отражает ли нейронная активность человека вычислительные репрезентации ASC, обнаруженные в искусственных языковых моделях",
+      "evidence": "What remains unclear is whether human neural activity mirrors these computational representations. If both artificial and biological neural systems converge on similarly differentiated representations of ASCs, this would provide strong evidence for the cognitive reality of constructions and for shared algorithmic principles underlying language processing in brains and machines.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Недостаточная изученность нейронных репрезентаций конструкций аргументной структуры (ASC) в мозге человека при естественном слуховом восприятии предложений",
+      "evidence": "However, despite extensive work on morphosyntax, agreement, and phrase structure, surprisingly little is known about the neural representation of constructions as theorized in Construction Grammar.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Проверка предсказаний вычислительных моделей о времени и механизмах возникновения репрезентаций конструкций в нейронной активности человека",
+      "evidence": "Recent computational work has demonstrated that artificial neural language models develop internally differentiated representations of Argument Structure Constructions (ASCs) during predictive learning, even in the absence of explicit syntactic supervision [...] These findings generate specific predictions for human language processing. If construction-level representations reflect general computational principles rather than architecture-specific mechanisms, comparable patterns should be observable in human neural activity during incremental sentence comprehension.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Определение временно́го локуса дифференциации конструкций в нейронной активности: на каком этапе обработки предложения возникают конструкционно-специфические нейронные сигнатуры",
+      "evidence": "A first prediction concerns the temporal locus of constructional differentiation. In both the recurrent and transformer-based models, construction-specific representations emerged only after sufficient argument structure information had accumulated to determine the underlying event structure of the sentence. Early elements such as subjects or determiners carried little construction-specific information, whereas later elements—particularly those associated with the object or completion of argument structure—showed the strongest differentiation.",
+      "section": "Discussion — Model-Derived Predictions and Neural Confirmation",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Соответствие структуры внутреннего сходства между конструкциями в ЭЭГ-данных и в вычислительных моделях",
+      "evidence": "A second prediction concerns the internal similarity structure among constructions. Computational analyses revealed that ASC representations are not uniformly separated but instead organized according to graded similarities reflecting shared structural and semantic properties. Some construction pairs formed clearly distinct clusters, whereas others remained partially overlapping. The EEG results exhibit the same qualitative structure: ditransitive and resultative constructions showed robust separability, whereas caused-motion and resultative constructions exhibited substantial overlap.",
+      "section": "Discussion — Model-Derived Predictions and Neural Confirmation",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Выявление частотно-диапазонных характеристик нейронных эффектов, связанных с обработкой ASC, и их соответствие уровням интегративной обработки",
+      "evidence": "A third point of convergence concerns the level of processing at which constructional distinctions become neurally expressed. In computational models, construction-specific information emerges in intermediate and late representational stages associated with contextual integration and abstraction. In the EEG data, construction differences were most prominent in lower-frequency oscillatory activity, particularly in the alpha band, which has repeatedly been associated with integrative and unification processes in language comprehension.",
+      "section": "Discussion — Model-Derived Predictions and Neural Confirmation",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Исключение влияния лексических конфаундов (утечки глаголов) на результаты декодирования конструкций в ЭЭГ",
+      "evidence": "To exclude the possibility that decoding performance was driven by lexical overlap rather than construction-level information, we performed an additional control analysis addressing potential verb leakage between training and test data. Inspection of the stimulus set revealed that several verbs occurred across multiple sentences and constructions, raising the possibility that classifiers could exploit verb-specific cues rather than constructional structure.",
+      "section": "Results — Control analysis: verb leakage",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Индивидуальная вариативность нейрокогнитивных механизмов обработки конструкций и вопрос об универсальности инвентаря конструкций у носителей языка",
+      "evidence": "This raises a broader theoretical question discussed in Construction Grammar: Do all native speakers share the same inventory of constructions, or are there idiosyncratic, experience-based variants? Our data support the latter possibility. While all participants showed construction sensitivity at the group level [...] the precise channels, frequency ranges, and feature types that distinguished constructions differed across individuals.",
+      "section": "Discussion — Individual Differences and Cognitive Variability",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Вопрос о том, являются ли найденные конвергентные репрезентации отражением универсального «платонического репрезентационального пространства», к которому сходятся как биологические, так и искусственные обучающиеся системы",
+      "evidence": "More broadly, this convergence suggests that learning systems operating under similar computational constraints may converge toward common regions of representational space that function as attractors for useful and stable abstractions. Such convergence has been interpreted as consistent with the idea of Platonic representational regularities, in which certain cognitive structures are discoverable rather than arbitrarily constructed.",
+      "section": "Conclusion and Outlook",
+      "type": "secondary",
+      "confidence": 0.89
+    },
+    {
+      "problem": "Методологическая проблема вариабельности длины стимулов при записи ЭЭГ в экспериментах с естественным языком",
+      "evidence": "A challenge in natural-language EEG experiments is that words within the same syntactic category vary in duration, complicating comparisons of signals of different lengths. As shown in Figure 1, our stimuli exhibit such length variation. For ERP analyses, we aligned epochs to the maximum duration, whereas for statistical analyses, we used extracted features, which are independent of signal length.",
+      "section": "Methods — Stimulation protocol and EEG recording",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Ограниченность статистической мощности исследования из-за малого числа участников и малого числа проб на тип конструкции",
+      "evidence": "Second, the dataset was small both in terms of the number of participants and the number of trials per construction type. Such constraints can increase the influence of individual differences and may reduce statistical power, potentially obscuring more subtle construction-specific effects.",
+      "section": "Discussion — Limitations",
+      "type": "secondary",
+      "confidence": 0.93
+    }
+  ],
+  "paper": "2603.29617v1",
+  "title": "Convergent Representations of Linguistic Constructions in Human and Artificial Neural Systems",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 737.03,
+  "timestamp": "2026-04-12T01:33:46",
+  "authors": "Pegah Ramezani, Thomas Kinfe, Andreas Maier, Achim Schilling, Patrick Krauss"
+}

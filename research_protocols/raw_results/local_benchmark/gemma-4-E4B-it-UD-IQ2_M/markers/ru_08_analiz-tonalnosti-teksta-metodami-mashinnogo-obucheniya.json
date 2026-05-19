@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya.pdf",
+    "title": "Самигулин Т.Р., Джурабаев А.Э.У. Анализ тональности текста методами",
+    "authors": [
+      "Светлана"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing dictionary-based approaches for sentiment analysis suffer from significant limitations, specifically the complexity of preparing dictionaries (requiring deep knowledge of the domain) and poor scalability across different domains.",
+      "evidence": "Основной недостаток данного подхода в большой сложности подготовки словарей, надо хорошо знать предметную область, для которой составляется словарь. Второй недостаток — это плохая масштабируемость, нельзя использовать один и тот же словарь для разных предметных областей. Одинаковые термины в различных областях могут вносить разный вес в степень эмоциональной окраски [2].",
+      "section": "Analysis of Text Tone (Sentiment Analysis)",
+      "type": "primary",
+      "marker": "недостаток",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 62.55,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2308,
+    "context_similarity": 0.2109,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

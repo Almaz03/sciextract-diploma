@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29765v1.pdf",
+    "title": "Training-Free Dynamic Upcycling of Expert Language Models",
+    "authors": [
+      "Eros Fanì; Oğuzhan Ersoy"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The difficulty of training a single expert model that effectively generalizes across multiple domains, due to optimization difficulties, prohibitive computational costs, or privacy challenges associated with large, multi-domain datasets.",
+      "evidence": "In principle, training a single expert model that effectively generalizes across multiple domains would be desirable; however, in practice, this can be challenging due to optimization difficulties... or because of the prohibitive computational cost... and the communication costs or potential privacy challenges associated with aggregating large, multi-domain datasets.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Naïve aggregation of specialized experts leads to destructive interference, causing merged models to be suboptimal or detrimental across all tasks.",
+      "evidence": "However, naïve aggregation can lead to destructive interference (Yadav et al., 2023), as experts trained on different domains may correspond to distinct loss landscapes; consequently, their parameters may be optimized for incompatible objectives, resulting in merged models that are suboptimal or detrimental across all tasks.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing MoE architectures (like BTX) require finetuning the router, which is often unfeasible due to privacy concerns (aggregating domain data) or computational costs.",
+      "evidence": "After constructing the combined MoE model, BTX requires finetuning it to calibrate the randomly initialized router. This could constitute a limitation in certain settings where such finetuning is unfeasible, for instance, because it requires to aggregate domain data into a single centralized node to train the final MoE model, which could raise concerns about privacy, or simply because of computational costs.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need for a method to aggregate existing dense experts into a unified MoE model without requiring further training, while addressing computational cost and domain data privacy.",
+      "evidence": "To address issues about additional computational cost and domain data privacy, we propose Dynamic Upcycling MoE (DUME). Similar to BTX, DUME combines multiple dense experts into a single MoE architecture; however, it differs fundamentally in how the routing mechanism is initialized. Specifically, inspired by the applications of ridge regression in the horizontal federated learning (Afonin and Karimireddy, 2021; Fanì et al., 2025, 2024, 2023) and vertical federated learning (Cai et al., 2022; Huang et al., 2022) literature, DUME initializes the gating networks of the MoE blocks using the closed-form solution of the ridge regression problem (Stigler, 1981).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 128.0,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1144,
+    "context_similarity": 0.8389,
+    "avg_confidence": 0.8125,
+    "problem_count": 4
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29407v1.pdf",
+    "title": "Hybrid Quantum-Classical Spatiotemporal Forecasting for 3D Cloud Fields",
+    "authors": [
+      "Fu Wang; Qifeng Lu; Xinyu Long; Meng Zhang; Xiaofei Yang; Weijia Cao; Xiaowen Chu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To overcome the inherent limitations of classical spatiotemporal models, the primary challenge is to accurately forecast 3D cloud fields, which involve complex, multiscale interactions, nonlocal dependencies, and cross-layer dynamics.",
+      "evidence": "cloud evolution involves cross-layer interactions, nonlocal dependencies, and multiscale spatiotemporal dynamics. Existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "section": "forecasting of three-dimensional (3D) cloud fields is important for atmospheric analysis and short-range numerical weather prediction, yet it remains challenging because cloud evolution involves cross-layer interactions, nonlocal dependencies, and multiscale spatiotemporal dynamics.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To capture long-range dependencies across distant cloud regions and vertical layers, the model must address the locality-biased representations inherent in classical models.",
+      "evidence": "most of them are dominated by local receptive fields or locality-constrained attention mechanisms, which makes it difficult to capture long-range dependencies across distant cloud regions and vertical layers.",
+      "section": "Deep spatiotemporal forecasting models, including recurrent, convolutional, and attention-based architectures, have shown strong capability in video prediction and environmental forecasting. However, when applied to 3D cloud fields, these models face two limitations. First, most of them are dominated by local receptive fields or locality-constrained attention mechanisms, which makes it difficult to capture long-range dependencies across distant cloud regions and vertical layers.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To model the complex, coupled nonlinear interactions, the model needs a mechanism to integrate measurement-derived quantum features with classical recurrent memory to better capture cross-layer and multiscale cloud evolution.",
+      "evidence": "Second, multiscale cloud dynamics involve highly coupled nonlinear interactions, which are not always well preserved by purely classical latent representations. ... We design a dynamic fusion temporal unit that integrates measurement-derived quantum features with classical recurrent memory, enabling the model to better capture cross-layer and multiscale cloud evolution.",
+      "section": "Second, multiscale cloud dynamics involve highly coupled nonlinear interactions, which are not always well preserved by purely classical latent representations. ... We design a dynamic fusion temporal unit that integrates measurement-derived quantum features with classical recurrent memory, enabling the model to better capture cross-layer and multiscale cloud evolution.",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 150.79,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1322,
+    "context_similarity": 0.81,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

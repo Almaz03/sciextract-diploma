@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Деградация качества перевода длинных предложений в стандартных моделях seq2seq, особенно для входных последовательностей, длина которых превышает пороговое значение обучающих данных",
+      "evidence": "We show that the translation quality of conventional S2S models (including the Transformer) starts to drop rapidly as inputs get longer beyond the threshold which they are trained with, and standard test sets are not enough to capture this phenomenon because they contain only a limited amount of long inputs.",
+      "section": "Introduction / Contributions",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Неспособность стандартных тестовых наборов данных выявить проблему перевода длинных предложений из-за недостаточного представления таких предложений",
+      "evidence": "This problem has been largely overlooked because the test data in the standard setting does not contain enough amounts of such long sentences to capture it.",
+      "section": "Conclusions and Future Work",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Систематическое исключение длинных предложений из обучающих данных NMT снижает способность моделей к обобщению на длинные входные последовательности",
+      "evidence": "It is a standard practice in NMT training to exclude long sentences from the training data since the era when statistical approaches were the mainstream. This strategy is also adopted in NMT training, mainly for computational efficiency. While such technique is prevalent, its implication for translation of long sentences has been largely overlooked.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Ограниченность RNN-декодеров при обработке длинных зависимостей: хранение всей истории в фиксированном множестве скрытых состояний",
+      "evidence": "These can cause trouble in translation of long sentences, because the former must store all the history in a fixed-sized set of hidden states and the latter relies on positional embeddings that might be unseen during training.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Ограниченность Transformer-модели при переводе длинных предложений из-за позиционных эмбеддингов, не встречавшихся во время обучения",
+      "evidence": "the latter relies on positional embeddings that might be unseen during training.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие явного использования синтаксической информации целевого языка в стандартных seq2seq моделях, что ограничивает их способность к моделированию синтаксических явлений, включая дальние зависимости",
+      "evidence": "While some studies suggest that NMT encoders can capture source syntax implicitly (Shi et al., 2016; Marečk and Rosa, 2018), S2S models do not use such information explicitly... a decoder with target syntax is more important and beneficial to deal with syntactic phenomena such as long-distance dependencies and to encourage syntactically plausible outputs.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существующие модели с синтаксическими декодерами используют отдельные RNN для структуры дерева и последовательности слов, что ограничивает поток информации между синтаксическими структурами и словами",
+      "evidence": "Unlike models with syntactic decoders that have separate RNNs for tree structure and word sequence, our decoder have one stacked LSTM. This may enable better information flow between syntactic structures and word sequences compared to models that have separate networks for them.",
+      "section": "Proposed Method / Difference with Related Models",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Неспособность существующих tree-based декодеров (Wang et al., 2018) генерировать древовидные структуры, требующие правил вывода, не встречавшихся в обучающих данных",
+      "evidence": "Wang et al. (2018)'s rule-RNN outputs production rules and it cannot generate tree structures that require rules unseen in the training data, whereas our model can generate any projective trees.",
+      "section": "Proposed Method / Difference with Related Models",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Неясность относительно того, какой компонент Transformer (энкодер или декодер) несёт ответственность за ухудшение качества перевода длинных предложений",
+      "evidence": "It remains unclear from the result whether the performance drop of the Transformer can be attributed to either of its encoder or decoder, or both are responsible for it.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие механизма явной операции композиции в top-down декодере для моделирования дальних зависимостей, известной как ключевой фактор в языковом моделировании",
+      "evidence": "it is reported that an explicit composition operation is crucial to model long-distance dependencies in the field of language modeling (Dyer et al., 2016; Kuncoro et al., 2018). It would be interesting to introduce the notion of composition to our top-down decoder.",
+      "section": "Conclusions and Future Work",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Зависимость предложенной модели от типа представления зависимостей и качества автоматического синтаксического разбора остаётся неисследованной",
+      "evidence": "though we use the Stanford dependency converted from automatic parses obtained with the Berkeley parser in this paper, there are many other dependency representations and available parsers. It would be interesting to examine to what extent our model depends on the type of dependency representations or the accuracy of automatic parses.",
+      "section": "Conclusions and Future Work",
+      "type": "secondary",
+      "confidence": 0.87
+    },
+    {
+      "problem": "Отсутствие skip-connections в текущей архитектуре top-down декодера для отражения частичных древовидных структур, что потенциально ограничивает способность к обобщению",
+      "evidence": "while our model maintains a stack of action sequences and is informed by action embeddings, its inputs and outputs are largely sequential. Introducing some kind of skip connections to reflect partial tree structures may lead to further improvements in its generalization capability.",
+      "section": "Conclusions and Future Work",
+      "type": "secondary",
+      "confidence": 0.86
+    }
+  ],
+  "paper": "2603.27938v1",
+  "title": "Top-down string-to-dependency Neural Machine Translation",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 77.43,
+  "timestamp": "2026-04-12T01:22:21",
+  "authors": "Shuhei Kondo, Katsuhito Sudoh, Yuji Matsumoto"
+}

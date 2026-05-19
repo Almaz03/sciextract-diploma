@@ -1,0 +1,55 @@
+{
+  "paper_id": "ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey",
+  "language": "ru",
+  "title": "Генерация текста с помощью нейронных сетей",
+  "authors": "Митина О.А., Жаров В.В.",
+  "source": "КиберЛенинка",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "генерация осмысленного текста на основе корпуса остаётся нетривиальной задачей.",
+      "problem_type": "data_gap",
+      "evidence": "Проблема генерации текста является актуальной, поскольку языковые модели нейронных сетей входят в нашу жизнь очень активно. Это и поисковики, отвечающие на запросы пользователей, и автоматическое перефразирование текста в помощь копирайтерам.",
+      "section": "Аннотация",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "естественный язык не задаёт строго детерминированный алгоритм анализа.",
+      "problem_type": "domain_gap",
+      "evidence": "Отличие естественного языка от формального (формулы, язык программирования и т.д.) заключается в том, что ошибки не сильно влияют на понимание. Поэтому строго детерминированный процесс анализа текста машинными алгоритмами отсутствует.",
+      "section": "Введение",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "neural text generation изучена недостаточно по сравнению с другими методами.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "Это перспективное направление является самым малоизученным во всей линейке инструментов генерации текста.",
+      "section": "Аннотация",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

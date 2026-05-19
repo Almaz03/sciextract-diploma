@@ -1,0 +1,136 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие высококачественных специализированных датасетов для диагностики заболеваний селезёнки и желудка в рамках интегративной китайской и западной медицины (ИКЗМ)",
+      "evidence": "high-quality diagnostic ICWM datasets for spleen-stomach disorders are scarce.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие моделей, способных эффективно интегрировать логику дифференциации синдромов ТКМ с логикой диагностики заболеваний западной медицины",
+      "evidence": "the absence of models capable of effectively integrating the reasoning logic of traditional Chinese medicine (TCM) syndrome differentiation with that of Western medical (WM) disease diagnosis",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие стандартизированного бенчмарка для оценки моделей в задаче ИКЗМ-диагностики заболеваний селезёнки и желудка",
+      "evidence": "a systematic evaluation framework for ICWM-based spleen-stomach disorder diagnosis has not yet been established.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Терминологическое несоответствие между системами ТКМ и западной медицины: отсутствие единого стандарта сопоставления синдромов ТКМ с заболеваниями западной медицины",
+      "evidence": "significant disparities exist between the terminological systems of TCM and WM, with no unified standard for mapping TCM syndromes to WM diseases—hindering the mutual integration and coordinated utilization of TCM syndrome differentiation logic and WM examination indicators.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Существующие датасеты используют упрощённую парадигму «вход–выход» без явной аннотации клинического процесса рассуждений экспертов",
+      "evidence": "existing datasets predominantly follow a simplistic input-output mapping paradigm (e.g., symptoms to syndromes), lacking explicit annotation of expert clinical reasoning processes.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Нехватка крупномасштабных стандартизированных многоходовых датасетов проактивной консультации, специализированных для заболеваний селезёнки и желудка",
+      "evidence": "most available data are dominated by single-turn question-and-answer exchanges, with few large-scale, standardized multi-turn proactive consultation datasets specialized for spleen-stomach disorders.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существующие медицинские LLM используют статическую парадигму «вопрос–ответ» и не обладают стратегическими проактивными способностями к уточняющим вопросам в процессе клинической консультации",
+      "evidence": "most models adopt a static question-answering paradigm and lack strategic, proactive follow-up inquiry capabilities essential for clinical consultation tasks. Existing active inquiry methods are primarily designed for WM scenarios.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Стратегии опроса LLM в многоходовых консультациях расходятся и трудно сходятся, что приводит к низкому охвату критически важных симптомов и низкой эффективности консультации",
+      "evidence": "inquiry approaches relying solely on LLMs exhibit dispersed, hard-to-converge strategies due to the models' inherent generative nature, resulting in low coverage of clinically critical symptoms and poor consultation efficiency.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Обучение только на основе SFT не кодирует предпочтения экспертов и не обеспечивает нюансированных клинических суждений, необходимых для принятия решений в реальных условиях",
+      "evidence": "current medical LLM development relies mainly on supervised fine-tuning (SFT). While SFT allows models to follow task-specific instructions, it only captures surface-level patterns without encoding expert preferences. Thus, SFT-only models often lack the nuanced clinical judgment needed for real-world decision-making.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Большинство существующих медицинских LLM не имеют явных ограничений рассуждений для ИКЗМ-диагностики и не воплощают интегрированную клиническую логику дифференциации синдромов ТКМ совместно с обследованиями западной медицины",
+      "evidence": "most models lack explicit reasoning constraints for ICWM diagnosis, failing to embody the integrated clinical logic of TCM syndrome differentiation combined with WM examinations.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Существующие системы оценки сфокусированы на общих медицинских задачах и единственной медицинской системе (чистая ТКМ или чистая западная медицина), не адаптированы к ИКЗМ-диагностике конкретных заболеваний",
+      "evidence": "most current evaluations focus on general medical tasks and single medical systems (pure TCM or pure WM), failing to adapt to the disease-specific ICWM diagnosis.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существующие механизмы оценки ориентированы только на результат и игнорируют интерпретируемость рассуждений дифференциации синдромов ТКМ, что затрудняет оценку клинической применимости модели",
+      "evidence": "evaluation mechanisms are predominantly result-oriented, focusing solely on accuracy metrics and neglecting key dimensions like the interpretability of TCM syndrome differentiation reasoning. This makes it difficult to comprehensively assess a model's clinical practicality.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Неполное раскрытие данных в ряде существующих бенчмарков ставит под угрозу воспроизводимость и сопоставимость результатов оценки",
+      "evidence": "some existing benchmarks suffer from incomplete data disclosure, compromising the reproducibility and comparability of evaluation results.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Субъективизм и непоследовательность ТКМ-диагностики вследствие зависимости от личного опыта врача",
+      "evidence": "TCM adopts a holistic framework and prioritizes syndrome differentiation-based treatment, yet its heavy reliance on physicians' personal experience can introduce subjective bias, resulting in inconsistent diagnostic conclusions and therapeutic strategies for identical clinical presentations across different practitioners.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Западная медицина недостаточно адаптирована к индивидуальной гетерогенности и динамике прогрессирования болезни, особенно при функциональных расстройствах без выраженных органических поражений",
+      "evidence": "Western medicine (WM) excels in objective diagnosis by precisely identifying structural lesions via endoscopy and histopathology to enable targeted interventions. However, it is less adaptable to individual heterogeneity and dynamic disease progression, and often overlooks systemic functional abnormalities—especially for functional disorders lacking distinct organic lesions.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Существующие методы компьютерной диагностики (CAD) обладают ограниченной репрезентативной ёмкостью и недостаточной глубиной рассуждений для сложного клинического мышления при ИКЗМ-диагностике",
+      "evidence": "Despite these progresses, existing methods suffer from limited representational capacity and insufficient reasoning depth, making them inadequate for the complex clinical reasoning required in ICWM diagnosis of spleen-stomach disorders.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Специфическое доменное обучение через SFT может частично перезаписывать общие паттерны взаимодействия, лежащие в основе плавного многоходового диалога (trade-off между специализацией и разговорной беглостью)",
+      "evidence": "This implies that domain-specific instruction fine-tuning may partially overwrite the general interaction patterns underlying fluent multi-turn dialogue, a typical trade-off when adapting general LLMs to domain-specific tasks via SFT.",
+      "section": "Experiments",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Текущая модель основана исключительно на текстовом вводе и не интегрирует мультимодальные данные, ценные для ИКЗМ-диагностики; вычислительные накладные расходы и совместимость с больничными информационными системами создают проблемы практического внедрения",
+      "evidence": "SSDF-Core currently relies solely on text input and does not incorporate multimodal data that are valuable in ICWM diagnosis. In practical deployment, its computational overhead and interoperability with hospital information systems pose implementation challenges.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "confidence": 0.91
+    }
+  ],
+  "paper": "2603.28191v1",
+  "title": "DongYuan: An LLM-Based Framework for Integrative Chinese and Western Medicine Spleen-Stomach Disorders Diagnosis",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 131.55,
+  "timestamp": "2026-04-12T01:23:16",
+  "authors": "Hua Li, Yingying Li, Xiaobin Feng, Xinyi Fu, Lifeng Dong, Qingfeng Yang, Yanzhe Chen, Xiaoju Feng, Zhidong Cao, Jianbin Guo, Yanru Du"
+}

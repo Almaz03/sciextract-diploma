@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The core challenge is the marginalization of minority voices and the difficulty of capturing diverse perspectives in NLP datasets.",
+      "evidence": "Such responses allow us to shed light on minority voices, which are frequently marginalized or obscured by dominant perspectives.",
+      "section": "Subjective judgments are part of several NLP datasets...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "For certain tasks, the 'truth' is not universally agreed upon, leading to challenges in determining a single factual or correct response.",
+      "evidence": "There is no universally agreed notion of offensiveness or hate speech (Vidgen et al., 2019; Fortuna et al., 2020; Leonardelli et al., 2021; Khurana et al., 2022).",
+      "section": "Consider, for example, the task of determining whether an online comment is offensive.",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Current evaluation practices and existing metrics often fail to adequately address or capture the full range of human disagreement and subjectivity.",
+      "evidence": "We discuss existing metrics and analyze how current evaluation practices relate to our desiderata in both classification and free-text generation settings.",
+      "section": "We discuss existing metrics and analyze how current evaluation practices relate to our desiderata...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 98.45,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1802,
+    "context_similarity": 0.6481,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

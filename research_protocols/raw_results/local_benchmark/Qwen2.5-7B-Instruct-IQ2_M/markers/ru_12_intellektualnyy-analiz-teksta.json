@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Неясно, как интегрировать методы анализа текста с классическими методами анализа данных для получения более полных и точных результатов.",
+      "evidence": "Неясно, как интегрировать методы анализа текста с классическими методами анализа данных для получения более полных и точных результатов.",
+      "section": "Необходимость исследования основ и методов интеллектуального анализа текста",
+      "type": "primary",
+      "marker": "неясно",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 23.97,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1266,
+    "context_similarity": 1.0,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

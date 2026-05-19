@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29654v1.pdf",
+    "title": "Concept frustration: Aligning human concepts and machine representations",
+    "authors": [
+      "Enrico Parisini; Christopher J. Soelistyo; Ahab Isaac; Alessandro Barp; Christopher R. S. Banerji"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Identifying gaps in the interpretability of concept-based models (CBMs) and proposing a reliable diagnostic method to address these gaps is the central challenge addressed in this paper.",
+      "evidence": "The paper introduces a phenomenon termed concept frustration, which reveals that incomplete concept ontologies in CBMs lead to contradictions between known concepts, necessitating a task-aligned geometry for effective diagnosis. This highlights the gap in current methods that rely on restrictive assumptions.",
+      "section": "The paper addresses the challenge of improving interpretability in CBMs by introducing a new diagnostic framework.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 32.07,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3032,
+    "context_similarity": 0.6158,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

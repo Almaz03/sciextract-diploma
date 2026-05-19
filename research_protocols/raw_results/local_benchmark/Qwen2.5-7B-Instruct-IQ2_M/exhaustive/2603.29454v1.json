@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29454v1.pdf",
+    "title": "Authorship Impersonation via LLM Prompting does not Evade Authorship Verification Methods",
+    "authors": [
+      "Baoyi Zeng; Andrea Nini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "determining whether a text was written by a specific individual is a critical part of forensic linguistics.",
+      "evidence": "whether a questioned text was written by a specific individual, is a critical part of forensic linguistics.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "existing AV systems may be challenged by adversaries using large language models (LLMs) to impersonate authors.",
+      "evidence": "recent advances in large language models (LLMs) raise new challenges, as adversaries may exploit these tools to impersonate another’s writing.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "determining whether LLM-generated impersonations can evade existing forensic AV systems.",
+      "evidence": "This study investigates whether prompted LLMs can generate convincing authorial impersonations and whether such outputs can evade existing forensic AV systems.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "determining the robustness of AV systems against entry-level impersonation attempts across multiple genres.",
+      "evidence": "Overall, these findings indicate that, despite the accessibility of LLMs, current AV systems remain robust against entry-level impersonation attempts across multiple genres.",
+      "section": "Results",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "determining the counter-intuitive resilience of AV systems to LLM-generated texts.",
+      "evidence": "Furthermore, we demonstrate that this counter-intuitive resilience stems, at least in part, from the higher lexical diversity and entropy inherent in LLM-generated texts.",
+      "section": "Results",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "determining the limitations of AV systems in detecting impersonations without human judgment.",
+      "evidence": "Second, our evaluation framework did not incorporate human judgment. While AV algorithms reliably rejected most LLM-generated impersonations, some passages may still appear convincing to human readers.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.7
+    },
+    {
+      "problem": "determining the relevance of human susceptibility to impersonations in forensic contexts.",
+      "evidence": "In forensic contexts, this human susceptibility is highly relevant: impersonated messages may deceive family members, colleagues, or investigators, even if algorithms can successfully detect them.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 41.51,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0427,
+    "context_similarity": 0.8367,
+    "avg_confidence": 0.7214,
+    "problem_count": 7
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_15_sistema-izvlecheniya-upominaniy-simptomov-iz-tekstov-na-este.pdf",
+    "title": "Система извлечения упоминаний симптомов из текстов на естественном языке с помощью нейронных сетей",
+    "authors": [
+      "Ю. П. Сердюк; Н. А. Власова; С. Р. Момот"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is to develop a system for extracting mentions of symptoms from natural language medical texts, including normalization and identification of symptoms within groups.",
+      "evidence": "Система осуществляет нахождение симптомов в тексте, их нормализацию (приведение к стандартной форме) и отождествление — отнесение найденного симптома к группе однотипных симптомов.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is to implement a two-stage annotation scheme for symptoms, distinguishing between extracting symptom mentions (continuous text) and extracting symptom names with their values.",
+      "evidence": "В первом случае под упоминанием симптома понимается некоторая непрерывная (без разрывов и пропусков) часть текста... Во втором случае требуется применение «двумерного» аннотирования— разметки по отдельности названий симптомов и их значений вместе с установлением отношений между ними.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Another secondary problem involves developing a method for normalizing symptoms to a standard form, addressing the limitations of rule-based approaches and exploring neural network solutions.",
+      "evidence": "После извлечения выражения, являющегося упоминанием симптома, оно приводится в нормальную форму... Данный подход обладает тем недостатком, что для качественного выполнения нормализации требуется очень большое количество правил...",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 77.48,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0477,
+    "context_similarity": 0.1429,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

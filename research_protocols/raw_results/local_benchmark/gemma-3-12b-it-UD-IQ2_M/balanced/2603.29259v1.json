@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29259v1.pdf",
+    "title": "Aligning Multimodal Sequential Recommendations via Robust Direct Preference Optimization with Sparse MoE",
+    "authors": [
+      "Hejin Huang; Jusheng Zhang; Kaitong Cai; Jian Wang; Rong Pan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is how to effectively adapt Direct Preference Optimization (DPO) to multimodal sequential recommendation systems, addressing the challenge of 'false negatives' where unobserved items are treated as negatives, leading to erroneous preference gradients and performance degradation.",
+      "evidence": "A naïve transfer, however, breaks in recommender systems due to a domain-specific challenge: the false negative dilemma...",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A secondary problem is identifying the optimal negative selection strategy for DPO in MSR, specifically investigating the impact of random negatives, argmax hard negatives, and stochastic sampling from a top-K candidate pool.",
+      "evidence": "Our central finding is that the effectiveness of DPO in recommendation hinges critically on the negative selection strategy.",
+      "section": "2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Another secondary problem is developing a robust framework (RoDPO) that incorporates Stochastic Top-K Negative Sampling and optionally a Sparse Mixture-of-Experts encoder to address the false negative dilemma and improve performance in MSR.",
+      "evidence": "Based on this finding, we propose RoDPO (Robust Direct Preference Optimization), a framework tailored for multimodal sequential recommendation.",
+      "section": "2",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 50.49,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0451,
+    "context_similarity": 0.8181,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

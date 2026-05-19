@@ -1,0 +1,228 @@
+{
+  "paper": "2603.29979v1",
+  "title": "Structural Feature Engineering for Generative Engine Optimization: How Content Structure Shapes Citation Behavior",
+  "evaluations": {
+    "gemma-3-12b-it-iq2xs_v2/focused": {
+      "avg_similarity": 0.6855634450912476,
+      "max_similarity": 0.6855634450912476,
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8,
+      "model_count": 1,
+      "gold_count": 12,
+      "per_problem_similarity": [
+        0.6856
+      ]
+    },
+    "gemma-3-12b-it-iq2xs_v2/balanced": {
+      "avg_similarity": 0.6177690625190735,
+      "max_similarity": 0.6690238118171692,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571,
+      "model_count": 3,
+      "gold_count": 12,
+      "per_problem_similarity": [
+        0.669,
+        0.6143,
+        0.57
+      ]
+    },
+    "gemma-3-12b-it-iq2xs_v2/exhaustive": {
+      "avg_similarity": 0.5918666124343872,
+      "max_similarity": 0.6972872614860535,
+      "precision": 0.75,
+      "recall": 0.5833,
+      "f1": 0.6562,
+      "model_count": 4,
+      "gold_count": 12,
+      "per_problem_similarity": [
+        0.5186,
+        0.4842,
+        0.6673,
+        0.6973
+      ]
+    },
+    "gemma-3-12b-it-iq2xs_v2/markers": {
+      "avg_similarity": 0.0,
+      "max_similarity": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "model_count": 0,
+      "gold_count": 12
+    },
+    "gemma-3-12b-it-UD-IQ2_M/focused": {
+      "avg_similarity": 0.5613033175468445,
+      "max_similarity": 0.5613033175468445,
+      "precision": 1.0,
+      "recall": 0.1667,
+      "f1": 0.2857,
+      "model_count": 1,
+      "gold_count": 12,
+      "per_problem_similarity": [
+        0.5613
+      ]
+    },
+    "gemma-3-12b-it-UD-IQ2_M/balanced": {
+      "avg_similarity": 0.5267482995986938,
+      "max_similarity": 0.5267482995986938,
+      "precision": 1.0,
+      "recall": 0.0833,
+      "f1": 0.1538,
+      "model_count": 1,
+      "gold_count": 12,
+      "per_problem_similarity": [
+        0.5267
+      ]
+    },
+    "gemma-3-12b-it-UD-IQ2_M/exhaustive": {
+      "avg_similarity": 0.0,
+      "max_similarity": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "model_count": 0,
+      "gold_count": 12
+    },
+    "gemma-3-12b-it-UD-IQ2_M/markers": {
+      "avg_similarity": 0.48649054765701294,
+      "max_similarity": 0.48649054765701294,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "model_count": 1,
+      "gold_count": 12,
+      "per_problem_similarity": [
+        0.4865
+      ]
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/focused": {
+      "avg_similarity": 0.0,
+      "max_similarity": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "model_count": 0,
+      "gold_count": 12
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/balanced": {
+      "avg_similarity": 0.6006657481193542,
+      "max_similarity": 0.6006657481193542,
+      "precision": 1.0,
+      "recall": 0.0833,
+      "f1": 0.1538,
+      "model_count": 1,
+      "gold_count": 12,
+      "per_problem_similarity": [
+        0.6007
+      ]
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/exhaustive": {
+      "avg_similarity": 0.6151018142700195,
+      "max_similarity": 0.6151018142700195,
+      "precision": 1.0,
+      "recall": 0.1667,
+      "f1": 0.2857,
+      "model_count": 1,
+      "gold_count": 12,
+      "per_problem_similarity": [
+        0.6151
+      ]
+    },
+    "Qwen2.5-7B-Instruct-IQ2_M/markers": {
+      "avg_similarity": 0.0,
+      "max_similarity": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "model_count": 0,
+      "gold_count": 12
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/focused": {
+      "avg_similarity": 0.5667835474014282,
+      "max_similarity": 0.5667835474014282,
+      "precision": 1.0,
+      "recall": 0.1667,
+      "f1": 0.2857,
+      "model_count": 1,
+      "gold_count": 12,
+      "per_problem_similarity": [
+        0.5668
+      ]
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/balanced": {
+      "avg_similarity": 0.0,
+      "max_similarity": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "model_count": 0,
+      "gold_count": 12
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/exhaustive": {
+      "avg_similarity": 0.5415867567062378,
+      "max_similarity": 0.5777081847190857,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "model_count": 2,
+      "gold_count": 12,
+      "per_problem_similarity": [
+        0.5055,
+        0.5777
+      ]
+    },
+    "DeepSeek-R1-Distill-Qwen-7B-IQ2_M/markers": {
+      "avg_similarity": 0.0,
+      "max_similarity": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "model_count": 0,
+      "gold_count": 12
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/focused": {
+      "avg_similarity": 0.5652523040771484,
+      "max_similarity": 0.5652523040771484,
+      "precision": 1.0,
+      "recall": 0.0833,
+      "f1": 0.1538,
+      "model_count": 1,
+      "gold_count": 12,
+      "per_problem_similarity": [
+        0.5653
+      ]
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/balanced": {
+      "avg_similarity": 0.0,
+      "max_similarity": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "model_count": 0,
+      "gold_count": 12
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/exhaustive": {
+      "avg_similarity": 0.6101176738739014,
+      "max_similarity": 0.6101176738739014,
+      "precision": 1.0,
+      "recall": 0.1667,
+      "f1": 0.2857,
+      "model_count": 1,
+      "gold_count": 12,
+      "per_problem_similarity": [
+        0.6101
+      ]
+    },
+    "gemma-4-E4B-it-UD-IQ2_M/markers": {
+      "avg_similarity": 0.0,
+      "max_similarity": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "model_count": 0,
+      "gold_count": 12
+    }
+  }
+}

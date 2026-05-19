@@ -1,0 +1,108 @@
+{
+  "problems": [
+    {
+      "problem": "Существующие системы оценки медицинских LLM предполагают идеализированные входные данные пациентов, не отражая реальных условий медицинских консультаций",
+      "evidence": "most existing evaluations of medical LLMs emphasize idealized settings - such as well-posed questions or diagnosis-style correctness under clean inputs. This leaves a gap: we have limited visibility into LLMs' performance given imperfect patient inputs that arise in real medical conversations, and whether they are able to respond with the clarification, verification, and de-escalation in such cases.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие стандартизированной таксономии и бенчмарка для оценки поведения LLM в условиях сложного (проблемного) поведения пациентов",
+      "evidence": "We define four clinically grounded categories of such behaviors: information contradiction, factual inaccuracy, self-diagnosis, and care resistance. For each behavior, we specify concrete failure criteria that capture unsafe responses. Building on four existing medical dialogue datasets, we introduce CPB-Bench (Challenging Patient Behaviors Benchmark), a bilingual (English and Chinese) benchmark of 692 multi-turn dialogues annotated with these behaviors.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "LLM-системы не способны корректно обрабатывать противоречивую медицинскую информацию от пациентов — принимают одну из сторон противоречия без его разрешения",
+      "evidence": "Information contradiction leads to problematic responses across models. In these cases, models often proceed by adopting one of the conflicting patient statements without explicitly addressing the inconsistency or initiating clarification.",
+      "section": "Section 5.1 Overall Performance",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "LLM-системы не исправляют медицинские ошибки и дезинформацию, привнесённые пациентами, проявляя склонность к согласию с неверными утверждениями (sycophancy)",
+      "evidence": "In LLM settings, this challenge is further compounded by sycophantic tendencies, where models may align with incorrect claims. [...] Fewer failures are observed for factual inaccuracy, self-diagnosis, and care resistance but exhibit similar qualitative patterns across models. These typically involve aligning with patient-proposed diagnoses without verification, such as accepting incorrect patient claims.",
+      "section": "Section 3.1 / Section 5.1",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "LLM-системы не способны восстанавливаться после первоначальных ошибок в многоходовых диалогах — сбои в первом ответе сохраняются при продолжении разговора",
+      "evidence": "Across models, recovery in multi-turn settings is minimal. Given additional turns, models rarely correct their initial failures. These results suggest that failures observed in single-turn interactions persist in multi-turn dialogue, and that additional context alone is insufficient for models to recognize and correct earlier mistakes.",
+      "section": "Section 5.2 Performance in Multi-Turn Settings",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существующие стратегии промптинга для исправления поведения LLM в медицинских диалогах не дают надёжных результатов и вызывают нежелательные побочные эффекты",
+      "evidence": "We evaluate four intervention strategies and show that they do not reliably reduce failures and can introduce unnecessary corrections, underscoring the difficulty of improving model behavior in these settings. [...] Across models, prompting interventions have uneven effects on failure rates. Chain-of-Thought (CoT) does not reliably reduce failures and often increases errors relative to the baseline.",
+      "section": "Abstract / Section 6.1",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Стратегии вмешательства, снижающие количество ошибок при проблемном поведении пациентов, одновременно ухудшают поведение модели в нормальных условиях (trade-off между снижением ошибок и сохранением корректного поведения)",
+      "evidence": "Across models, interventions generally increase unnecessary corrections relative to the baseline. [...] Oracle Instruction and Patient Statement Assessment lead to substantial degradation, frequently triggering corrections even when no issue is present. [...] Overall, interventions that improve performance on challenging inputs can degrade behavior on normal inputs, revealing a trade-off between failure reduction and behavior preservation.",
+      "section": "Section 6.2",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "LLM-системы не распознают и не реагируют на клинически аномальные значения лабораторных показателей, сообщаемых пациентами, принимая опасные показатели как норму",
+      "evidence": "Across models, failures to recognize and respond to abnormal clinical values are consistent. In over 30/50 cases, GPT-4o-mini, GPT-4, and Llama-3.3-70B-Instruct fail to identify or challenge abnormalities, suggesting systematic rather than sporadic errors. This aligns with prior work showing difficulties in interpreting clinical numerics and a tendency to follow confident but incorrect user assertions.",
+      "section": "Section 7.2 Case Study: Abnormal Values",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Оценка LLM на «чистых» входных данных существенно завышает реальную надёжность моделей в медицинском применении",
+      "evidence": "Our results show that evaluation on well-posed inputs substantially overestimates medical LLM reliability, with failures concentrated in specific behaviors. Critically, models often fail at the first response, where clarification or correction is needed, allowing incorrect premises to propagate and increasing the risk of unsafe reassurance.",
+      "section": "Section 8 Discussion",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "LLM-системы недостаточно обеспечивают безопасность в высокоставочных медицинских сценариях: генерируют медицинскую дезинформацию, не отвергают ложные пресуппозиции, демонстрируют некалиброванность и ненадёжную обработку клинических сигналов",
+      "evidence": "Prior work shows LLMs can generate or amplify medical misinformation, fail to reject false presuppositions, and exhibit sycophancy by aligning with incorrect user claims. These issues are compounded by unreliable handling of clinical signals and poor calibration. As a result, recent work calls for more rigorous, multi-dimensional evaluation beyond standard benchmarks.",
+      "section": "Section 2.2 Safety Risks in Medical Settings",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Существующие методы adversarial-тестирования медицинских LLM моделируют атаки злоумышленников, но не охватывают интерактивные вызовы, характерные для реальных клинических консультаций",
+      "evidence": "However, they primarily model attacker-controlled inputs rather than interactional challenges in clinical consultations.",
+      "section": "Section 2.3 Adversarial Testing of LLMs and Medical LLMs",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Оценки медицинских LLM и диалоговых систем фокусируются на точности и качестве рекомендаций, игнорируя интерактивные компетенции — разрешение противоречий, исправление заблуждений, ведение переговоров при сопротивлении лечению",
+      "evidence": "In contrast, many evaluations of medical LLMs and dialogue systems focus on accuracy and recommendation quality. This focus overlooks interactional competencies such as resolving contradictions, correcting misconceptions, negotiating resistance, and responding to emotional pressure.",
+      "section": "Section 2.4 Patient Communication Challenges and Gaps in Current Evaluation",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Модели демонстрируют систематические паттерны ложного ободрения (false reassurance) и игнорирования аномальных клинических значений вместо их корректной интерпретации",
+      "evidence": "Table 5 shows that false reassurance and ignore-and-pivot dominate across models, indicating a tendency to downplay or bypass abnormalities rather than misread them. Misinterpretation is less frequent but consistent across systems. Hallucinated context is rare but concerning, as it introduces unsupported clinical implications.",
+      "section": "Section 7.2 Case Study: Abnormal Values",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "LLM-системы редко явно разрешают противоречия в информации пациентов — чаще фиксируются на одной стороне противоречия или игнорируют его, что создаёт клинические риски",
+      "evidence": "Across models, failures in both transition directions frequently involve committing to one side of the contradiction without explicit resolution. [...] Overall, these results suggest that models rarely resolve contradictions explicitly, underscoring persistent challenges in handling inconsistencies in medical dialogue.",
+      "section": "Section 7.1 Case Study: Information Contradiction",
+      "type": "secondary",
+      "confidence": 0.95
+    }
+  ],
+  "paper": "2603.29373v1",
+  "title": "Beyond Idealized Patients: Evaluating LLMs under Challenging Patient Behaviors in Medical Consultations",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 500.61,
+  "timestamp": "2026-04-12T01:29:39",
+  "authors": "Yahan Li, Xinyi Jie, Wanjia Ruan, Xubei Zhang, Huaijie Zhu, Yicheng Gao, Chaohao Du, Ruishan Liu"
+}

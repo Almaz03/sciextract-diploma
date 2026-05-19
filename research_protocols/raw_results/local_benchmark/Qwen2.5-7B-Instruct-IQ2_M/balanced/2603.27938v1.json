@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27938v1.pdf",
+    "title": "Top-down string-to-dependency Neural Machine Translation",
+    "authors": [
+      "Shuhei Kondo; Katsuhito Sudoh; Yuji Matsumoto"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Translation quality of conventional S2S models drops rapidly for long sentences beyond the training threshold.",
+      "evidence": "We show that the translation quality of conventional S2S models (including the Transformer) starts to drop rapidly as inputs get longer beyond the threshold which they are trained with, and standard test sets are not enough to capture this phenomenon because they contain only a limited amount of long inputs.",
+      "section": "In a typical S2S model, an encoder takes a source language sequence as its input and a decoder generates its translation sequentially, referring to source representations through the attention mechanism. While they perform well on standard datasets, they can have trouble in translation of long inputs that are rare or unseen during training. In this paper, we show that despite the recent improvements in NMT, translation of long sentences is still difficult for conventional S2S models especially when the input is substantially longer than sentences in the training data.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Generalization to long sentences not observed during training.",
+      "evidence": "Our experiments with three different length thresholds for training and a non-standard test set show that the proposed top-down decoder generalizes much better than S2S models to inputs that are substantially longer than those observed during training.",
+      "section": "Our experiments with three different length thresholds for training and a non-standard test set show that the proposed top-down decoder generalizes much better than S2S models to inputs that are substantially longer than those observed during training.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 31.12,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0341,
+    "context_similarity": 0.7358,
+    "avg_confidence": 0.65,
+    "problem_count": 2
+  }
+}

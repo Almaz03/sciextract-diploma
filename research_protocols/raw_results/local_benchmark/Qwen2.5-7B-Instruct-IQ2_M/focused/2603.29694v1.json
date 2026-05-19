@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29694v1.pdf",
+    "title": "Exploring the Impact of Skin Color on Skin Lesion Segmentation",
+    "authors": [
+      "Kuniko Paxton; Medina Kapo; Amila Akagić; Koorosh Aslansefat; Dhavalkumar Thakker; Yiannis Papadopoulos"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the gap in understanding how skin tone influences skin lesion segmentation, particularly whether segmentation performance varies across different skin tones and how this impacts fairness in AI-driven dermatology systems.",
+      "evidence": "Therefore, this manuscript investigates the impact of skin tone on skin lesion segmentation.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 13.09,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0889,
+    "context_similarity": 0.8317,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

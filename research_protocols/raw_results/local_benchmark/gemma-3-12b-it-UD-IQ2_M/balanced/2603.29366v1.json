@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29366v1.pdf",
+    "title": "AI-Generated Prior Authorization Letters: Strong Clinical Content, Weak Administrative Scaffolding",
+    "authors": [
+      "Moiz Sadiq Awan; Maryam Raza"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central challenge is whether systems built around LLMs can supply the administrative precision required for prior authorization workflows, given that LLMs can generate clinically adequate letters but consistently lack administrative elements like billing codes and authorization durations.",
+      "evidence": "“The challenge for clinical deployment is not whether LLMs can write clinically adequate letters, but whether the systems built around them can supply the administrative precision that payer workflows require.”",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is how to implement and evaluate a hybrid architecture combining LLM-generated clinical content with deterministic administrative elements from structured databases to address the identified gaps in PA letter generation.",
+      "evidence": "“Third, the hybrid architecture identified by the secondary analysis, combining LLM-generated clinical content with deterministic administrative elements from structured databases, could be implemented and evaluated end-to-end.”",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Another secondary problem is understanding whether performance on synthetic PA scenarios transfers to clinical conditions with incomplete records and ambiguous histories.",
+      "evidence": "“First, a prospective evaluation using de-identified real PA submissions… would test whether performance on synthetic scenarios transfers to clinical conditions with incomplete records and ambiguous histories.”",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 47.96,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0421,
+    "context_similarity": 0.8625,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

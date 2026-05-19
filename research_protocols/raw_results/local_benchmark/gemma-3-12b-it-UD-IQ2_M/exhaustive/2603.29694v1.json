@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29694v1.pdf",
+    "title": "Exploring the Impact of Skin Color on Skin Lesion Segmentation",
+    "authors": [
+      "Kuniko Paxton; Medina Kapo; Amila Akagić; Koorosh Aslansefat; Dhavalkumar Thakker; Yiannis Papadopoulos"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "AI-driven dermatology systems often rely on skin lesion segmentation as a preprocessing step, but the influence of skin tone on this segmentation stage remains under-quantified and frequently assessed using coarse, discrete skin-tone categories.",
+      "evidence": "AI-driven dermatology systems often rely on skin lesion segmentation as a preprocessing step to delineate the lesion from surrounding skin and support downstream analysis. While fairness concerns regarding skin tone have been widely studied for lesion classification, the influence of skin tone on the segmentation stage remains under-quantified and is frequently assessed using coarse, discrete skin-tone categories.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing methods for assessing the impact of skin tone on segmentation rely on broad skin color groups, failing to capture individual skin tone nuances and unevenness.",
+      "evidence": "Semantic segmentation provides pixel-level predictions; therefore, the methods used in traditional skin classification studies...are unable to fully capture its impact.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Segmentation algorithms may exhibit bias in earlier stages of the diagnostic process when they become more challenging for specific skin tones.",
+      "evidence": "if segmentation performance remains consistent across skin tones, it suggests that this preprocessing step is not a source of fairness weakness.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The assessment of fairness in this study is limited to the range of skin tones included within the HAM10000 and ISIC datasets, which may exhibit bias in skin tone distribution.",
+      "evidence": "The assessment of fairness in this study is limited to the range of skin tones included within the HAM10000 and ISIC datasets. These datasets exhibit bias in skin tone distribution, with darker skin tones potentially underrepresented.",
+      "section": "Limitations",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 65.01,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0238,
+    "context_similarity": 0.9163,
+    "avg_confidence": 0.725,
+    "problem_count": 4
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf",
+    "title": "Microsoft Word - Будыльский_Подвесовский",
+    "authors": [
+      "Артур"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The core challenge is the inability of standard machine learning models, which require a fixed number of input features, to handle the variable dimensionality inherent in processing textual data.",
+      "evidence": "Так как n различно для каждого из примеров обучающей выборки, то ряд моделей машинного обучения, для которых фиксированное количество входных признаков является критически важным, попросту неприменимы к подобной задаче.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The specific task investigated is determining the sentiment (tonality) towards specific aspects (aspectual analysis) of textual data, such as 'Food', 'Interior', or 'Price' in Russian reviews.",
+      "evidence": "Задача состояла в определении тональной оценки каждого из аспектов: кухня (Food), интерьер (Interior), сервис (Service), цена (Price).",
+      "section": "...",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary challenge is the limitation of current models (e.g., small dataset size and simple architecture) leading to suboptimal performance, necessitating improvements in model architecture and data volume.",
+      "evidence": "И вполне естественным является предположение, что увеличение объемов обучающих данных приведет к увеличению показателей точности.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 114.68,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1887,
+    "context_similarity": 0.2344,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

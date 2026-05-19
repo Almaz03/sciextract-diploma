@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27949v1.pdf",
+    "title": "EnsemJudge: Enhancing Reliability in Chinese LLM-Generated Text Detection through Diverse Model Ensembles",
+    "authors": [
+      "Zhuoshang Wang; Yubing Ren; Guoyu Zhao; Xiaowei Zhu; Hao Li; Yanan Cao"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper's central problem is to develop a robust method for detecting machine-generated text, specifically in Chinese, and to evaluate existing methods in this context.",
+      "evidence": "Specifically, we treat each existing detection method as an independent base model and evaluate their performance differences when handling various types of text.",
+      "section": "2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 24.37,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1258,
+    "context_similarity": 0.7219,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

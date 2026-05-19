@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29661v1.pdf",
+    "title": "Agenda-based Narrative Extraction: Steering Pathfinding Algorithms with Large Language Models",
+    "authors": [
+      "Brian Felipe Keith-Norambuena; Carolina Inés Rojas-Córdova; Claudio Juvenal Meneses-Villegas; Elizabeth Johanna Lam-Esquenazi; Angélica María Flores-Bustos; Ignacio Alejandro Molina-Villablanca; Joshua Emanuel Leyton-Vallejos"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The existing narrative extraction methods face a trade-off between coherence, interactivity, and multi-storyline support.",
+      "evidence": "Existing narrative extraction methods face a trade-off between coherence, interactivity, and multi-storyline support.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How to bridge the gap between the interactivity of Narrative Maps and the coherence of Narrative Trails.",
+      "evidence": "We introduce agenda-based narrative extraction, a method that bridges this gap by integrating large language models into the Narrative Trails pathfinding process to steer storyline construction toward user-specified perspectives.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How to steer storyline construction toward user-specified perspectives while maintaining narrative coherence.",
+      "evidence": "Our approach uses an LLM at each step to rank candidate documents based on their alignment with a given agenda while maintaining narrative coherence.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How to evaluate the coherence and agenda alignment of narrative extraction methods.",
+      "evidence": "We evaluated our approach on a news article corpus using LLM judges with Claude Opus 4.5 and GPT 5.1, measuring both coherence and agenda alignment across 64 endpoint pairs and 6 agendas.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 45.16,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0155,
+    "context_similarity": 0.8363,
+    "avg_confidence": 0.7375,
+    "problem_count": 4
+  }
+}

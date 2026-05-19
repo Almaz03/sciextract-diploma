@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02209v1.pdf",
+    "title": "CV-18 NER: Augmented Common Voice for Named Entity Recognition from Arabic Speech",
+    "authors": [
+      "Youssef Saidi; Haroun Elleuch; Fethi Bougares"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Arabic Named Entity Recognition (NER) from speech is a challenging and underexplored task due to morphological complexity, the absence of short vowels, and limited annotated resources.",
+      "evidence": "NER from speech is a challenging and underexplored task, particularly for Arabic, a language characterized by morphological richness and linguistic complexity.",
+      "section": "1",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Traditional approaches to Arabic NER (ASR + text NER) suffer from error propagation due to transcription errors.",
+      "evidence": "However, this pipeline suffers from error propagation, where transcription errors negatively impact downstream entity recognition.",
+      "section": "1",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The lack of publicly available Standard Arabic datasets for E2E NER from speech hinders the development of effective models.",
+      "evidence": "To the best of our knowledge, only one prior study has addressed semantic extraction from Tunisian Arabic speech, which differs from our focus and setting.",
+      "section": "1",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "There is a need for a standardized benchmark for end-to-end named entity recognition from Arabic speech.",
+      "evidence": "To the best of our knowledge, only one prior study has addressed semantic extraction from Tunisian Arabic speech, which differs from our focus and setting.",
+      "section": "1",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The adaptation of larger models in low-resource settings for Arabic speech NER remains a challenge.",
+      "evidence": "Further analysis shows that larger models may be harder to adapt in this low-resource setting.",
+      "section": "1",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing Arabic NER corpora differ substantially in tagset granularity, requiring a comparative analysis.",
+      "evidence": "These corpora differ substantially in tagset granularity.",
+      "section": "2.1",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 78.66,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0302,
+    "context_similarity": 0.8317,
+    "avg_confidence": 0.6583,
+    "problem_count": 6
+  }
+}

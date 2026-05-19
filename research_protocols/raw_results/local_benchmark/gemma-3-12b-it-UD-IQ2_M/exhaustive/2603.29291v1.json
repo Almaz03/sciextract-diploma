@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29291v1.pdf",
+    "title": "MELT: Improve Composed Image Retrieval via the Modification Frequentation-Rarity Balance Network",
+    "authors": [
+      "Guozhi Qiu; Zhiwei Chen; Zixu Li; Qinlei Huang; Zhiheng Fu; Xuemeng Song; Yupeng Hu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing CIR methods suffer from frequency bias leading to 'Rare Sample Neglect', causing them to neglect rare modification semantics and subtle regions during retrieval.",
+      "evidence": "However, existing CIR methods face two limitations: (1) frequency bias leading to “Rare Sample Neglect”, and (2) susceptibility of similarity scores to interference from hard negative samples and noise.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "CIR methods are susceptible to interference from hard negative samples and noise, leading to ranking errors.",
+      "evidence": "L2: Susceptibility to interference from hard negative samples and noise.",
+      "section": "Background",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Asymmetric rare semantic localization: infrequent yet critical image tokens are easily overwhelmed by high-frequency backgrounds in multimodal queries.",
+      "evidence": "Crucially, rare semantics affecting high-precision regions often reside in minimal image areas that easily overwhelmed by high-frequency backgrounds.",
+      "section": "Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Robust similarity estimation under hard negative samples is difficult, requiring sequential denoising mechanisms to iteratively refine the similarity matrix toward progressive convergence.",
+      "evidence": "Estimating cross-modal similarity robustly amidst hard negative samples poses difficulties, demanding sequential denoising mechanisms that iteratively refine the initial similarity matrix toward progressive convergence, thus achieving robust composed matching.",
+      "section": "Background",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing CIR methods suffer from frequency bias and susceptibility to interference from hard negative samples and noise, leading to suboptimal performance.",
+      "evidence": "Although significant advances in cross-modal alignment and representation learning have been achieved by existing CIR methods [2, 15], they still suffer from two critical limitations...",
+      "section": "Background",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Asymmetric rare semantic localization and robust similarity estimation under hard negative samples.",
+      "evidence": "To address these limitations, we confront two key challenges: asymmetric rare semantic localization and robust similarity estimation under hard negative samples.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 68.9,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0308,
+    "context_similarity": 0.8248,
+    "avg_confidence": 0.7167,
+    "problem_count": 6
+  }
+}

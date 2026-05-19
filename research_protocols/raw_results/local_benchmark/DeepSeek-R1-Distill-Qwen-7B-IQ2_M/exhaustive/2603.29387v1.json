@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29387v1.pdf",
+    "title": "Extend3D: Town-Scale 3D Generation",
+    "authors": [
+      "Seungwoo Yoon; Jinmo Kim; Jaesik Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The main research problem addressed in this paper is the limitation of fixed-size latent spaces in object-centric models for representing wide scenes, which restricts the detail and resolution of generated 3D scenes, especially for large-scale scenes.",
+      "evidence": "Most current 3D datasets [3, 4, 8] consist of object-centric data and lack cases with complex arrangements of multiple objects and a background. Consequently, previous data-centric approaches were unable to generate large general scenes.",
+      "section": "Modern era",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The paper addresses the challenge of generating large-scale 3D scenes, which remains difficult due to the limitations of object-centric models and fixed latent spaces.",
+      "evidence": "Despite recent advances in 3D generative models, which have enabled the creation of production-ready high-quality 3D objects, generating large-scale 3D scenes remains challenging. One of the main challenges is that most current 3D datasets [...] lack cases with complex arrangements of multiple objects and a background.",
+      "section": "Modern era",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 81.17,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2295,
+    "context_similarity": 0.8734,
+    "avg_confidence": 0.8,
+    "problem_count": 2
+  }
+}

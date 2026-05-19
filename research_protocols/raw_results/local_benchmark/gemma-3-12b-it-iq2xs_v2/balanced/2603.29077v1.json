@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29077v1.pdf",
+    "title": "Dual Perspectives in Emotion Attribution: A Generator-Interpreter Framework for Cross-Cultural Analysis of Emotion in LLMs",
+    "authors": [
+      "Aizirek Turdubaeva; Uichin Lee"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To address the gap in emotion attribution research, the authors propose a GeneratorInterpreter framework that captures dual perspectives of emotion attribution by considering both expression and interpretation.",
+      "evidence": "We propose a GeneratorInterpreter framework that captures dual perspectives of emotion attribution by considering both expression and interpretation.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Investigate how nationality personas differ in emotion attribution across nations.",
+      "evidence": "RQ1: How do nationality personas differ in emotion attribution across nations?",
+      "section": "Key contributions of this work",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Determine how generator-interpreter alignment affects attribution accuracy.",
+      "evidence": "RQ2: How does generator-interpreter alignment (same country vs. different countries) affect attribution accuracy?",
+      "section": "Key contributions of this work",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 39.71,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0271,
+    "context_similarity": 0.9024,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

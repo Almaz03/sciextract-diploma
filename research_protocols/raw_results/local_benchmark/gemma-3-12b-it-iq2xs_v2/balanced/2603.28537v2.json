@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28537v2.pdf",
+    "title": "Training data generation for context-dependent rubric-based short answer grading",
+    "authors": [
+      "Pavel Šindelář; Dávid Slivka; Christopher Bouma; Filip Prášil; Ondřej Bojar"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop methods for automatic student answer grading, a large amount of domain-specific data is needed.",
+      "evidence": "To train some of these methods, which require machine learning, or to compute parameters or select hyperparameters for those that do not, a large amount of domain-specific data is needed.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Creating training data for short openended answers requires a substantial amount of data from a variety of domains, with diverse question types, and containing both positive and negative examples.",
+      "evidence": "Training a robust evaluator that can consistently grade open-domain, open-ended answers requires a substantial amount of data from a variety of domains, with diverse question types, and containing both positive and negative examples.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To stay within the bounds of the non-disclosure agreement, the confidential data must be used to generate an open proxy dataset.",
+      "evidence": "To address these issues and stay within the bounds of our non-disclosure agreement, we decided to use the confidential data to generate an open proxy dataset to be used instead.",
+      "section": "Methods",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 43.13,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0439,
+    "context_similarity": 0.823,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

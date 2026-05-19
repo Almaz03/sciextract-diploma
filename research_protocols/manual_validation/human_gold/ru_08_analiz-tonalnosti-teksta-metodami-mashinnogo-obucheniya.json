@@ -1,0 +1,55 @@
+{
+  "paper_id": "ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya",
+  "language": "ru",
+  "title": "Анализ тональности текста методами машинного обучения",
+  "authors": "Самигулин Т.Р., Джурабаев А.Э.",
+  "source": "КиберЛенинка",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "нужно автоматически классифицировать большие массивы текстов по эмоциональной окраске.",
+      "problem_type": "method_limitation",
+      "evidence": "Из-за необходимости анализа больших массивов текстовых данных получило развитие направление обработки текста на естественном языке (NLP – Natural Language Processing). Анализ тональности в тексте является одним из основных направлений раздела обработки текста на естественном языке.",
+      "section": "Аннотация / Введение",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "dictionary/linguistic approach трудоёмок и плохо масштабируется.",
+      "problem_type": "method_limitation",
+      "evidence": "Основной недостаток данного подхода в большой сложности подготовки словарей, надо хорошо знать предметную область, для которой составляется словарь. Второй недостаток — это плохая масштабируемость, нельзя использовать один и тот же словарь для разных предметных областей. Одинаковые термины в различных областях могут вносить разный вес в степень эмоциональной окраски.",
+      "section": "Введение",
+      "evidence_page_start": 2,
+      "evidence_page_end": 2,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "Naive Bayes нарушает independence assumption на текстах.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "Но обычно в текстовых документах, предположение о независимости не подтверждается, что делает его слабоэффективным.",
+      "section": "Основная часть",
+      "evidence_page_start": 3,
+      "evidence_page_end": 3,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

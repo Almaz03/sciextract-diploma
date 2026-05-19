@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se.pdf",
+    "title": "№6(9) 2017",
+    "authors": [
+      "пользователь Microsoft Office"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is to build a classifier using convolutional neural networks to determine the type of new messages sent to a chatbot.",
+      "evidence": "Цель данной работы ― построить модель (классификатор) с помощью сверточных нейронных сетей для определения типа новых сообщений, которые пользователь посылает чатботу.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem involves comparing the performance of the convolutional neural network classifier with other methods like SVM and LSTM.",
+      "evidence": "Сравнение качества работы построенного классификатора с результатами, полученными с помощью SVM и LSTM.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Another secondary problem focuses on improving the classifier's performance through parameter optimization, data preprocessing, and increasing the size of the training corpus.",
+      "evidence": "Улучшение параметров модели, посимвольная предподготовка данных [8], а также увеличение размера исходного корпуса текстов позволит значительно повысить характеристики классификатора.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 48.68,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0313,
+    "context_similarity": 0.3853,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

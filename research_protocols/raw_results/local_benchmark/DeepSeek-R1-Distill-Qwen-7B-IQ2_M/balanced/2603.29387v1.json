@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29387v1.pdf",
+    "title": "Extend3D: Town-Scale 3D Generation",
+    "authors": [
+      "Seungwoo Yoon; Jinmo Kim; Jaesik Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem addressed in this paper is the limitation of fixed-size latent spaces in object-centric models for generating large-scale 3D scenes.",
+      "evidence": "To overcome the limitations of fixed-size latent spaces in object-centric models for representing wide scenes, we extend the latent space in the x and y directions.",
+      "section": "Training-free",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The secondary research problem addressed is the difficulty in aligning 2D images with 3D structures during the generation process.",
+      "evidence": "Since patch-wise 3D generation with image conditioning requires strict spatial alignment between image and latent patches.",
+      "section": "Training-free",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The secondary research problem addressed is the challenge of maintaining object-centric model consistency with sub-scene dynamics during generation.",
+      "evidence": "We discovered that treating the incompleteness of 3D structure as noise during 3D refinement enables 3D completion via a concept, which we term under-noising.",
+      "section": "Training-free",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 47.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2311,
+    "context_similarity": 0.7234,
+    "avg_confidence": 0.8,
+    "problem_count": 3
+  }
+}

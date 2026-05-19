@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29501v1.pdf",
+    "title": "Target-Aligned Reinforcement Learning",
+    "authors": [
+      "Leonard S. Pleiss; James Harrison; Maximilian Schiffer"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The fundamental stability-recency tradeoff in reinforcement learning, where sacrificing recency is necessary to ensure stability.",
+      "evidence": "Despite their massive success, target networks introduce a critical limitation: by construction, their estimates are lagged relative to the online network. The lag can cause target estimates to become stale, reflecting outdated value predictions that no longer align with the current policy or representation (Vincent et al., 2025). In essence, it creates a dynamic analogous to aiming at a moving target using delayed coordinates: if the value function changes direction, the lagged target steers the update astray. Consequently, improved target stability necessarily comes at the cost of reduced recency, while increasing recency risks reintroducing instability. This phenomenon constitutes the fundamental stability-recency tradeoff: Ideally, target values should be as up-to-date as possible while preserving the level of stability required for reliable bootstrapped learning.",
+      "section": "Despite their massive success, target networks introduce a critical limitation: by construction, their estimates are lagged relative to the online network. The lag can cause target estimates to become stale, reflecting outdated value predictions that no longer align with the current policy or representation (Vincent et al., 2025). In essence, it creates a dynamic analogous to aiming at a moving target using delayed coordinates: if the value function changes direction, the lagged target steers the update astray. Consequently, improved target stability necessarily comes at the cost of reduced recency, while increasing recency risks reintroducing instability. This phenomenon constitutes the fundamental stability-recency tradeoff: Ideally, target values should be as up-to-date as possible while preserving the level of stability required for reliable bootstrapped learning.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 30.39,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0126,
+    "context_similarity": 0.6721,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

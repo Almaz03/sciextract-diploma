@@ -1,0 +1,55 @@
+{
+  "paper_id": "ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-",
+  "language": "ru",
+  "title": "Исследование моделей глубокого обучения для аспектного анализа тональности",
+  "authors": "Будылский Д.В., Подвесовский А.Г.",
+  "source": "КиберЛенинка",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "классический sentiment analysis недостаточен, когда один объект имеет несколько аспектов с разной тональностью.",
+      "problem_type": "method_limitation",
+      "evidence": "Серьезным практическим ограничением данной задачи является тот факт, что тексты на естественном языке зачастую содержат более одной тональной оценки. [...] Система, осуществляющая тернарный анализ тональности, даст нейтральную оценку данному отзыву, взаимно компенсируя положительную и негативную составляющие.",
+      "section": "Введение / постановка задачи",
+      "evidence_page_start": 2,
+      "evidence_page_end": 2,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "нужно проверить применимость deep learning models для aspect sentiment in Russian.",
+      "problem_type": "method_limitation",
+      "evidence": "В рамках данной статьи будет исследовано несколько моделей машинного обучения, основанных на современных нейросетевых алгоритмах, а также проведена их экспериментальная проверка на русскоязычных текстовых данных.",
+      "section": "Введение",
+      "evidence_page_start": 2,
+      "evidence_page_end": 2,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "variable-length text inputs требуют специальных neural representations.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "Особенностью обработки текстовой информации (в отличие, например, от обработки изображений) является нефиксированная размерность обрабатываемых данных. [...] ряд моделей машинного обучения, для которых фиксированное количество входных признаков является критически важным, попросту неприменимы к подобной задаче.",
+      "section": "Методы решения",
+      "evidence_page_start": 2,
+      "evidence_page_end": 2,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

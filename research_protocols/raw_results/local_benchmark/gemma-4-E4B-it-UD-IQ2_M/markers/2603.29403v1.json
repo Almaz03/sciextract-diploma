@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29403v1.pdf",
+    "title": "Security in LLM-as-a-Judge: A Comprehensive SoK",
+    "authors": [
+      "Aiman Almasoud; Antony Anju; Marco Arazzi; Mert Cihangiroglu; Vignesh Kumar Kembu; Serena Nicolazzo; Antonino Nocera; Vinod P.; Saraga Sakthidharan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The security risks and reliability concerns associated with LLM-as-a-Judge (LaaJ) systems remain largely unexplored, leading to potential compromises in the trustworthiness and integrity of automated assessment pipelines.",
+      "evidence": "While this paradigm has significantly improved the scalability and efficiency of evaluation processes, it also introduces novel security risks and reliability concerns that remain largely unexplored.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "remain largely unexplored",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 68.99,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2107,
+    "context_similarity": 0.7156,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

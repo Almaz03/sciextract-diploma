@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие точных и практичных методов оценки конфиденциальности текстовых данных из-за отсутствия единого определения приватности и её контекстуальной природы",
+      "evidence": "Quantifying privacy in textual data remains an open challenge due to the absence of a unified definition and the inherently contextual nature of privacy (Bambauer et al., 2022; Tesfay et al., 2016).",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Высокая вычислительная стоимость и финансовые затраты на использование больших языковых моделей для масштабной оценки конфиденциальности текстов",
+      "evidence": "Yet, deploying frontier LLMs for privacy assessment poses two central challenges. First, their computational and financial costs limit large-scale use.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Парадокс приватности: использование внешних LLM через сторонние API для оценки чувствительных данных само по себе нарушает требования приватности",
+      "evidence": "Second, evaluating sensitive text through third-party APIs introduces additional privacy concerns, as the very data being assessed may not be shareable. This creates a paradox: using powerful external LLMs to evaluate privacy may itself compromise privacy constraints.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие метрики оценки приватности (скорость повторной идентификации, имитация атак, семантическое сходство) не отражают человеческое восприятие чувствительности текста",
+      "evidence": "In privacy-preserving NLP, evaluation commonly relies on proxy metrics such as re-identification success rates, simulated attacks, plausible deniability, or semantic similarity measures (Shahriar et al., 2025). While these metrics capture specific threat models, they do not directly reflect how humans perceive the sensitivity of a text.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Существующие подходы к оценке анонимизации сфокусированы на качестве редактирования сущностей, но не измеряют приватность текста в целом и её соответствие человеческим суждениям",
+      "evidence": "Complementary research on automated privacy policy analysis (Wilson et al., 2016) and anonymization benchmarks (Lison et al., 2021; Pilán et al., 2022; Loiseau et al., 2025) provides structured evaluation frameworks, primarily focusing on entity-level redaction quality. However, these approaches do not measure text-level privacy sensitivity or its alignment with human judgment across domains.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Неизвестно, можно ли передать способности LLM к оценке приватности в лёгкие модели без потери согласованности с человеческими суждениями",
+      "evidence": "Our central research question is whether the privacy reasoning capabilities of LLMs can be transferred to smaller models without sacrificing alignment with human judgments.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие масштабируемых автоматических метрик для количественной оценки снижения приватности в системах де-идентификации текстов",
+      "evidence": "Beyond benchmark validation, we demonstrate that distilled privacy evaluators can serve as scalable automatic metrics for quantifying privacy reduction in text de-identification systems.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Дисбаланс классов в аннотированных данных по приватности: почти половина текстов безвредна, а наиболее чувствительная категория составляет лишь ~6% выборки",
+      "evidence": "The class distribution is notably imbalanced: nearly half of the texts (46%) are rated as harmless, while the most sensitive category accounts for only about 6% of samples, reflecting the natural scarcity of highly private content in everyday online communication.",
+      "section": "Methodology / LLM Annotation and Distillation Pipeline",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Неопределённость границ между смежными классами шкалы приватности: тексты на границе «почти не приватный» и «отчасти приватный» трудно различимы",
+      "evidence": "F1 for the intermediate classes (C2–C4, ranging from 58 to 64) is lower than for the extreme classes (C1 at 91.5, C5 at 68.6). This is expected for an ordinal scale where adjacent categories are difficult to distinguish: texts at the boundary of 'Mostly not private' and 'Somewhat private' are inherently ambiguous.",
+      "section": "Experiments / Learning the Distilled Task",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Стохастичность аннотаций учителя из-за недетерминированной природы больших языковых моделей вносит шум в обучающие данные",
+      "evidence": "Teacher labeling can be stochastic due to the non-deterministic nature of large language models (Song et al., 2025); using multiple teachers, or a small amount of human-labeled calibration data could reduce noise and improve robustness.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Модели оценки приватности оперируют единым «глобальным» понятием приватности без учёта контекста (аудитория, цель, место) и индивидуальных предпочтений пользователей",
+      "evidence": "Future work should move beyond a single 'global' notion of privacy by incorporating context (audience, purpose, setting) and exploring personalization with small amounts of user-provided preference data.",
+      "section": "Discussion & Future Work",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Существующие компактные модели оценки приватности обучены только на английских данных; мультиязычный перенос остаётся нерешённой задачей",
+      "evidence": "All data is in English; extending the approach to other languages remains future work. [...] The training data is English-only; multilingual transfer remains untested.",
+      "section": "Methodology / Limitations",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Пользователи регулярно непреднамеренно раскрывают персональные данные при взаимодействии с внешними LLM, что требует инструментов предупреждения в реальном времени",
+      "evidence": "This is particularly valuable given evidence that users routinely leak PII when interacting with external LLMs (Mireshghallah et al., 2024).",
+      "section": "Discussion & Future Work",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Невозможность масштабного изучения сигналов приватности через атрибуцию и контрфактические правки из-за вычислительных ограничений существующих подходов",
+      "evidence": "Compact evaluators enable research that is otherwise compute- or policy-constrained. First, they make it feasible to study privacy signals at scale via attribution and counterfactual edits, helping disentangle identifiability cues (names, locations, unique events) from topic sensitivity (health, legal issues, mental health).",
+      "section": "Discussion & Future Work",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Отсутствие методов определения оптимального соотношения приватности и полезности текста при минимальных изменениях контента",
+      "evidence": "The model can serve as a training signal: combined with a utility measure (e.g., semantic similarity), it can define privacy–utility trade-offs and support search or learning procedures that find minimal changes that reduce privacy sensitivity.",
+      "section": "Discussion & Future Work",
+      "type": "secondary",
+      "confidence": 0.88
+    }
+  ],
+  "paper": "2603.29497v1",
+  "title": "Distilling Human-Aligned Privacy Sensitivity Assessment from Large Language Models",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 650.89,
+  "timestamp": "2026-04-12T01:32:14",
+  "authors": "Gabriel Loiseau, Damien Sileo, Damien Riquet, Maxime Meyer, Marc Tommasi"
+}

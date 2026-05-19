@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper does not clearly identify a main research gap.",
+      "evidence": "The paper discusses the challenges and opportunities in intelligent text analysis but does not explicitly highlight a primary research gap.",
+      "section": "Background",
+      "type": "secondary",
+      "marker": "no explicit gap indicated",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 57.32,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.4161,
+    "context_similarity": 0.435,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

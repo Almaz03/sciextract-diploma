@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29353v1.pdf",
+    "title": "Nomad: Autonomous Exploration and Discovery",
+    "authors": [
+      "Bokang Jia; Samta Kamboj; Satheesh Katipomu; Seung Hun Han; Neha Sengupta; Andrew Jackson"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem addressed in this paper is the limitation of existing research systems in handling autonomous discovery beyond user-specified tasks. Current systems are primarily organized around a user-specified task, query, or browsing goal, which is appropriate for question answering but insufficient for autonomous discovery. This burden remains on the user to know which directions matter, while systems following only user-provided directions tend to revisit obvious directions and leave large parts of the corpus unexplored.",
+      "evidence": "Recent agentic research systems have made strong progress on long-horizon tool use, web search, and report generation [Zheng et al., 2025, Li et al., 2025, He et al., 2025, Shao et al., 2024, OpenAI, 2025, GPT Researcher, 2025]. However, these systems are still mainly organized around a user-specified task, query, or browsing goal.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.95
+    },
+    {
+      "problem": "The secondary research problem is the challenge of coverage in exploring a corpus. The space of possible topics, hypotheses, and cross-document connections is combinatorial, so naive sampling does not explore it well.",
+      "evidence": "The second key design choice is to separate discovery from verification. Nomad couples the explorer with an independent verifier that revisits proposed insights using the same data sources and rejects or refines weak claims. Only verified insights are sent to the reporting stack.",
+      "section": "Design",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The secondary research problem is the challenge of verifiability. A discovery system must not only generate interesting claims but also filter unsupported or weakly grounded ones.",
+      "evidence": "The third is evaluation. A system designed for repeated discovery cannot be judged only by whether one report looks plausible. It must also be evaluated for diversity across runs, trustworthiness of its evidence, and the quality of the reports it produces.",
+      "section": "Evaluation",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 65.75,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.163,
+    "context_similarity": 0.7016,
+    "avg_confidence": 0.8167,
+    "problem_count": 3
+  }
+}

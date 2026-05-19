@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27836v1.pdf",
+    "title": "Q-Bridge: Code Translation for Quantum Machine Learning via LLMs",
+    "authors": [
+      "Runjia Zeng; Priyabrata Senapati; Ruixiang Tang; Dongfang Liu; Qiang Guan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop methods for extracting learning value from near term quantum hardware.",
+      "evidence": "At the same time, industrial roadmaps project steadily scaling qubit counts and improved control stacks, motivating methods that extract learning value from near term hardware while remaining forward compatible with future systems [24, 40].",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To design and evaluate quantum machine learning (QML) workflows.",
+      "evidence": "We propose an LLM-guided pipeline that translates CML implementations into QML variants.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To lower barriers for non-quantum specialists while accelerating exploration of quantum ready formulations.",
+      "evidence": "We posit that LLMs can serve as bridges between classical ML (CML) workflows and quantum ML (QML) implementations by (i) mapping classical data pipelines to quantum feature encoders or measurement layouts, (ii) proposing task appropriate QML paradigms (kernel vs. PQC vs. sampling), (iii) generating device-aware circuits and training loops in Qiskit or PennyLane, and (iv) explaining the design choices in plain language.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 51.59,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0306,
+    "context_similarity": 0.7292,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

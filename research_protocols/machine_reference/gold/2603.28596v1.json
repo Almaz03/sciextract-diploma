@@ -1,0 +1,73 @@
+{
+  "problems": [
+    {
+      "problem": "Недостаточная глубина рефлексии у обучающихся: студенты склонны к описательной, а не аналитической рефлексии, что ограничивает образовательные результаты",
+      "evidence": "Meaningful reflection requires more than simple recounting of events; it entails analyzing causes, connecting experiences to prior knowledge, and planning future actions. Novice learners often struggle with these higher-order processes; they reflect mainly descriptively and not sufficiently analytically, resulting in limited learning gains and necessitating reflection support.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Существующие LLM-подходы к поддержке рефлексивного письма сосредоточены на обратной связи по готовому тексту, игнорируя когнитивные процессы планирования и перевода, предшествующие написанию",
+      "evidence": "A key limitation of existing approaches is that reflection is commonly treated as a single writing-and-feedback activity, overlooking the cognitive processes involved in producing reflective texts. Writing theories, however, emphasize that writing is a complex, multi-stage process.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Противоречивые данные об эффективности разговорных агентов (CA) на основе LLM для улучшения качества рефлексивного письма: улучшения глубины рефлексии и аналитического качества ограничены или непоследовательны",
+      "evidence": "Evidence regarding the effectiveness of CAs remains mixed: while some studies report positive effects on learners' perceptions (e.g., perceived usefulness), improvements in reflection depth and analytical quality are limited or inconsistent.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие применения Когнитивно-процессуальной теории письма (CPT) к стадиям планирования и перевода в инструментах поддержки рефлексивного письма на основе LLM",
+      "evidence": "In this paper, we explore the use of LLMs to explicitly support the planning and translation stages of reflective writing. Grounded in the Cognitive Process Theory of writing (CPT), we design Pensée... contributing empirical evidence for theory-driven uses of LLMs in AI-supported reflective writing.",
+      "section": "Introduction / Abstract",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Проблема переноса навыков: кратковременное воздействие инструментов поддержки улучшает показатели в процессе использования инструмента, но не обеспечивает устойчивого переноса навыков рефлексии в условиях отсроченного постеста без поддержки",
+      "evidence": "The gains observed during tool use did not transfer robustly to the delayed post-test, where learners wrote without scaffolding. This suggests that short-term exposure, while boosting performance, may not produce lasting changes in reflective writing skills (a common challenge in writing interventions).",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Студенты не используют интерактивные возможности разговорного агента (CA), взаимодействуя с ним как со статическими вопросами, что препятствует реализации потенциала LLM для обучения",
+      "evidence": "Our behavioral analysis revealed that students in the AI condition largely treated the CA like a static worksheet. Response patterns were similar across conditions, response length declined sharply over turns, and only 7% of users ever asked a follow-up question. This implies that the CA's design may have inadvertently replicated the static scaffolding experience.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Методологический разрыв в оценке вмешательств по рефлексивному письму: большинство исследований измеряют результаты в рамках одной сессии, тогда как отсроченные постесты применяются редко, что приводит к переоценке эффектов вмешательств",
+      "evidence": "This points to a methodological gap the community should address: many reflection or LLM-writing studies evaluate same-session outcomes (e.g., [23, 18]), while delayed post-tests are less common, and set a higher bar for performance. This gap may lead the field to overestimate intervention effects.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Неясность относительно того, обусловлено ли улучшение качества рефлексии самой AI-адаптивностью и разговорным взаимодействием, или лишь явной структурной поддержкой CPT как таковой",
+      "evidence": "The AI-supported condition showed no significant advantage over the static scaffolding condition. Both groups improved similarly, indicating that the primary driver was the explicit CPT support itself, rather than AI adaptivity or conversational interaction.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Неизвестно, трансформируются ли преимущества восприятия AI-поддерживаемых инструментов (более высокая воспринимаемая полезность, удобство использования, готовность повторно использовать) в долгосрочные учебные достижения через устойчивое вовлечение",
+      "evidence": "If learners prefer AI-supported tools, impact may emerge through sustained engagement, with higher adoption leading to more practice over time. This suggests a shift in research focus from single-session outcomes toward understanding how perception advantages translate into long-term tool use and, ultimately, learning gains.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.91
+    }
+  ],
+  "paper": "2603.28596v1",
+  "title": "Moving Beyond Review: Applying Language Models to Planning and Translation in Reflection",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 192.33,
+  "timestamp": "2026-04-12T01:24:18",
+  "authors": "Seyed Parsa Neshaei, Richard Lee Davis, Tanja Käser"
+}

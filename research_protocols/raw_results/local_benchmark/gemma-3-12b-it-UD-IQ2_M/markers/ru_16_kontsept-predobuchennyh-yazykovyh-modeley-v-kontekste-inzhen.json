@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen.pdf",
+    "title": "",
+    "authors": [
+      "-"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The article identifies a gap in the practical application of pretrained language models, particularly their underutilized potential for improving specific tasks and the limitations imposed by their substantial computational requirements. It highlights that the application of these models for practical tasks in real conditions remains underdeveloped.",
+      "evidence": "Также в настоящей статье был рассмотрен ряд исследований, связанных с вопросом применения таких, в настоящий момент непрерывно развивающихся, методов, моделей и инструментов для решения практических задач в реальных условиях.",
+      "section": "Заключение",
+      "type": "primary",
+      "marker": "Также",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 70.4,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1507,
+    "context_similarity": 0.6889,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29410v1.pdf",
+    "title": "AGFT: Alignment-Guided Fine-Tuning for Zero-Shot Adversarial Robustness of Vision-Language Models",
+    "authors": [
+      "Yubo Cui; Xianchao Guan; Zijun Xiong; Zheng Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing classification-guided adversarial fine-tuning methods often disrupt pre-trained crossmodal alignment, weakening visual-textual correspondence and degrading zero-shot performance, indicating a gap in maintaining cross-modal alignment during adversarial fine-tuning.",
+      "evidence": "Existing classification-guided adversarial fine-tuning methods often disrupt pre-trained crossmodal alignment, weakening visual-textual correspondence and degrading zero-shot performance.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "disrupt",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 12.35,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0545,
+    "context_similarity": 0.9769,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

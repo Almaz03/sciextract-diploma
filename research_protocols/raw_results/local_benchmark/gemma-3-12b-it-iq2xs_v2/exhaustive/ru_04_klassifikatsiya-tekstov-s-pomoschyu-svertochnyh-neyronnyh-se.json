@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se.pdf",
+    "title": "№6(9) 2017",
+    "authors": [
+      "пользователь Microsoft Office"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Developing a classifier for categorizing user messages in a chatbot application.",
+      "evidence": "Цель данной работы ― построить модель (классификатор) с помощью сверточных нейронных сетей для определения типа новых сообщений, которые пользователь посылает чатботу.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Improving the characteristics of the classifier by optimizing parameters, preprocessing data at the symbol level, and increasing the size of the original text corpus.",
+      "evidence": "Улучшение параметров модели, посимвольная предподготовка данных [8], а также увеличение размера исходного корпуса текстов позволит значительно повысить характеристики классификатора.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Comparing the performance of different classification methods (CNN, LSTM, SVM) for text classification.",
+      "evidence": "Сравнение качества работы построенного классификатора с результатами, полученными с помощью SVM и LSTM.",
+      "section": "Results",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 48.23,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0446,
+    "context_similarity": 0.377,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

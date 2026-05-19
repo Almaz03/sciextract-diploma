@@ -1,0 +1,150 @@
+{
+  "problems": [
+    {
+      "problem": "Ограниченность query-driven систем человеческим фреймингом: пользователи не знают полного пространства вопросов, гипотез и связей в корпусе документов",
+      "evidence": "A user may know some of the questions to ask, but rarely knows the full space of useful questions, hidden connections, or contradictions in advance. As a result, the value extracted from a corpus is often bounded by the analyst's initial framing rather than by the information present in the corpus itself.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "LLM-агенты концентрируются на высоковероятных ответах и повторно посещают очевидные направления, оставляя большие части корпуса неисследованными",
+      "evidence": "if an LLM-driven system follows only its own highest-probability reasoning path, it tends to revisit obvious directions and leave large parts of the corpus unexplored.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Проблема покрытия: пространство возможных тем, гипотез и междокументных связей комбинаторно велико, и наивная выборка не обеспечивает его надлежащего исследования",
+      "evidence": "The first is coverage. The space of possible topics, hypotheses, and cross-document connections is combinatorial, so naive sampling does not explore it well.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Проблема верифицируемости: система автономного обнаружения должна не только генерировать интересные утверждения, но и фильтровать неподтверждённые или слабо обоснованные",
+      "evidence": "The second is verifiability. A discovery system must not only generate interesting claims; it must also filter unsupported or weakly grounded ones.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Проблема оценки систем автономного обнаружения: существующие метрики недостаточны — необходима оценка разнообразия по запускам, достоверности доказательств и качества отчётов",
+      "evidence": "The third is evaluation. A system designed for repeated discovery cannot be judged only by whether one report looks plausible. It must also be evaluated for diversity across runs, trustworthiness of its evidence, and the quality of the reports it produces.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Существующие агентные системы ориентированы на выполнение задач, заданных пользователем, и не предназначены для автономного открытия знаний",
+      "evidence": "However, these systems are still mainly organized around a user-specified task, query, or browsing goal. This framing is appropriate for question answering and deep research assistants, but it is not sufficient for autonomous discovery. If the system follows only user-provided directions, the burden remains on the user to know which directions matter.",
+      "section": "Introduction / Related Work",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Галлюцинации в LLM-агентах при сложных многошаговых рассуждениях с интеграцией информации из множества источников",
+      "evidence": "Hallucinations are a commonly observed issue in LLM-based agents, especially when they are used for complex reasoning tasks that require integrating information from multiple sources over several turns. If there exists a hallucination in any of the explorer turns, it increases the likelihood of the final report being flawed or incorrect.",
+      "section": "3.7 Verifier",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Числовые галлюцинации в автоматически сгенерированных отчётах: придуманные числовые значения, годы, проценты и денежные суммы, не подкреплённые источниками",
+      "evidence": "Hallucination is a common failure mode for LLM-based report generation, and it can be especially problematic in long-form reports that integrate information from multiple sources. This becomes a more serious problem when quantities are hallucinated or misrepresented.",
+      "section": "5.1.1 Trustworthiness",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Масштабируемость концептуальной дизамбигуации: для сотен документов извлекаются тысячи концептов, среди которых большинство не ведут к новым или интересным инсайтам",
+      "evidence": "Note that for even a few hundred documents, the number of concepts extracted in this manner can easily be in the order of thousands. Our eventual objective is to guide the system towards interesting and novel insights first, while also ensuring diversity in exploration.",
+      "section": "3.2.3 Bottom-Up Exploration Map Construction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Построение иерархии тем (Topic Tree) из большого числа концептов: LLM не в состоянии включить все концепты в иерархию, а кластеризация на основе эмбеддингов не улавливает тонкую семантику",
+      "evidence": "However, this approach usually doesn't work well, because given a large number of topics (typically in the order of at least thousands for even 100-200 documents) LLMs, even frontier ones, struggle to include all provided concepts in the hierarchy... since text embeddings often cannot capture the fine-grained semantics of the concepts, this approach results in clusters that are not semantically coherent.",
+      "section": "3.2.3 Bottom-Up Exploration Map Construction — Step 2",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Статичность карты исследования: однократно построенная карта не способна захватывать новую информацию, появляющуюся в ходе исследования, что критично для быстро меняющихся областей",
+      "evidence": "This has the drawback of not being able to capture new information that may become available during the research process, which may be crucial to integrate. This is especially relevant for Nomad instances that run over long periods of time, such as weeks or months, and for domains that are rapidly evolving, such as geopolitics or current events.",
+      "section": "3.3 Web Search-Based Exploration Map Expansion",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие инструментов для семантического сопоставления сущностей в базах данных: строковые предикаты SQL не работают при аббревиатурах, вариациях регистра и неточных написаниях",
+      "evidence": "A practical challenge is that databases often store values in forms that differ from natural phrasing: abbreviated codes, inconsistent capitalization, or slightly varying names.",
+      "section": "3.6.4 Tool SubAgents — SQL Subagent",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Проблема пропущенных и галлюцинированных цитат при генерации длинных отчётов: деградация следования инструкциям при работе с очень большими контекстами",
+      "evidence": "Although section generation is instructed to add relevant citations, missing or hallucinated citations still occur. During report generation, the model is operating at extremely large contexts, and so instruction following often degrades.",
+      "section": "4.5 Citation Auditing",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Глобальная бессвязность длинных сгенерированных отчётов: локальная когерентность не гарантирует глобальную нарративную целостность",
+      "evidence": "Making the throughline explicit mitigates a common failure mode of long-form generation: a report that is locally coherent but globally meandering.",
+      "section": "4.2 Outline Generation",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Отсутствие устоявшихся методов оценки длинных deep-research отчётов по многим измерениям качества",
+      "evidence": "Evaluation of long-form, deep-research reports is a challenging problem with some prior work (see Section 2) but no established best practices.",
+      "section": "5.1 Evaluation Methods",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Высокая вариативность и непоследовательность LLM-судей при оценке качества отчётов: рассуждения судьи фокусируются на разных аспектах в разных запусках",
+      "evidence": "While this approach is straightforward, we observe it to suffer from high variance and consistency issues. The reasoning emitted by the judge ends up focusing on different aspects of the report across different runs, leading to inconsistent scores.",
+      "section": "5.1.2 Quality",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Низкое разнообразие отчётов deep-research систем при многократных запусках: без явных механизмов разнообразия системы генерируют незначительные вариации одного и того же отчёта",
+      "evidence": "without an explicit mechanism to encourage diversity, the reports generated by a deep research system may end up being minor variations of each other rather than genuinely different perspectives on the topic — entirely by design.",
+      "section": "5.3 Results",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Внутренняя избыточность (redundancy) отчётов: разные секции одного отчёта могут содержать перекрывающуюся информацию, снижая его ценность",
+      "evidence": "On distinctness, both baselines outperform Nomad — we note this as a weakness of the current report generation system and an opportunity for improvement in future work.",
+      "section": "5.3 Results",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие явного моделирования межконцептуальных связей в карте исследования, что препятствует анализу подграфов, обнаружению паттернов и аномалий",
+      "evidence": "One is to move beyond the current structure, in which inter-concept relationships are not central, and model those relationships more explicitly. This would open up subgraph analysis, pattern and anomaly detection, and hypothesis generation from subgraphs.",
+      "section": "7 Future Work",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Отсутствие баланса между исследованием и использованием (exploration-exploitation tradeoff) в стратегии обхода карты исследования",
+      "evidence": "The current system uses breadth-first topic selection only, but it would be useful to study exploration–exploitation tradeoffs more directly — where branches in the exploration map are scored by the originality of insights generated in the corresponding subtree. This would enable MCTS-style traversals on the exploration map.",
+      "section": "7 Future Work",
+      "type": "secondary",
+      "confidence": 0.89
+    }
+  ],
+  "paper": "2603.29353v1",
+  "title": "Nomad: Autonomous Exploration and Discovery",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 482.92,
+  "timestamp": "2026-04-12T01:29:21",
+  "authors": "Bokang Jia, Samta Kamboj, Satheesh Katipomu, Seung Hun Han, Neha Sengupta, Andrew Jackson"
+}

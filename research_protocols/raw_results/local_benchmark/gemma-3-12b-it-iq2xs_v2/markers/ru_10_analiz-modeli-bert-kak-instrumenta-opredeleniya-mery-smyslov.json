@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+    "title": "3509",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The article highlights a limitation in the ability to account for relationships between masked words during training, which can lead to overlooking of valuable information. This suggests a need for further research into methods that can better capture these relationships.",
+      "evidence": "Другим недостатком является несоответствие между фазами обучения модели BERT и использованием предварительно обученной системы. Так, при обучении модели используются скрытые токены, а при применении предобученной модели такие токены уже не подаются на вход.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "Другим",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 37.78,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1533,
+    "context_similarity": 0.3557,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

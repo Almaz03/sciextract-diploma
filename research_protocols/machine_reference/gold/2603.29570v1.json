@@ -1,0 +1,73 @@
+{
+  "problems": [
+    {
+      "problem": "Цифровое сохранение нематериального культурного наследия: точная автоматическая генерация ключевых поз классического индийского танца Бхаратанатьям с соблюдением анатомической и стилистической целостности",
+      "evidence": "Preserving intangible cultural dances—rooted in centuries of tradition and governed by strict structural and symbolic rules—presents unique challenges in the digital era. Among these, Bharatanatyam, a classical Indian dance form, stands out for its emphasis on codified adavus and precise key postures. Accurately generating these postures is crucial not only for maintaining the dance's anatomical and stylistic integrity, but also for enabling its effective documentation, analysis, and transmission to broader, global audiences through digital means.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Стандартные условные генеративные модели (cGAN, диффузионные) вносят искажения в ориентацию тела и выравнивание суставов из-за присущего им смещения в сторону разнообразия, что неприемлемо для строго кодифицированных танцевальных поз",
+      "evidence": "Conditional generative frameworks such as Conditional GANs or Conditional Diffusion Models can synthesize visually plausible outputs from these conditional inputs. However, these models often introduce distortions in body orientation and joint alignment due to their inherent bias toward diversity. Such variability, while desirable in generic generation tasks, is unsuitable in the context of classical dance, where postural precision and adherence to culturally defined constraints are non-negotiable.",
+      "section": "Methodology / Problem Formulation",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Пространственная точность и классическая сложность: классические танцевальные позы требуют точных пространственных отношений между частями тела для поддержания анатомической симметрии и культурной аутентичности, где даже незначительные отклонения искажают традиционный смысл",
+      "evidence": "Classical dance key postures demand precise spatial relationships between body parts to maintain anatomical symmetry and cultural authenticity. Unlike general pose generation, these poses follow strict rules involving complex limb coordination and symbolic gestures, where even minor misalignments can distort their traditional meaning.",
+      "section": "Introduction / Challenges",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Дефицит доменно-специфических датасетов ключевых поз: отсутствие высококачественных наборов данных, специально подготовленных для поз классического танца с аннотациями мудр, симметрии тела и корректности поз согласно классическим нормам",
+      "evidence": "A key bottleneck is the absence of high-quality datasets specifically curated for classical dance postures. While many pose datasets focus on contemporary actions or dance genres (e.g., AIST++ or NTU RGB+D), they lack the annotated precision and cultural granularity needed for traditional forms like Bharatanatyam. Building and using such a dataset requires expert input to accurately label mudras, body symmetry, and pose correctness according to classical norms.",
+      "section": "Introduction / Challenges",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Недостаточная изученность генеративного моделирования для классического индийского танца: большинство предшествующих работ сосредоточены на распознавании поз и классификации жестов, тогда как автоматический синтез ключевых поз Бхаратанатьям остаётся неисследованным",
+      "evidence": "While Bharatanatyam is a highly codified and symbolically rich classical dance form, there is a surprising lack of research focused directly on the automatic synthesis of its key postures. Most prior work in Indian Classical Dance (ICD) research has concentrated on pose recognition, gesture (mudra) classification, motion capture, and pose estimation tasks using traditional computer vision or learning-based approaches. However, the generative modeling of classical dance movements — particularly Bharatanatyam's nuanced postures and transitions — remains underexplored.",
+      "section": "Related Work / Dance Posture Synthesis and Movement Modeling",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Ограниченная доступность классических танцев для обучения: освоение классических танцевальных форм требует многолетней подготовки под руководством экспертов, что недоступно для учащихся из разных географических, социально-экономических и нетрадиционных условий",
+      "evidence": "Despite institutional efforts, mastering these dance forms often requires years of guided training under expert supervision—something that is not always feasible for learners from different geographies, socioeconomic backgrounds, or non-traditional settings. The symbolic and structural intricacy of these dances presents significant barriers to access, especially in the absence of personalized guidance.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Сложность текстового описания отдельных поз: структурное богатство, взаимозависимость частей тела, символическая, геометрическая и ритмическая сложность Бхаратанатьям делают текстовые пояснения отдельных поз принципиально затруднёнными",
+      "evidence": "Although full posture sequences are visualized to demonstrate the formation of adavus, textual explanations of individual postures remain challenging due to the structural richness, interdependency among body parts that define each pose, symbolic, geometric, and rhythmic complexity inherent in Bharatanatyam.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Ненадёжность метрики FID для датасетов с низким внутриклассовым разнообразием: метрика FID систематически благоприятствует датасетам с высокой внутриклассовой вариацией, что вызывает эффект насыщения при оценке качества генерации строго кодифицированных поз",
+      "evidence": "Since FID inherently favors datasets with higher intra-class variation, our results show a saturation point in FID improvement. This is not due to poor generation quality but rather due to the nature of key posture consistency and repetitive key posture generation.",
+      "section": "Experimental Results / Quantitative Evaluation",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Воспроизведение мимики и выражений лица (абхиная): генеративные модели не справляются с тонкими эмоциями и движениями глаз, являющимися неотъемлемой частью выразительности Бхаратанатьям",
+      "evidence": "Despite advancements, challenges remain in replicating facial expressions essential to Bharatanatyam's abhinaya, as models struggle with nuanced emotions and eye movements. Addressing these challenges is essential for improving the fidelity and expressiveness of generated dance poses.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "confidence": 0.92
+    }
+  ],
+  "paper": "2603.29570v1",
+  "title": "Generating Key Postures of Bharatanatyam Adavus with Pose Estimation",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 737.75,
+  "timestamp": "2026-04-12T01:33:46",
+  "authors": "Jagadish Kashinath Kamble, Jayanta Mukhopadhyay, Debaditya Roy, Partha Pratim Das"
+}

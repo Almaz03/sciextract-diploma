@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29353v1.pdf",
+    "title": "Nomad: Autonomous Exploration and Discovery",
+    "authors": [
+      "Bokang Jia; Samta Kamboj; Satheesh Katipomu; Seung Hun Han; Neha Sengupta; Andrew Jackson"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How to build a system that autonomously explores a corpus, expands the space of candidate research directions, and produces many distinct, evidence-backed insights.",
+      "evidence": "We therefore study a different problem: how to build a system that autonomously explores a corpus, expands the space of candidate research directions, and produces many distinct, evidence-backed insights (Figure 1).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How to address the challenges of coverage (combinatorial topic space), verifiability (generating and filtering unsupported claims), and evaluation (measuring diversity, trustworthiness, and report quality).",
+      "evidence": "This problem introduces three core challenges. The first is coverage. The second is verifiability. The third is evaluation.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.9
+    },
+    {
+      "problem": "How to balance breadth and depth in exploration under fixed compute budgets.",
+      "evidence": "We introduce the Exploration Map, together with topic selection, hypothesis generation, and web-based expansion mechanisms that balance breadth and depth under fixed compute budgets.",
+      "section": "Contributions",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 47.92,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0184,
+    "context_similarity": 0.7828,
+    "avg_confidence": 0.7833,
+    "problem_count": 3
+  }
+}

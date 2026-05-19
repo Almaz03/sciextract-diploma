@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29846v1.pdf",
+    "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+    "authors": [
+      "Adar Avsian; Larry Heck"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Modern language models struggle to balance informativeness and secrecy when communicating with other agents under asymmetric information.",
+      "evidence": "This suggests that strategic communication under asymmetric information remains a challenging capability for current systems.",
+      "section": "9",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing LLM benchmarks do not directly measure strategic communication under asymmetric information.",
+      "evidence": "Most evaluations focus on whether models can produce correct outputs—measuring knowledge, reasoning, or instruction following...",
+      "section": "9",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How to communicate information that is useful for an intended recipient while controlling how much of the underlying concept becomes identifiable more broadly.",
+      "evidence": "This challenge arises in many real-world settings.",
+      "section": "1",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.55
+    },
+    {
+      "problem": "Instructors often provide hints that guide a student toward a solution without revealing the answer outright.",
+      "evidence": "In pedagogy, instructors often provide hints that guide a student toward a solution without revealing the answer outright (Shafto et al., 2014; Ma et al., 2014).",
+      "section": "1",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The trade-off between providing sufficient guidance and undermining learning by removing the need for independent reasoning.",
+      "evidence": "This reflects a well-studied trade-off known as the assistance dilemma: too little guidance leads to unproductive struggle, while too much guidance can undermine learning by removing the need for independent reasoning (Belland et al., 2013).",
+      "section": "1",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 60.49,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.022,
+    "context_similarity": 0.8138,
+    "avg_confidence": 0.63,
+    "problem_count": 5
+  }
+}

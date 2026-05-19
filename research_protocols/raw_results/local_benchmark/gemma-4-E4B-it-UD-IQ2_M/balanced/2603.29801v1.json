@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29801v1.pdf",
+    "title": "ENEIDE: A High Quality Silver Standard Dataset for Named Entity Recognition and Linking in Historical Italian",
+    "authors": [
+      "Cristian Santini; Sebastian Barzaghi; Paolo Sernani; Emanuele Frontoni; Laura Melosi; Mehwish Alam"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of widely adopted, multi-domain, and publicly available annotated corpora for Named Entity Recognition and Linking (NERL) in historical Italian texts, which limits the development of robust historical NLP systems.",
+      "evidence": "To the best of our knowledge, ENEIDE represents the first multi-domain, publicly available NERL dataset for historical Italian with training, development, and test splits.",
+      "section": "Introduction/Abstract",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The difficulty of creating scalable, cost-effective, and reusable datasets by overcoming the open methodological challenge of systematically extracting and transforming pre-existing annotations from Scholarly Digital Editions (SDEs).",
+      "evidence": "However, the systematic extraction and transformation of SDE annotations into reusable datasets remains an open methodological challenge.",
+      "section": "Section 1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The significant performance degradation of State-of-Art (SoTA) NLP systems when applied to historical documents due to linguistic complexity, OCR noise, and scarce representation in modern corpora.",
+      "evidence": "State-of-Art (SoTA) systems for Named Entity Recognition (NER) and Entity Linking (EL) (together NERL) demonstrate significant performance degradation [...] when applied to historical documents.",
+      "section": "Section 1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 84.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2258,
+    "context_similarity": 0.7748,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

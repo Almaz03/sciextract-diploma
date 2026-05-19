@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28596v1.pdf",
+    "title": "Moving Beyond Review: Applying Language Models to Planning and Translation in Reflection",
+    "authors": [
+      "Seyed Parsa Neshaei; Richard Lee Davis; Tanja Käser"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "While Large Language Models (LLMs) have shown potential for improving writing skills, their application in reflective writing is limited, specifically lacking support during the crucial planning and organizing stages of reflective writing.",
+      "evidence": "Although large language models (LLMs) have been shown to improve writing skills, their use as conversational agents for reflective writing has produced mixed results and has largely focused on providing feedback on reflective texts, rather than support during planning and organizing.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "marker": "largely focused on... rather than support during planning and organizing",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 62.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2151,
+    "context_similarity": 0.8988,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29861v1.pdf",
+    "title": "Towards Empowering Consumers through Sentence-level Readability Scoring in German ESG Reports",
+    "authors": [
+      "Benjamin Josef Schüßler; Jakob Prange"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the lack of a clear understanding of how German ESG reports are perceived in terms of readability by layperson readers, and the need for a more fine-grained approach to measuring readability at the sentence level.",
+      "evidence": "In this work, we focus on clarity as a fundamental requirement for consumer accessibility, and evaluate automatic readability scorers against the judgments of layperson readers (figure 1).",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "focus on clarity as a fundamental requirement for consumer accessibility",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 16.31,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0947,
+    "context_similarity": 0.7856,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

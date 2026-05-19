@@ -1,0 +1,70 @@
+{
+  "paper_id": "2604.02209v1",
+  "language": "en",
+  "title": "CV-18 NER: Augmented Common Voice for Named Entity Recognition from Arabic Speech",
+  "authors": "Youssef Saidi, Haroun Elleuch, Fethi Bougares",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "Arabic speech NER remains underexplored because there are few annotated datasets and standardized benchmarks for morphologically complex Arabic speech.",
+      "problem_type": "data_gap",
+      "evidence": "Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+      "section": "Abstract",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "Cascaded ASR-to-NER pipelines propagate transcription errors into downstream entity recognition.",
+      "problem_type": "method_limitation",
+      "evidence": "However, this pipeline suffers from error propagation, where transcription errors negatively impact downstream entity recognition.",
+      "section": "Introduction",
+      "evidence_page_start": 1,
+      "evidence_page_end": 2,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "End-to-end named entity recognition from Arabic speech is insufficiently studied compared with high-resource languages.",
+      "problem_type": "domain_gap",
+      "evidence": "These studies demonstrate the viability of joint speech-to-entity learning, and motivate extending this paradigm to morphologically rich languages such as Arabic, which remain underexplored due to the limited availability of annotated datasets and standardized benchmarks.",
+      "section": "Introduction",
+      "evidence_page_start": 2,
+      "evidence_page_end": 2,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P4",
+      "type": "secondary",
+      "problem_ru": "NER performance degrades on rare entity classes because the Arabic speech dataset has a strongly imbalanced class distribution.",
+      "problem_type": "data_gap",
+      "evidence": "CV-18 NER dataset exhibits a highly imbalanced class distribution, with the PERS category dominating all splits, while several entity types such as LAW, CURR, PERCENT, and PRODUCT are only sparsely represented.",
+      "section": "Dataset / Discussion",
+      "evidence_page_start": 4,
+      "evidence_page_end": 8,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 2,
+      "notes": ""
+    }
+  ],
+  "validation_notes": [
+    "Статья заменяет 2604.02276v1 в ручной выборке, так как для неё уже есть полный benchmark и LLM-reference."
+  ]
+}

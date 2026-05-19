@@ -1,0 +1,88 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29520v1.pdf",
+    "title": "TrafficMoE: Heterogeneity-aware Mixture of Experts for Encrypted Traffic Classification",
+    "authors": [
+      "Qing He; Xiaowei Fu; Lei Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The uniform modeling of headers and payloads without distinction as a fundamental limitation of existing homogeneous pipelines.",
+      "evidence": "First, uniform parameter sharing constrains modeling capacity, failing to decouple the deterministic syntax of headers from the stochastic patterns of payloads. Second, indiscriminate processing treats all tokens equally, allowing inherent encryption noise to propagate and degrade feature quality. Third, static fusion strategies overlook the sample-specific context and the varying discriminative utility of headers as well as payloads across flows.",
+      "section": "Introduction and related work",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenge of processing heterogeneous traffic components in a unified manner with static fusion strategies.",
+      "evidence": "However, encrypted traffic is inherently heterogeneous. A typical flow comprises two distinct modalities: headers, which encapsulate deterministic protocol logic, and encrypted payloads, which exhibit high-entropy and stochastic characteristics. Moreover, the discriminative properties of these components are not uniform, which fluctuates depending on the application type and encryption settings.",
+      "section": "Introduction and related work",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The necessity of heterogeneity-aware modeling in encrypted traffic analysis.",
+      "evidence": "To address this challenge, we propose TrafficMoE, a heterogeneity-aware framework designed to harmonize modeling architectures according to the heterogeneous properties of headers and encrypted payloads in the encrypted traffic.",
+      "section": "Introduction and related work",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The challenge of processing encrypted traffic with a dual-branch architecture to enable conditional expert specialization without cross-modal interference.",
+      "evidence": "We propose a dual-branch architecture with modality-specific MoE modules to enable conditional expert specialization without cross-modal interference.",
+      "section": "Methodology",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenge of suppressing unreliable tokens and noisy components.",
+      "evidence": "To further suppress unreliable tokens and noisy components, we propose an Uncertainty-aware Filtering (UF) mechanism that estimates token-level uncertainty from cross-modal interaction entropy, enabling both header and payload feature purification.",
+      "section": "Methodology",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenge of designing an implicit Conditional Aggregation (CA) module to adaptively aggregate purified representations and enhance cross-modal adaptability.",
+      "evidence": "An implicit Conditional Aggregation (CA) module, followed by a Global MoE branch, is then designed to adaptively aggregate purified representations and enhance cross-modal adaptability.",
+      "section": "Methodology",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenge of extending the framework to continual or open-world traffic scenarios.",
+      "evidence": "Second, extending the framework to continual or open-world traffic scenarios, where traffic distributions evolve over time, is challenging, unexplored and an promising direction.",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The necessity of more principled uncertainty estimation strategies beyond entropy-based interaction measures.",
+      "evidence": "Finally, exploring more principled uncertainty estimation strategies beyond entropy-based interaction measures may provide deeper theoretical grounding for reliability-aware modeling in encrypted environments.",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 8,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 63.59,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0347,
+    "context_similarity": 0.7572,
+    "avg_confidence": 0.7125,
+    "problem_count": 8
+  }
+}

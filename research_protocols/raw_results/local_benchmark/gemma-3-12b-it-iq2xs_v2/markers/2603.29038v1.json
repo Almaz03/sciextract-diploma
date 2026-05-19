@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29038v1.pdf",
+    "title": "Trojan-Speak: Bypassing Constitutional Classifiers with No Jailbreak Tax via Adversarial Finetuning",
+    "authors": [
+      "Bilgehan Sel; Xuanli He; Alwin Peng; Ming Jin; Jerry Wei"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in understanding how adversarial fine-tuning can bypass safety measures in large language models. The paper demonstrates that existing defenses, such as Anthropic's Constitutional Classifiers, can be bypassed without significant capability degradation. This suggests an incomplete understanding of how fine-tuning interacts with safety mechanisms and how adversaries can exploit this interaction.",
+      "evidence": "Our findings reveal that LLM-based content classifiers are insufficient for preventing dangerous information disclosure when adversaries have fine-tuning access.",
+      "section": "Impact Statement",
+      "type": "primary",
+      "marker": "insufficient",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 37.11,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1197,
+    "context_similarity": 0.7826,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

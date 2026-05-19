@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29221v1.pdf",
+    "title": "SiPaKosa: A Comprehensive Corpus of Canonical and Classical Buddhist Texts in Sinhala and Pali",
+    "authors": [
+      "Ranidu Gurusinghe; Nevidu Jayatilleke"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The Sinhala language is under-resourced, with limited computational linguistics resources.",
+      "evidence": "The Sinhala language is classified as a lower-resourced language (Category 01) according to the criteria presented by Ranathunga and de Silva (2022).",
+      "section": "1.0",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a performance gap between proprietary and open-source language models, with proprietary models significantly outperforming open-source alternatives.",
+      "evidence": "This analysis shows that proprietary models significantly outperform open-source alternatives by factors of three to six times.",
+      "section": "1.0",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 22.45,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0578,
+    "context_similarity": 0.7504,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

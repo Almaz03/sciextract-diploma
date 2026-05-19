@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29336v1.pdf",
+    "title": "CADEL: A Corpus of Administrative Web Documents for Japanese Entity Linking",
+    "authors": [
+      "Shohei Higashiyama; Masao Ideuchi; Masao Utiyama"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the scarcity of language resources for Entity Linking (EL) systems, as resources have primarily been developed for English, leaving Japanese systems with limited evaluation resources.",
+      "evidence": "Language resources for this task have primarily developed for English, and the resources available for evaluating Japanese systems remain limited.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is the need to develop systems that can appropriately analyze linguistic expressions and link them to Japan-specific concepts, which requires a Japanese corpus rich in Japanese-language expressions.",
+      "evidence": "For the training and evaluation of such systems, it is therefore desirable to have access to a Japanese corpus rich in Japanese-language expressions.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A second secondary problem is addressing the difficulty of handling conceptual overlap (related links) when determining the appropriate entry in the knowledge base.",
+      "evidence": "In particular, we distinguish cases of conceptual overlap from ordinary 'exact links' by treating them as 'related links' whose types are further classified.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 141.4,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2695,
+    "context_similarity": 0.7499,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

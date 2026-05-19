@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29347v1.pdf",
+    "title": "Developing a Guideline for the Labovian-Structural Analysis of Oral Narratives in Japanese",
+    "authors": [
+      "Amane Watahiki; Tomoki Doi; Akari Kikuchi; Hiroshi Ohata; Yuki I. Nakata; Takuya Niikawa; Taiga Shinozaki; Hitomi Yanaka"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The application of the Labovian model for narrative analysis is labor-intensive and lacks adequate annotation tools and support for automation, hindering its wider adoption.",
+      "evidence": "Despite their significance, structural analysis and the Labovian approach lack adequate annotation tools and support for (semi-)automation.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing Labovian datasets are limited to English, which differs significantly from Japanese in terms of grammar and discourse conventions, creating a gap in understanding narrative structures in Japanese.",
+      "evidence": "Existing Labovian datasets are available only in English, which differs markedly from Japanese in terms of grammar and discourse conventions.",
+      "section": "1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "There is a need for improved agreement in structural classification tasks when applying the Labovian model, particularly with finer-grained distinctions.",
+      "evidence": "Structural-label agreement was moderate (Krippendorff’s α = 0.41 and 0.45, respectively), slightly higher than in previous studies despite finer-grained distinctions.",
+      "section": "1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 45.25,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.031,
+    "context_similarity": 0.745,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

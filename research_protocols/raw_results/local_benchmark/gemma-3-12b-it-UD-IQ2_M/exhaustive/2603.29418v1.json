@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29418v1.pdf",
+    "title": "Adversarial Prompt Injection Attack on Multimodal Large Language Models",
+    "authors": [
+      "Meiwen Ding; Song Xia; Chenqi Kong; Xudong Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Multimodal Large Language Models (MLLMs) are vulnerable to prompt injection attacks, particularly those relying on perceptible textual or visual prompts.",
+      "evidence": "Existing prompt injection methods predominantly rely on textual prompts or perceptible visual prompts that are observable by human users.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing targeted adversarial attacks on MLLMs have limitations in expressivity, as they are often constrained by reproducing the semantic description of natural images.",
+      "evidence": "However, existing targeted adversarial attacks on MLLMs predominantly formulate the attack objective as reproducing the semantic description of another natural image, thereby imposing an inherent limitation on the expressivity of feasible malicious prompts.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "There is a need for a new attack paradigm that enables targeted manipulation toward arbitrary malicious prompts, overcoming the limitations of existing approaches.",
+      "evidence": "In particular, many attacker goals, such as eliciting specific action-oriented instructions, cannot be precisely specified through visual semantics alone.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A key challenge in constructing a targeted image is to ensure it is semantically consistent with the targeted text, providing a coherent cross-modal supervision signal.",
+      "evidence": "To address this challenge, we propose a dynamic targeted image scheme that initializes a base image and iteratively refines it throughout the attack to improve the effectiveness.",
+      "section": "Contributions",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Limited performance of existing approaches in aligning feature representations of clean images with those of the target text.",
+      "evidence": "However, its performance is limited, potentially due to cross-modal representation mismatch between image and text features.",
+      "section": "Contributions",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to improve the transferability of attacks by incorporating a covert text trigger and iteratively updating a target image.",
+      "evidence": "Furthermore, to better capture fine-grained semantic cues, we jointly optimize token-level features together with global features during the feature alignment process.",
+      "section": "Contributions",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to reliably induce targeted malicious outputs from closed-source MLLMs under a strict perturbation budget, especially when the malicious text cannot be naturally represented by a real-world image.",
+      "evidence": "In this work, we present CoTTA, a novel adversarial prompt injection framework that reliably induces targeted malicious outputs from closed-source MLLMs under a strict perturbation budget, especially when the malicious text cannot be naturally represented by a real-world image.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 92.34,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0345,
+    "context_similarity": 0.7997,
+    "avg_confidence": 0.7357,
+    "problem_count": 7
+  }
+}

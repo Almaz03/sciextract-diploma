@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29765v1.pdf",
+    "title": "Training-Free Dynamic Upcycling of Expert Language Models",
+    "authors": [
+      "Eros Fanì; Oğuzhan Ersoy"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The challenge of optimizing multi-domain and multi-task capabilities in unified models, which can be hindered by negative transfer, catastrophic forgetting, and computational costs.",
+      "evidence": "However, in practice, this can be challenging due to optimization difficulties (Yu et al., 2020), like negative transfer among heterogeneous tasks, catastrophic forgetting (McCloskey and Cohen, 1989), or because of the prohibitive computational cost of scaling such models (Hoffmann et al., 2022), and the communication costs or potential privacy challenges (Zhang et al., 2020) associated with aggregating large, multi-domain datasets.",
+      "section": "In principle, training a single expert model that effectively generalizes across multiple domains would be desirable; however, in practice, this can be challenging due to optimization difficulties (Yu et al., 2020), like negative transfer among heterogeneous tasks, catastrophic forgetting (McCloskey and Cohen, 1989), or because of the prohibitive computational cost of scaling such models (Hoffmann et al., 2022), and the communication costs or potential privacy challenges (Zhang et al., 2020) associated with aggregating large, multi-domain datasets.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The issue of destructive interference when combining multiple specialized experts, as their parameters may be optimized for incompatible objectives, resulting in merged models that are suboptimal or detrimental across all tasks.",
+      "evidence": "To mitigate interference, another approach is to ensemble these domain experts rather than merge them into a single model; see Branch-Train-Merge (BTM) (Li et al., 2022). BTM ensembling demonstrates strong performance; however, the inference cost increases linearly with the number of experts relative to a single dense model.",
+      "section": "However, naïve aggregation can lead to destructive interference (Yadav et al., 2023), as experts trained on different domains may correspond to distinct loss landscapes; consequently, their parameters may be optimized for incompatible objectives, resulting in merged models that are suboptimal or detrimental across all tasks.",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The limitation of BTX in terms of additional computational cost and domain data privacy.",
+      "evidence": "To address issues about additional computational cost and domain data privacy, we propose Dynamic Upcycling MoE (DUME).",
+      "section": "BTX requires finetuning it to calibrate the randomly initialized router. This could constitute a limitation in certain settings where such finetuning is unfeasible, for instance, because it requires to aggregate domain data into a single centralized node to train the final MoE model, which could raise concerns about privacy, or simply because of computational costs.",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need for a method that can aggregate existing dense experts into a single multi-domain MoE model without requiring further training.",
+      "evidence": "Our main contributions can be summarized as follows: • We propose DUME, an embarrassingly parallel method that aggregates existing dense experts into a single, multi-domain MoE model, requiring no further training. Our method also allows the addition of more experts later in an incremental learning setting without performance degradation.",
+      "section": "Our main contributions can be summarized as follows: • We propose DUME, an embarrassingly parallel method that aggregates existing dense experts into a single, multi-domain MoE model, requiring no further training. Our method also allows the addition of more experts later in an incremental learning setting without performance degradation.",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need for a method that can provide a substantially better router initialization without additional training.",
+      "evidence": "Moreover, even if router fine-tuning is possible, our method remains superior because it provides a substantially better router initialization.",
+      "section": "Moreover, even if router fine-tuning is possible, our method remains superior because it provides a substantially better router initialization.",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 68.37,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0301,
+    "context_similarity": 0.7244,
+    "avg_confidence": 0.7,
+    "problem_count": 5
+  }
+}

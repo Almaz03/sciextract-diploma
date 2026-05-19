@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Критическая недостаточность NLP-ресурсов для африканских языков при огромной численности их носителей",
+      "evidence": "Of the world's approximately 7,000 languages, fewer than 100 have substantial NLP resources: labeled corpora, pre-trained models, benchmark evaluation sets, and deployed applications. African languages — spoken by over 1.4 billion people across more than 2,000 distinct languages — are dramatically underrepresented.",
+      "section": "1. Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Социальное исключение носителей африканских языков из преимуществ современных NLP-технологий (ASR, MT, TTS)",
+      "evidence": "Automated speech recognition, machine translation, and text-to-speech systems are deployed at scale for European and Asian languages, but speakers of African languages are largely excluded from the benefits of modern NLP.",
+      "section": "1. Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Опережающий рост оценочных бенчмарков по сравнению с обучающими данными для африканских языков",
+      "evidence": "Recent efforts including FLORES-200, FLEURS, MasakhaNER, and AfricaNLP workshops have begun addressing this gap, but progress is uneven. Evaluation benchmarks have grown faster than training data, and many existing datasets cover only text modalities or focus on languages already well-served by international NLP programs.",
+      "section": "1. Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие мультимодальных корпусов (текст + аудио) с обученными базовыми моделями для языков Восточной Африки",
+      "evidence": "The Thiomi Dataset is the only resource providing integrated text+audio with trained baselines for East African languages.",
+      "section": "2. Related Work / Table 1",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Низкое качество или полное отсутствие систем автоматического распознавания речи (ASR) для малоресурсных африканских языков",
+      "evidence": "Our best ASR system achieves 3.24% WER on Swahili (Common Voice), reducing prior academic SOTA from 8.3% to 3.24% (5.1 percentage point absolute, 61% relative reduction), and 4.3% WER on Somali. [...] All other languages report the first published results.",
+      "section": "Abstract / Table 7",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие базовых систем машинного перевода для большинства африканских языков, включая языки вне инвентаря NLLB",
+      "evidence": "Maasai, Kipsigis, Wolof, and Fulani are not in NLLB's language inventory and require from-scratch MT training (planned for future work).",
+      "section": "7.2 Machine Translation / Table 8",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Сложность сбора данных в условиях низкой пропускной способности интернета и преобладания мобильного доступа в Восточной Африке",
+      "evidence": "The mobile-first architecture is critical for reaching contributors in East Africa, where mobile internet penetration substantially exceeds desktop access.",
+      "section": "4.1 Platform Architecture",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Отсутствие стандартизированной орфографии для ряда африканских языков, что затрудняет создание корпусов",
+      "evidence": "Orthographic standardization: Maasai, Kipsigis, and Fulani have multiple competing spelling conventions. We document all orthographic choices in the dataset's data card.",
+      "section": "8.1 Data Limitations",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Недостаточное представление тональных характеристик языков в транскрипциях, ограничивающее точность ASR и TTS",
+      "evidence": "Tonal representation: Kikuyu, Luo, Kipsigis, Maasai transcriptions do not include tone marks, creating a ceiling for ASR accuracy and limiting TTS tonal accuracy. [...] Languages with higher WER (Maasai, Kipsigis) have complex tonal phonology not represented in Latin orthographic transcriptions.",
+      "section": "8.1 Data Limitations / 7.1 ASR",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Недостаточное покрытие диалектного и регионального разнообразия африканских языков в существующих корпусах",
+      "evidence": "Speaker diversity: The audio-first collection pipeline captures more speaker variety than a purely scripted read-speech approach, but contributor recruitment through urban and university networks means rural varieties and broad dialectal spread are underrepresented.",
+      "section": "8.1 Data Limitations",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Обеспечение качества данных при краудсорсинговом сборе аннотаций без профессиональных лингвистов на каждом этапе",
+      "evidence": "A multi-tier quality assurance pipeline achieves 86–100% text approval rates for the six primary languages. [...] Every submitted text sentence is reviewed by at least one other contributor from the same language community. [...] A randomly sampled 10% of all peer-approved sentences receives expert review by a qualified linguist.",
+      "section": "Abstract / 5. Quality Assurance",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Ограниченное доменное покрытие: отсутствие литературных, юридических, журналистских и научных регистров в существующих корпусах",
+      "evidence": "Domain coverage: Literary, legal, journalistic, and scientific registers are not represented. Models may perform poorly in these domains.",
+      "section": "8.1 Data Limitations",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Риск злоупотребления ASR-системами для слежки за носителями языков меньшинств",
+      "evidence": "Potential misuse: ASR systems could be used for surveillance of speech in minority languages. We recommend users adopt appropriate governance frameworks for deployment.",
+      "section": "8.2 Ethical Considerations",
+      "type": "secondary",
+      "confidence": 0.85
+    }
+  ],
+  "paper": "2603.29244v1",
+  "title": "The Thiomi Dataset: A Large-Scale Multimodal Corpus for Low-Resource African Languages",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 368.76,
+  "timestamp": "2026-04-12T01:27:22",
+  "authors": "Hillary Mutisya, John Mugane, Gavin Nyamboga, Brian Chege, Maryruth Gathoni"
+}

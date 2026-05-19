@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a need for automated methods to analyze text due to the limitations of manual analysis, which exceeds human capacity to read, mark, or sort large volumes of textual data. This suggests a need for automated methods to address this limitation.",
+      "evidence": "Ручной анализ текста это трудоемкий процесс, который превышает человеческую способность читать, маркировать или сортировать терабайты текстовых данных по различным критериям.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "превышает",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 35.23,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1339,
+    "context_similarity": 0.2072,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

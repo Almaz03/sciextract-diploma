@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Необходимость объединения нескольких узкоспециализированных языковых моделей в единую мультидоменную модель без дополнительного обучения",
+      "evidence": "To address these issues, we introduce Dynamic Upcycling MoE (DUME), a novel approach that reuses dense experts trained on different domains to construct a unified MoE model. Our method builds a single multitask model that preserves the capabilities of the original dense experts without requiring additional training.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Запретительно высокая стоимость обучения больших языковых моделей, делающая масштабирование недоступным",
+      "evidence": "training these models is prohibitively expensive... because of the prohibitive computational cost of scaling such models (Hoffmann et al., 2022)",
+      "section": "Abstract / Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие доменной экспертизы у LLM, обученных на общих наборах данных",
+      "evidence": "they often lack domain-specific expertise because they rely on general knowledge datasets. Expertise finetuning can address this issue; however, it often leads to overspecialization",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Сверхспециализация (overspecialization) при дообучении моделей на конкретном домене",
+      "evidence": "Expertise finetuning can address this issue; however, it often leads to overspecialization, and developing a single multi-domain expert remains difficult due to diverging objectives.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Интерференция задач и катастрофическое забывание при мультизадачном обучении",
+      "evidence": "multitask training is challenging due to interference and catastrophic forgetting... negative transfer among heterogeneous tasks, catastrophic forgetting (McCloskey and Cohen, 1989)",
+      "section": "Abstract / Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Деструктивная интерференция при наивном объединении (merging) параметров моделей, обученных на разных доменах",
+      "evidence": "naïve aggregation can lead to destructive interference (Yadav et al., 2023), as experts trained on different domains may correspond to distinct loss landscapes; consequently, their parameters may be optimized for incompatible objectives, resulting in merged models that are suboptimal or detrimental across all tasks.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Линейный рост стоимости инференса при ансамблировании экспертных моделей",
+      "evidence": "BTM ensembling demonstrates strong performance; however, the inference cost increases linearly with the number of experts relative to a single dense model.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Необходимость дополнительного дообучения MoE-модели для калибровки случайно инициализированного маршрутизатора (router) после объединения экспертов",
+      "evidence": "After constructing the combined MoE model, BTX requires finetuning it to calibrate the randomly initialized router. This could constitute a limitation in certain settings where such finetuning is unfeasible",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Угрозы приватности данных при необходимости агрегировать доменные данные в единый централизованный узел для обучения MoE-модели",
+      "evidence": "it requires to aggregate domain data into a single centralized node to train the final MoE model, which could raise concerns about privacy... the communication costs or potential privacy challenges (Zhang et al., 2020) associated with aggregating large, multi-domain datasets.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблема инициализации маршрутизаторов в MoE-архитектуре, обеспечивающей корректную маршрутизацию токенов к соответствующим доменным экспертам без дополнительного обучения",
+      "evidence": "DUME initializes the gating networks of the MoE blocks using the closed-form solution of the ridge regression problem (Stigler, 1981). With this initialization, we demonstrate that no further training is necessary to approach, or even surpass, the performance of the best dense experts for each domain.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Невозможность динамического добавления новых экспертов в уже построенную MoE-модель без деградации производительности",
+      "evidence": "Our method also allows the addition of more experts later in an incremental learning setting without performance degradation... DUME enables continual learning, as it can dynamically update the routers without incurring catastrophic forgetting",
+      "section": "Introduction / Method",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Требование доменных меток на этапе инференса как ограничение Oracle-подхода к маршрутизации",
+      "evidence": "The main limitation of this baseline is the requirement for domain labels at test time, which may not be available if the test dataset comprises multiple distributions or tasks.",
+      "section": "Experiments / CLM experiments",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Обобщаемость метода инициализации маршрутизатора на распределения данных, отличные от тестового (out-of-distribution)",
+      "evidence": "Results show that our method performs well even when the distribution of the datasets from which DUME collects ridge regression statistics differs from the test distribution. Indeed, both DUME and DUME OOD outperform the Oracle in some domains",
+      "section": "Experiments / Reasoning experiments",
+      "type": "secondary",
+      "confidence": 0.89
+    },
+    {
+      "problem": "Вычислительная стоимость накопления статистики гребневой регрессии по всем слоям MoE без многократных проходов по данным",
+      "evidence": "this strategy would require increasing the number of forward passes by a factor of L, since one would need to forward the entire datasets from all domains every time for each new router. To avoid this issue, we instead forward the text from all the domains datasets only once, update all the matrices Al,t and bl,t simultaneously",
+      "section": "Method / Dynamic Upcycling MoE (DUME)",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Несбалансированность доменных распределений при построении маршрутизаторов MoE",
+      "evidence": "to address possible domain unbalanced distributions (Fanì et al., 2024, 2025; Legate et al., 2023), we normalize W∗1 by dividing each column by its norm",
+      "section": "Method / Dynamic Upcycling MoE (DUME)",
+      "type": "secondary",
+      "confidence": 0.87
+    }
+  ],
+  "paper": "2603.29765v1",
+  "title": "Training-Free Dynamic Upcycling of Expert Language Models",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 863.55,
+  "timestamp": "2026-04-12T01:35:59",
+  "authors": "Eros Fanì, Oğuzhan Ersoy"
+}

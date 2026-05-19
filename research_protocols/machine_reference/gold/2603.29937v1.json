@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Обнаружение межъязыкового повторного использования текста на уровне предложений без полного перевода",
+      "evidence": "We present a weakly supervised method for detecting sentence-level cross-lingual reuse without requiring full translations, designed to support automated pre-selection to reduce information overload for journalists.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Информационная перегрузка журналистов при обработке больших объёмов иностранных новостных материалов",
+      "evidence": "designed to support automated pre-selection to reduce information overload for journalists (Hołyst et al., 2024)",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Недостаточность существующих подходов к обнаружению текстовых заимствований: большинство работ остаются одноязычными и не моделируют межъязыковые редакционные конвейеры",
+      "evidence": "most work remains monolingual and does not model cross-language editorial pipelines or where reuse tends to appear within articles.",
+      "section": "Literature Review",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Неспособность поверхностного лексического сопоставления выявлять существенное редакционное заимствование с перефразированием",
+      "evidence": "indicating that simple lexical matching overlooks substantial editorial reuse",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Определение позиционного распределения заимствованного контента внутри статей: в каких частях (начало, середина, конец) чаще встречается оригинальный и заимствованный материал",
+      "evidence": "(2) Is text reuse more common in lead paragraphs, the middle of the article or at the end? (3) Which article parts are being reused more frequently?",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Анализ того, как контент объединяется из множества источников (многосторонняя композиционная переработка)",
+      "evidence": "(1) How is content merged from multiple sources?",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Ограниченность многоязычных эмбеддингов предложений при захвате отношений «многие-ко-многим» и перефразирования в редакционной практике",
+      "evidence": "We build on this capability but show that editorial reuse in journalism often involves many-to-many mappings and paraphrase or merging, which such embeddings alone struggle to capture.",
+      "section": "Literature Review",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Вычислительная стоимость перевода всех многоязычных статей на один язык как препятствие для масштабируемого обнаружения заимствований",
+      "evidence": "The primary challenge in developing the methodology for detecting text reuse originated from working with a dataset containing multilingual data in seven languages. Given the computational costs and time constraints, we opted against translating all articles into English.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Идентификация наиболее вероятного первоисточника заимствованного предложения среди множества временно близких иностранных статей",
+      "evidence": "We further refined the dataset by retaining only the earliest matching FA article for each STA sentence, assuming it is the most likely origin of the content.",
+      "section": "Results",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Неэффективность косинусного сходства для разграничения перефразированных и неперефразированных текстов",
+      "evidence": "The mean similarity score for both paraphrased and non-paraphrased samples exceeds 0.7, implying that the current approach is ineffective for distinguishing paraphrased from non-paraphrased text.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Непрозрачность процессов отбора и адаптации иностранных новостей редакциями национальных агентств",
+      "evidence": "This selection process is guided by journalists' implicit professional judgment rather than formalized or documented criteria, a judgment that derives from media industry experience, direct subscriber feedback, and indirect feedback based on analyses of article use and reuse in the Slovenian media environment.",
+      "section": "Our use case – background on journalists' work",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Отсутствие анализа роли временны́х метаданных публикации при трассировке источников межъязыкового текстового заимствования",
+      "evidence": "Compared with prior work focused on monolingual overlap, we (i) detect reuse across languages without requiring full translation, (ii) use publication timing to identify likely sources, and (iii) analyze where reused material is situated within articles.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.93
+    }
+  ],
+  "paper": "2603.29937v1",
+  "title": "Rewrite the News: Tracing Editorial Reuse Across News Agencies",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 977.55,
+  "timestamp": "2026-04-12T01:37:57",
+  "authors": "Soveatin Kuntur, Nina Smirnova, Anna Wroblewska, Philipp Mayr, Sebastijan Razboršek Maček"
+}

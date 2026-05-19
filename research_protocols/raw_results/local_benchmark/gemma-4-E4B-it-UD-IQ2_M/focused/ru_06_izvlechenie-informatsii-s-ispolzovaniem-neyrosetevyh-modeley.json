@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley.pdf",
+    "title": "ВЕСТНИК ЮГОРСКОГО ГОСУДАРСТВЕННОГО УНИВЕРСИТЕТА",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of fully explored methods for achieving high-quality information extraction in specific subject domains using unsupervised neural network models. The paper addresses this by applying unsupervised neural models (like word2vec) to extract entities from specialized texts (such as job vacancies) by comparing them semantically with professional standards texts.",
+      "evidence": "Однако не до конца исследованы возможности качественного решения задач извлечения информации в отдельных предметных областях с применением нейросетевых моделей, таких как word2vec, fasttext, paragraph2vec, а также других вариантов распределенных представлений слов",
+      "section": "Introduction/Initial paragraphs",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 72.29,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2511,
+    "context_similarity": 0.2619,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

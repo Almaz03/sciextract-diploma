@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27836v1.pdf",
+    "title": "Q-Bridge: Code Translation for Quantum Machine Learning via LLMs",
+    "authors": [
+      "Runjia Zeng; Priyabrata Senapati; Ruixiang Tang; Dongfang Liu; Qiang Guan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central challenge is to develop an LLM-guided pipeline that translates classical ML implementations into quantum ML variants, addressing the complexity and expertise required for quantum programming.",
+      "evidence": "We propose an LLM-guided pipeline that translates CML implementations into QML variants. Starting from user-provided core CML code for the model, the system (1) analyzes the model structure and recommends an appropriate QML paradigm based on hardware and noise constraints, (2) automatically generates candidate encodings, ansatz topologies, and measurement heads, (3) compiles backend-aware circuits, and (4) outputs executable QML code with inline documentation for non-quantum specialists.",
+      "section": "2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary challenge is to ensure the generated quantum ML code is device-aware and compatible with future quantum systems, while also being accessible to non-quantum specialists.",
+      "evidence": "This work aims to achieve two goals: improving accessibility by lowering the entry barrier for ML practitioners to experiment with QML, and enhancing efficiency by reusing established CML design patterns while highlighting quantum-specific trade-offs such as circuit depth, sampling cost, and trainability.",
+      "section": "2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 32.01,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0578,
+    "context_similarity": 0.7464,
+    "avg_confidence": 0.725,
+    "problem_count": 2
+  }
+}

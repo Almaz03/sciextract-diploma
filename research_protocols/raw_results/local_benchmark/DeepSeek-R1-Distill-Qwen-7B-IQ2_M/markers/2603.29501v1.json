@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29501v1.pdf",
+    "title": "Target-Aligned Reinforcement Learning",
+    "authors": [
+      "Leonard S. Pleiss; James Harrison; Maximilian Schiffer"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper highlights a fundamental trade-off between stability and recency in target networks, where slower target updates improve stability but reduce the recency of learning signals, hindering convergence speed. This trade-off is not adequately addressed by existing methods.",
+      "evidence": "While effective, this mechanism introduces a fundamental stability-recency tradeoff: slower target updates improve stability but reduce the recency of learning signals, hindering convergence speed.",
+      "section": "Section discussing the trade-off",
+      "type": "primary",
+      "marker": "lag introduced critical limitation",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 39.14,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2755,
+    "context_similarity": 0.864,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

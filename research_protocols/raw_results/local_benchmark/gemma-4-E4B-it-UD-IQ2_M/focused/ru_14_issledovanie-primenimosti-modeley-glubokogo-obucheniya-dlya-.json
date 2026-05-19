@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf",
+    "title": "Microsoft Word - Будыльский_Подвесовский",
+    "authors": [
+      "Артур"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is to evaluate the effectiveness of various neural network models (CNN, RNN, LSTM) in solving the task of aspect-based sentiment analysis (ABSA) on Russian text. The core challenge is determining the tonal evaluation (positive, negative, neutral, etc.) for specific aspects within a user's review, requiring the system to process natural language while accounting for grammatical and syntactic complexities.",
+      "evidence": "Четыре описанные модели (простая рекуррентная нейронная сеть, GRU, LSTM, сверточная нейронная сеть) необходимо проверить на практике, оценив их возможность решать задачу аспектного анализа тональности текстовых данных на русском языке.",
+      "section": "Continuous excerpt",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 75.23,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2954,
+    "context_similarity": 0.442,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

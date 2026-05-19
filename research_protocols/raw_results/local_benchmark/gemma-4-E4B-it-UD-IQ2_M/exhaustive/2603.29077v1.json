@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29077v1.pdf",
+    "title": "Dual Perspectives in Emotion Attribution: A Generator-Interpreter Framework for Cross-Cultural Analysis of Emotion in LLMs",
+    "authors": [
+      "Aizirek Turdubaeva; Uichin Lee"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Prior work has largely overlooked the cultural background of emotion generators, focusing mainly on interpretation, which neglects the cultural dynamics between the generator and interpreter.",
+      "evidence": "However, prior work on emotion attribution has focused mainly on interpretation, overlooking the cultural background of emotion generators. This assumption of universality neglects variation in how emotions are expressed and perceived across nations.",
+      "section": "Paragraph 1",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a lack of systematic study examining Generator x Interpreter country pairings on emotion attribution, leading to cultural misalignment when deploying LLMs in cross-cultural systems.",
+      "evidence": "To the best of our knowledge, no systematic study has examined Generator x Interpreter country pairings on emotion attribution. To bridge this gap, we use the ISEAR dataset (5,250 events across 15 countries) and evaluate six well-known large language models, comparing within-country vs. cross-country attribution accuracy.",
+      "section": "Paragraph 7",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Current LLMs are biased towards mainstream culture (specifically Western/Anglocentric culture) and fail to capture cultural variations in emotion, leading to cultural misalignment.",
+      "evidence": "However, current LLMs have been reported to be biased towards mainstream culture while ignoring others. The model’s generative capacity is tightly linked to the training data, which appears to be disproportionately Western and Anglocentric (Havaldar et al., 2023). Prior work showed that LLMs reproduce cultural and gender stereotypes (Plazadel Arco et al., 2024b; Wan et al., 2023; Kotek et al., 2023), fail to fully capture cultural variations associated with emotion, and predominantly reflect the cultural values of the Western world (Plazadel Arco et al., 2024c; Palta and Rudinger, 2023; Naous et al., 2024).",
+      "section": "Paragraph 5",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 106.58,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1637,
+    "context_similarity": 0.8354,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

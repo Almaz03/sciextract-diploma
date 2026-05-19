@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the difficulty humans face in processing the massive, unstructured flow of information from the World Wide Web, which exceeds human capacity to read, mark, or sort vast amounts of textual data. The paper addresses this by exploring how Intelligent Text Analysis methods can be used to compile, organize, and analyze these large collections of unstructured text data to extract necessary information and discover previously unknown relationships.",
+      "evidence": "Поток информации из всемирной паутины труден для восприятия людьми, принимающими решения. Ручной анализ текста это трудоемкий процесс, который превышает человеческую способность читать, маркировать или сортировать терабайты текстовых данных.",
+      "section": "Discussion on Intelligent Text Analysis",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 62.02,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2466,
+    "context_similarity": 0.1968,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

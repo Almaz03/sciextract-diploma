@@ -1,0 +1,62 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_07_effektivnost-neyrosetevyh-algoritmov-v-avtomaticheskom-refer.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge lies in developing effective algorithms for automatic abstracting and summarizing texts, which is a key task in Natural Language Processing (NLP).",
+      "evidence": "Основная цель автоматического реферирования — извлечение и генерация важнейшей информации из текстов для обеспечения быстрого доступа к основному содержанию без необходимости читать весь документ.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Developers face challenges in implementing text abstracting algorithms, including understanding context and irony, maintaining text coherence, and adapting to different languages and writing styles.",
+      "evidence": "В статье рассматриваются основные проблемы, с которыми сталкиваются разработчики при реализации алгоритмов реферирования, включая понимание контекста, иронии, сохранение связности текста, адаптацию к разным языкам и стилям.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Traditional metrics for evaluating text abstracting models focus on superficial characteristics like word overlap, which may not fully reflect their ability to understand or generate semantically and syntactically correct language.",
+      "evidence": "Традиционные метрики фокусируются на поверхностных характеристиках текста, таких как совпадение слов, которые могут не полностью отражать способность модели понимать или генерировать семантически и синтаксически корректный язык.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The use of benchmark datasets for evaluation can lead to bias or limit the scope of assessment, as they may not reflect the full diversity of language use in the real world.",
+      "evidence": "Использование эталонных наборов данных для оценки может привести к предвзятости или ограничить область оценки, поскольку эти наборы данных могут не отражать всего многообразия употребления языка в реальном мире.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Prior research in deep learning and neural networks, as exemplified by J. Hinton, Y. LeCun, and Y. Bengio, has contributed to the development of automatic text abstracting.",
+      "evidence": "В их числе следует выделить таких ученых, как Дж. Хинтон, Я. Лекун и Й. Бенджио, внесших значительный вклад в развитие глубокого обучения и нейронных сетей.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 90.77,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0252,
+    "context_similarity": 0.497,
+    "avg_confidence": 0.73,
+    "problem_count": 5
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya.pdf",
+    "title": "Самигулин Т.Р., Джурабаев А.Э.У. Анализ тональности текста методами",
+    "authors": [
+      "Светлана"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "{'problem': 'The central research problem is to determine effective methods for analyzing text sentiment, specifically focusing on classifying text based on its emotional tone and opinion.', 'evidence': 'Анализ тональности текста – это подраздел обработки естественного языка (NLP) целью которого является классификация текста по тональности.', 'section': 'Introduction', 'type': 'primary'}",
+      "id": 1,
+      "confidence": 0.55,
+      "evidence": "",
+      "section": "unknown",
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 20.88,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0864,
+    "context_similarity": 0.2675,
+    "avg_confidence": 0.55,
+    "problem_count": 1
+  }
+}

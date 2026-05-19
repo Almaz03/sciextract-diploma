@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29709v1.pdf",
+    "title": "Symphony for Medical Coding: A Next-Generation Agentic System for Scalable and Explainable Medical Coding",
+    "authors": [
+      "Joakim Edin; Andreas Motzfeldt; Simon Flachs; Lars Maaløe"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing automated approaches are limited to predicting fixed sets of codes from labeled data, which prevents them from adapting to new codes or different coding systems without extensive retraining. Furthermore, these models lack the ability to provide explanations for their predictions, limiting trust in safety-critical environments.",
+      "evidence": "Existing automated approaches learn to predict a fixed set of codes from labeled data, thereby preventing adaptation to new codes or different coding systems without retraining on different data. They also provide no explanation for their predictions, limiting trust in safety-critical settings.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "preventing adaptation... without retraining",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 56.4,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2302,
+    "context_similarity": 0.911,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

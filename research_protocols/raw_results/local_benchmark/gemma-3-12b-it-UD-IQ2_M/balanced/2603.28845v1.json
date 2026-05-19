@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28845v1.pdf",
+    "title": "OneComp: One-Line Revolution for Generative AI Model Compression",
+    "authors": [
+      "Yuma Ichikawa; Keiji Kimura; Akihiro Yoshida; Yudai Fujimoto; Hiroki Tokura; Yamato Arai; Yoshiyuki Ishii; Yusei Kawakami; Genki Shikada; Achille Jacquemond; Yoshihiko Fujisawa; Katsuki Fujisawa; Takumi Honda; Akira Sakai"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Foundation models' large size and computational demands hinder their practical deployment, making it prohibitive for many organizations to serve them at full precision.",
+      "evidence": "Models with tens to hundreds of billions of parameters greatly exceed the memory capacity of commodity hardware, making it prohibitive for most organizations to serve them at full precision.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The fragmented ecosystem of compression methods and the lack of a principled end-to-end workflow impede the adoption of theoretically achievable compression techniques, creating a gap between research and practical deployment.",
+      "evidence": "Consequently, the latest advances in compression research often take considerable time to reach practitioners, creating a significant gap between what is theoretically achievable and what is practically deployed.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "There is a need for an automated pipeline that manages complexity related to algorithm selection, bit-width planning, and multi-stage sequencing in model quantization, eliminating the need for manual configuration.",
+      "evidence": "What is needed is not another algorithm but a principled end-to-end workflow that manages complexity related to algorithm selection, bit-width planning, and multi-stage sequencing on behalf of the user.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 55.15,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0477,
+    "context_similarity": 0.6645,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

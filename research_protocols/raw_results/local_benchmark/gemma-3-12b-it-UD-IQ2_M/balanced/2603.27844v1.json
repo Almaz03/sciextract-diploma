@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27844v1.pdf",
+    "title": "Model Capability Dominates: Inference-Time Optimization Lessons from AIMO 3",
+    "authors": [
+      "Natapong Nitarach"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central problem is that majority voting over multiple LLM attempts, intended to improve mathematical reasoning, is limited by correlated errors, reducing the effective sample size. The paper investigates whether assigning different reasoning strategies ('Diverse Prompt Mixer') can decorrelate these errors.",
+      "evidence": "Majority voting over multiple LLM attempts improves mathematical reasoning, but correlated errors limit the effective sample size.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper investigates whether assigning different reasoning strategies to different voters can decorrelate errors in majority voting, specifically exploring 'Diverse Prompt Mixer'.",
+      "evidence": "The natural fix: assign different reasoning strategies to different voters to decorrelate errors.",
+      "section": "1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The paper aims to understand why 'Diverse Prompt Mixer' fails to improve performance, despite its intuitive design.",
+      "evidence": "The idea is intuitive. It is also wrong. This paper explains why (Figure 1).",
+      "section": "1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 43.46,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0493,
+    "context_similarity": 0.8141,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

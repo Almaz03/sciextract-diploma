@@ -1,0 +1,38 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_07_effektivnost-neyrosetevyh-algoritmov-v-avtomaticheskom-refer.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The central problem is developing effective algorithms for automatic abstracting and summarizing texts, a key challenge in Natural Language Processing (NLP). This involves extracting and generating essential information from texts to provide quick access to content without requiring users to read the entire document.",
+      "evidence": "Основная цель автоматического реферирования — извлечение и генерация важнейшей информации из текстов для обеспечения быстрого доступа к основному содержанию без необходимости читать весь документ.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary problem is addressing challenges in automatic abstracting and summarizing, such as understanding context and irony, maintaining text coherence, and adapting to different languages and writing styles.",
+      "evidence": "Многие разработчики и пользователи технологий NLP нередко сталкиваются с проблемами при автоматическом реферировании и резюмировании текстов, включая понимание контекста и иронии, сохранение связности и логичности изложения, адаптацию к различным языкам и стилям письма.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 61.23,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0362,
+    "context_similarity": 0.6043,
+    "avg_confidence": 0.8,
+    "problem_count": 2
+  }
+}

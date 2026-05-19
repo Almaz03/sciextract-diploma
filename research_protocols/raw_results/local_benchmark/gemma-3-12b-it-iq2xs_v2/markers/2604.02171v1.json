@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02171v1.pdf",
+    "title": "Do Lexical and Contextual Coreference Resolution Systems Degrade Differently under Mention Noise? An Empirical Study on Scientific Software Mentions",
+    "authors": [
+      "Atilla Kaan Alkan; Felix Grezes; Jennifer Lynn Bartlett; Anna Kelbert; Kelly Lockhart; Alberto Accomazzi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a gap in the existing research on coreference resolution, specifically concerning software mentions in scientific text. While coreference resolution has been extensively studied for general scientific concepts and biomedical entities, there's a lack of dedicated coreference treatment for software mentions, which have a unique mix of proper names, versioned identifiers, and abbreviations.",
+      "evidence": "While coreference resolution has been studied extensively in both within-document and cross-document settings for scientific text (Chaimongkol et al., 2014; Luan et al., 2018; Brack et al., 2021; Forer and Hope, 2024), these efforts have focused primarily on general scientific concepts, biomedical entities, and argumentative discourse structures.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "has",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 37.48,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0467,
+    "context_similarity": 0.8048,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

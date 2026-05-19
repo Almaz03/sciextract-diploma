@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey.pdf",
+    "title": "Национальная ассоциация ученых (НАУ) # 90, 2023",
+    "authors": [
+      "Катя Басаранович"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Developing a model for text generation that continues a phrase based on a corpus of texts using Python programming.",
+      "evidence": "Цель исследования Реализация модели генерации текста, продолжающей по смыслу фразу на основе корпуса текстов с помощью языка программирования Python.",
+      "section": "Цель исследования",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Addressing the challenge of generating text using neural networks, specifically focusing on its advantage over other methods due to its ability to react to non-standard requests.",
+      "evidence": "Именно генерация текста с помощью нейронных сетей имеет преимущество перед другими способами генерации.",
+      "section": "Вводная часть",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Investigating the limitations of existing approaches to text analysis, specifically the absence of a strictly deterministic process.",
+      "evidence": "Отличие естественного языка от формального (формулы, язык программирования и т.д.) заключается в том, что ошибки не сильно влияют на понимание. Поэтому строго детерминированный процесс анализа текста машиными алгоритмами отсутствует.",
+      "section": "Обсуждение",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Exploring the challenges of generating text using neural networks, particularly the need for large amounts of machine time and powerful computing resources.",
+      "evidence": "Обучение хороших языковых моделей требует невероятных мощностей и большого количества машинного времени.",
+      "section": "Обсуждение",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 69.54,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0634,
+    "context_similarity": 0.3056,
+    "avg_confidence": 0.7,
+    "problem_count": 4
+  }
+}

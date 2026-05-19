@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29791v1.pdf",
+    "title": "Reasoning-Driven Synthetic Data Generation and Evaluation",
+    "authors": [
+      "Tim R. Davidson; Benoit Seguin; Enrico Bacis; Cesar Ilharco; Hamza Harkous"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the scarcity and inaccessibility of specialized data required for AI applications, particularly for novel, uncommon, and privacy-sensitive applications, and the resulting high costs and limitations of manual data collection.",
+      "evidence": "Although many AI applications of interest require specialized multi-modal models, relevant data to train such models is inherently scarce or inaccessible... However, creating specialized datasets manually is expensive, time-consuming, and error-prone...",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Existing synthetic data generation methods often lack scalability, explainability, and control due to reliance on manual prompts, evolutionary algorithms, or extensive seed data.",
+      "evidence": "existing synthetic data generation methods often rely on manual prompts, evolutionary algorithms, or extensive seed data from the target distribution – limiting their scalability, explainability, and control.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper aims to address the need for a framework that prioritizes transparency, fine-grained control, and scalability in synthetic data generation, and to understand the idiosyncratic relationship between 'good' data and downstream model performance.",
+      "evidence": "Optimal resource allocation thus requires fine-grained control over the data generation process.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 55.97,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0525,
+    "context_similarity": 0.7804,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30040v1.pdf",
+    "title": "Automatic Identification of Parallelizable Loops Using Transformer-Based Source Code Representations",
+    "authors": [
+      "Izavan dos S. Correia; Henrique C. T. Santos; Tiago A. E. Ferreira"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Automatic parallelization in software engineering, particularly identifying parallelizable loops, remains a challenging problem.",
+      "evidence": "Automatic parallelization remains a challenging problem in software engineering, particularly in identifying code regions where loops can be safely executed in parallel on modern multi-core architectures.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Distinguishing independent (parallelizable) loops from undefined ones is a key focus.",
+      "evidence": "We propose a Transformer-based approach to classify the parallelization potential of source code, focusing on distinguishing independent (parallelizable) loops from undefined ones.",
+      "section": "1",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The study acknowledges limitations in scope, specifically focusing on loop-level analysis and not accounting for advanced loop transformations.",
+      "evidence": "Despite these promising results, some limitations should be acknowledged. The scope of this study is restricted to loop-level analysis and does not account for more advanced loop transformations, such as fusion, unrolling, or tiling.",
+      "section": "2",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The dataset's limited scope to specific programming patterns and languages is a limitation.",
+      "evidence": "In addition, although the inclusion of real-world code samples enhances representativeness, the dataset remains limited to a specific set of programming patterns and languages.",
+      "section": "2",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 55.39,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0261,
+    "context_similarity": 0.7472,
+    "avg_confidence": 0.6875,
+    "problem_count": 4
+  }
+}

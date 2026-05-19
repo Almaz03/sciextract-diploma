@@ -1,0 +1,88 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29353v1.pdf",
+    "title": "Nomad: Autonomous Exploration and Discovery",
+    "authors": [
+      "Bokang Jia; Samta Kamboj; Satheesh Katipomu; Seung Hun Han; Neha Sengupta; Andrew Jackson"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How to build a system that autonomously explores a corpus, expands the space of candidate research directions, and produces many distinct, evidence-backed insights.",
+      "evidence": "We therefore study a different problem: how to build a system that autonomously explores a corpus, expands the space of candidate research directions, and produces many distinct, evidence-backed insights (Figure 1).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The space of possible topics, hypotheses, and cross-document connections is combinatorial, so naive sampling does not explore it well.",
+      "evidence": "The first is coverage. The space of possible topics, hypotheses, and cross-document connections is combinatorial, so naive sampling does not explore it well.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A discovery system must not only generate interesting claims but also filter unsupported or weakly grounded ones.",
+      "evidence": "The second is verifiability. A discovery system must not only generate interesting claims; it must also filter unsupported or weakly grounded ones.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How to evaluate a system designed for repeated discovery, considering diversity across runs, trustworthiness of its evidence, and the quality of the reports it produces.",
+      "evidence": "The third is evaluation. A system designed for repeated discovery cannot be judged only by whether one report looks plausible. It must also be evaluated for diversity across runs, trustworthiness of its evidence, and the quality of the reports it produces.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To formulate autonomous data exploration as a task distinct from query-driven question answering and deep research.",
+      "evidence": "Our main contributions are: We formulate autonomous data exploration as a task distinct from query-driven question answering and deep research, and present Nomad, an end-to-end system built for repeated insight discovery over a corpus.",
+      "section": "Contributions",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To build an Exploration Map, together with topic selection, hypothesis generation, and web-based expansion mechanisms that balance breadth and depth under fixed compute budgets.",
+      "evidence": "We introduce the Exploration Map, together with topic selection, hypothesis generation, and web-based expansion mechanisms that balance breadth and depth under fixed compute budgets.",
+      "section": "Contributions",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To couple autonomous investigation with explicit evidence checking through an explorer–verifier loop.",
+      "evidence": "We introduce an explorer–verifier loop that couples autonomous investigation with explicit evidence checking, and connect it to a reporting stack that generates cited reports and higher-level meta-reports.",
+      "section": "Contributions",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To develop an evaluation framework for autonomous discovery systems that measures trustworthiness, diversity, report quality, and redundancy.",
+      "evidence": "We propose an evaluation framework for autonomous discovery systems that measures trustworthiness, diversity, report quality, and redundancy at both section and report levels.",
+      "section": "Contributions",
+      "type": "primary",
+      "id": 8,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 104.39,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0112,
+    "context_similarity": 0.8894,
+    "avg_confidence": 0.7125,
+    "problem_count": 8
+  }
+}

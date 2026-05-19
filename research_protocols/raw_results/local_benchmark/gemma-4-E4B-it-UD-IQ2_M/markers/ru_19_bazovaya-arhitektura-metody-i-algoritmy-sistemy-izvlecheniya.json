@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf",
+    "title": "Basic architecture, methods and algorithms of system for temporal information extraction from natural language texts",
+    "authors": [
+      "Yury Serdyuk"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The existing methods often fail to account for the temporal nature of facts, as most extracted facts are not static but are true only within a specific time interval. The research gap lies in developing methods to extract temporal information (events and temporal links) from complex, non-static texts.",
+      "evidence": "Однако, почти сразу стало очевидно, что большинство извлекаемых фактов не являются по своей природе статическими, поскольку они обычно являются истинными только в пределах некоторого интервала времени (в частности, Билл Клинтон был президентом США с 20 января 1993 года по 20 января 2001 года).",
+      "section": "Introduction/Literature Review",
+      "type": "primary",
+      "marker": "Однако",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 86.05,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.164,
+    "context_similarity": 0.318,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

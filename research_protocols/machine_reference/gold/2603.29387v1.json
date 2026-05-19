@@ -1,0 +1,136 @@
+{
+  "problems": [
+    {
+      "problem": "Генерация масштабных 3D-сцен городского уровня из единственного изображения — основная нерешённая задача в 3D-генерации",
+      "evidence": "generating large-scale 3D scenes remains challenging. One of the main challenges is that most current 3D datasets consist of object-centric data, and lack cases with complex arrangements of multiple objects and a background. Consequently, previous data-centric approaches were unable to generate large general scenes.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Фиксированный размер латентного пространства в объектно-центрических 3D-генеративных моделях ограничивает детализацию и масштаб генерируемых сцен",
+      "evidence": "existing latent generative models represent 3D data with a fixed latent size, thereby limiting the level of detail of generated results. As the 3D scene grows in size, the output becomes blurry due to the limited latent dimensionality, resembling a low-resolution image. To adequately represent the scene's details, the latent size should be adapted to the scale of the result.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Обучающие данные для 3D-моделей носят объектно-центрический характер и не содержат сложных многообъектных сцен с фоном",
+      "evidence": "most current 3D datasets consist of object-centric data, and lack cases with complex arrangements of multiple objects and a background.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Последовательная попатчевая генерация (outpainting) нарушает согласованность блоков и порождает видимые швы в крупномасштабных сценах",
+      "evidence": "results from these approaches indicate that outpainting can degrade block consistency, particularly in large-scale scenes, making seams visible. Moreover, they rely entirely on the sub-scene generation capabilities of object-centric models, which are not sufficient.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Сложность точного пространственного согласования (spatial alignment) между изображением и латентными патчами при условно-изображённой генерации 3D-патчей",
+      "evidence": "patch-wise 3D generation with image conditioning requires strict spatial alignment between image and latent patches",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Некомплектность 3D-структуры из-за неспособности монокулярных оценщиков глубины восстанавливать закрытые (occluded) области",
+      "evidence": "Because the monocular depth estimator cannot infer the occluded regions, the resulting occupancy voxel grid contains empty areas that should be rectified using the pre-trained generative model.",
+      "section": "Method (Section 4.2)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отклонение траекторий денойзинга от динамики сцены к объектной динамике из-за объектно-центрической природы предобученной модели, что порождает искажения и исчезновение пола",
+      "evidence": "During denoising, sub-scenes deviate from a scene-like structure toward an object-like structure due to the object-centric model's properties, leading to distortion or a vanishing floor, even with proper initialization.",
+      "section": "Method (Section 4.3)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Специфические артефакты объектно-центрических моделей при генерации сцен: исчезновение пола, неспособность генерировать суб-сцены, случайный поворот объектов",
+      "evidence": "the underlying issues of the object-centric model (e.g., vanishing floor, inability to generate sub-scenes, and randomly rotated objects)",
+      "section": "Method (Section 4)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Повторение объектов и видимые швы между патчами при патч-ориентированной генерации",
+      "evidence": "mitigate the problems associated with patch-wise generation (e.g., repeated objects and seams between patches)",
+      "section": "Method (Section 4)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Стандартный SDEdit не подходит для задачи 3D-дополнения (completion): при одинаковых уровнях зашумления и денойзинга либо сохраняются дыры в структуре, либо структура разрушается",
+      "evidence": "When tnoise = tstart (usual SDEdit), the structure maintained the holes in the initial point cloud or was destroyed due to the tstart trade-off in SDEdit. However, with tnoise < tstart (under-noising), the occluded region of the initial structure is completed naturally.",
+      "section": "Experiments (Section 5.4)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Модели, обученные на ограниченных 3D-датасетах сцен, охватывают меньше категорий объектов, чем объектно-центрические модели, и не поддерживают детальное image conditioning",
+      "evidence": "since all of these methods are trained on limited datasets, they can generate 3D scenes with fewer categories than object-centric models. They also do not consider detailed model conditioning, such as image conditions, when designing hierarchical frameworks.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие 3D-осведомлённых целевых функций оптимизации для согласования геометрии и текстуры при денойзинге расширенного латентного пространства",
+      "evidence": "we introduce 3D-aware optimization objectives for improved geometric structure and texture fidelity",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Применение методов высокоразрешённой генерации изображений к расширенным 3D-латентам наивным образом даёт неудовлетворительные результаты из-за специфической динамики image-conditioning, 3D-структуры и объектоцентричности модели",
+      "evidence": "When these methods are naively applied to extended 3D latent generation, however, we found that they fail to generate 3D scenes with high fidelity due to the unique dynamics of the model's image-condition, 3D, and object centrality. For instance, the floor vanishes, or poorly correlated patches lead to repeated objects.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Высокие требования к видеопамяти при SLAT-оптимизации ограничивают применимость метода для генерации крупных сцен",
+      "evidence": "SLAT optimization requires considerable memory, especially for large scenes",
+      "section": "Conclusion (Limitations)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Ограниченная применимость метода к уличным изображениям из-за несоответствия масштабов координат x и y, вызванного точками схода перспективы",
+      "evidence": "our framework shows limited performance on street-level images. The problem is due to a significant mismatch between the scales of the x and y coordinates, arising from the vanishing points.",
+      "section": "Conclusion (Limitations)",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Неполное восстановление закрытых областей даже после нескольких итераций SDEdit в некоторых типах сцен (например, интерьеры)",
+      "evidence": "occluded region completion is sometimes incomplete, for example, the one representing a room",
+      "section": "Conclusion (Limitations)",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Компромисс между качеством геометрии и текстуры при использовании SLAT-оптимизации: улучшение текстуры может ухудшать геометрические показатели",
+      "evidence": "Since SLAT optimization usually enhances a 3D scene's texture, there is a trade-off between geometry and texture when optimizing the SLAT.",
+      "section": "Experiments (Section 5.4)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Компромисс между полнотой сцены и геометрической детализацией при итеративном применении SDEdit: большее число итераций улучшает завершённость, но может ухудшать детали",
+      "evidence": "While a single SDEdit step improved results, additional SDEdit steps sometimes degraded output quality... there is a trade-off between scene completion and geometric detail.",
+      "section": "Appendix (Section A.6)",
+      "type": "secondary",
+      "confidence": 0.89
+    }
+  ],
+  "paper": "2603.29387v1",
+  "title": "Extend3D: Town-Scale 3D Generation",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 509.89,
+  "timestamp": "2026-04-12T01:29:49",
+  "authors": "Seungwoo Yoon, Jinmo Kim, Jaesik Park"
+}

@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "{'problem': 'The paper investigates the evolution of quality in text classification, from basic approaches effective on small datasets to transformers achieving new accuracy standards.', 'evidence': 'Сравнительный анализ демонстрирует эволюцию качества классификации – от базовых подходов, эффективных на небольших наборах данных, к трансформерам, задающим новый стандарт точности.', 'section': 'full_document', 'type': 'primary'}",
+      "id": 1,
+      "confidence": 0.6,
+      "evidence": "",
+      "section": "unknown",
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 28.41,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0586,
+    "context_similarity": 0.2867,
+    "avg_confidence": 0.6,
+    "problem_count": 1
+  }
+}

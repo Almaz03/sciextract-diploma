@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+    "title": "3509",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To determine the measure of semantic similarity of natural language sentences.",
+      "evidence": "Annotation: The article analyzes the BERT model as a tool for determining the measure of semantic similarity of natural language sentences.",
+      "section": "Annotation",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To develop methods and algorithms for establishing and formally describing the meaning of natural language entities and subsequently numerically assessing their pairwise semantic similarity.",
+      "evidence": "В число наиболее актуальных задач обработки ЕЯ входит разработка методов и алгоритмов установления и формального описания смысла сущностей ЕЯ и последующей численной оценки их попарной семантической близости [2].",
+      "section": "...",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To analyze the BERT model as an instrument for determining the measure of semantic similarity of natural language sentences.",
+      "evidence": "Целью работы является анализ модели BERT как инструмента определения меры смысловой близости предложений ЕЯ.",
+      "section": "Целью работы",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To develop a model that can efficiently detect and classify semantic relationships.",
+      "evidence": "Благодаря этому возможно избежать процесса подбора низкоуровневых признаков и сразу переходить к обнаружению и классификации анализируемых семантических отношений.",
+      "section": "...",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 59.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.03,
+    "context_similarity": 0.7118,
+    "avg_confidence": 0.65,
+    "problem_count": 4
+  }
+}

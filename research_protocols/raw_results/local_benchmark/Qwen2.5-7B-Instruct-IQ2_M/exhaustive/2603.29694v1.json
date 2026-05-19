@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29694v1.pdf",
+    "title": "Exploring the Impact of Skin Color on Skin Lesion Segmentation",
+    "authors": [
+      "Kuniko Paxton; Medina Kapo; Amila Akagić; Koorosh Aslansefat; Dhavalkumar Thakker; Yiannis Papadopoulos"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The influence of skin tone on skin lesion segmentation remains under-quantified and is frequently assessed using coarse, discrete skin-tone categories.",
+      "evidence": "While fairness concerns regarding skin tone have been widely studied for lesion classification, the influence of skin tone on the segmentation stage remains under-quantified and is frequently assessed using coarse, discrete skin-tone categories.",
+      "section": "a major cause of morbidity and mortality, making early detection critical",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The impact of skin tone on segmentation quality is weakly associated, with low lesion–skin contrast being consistently associated with larger segmentation errors.",
+      "evidence": "Within the range represented in these datasets, global skin tone metrics (Fitzpatrick grouping or mean ITA) show weak association with segmentation quality. In contrast, low lesion–skin contrast is consistently associated with larger segmentation errors in models, indicating that boundary ambiguity and low contrast are key drivers of failure.",
+      "section": "In contrast, low lesion–skin contrast is consistently associated with larger segmentation errors in models, indicating that boundary ambiguity and low contrast are key drivers of failure.",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The fairness improvements in dermoscopic segmentation should prioritize robust handling of low-contrast lesions.",
+      "evidence": "These findings suggest that fairness improvements in dermoscopic segmentation should prioritize robust handling of low-contrast lesions, and the distribution-based pigment measures provide a more informative audit signal than discrete skin-tone categories.",
+      "section": "These findings suggest that fairness improvements in dermoscopic segmentation should prioritize robust handling of low-contrast lesions, and the distribution-based pigment measures provide a more informative audit signal than discrete skin-tone categories.",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The limitations of the datasets, with darker skin tones potentially underrepresented, may affect the generalizability of the findings.",
+      "evidence": "Therefore, generalizing the findings to a broader range of skin tones is limited by the bias in skin tone distribution within the HAM10000 and ISIC datasets, with darker skin tones potentially underrepresented.",
+      "section": "Therefore, generalizing the findings to a broader range of skin tones is limited by the bias in skin tone distribution within the HAM10000 and ISIC datasets, with darker skin tones potentially underrepresented.",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 44.64,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0401,
+    "context_similarity": 0.8528,
+    "avg_confidence": 0.6625,
+    "problem_count": 4
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29407v1.pdf",
+    "title": "Hybrid Quantum-Classical Spatiotemporal Forecasting for 3D Cloud Fields",
+    "authors": [
+      "Fu Wang; Qifeng Lu; Xinyu Long; Meng Zhang; Xiaofei Yang; Weijia Cao; Xiaowen Chu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem addressed in this paper is the limitation of existing spatiotemporal models in capturing non-local dependencies and preserving fine cloud structures in three-dimensional cloud fields. Current models struggle with this due to their locality-biased representations, which hinder the preservation of cross-layer interactions and multiscale dynamics.",
+      "evidence": "Existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The secondary research problem addressed is the limitation of locality-constrained attention mechanisms and classical latent representations in capturing long-range dependencies and cross-layer interactions in 3D cloud fields. These limitations often lead to blurred boundaries and structural inconsistency in future predictions.",
+      "evidence": "Most models are dominated by local receptive fields or locality-constrained attention mechanisms, which makes it difficult to capture long-range dependencies across distant cloud regions and vertical layers. Multiscale cloud dynamics involve highly coupled nonlinear interactions, which are not always well preserved by purely classical latent representations.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 50.0,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2029,
+    "context_similarity": 0.7705,
+    "avg_confidence": 0.8,
+    "problem_count": 2
+  }
+}

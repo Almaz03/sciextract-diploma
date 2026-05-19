@@ -1,0 +1,136 @@
+{
+  "problems": [
+    {
+      "problem": "Нехватка структурированных религиозных корпусов для вычислительной лингвистики в целом и для синхальского и палийского языков в частности",
+      "evidence": "the field of computational linguistics remains significantly under-resourced in terms of structured religious corpora (Hutchinson, 2024)",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Синхальский язык является низкоресурсным, что ограничивает возможности NLP-исследований на этом языке",
+      "evidence": "Sinhala is classified as a lower-resourced language (Category 01) according to the criteria presented by Ranathunga and de Silva (2022)",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Язык пали является мёртвым и низкоресурсным языком (категория 1), несмотря на его значимость как языка ранних буддийских текстов",
+      "evidence": "Pali, which was historically a language commonly used by monks of different nations for communication (Zigmond, 2023), is considered a dead language despite being widely studied because it is the language of early Buddhist scriptures (Knauth and Alfter, 2014). In terms of data resources, Pali is also a category 1 low-resource language according to the criteria presented by Ranathunga and de Silva (2022).",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Особая сложность обработки пали, записанного синхальским письмом (а не девангари), для которого существует минимум NLP-ресурсов",
+      "evidence": "In this work, we will focus on Pali written in the Sinhala script (the Sinhala script is also used for writing Pali and Sanskrit literature in Sri Lanka (Gair, 1996)), rather than the more commonly known Devanagari script, which presents additional challenges.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Трудности оцифровки исторических текстов: проблемы OCR на повреждённых копиях, непоследовательность орфографии на протяжении веков и ограниченность исследований OCR для синхальского письма",
+      "evidence": "The digitisation of historical texts presents several significant challenges. These include the difficulty of OCR on degraded copies, the inconsistency of spelling and orthography over the centuries (Jayatilleke and de Silva, 2025a), and the limited research that has been conducted on OCR for scanned documents and images featuring text written in the Sinhala script (De Silva, 2026).",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие публично доступных NLP-ресурсов для языка пали в существующих индийских корпусах (Samanantar, IndicCorp v2, AI4Bharat-IndicNLP)",
+      "evidence": "Samanantar (Ramesh et al., 2022) is the largest publicly available Indic parallel corpus, comprising 49.7 million sentence pairs across 11 Indic languages; however, Pali is entirely absent from the collection... IndicCorp v2 (Doddapaneni et al., 2023) provides 20.9 billion tokens across 24 Indic languages... it includes Sinhala but not Pali, and its web-crawled sources contain no Buddhist domain content.",
+      "section": "Appendix A.2",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие доменно-специфических буддийских текстов в существующих корпусах индийских языков",
+      "evidence": "These resources collectively provide broad coverage of general-domain Sinhala web text but offer zero coverage of Pali and zero domain-specific Buddhist text, confirming that SiPaKosa addresses a genuine and unmet need within the Indic NLP landscape.",
+      "section": "Appendix A.2",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Проблема смешения языков (code-switching) в буддийских текстах: пали и синхальский смешиваются в разных пропорциях внутри одного предложения, что затрудняет языковую идентификацию и NLP-обработку",
+      "evidence": "Buddhist texts in Sri Lanka traditionally mix Sinhala and Pali with varying proportions depending on text type, historical period, and intended audience... Barman et al. (2014) established that approximately 7% of tokens in code-mixed text are ambiguous, a finding relevant to the Mixed Sinhala-Pali subcorpus.",
+      "section": "Section 3.3 / Appendix A.3",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Существенное отставание открытых языковых моделей от проприетарных в задачах обработки синхальского языка (разрыв в 3–6 раз по перплексии)",
+      "evidence": "This analysis shows that proprietary models significantly outperform open-source alternatives by factors of three to six times... GPT-3.5-Turbo outperforms the best local model Llama-3.1-8B by a factor of 3.0 on Buddhist Sinhala (perplexity 1.09 vs 3.29). This gap persists across all three test sets, suggesting it reflects fundamental differences in the scale and quality of the training data.",
+      "section": "Abstract / Section 4.2.2",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Неспособность существующих языковых моделей эффективно обрабатывать смешанные синхальско-палийские тексты — все модели демонстрируют повышенную перплексию на mixed-корпусе",
+      "evidence": "All models struggle with Sinhala-Pali mixed text, indicating opportunities for specialised model development targeting classical Buddhist literature... Mixed Sinhala-Pali corpora present substantially elevated perplexity across most models, with an average M/G ratio of 1.42 across all models excluding the Gemma outlier. This consistent difficulty possibly reflects fundamental challenges in handling intra-sentential language mixing.",
+      "section": "Section 5 / Section 4.2.2",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие публично доступного лексикона языка пали, пригодного для задач языковой классификации",
+      "evidence": "No publicly available Pali lexicon suitable for language classification existed at the time of this research, necessitating the construction of a custom resource.",
+      "section": "Appendix B.3",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Правовые ограничения при формировании корпуса исторических буддийских текстов: необходимость соблюдения авторско-правового законодательства при оцифровке рукописей",
+      "evidence": "To ensure legal compliance, we implemented rigorous copyright filtering based on Sri Lanka's 70-year post-mortem auctoris rule under the Intellectual Property Act No. 36 of 2003... This conservative approach prioritises legal certainty over corpus size.",
+      "section": "Section 3.1",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Временные и жанровые ограничения корпуса: авторско-правовые ограничения исключают научные труды, изданные после 1950-х годов, что потенциально лишает корпус современных интерпретаций буддийской учёности",
+      "evidence": "Temporal and Genre Coverage: Copyright restrictions exclude scholarly works published after the 1950s, potentially missing modern interpretations and contemporary Buddhist scholarship.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие ручной постобработки OCR-ошибок и нормализации исторических орфографических вариантов в корпусе — требует глубокой лингвистической экспертизы по диахроническому синхальскому и пали",
+      "evidence": "Although the OCR extraction pipeline achieved an average character-level confidence of 99.8% across all processed pages, no manual post-processing was conducted on the extracted text. Correcting residual OCR errors and normalising historical spelling variations in classical Sinhala requires deep linguistic expertise in diachronic Sinhala and Pāli that was not available to the authors; consequently, such errors and orthographic inconsistencies may persist in the corpus.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Несовершенство метода языковой классификации: смешанный тип охватывает разнородные текстовые типы, пороговое значение 70% является условным, а потенциальные санскритские тексты в документах не анализировались",
+      "evidence": "Buddhist texts frequently mix Sinhala and Pali within sentences, making strict language separation imperfect. The Mixed category encompasses diverse text types, from balanced bilingual to predominantly Pali canonical texts. The 70% classification threshold is somewhat arbitrary and may benefit from optimisation. Additionally, this study did not explore potential Sanskrit text in these documents due to the absence of advanced language classification models.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Ограниченность стандартной метрики перплексии для оценки моделей: она не отражает качество выполнения downstream-задач, семантического понимания и не позволяет анализировать внутренние механизмы проприетарных моделей",
+      "evidence": "Standard perplexity does not directly measure downstream task performance or semantic understanding. We lack human assessments of model outputs on Buddhist question answering or text generation tasks. Cannot analyse internal mechanisms of proprietary models or verify their Sinhala training data.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Необходимость сохранения синхальского культурного и религиозного наследия посредством цифровизации канонических буддийских текстов",
+      "evidence": "This corpus serves as a critical resource for diachronic linguistic studies, providing insights into the history and evolution of language, as well as the profound influence of religious thought on everyday speech... addressing critical gaps in Sinhala NLP while preserving important cultural and religious heritage.",
+      "section": "Section 5",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Сложность обеспечения масштабируемого веб-скрапинга канонических текстов при ограничениях скорости запросов и необходимости сохранения структурных метаданных",
+      "evidence": "The extraction process required 72 hours, using multithreading with 5 parallel workers and rate-limiting constraints to ensure server stability, reflecting the substantial scale of the canonical corpus (539,326 sentences)... reducing total extraction time from an estimated 360 hours (sequential processing) to 72 hours (parallel processing), a 5× speedup.",
+      "section": "Section 3.2 / Appendix B.1",
+      "type": "secondary",
+      "confidence": 0.85
+    }
+  ],
+  "paper": "2603.29221v1",
+  "title": "SiPaKosa: A Comprehensive Corpus of Canonical and Classical Buddhist Texts in Sinhala and Pali",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 402.09,
+  "timestamp": "2026-04-12T01:27:55",
+  "authors": "Ranidu Gurusinghe, Nevidu Jayatilleke"
+}

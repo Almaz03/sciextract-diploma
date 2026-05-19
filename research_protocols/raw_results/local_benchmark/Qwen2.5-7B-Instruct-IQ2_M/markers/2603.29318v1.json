@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29318v1.pdf",
+    "title": "PSPA-Bench: A Personalized Benchmark for Smartphone GUI Agent",
+    "authors": [
+      "Hongyi Nie; Xunyuan Liu; Yudong Bai; Yaqing Wang; Yang Liu; Quanming Yao; Zhen Wang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The existing benchmarks for evaluating personalization in smartphone GUI agents are limited due to a lack of user-specific data and fine-grained evaluation methods, and the benchmark primarily covers a limited subset of the mobile application ecosystem, synthetic user personas, and manual task decomposition graphs.",
+      "evidence": "However, existing benchmarks evaluate GUI agents from different perspectives, but considering both the sparsity of user data and the absence of suitable metrics for personalized evaluation, the systematic assessment of GUI agents’ personalization capabilities remains largely unexplored.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "however",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 22.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0816,
+    "context_similarity": 0.8857,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

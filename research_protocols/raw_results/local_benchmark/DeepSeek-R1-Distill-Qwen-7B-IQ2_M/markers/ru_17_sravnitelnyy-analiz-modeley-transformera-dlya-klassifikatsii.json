@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf",
+    "title": "ГГТУ",
+    "authors": [
+      "Пользователь"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a research gap in the application of transformer models for classifying unstructured text data, specifically highlighting the limitations of pre-trained models and the need for effective fine-tuning methods to achieve higher accuracy.",
+      "evidence": "Our method achieves 95% accuracy on the task of classifying reviews, yet there is a gap in finding optimal fine-tuning methods and approaches for transformer models.",
+      "section": "1.1",
+      "type": "primary",
+      "marker": "The paper mentions that BERT and RoBERTa have low performance metrics and suggests using fine-tuning to improve their effectiveness.",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 50.07,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2725,
+    "context_similarity": 0.622,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

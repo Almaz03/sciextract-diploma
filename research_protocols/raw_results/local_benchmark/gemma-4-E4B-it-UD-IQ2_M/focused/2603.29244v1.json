@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29244v1.pdf",
+    "title": "The Thiomi Dataset: A Large-Scale Multimodal Corpus for Low-Resource African Languages",
+    "authors": [
+      "Hillary Mutisya; John Mugane; Gavin Nyamboga; Brian Chege; Maryruth Gathoni"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the dramatic lack of substantial NLP resources (labeled corpora, pre-trained models, and benchmark evaluation sets) for African languages, which results in the exclusion of speakers of these languages from the benefits of modern NLP.",
+      "evidence": "Of the world’s approximately 7,000 languages, fewer than 100 have substantial NLP resources: labeled corpora, pre-trained models, benchmark evaluation sets, and deployed applications. ... African languages — spoken by over 1.4 billion people across more than 2,000 distinct languages — are dramatically underrepresented.",
+      "section": "Introduction/Background",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 47.71,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2298,
+    "context_similarity": 0.841,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

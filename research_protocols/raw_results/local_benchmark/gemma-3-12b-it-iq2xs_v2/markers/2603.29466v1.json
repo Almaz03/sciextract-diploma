@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29466v1.pdf",
+    "title": "An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms",
+    "authors": [
+      "Nils Grünefeld; Jes Frellsen; Christian Hardmeier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a gap in the ability to assess when a model's predictions may be unreliable, particularly in large language models. This stems from the difficulty in quantifying predictive uncertainty due to computational limitations or lack of access to training data.",
+      "evidence": "A fundamental requirement is the ability to assess when a model’s predictions may be unreliable, yet contemporary LLMs provide no built-in mechanism for distinguishing what they know from what they do not, invariably delivering outputs with the same authoritative tone regardless of whether their training provides adequate foundation for the claims they make.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "gap",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 33.71,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0826,
+    "context_similarity": 0.821,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

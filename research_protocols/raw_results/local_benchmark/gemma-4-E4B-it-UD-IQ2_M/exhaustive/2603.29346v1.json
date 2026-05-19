@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29346v1.pdf",
+    "title": "Paper Title (use style: paper title)",
+    "authors": [
+      "IEEE"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of standardized terminology for underserved languages, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia.",
+      "evidence": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The general linguistic disparity between high-resource and low-resource languages hinders global knowledge equity, particularly for unstandardized languages that lack formal, structured lexical resources.",
+      "evidence": "The digital age has amplified the academic and technological dominance of high-resource languages, notably English, creating a significant linguistic disparity that hinders global knowledge equity [...] This challenge is particularly acute for underrepresented, unstandardized languages, which often lack the formal, structured lexical resources necessary to articulate modern scientific and technical concepts",
+      "section": "Paragraph 2",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Editors working in low-resource languages are forced to rely on inconsistent, ad-hoc methods for terminology creation, leading to widespread inconsistencies and hampering the development of comprehensive knowledge bases.",
+      "evidence": "Editors working in languages such as Moroccan Darija—our paper’s case study—are forced to rely on ad-hoc methods for terminology creation, leading to widespread inconsistencies, frustrating edit conflicts, and ultimately, hampering the development of comprehensive and trustworthy knowledge bases.",
+      "section": "Paragraph 3",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The technical difficulty of working with low-resource data involves overcoming challenges such as source identification, utilizing biased tools like Optical Character Recognition (OCR), and performing rigorous post-processing to standardize the data model.",
+      "evidence": "We systematically address the difficulties of working with low-resource data, including source identification, utilizing Optical Character Recognition (OCR) despite its bias towards Modern Standard Arabic, and rigorous post-processing to correct errors and standardize the data model.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 115.54,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.139,
+    "context_similarity": 0.8518,
+    "avg_confidence": 0.7375,
+    "problem_count": 4
+  }
+}

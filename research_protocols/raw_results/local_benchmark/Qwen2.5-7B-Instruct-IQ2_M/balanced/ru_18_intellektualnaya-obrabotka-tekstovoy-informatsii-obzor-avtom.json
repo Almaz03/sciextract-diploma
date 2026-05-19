@@ -1,0 +1,38 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "How to balance accuracy and coherence in automated text summarization?",
+      "evidence": "However, following rigidly defined algorithms, extractive models often overlook important nuances and create summaries that may be unconnected and nonsensical. In contrast, abstractive technologies use more complex linguistic techniques, such as rephrasing, synonymic substitution, and the creation of new syntactic constructions, which help in generating more coherent and meaningful summaries, but can also lead to distortion of the original content.",
+      "section": "205-216",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Selecting appropriate summarization models for specific text types and research goals?",
+      "evidence": "For achieving optimal results, it is important to consider the specificity of the task and choose a suitable summarization model: extractive for conciseness and precision; abstractive for deeper semantic text analysis.",
+      "section": "205",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 28.73,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1039,
+    "context_similarity": 0.6801,
+    "avg_confidence": 0.65,
+    "problem_count": 2
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02209v1.pdf",
+    "title": "CV-18 NER: Augmented Common Voice for Named Entity Recognition from Arabic Speech",
+    "authors": [
+      "Youssef Saidi; Haroun Elleuch; Fethi Bougares"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "End-to-end (E2E) approaches for Named Entity Recognition (NER) from speech are underexplored, particularly for morphologically complex languages like Arabic.",
+      "evidence": "Prior work has shown that end-to-end (E2E) approaches can outperform cascaded pipelines for English, French, and Chinese, but Arabic remains under-explored due to its morphological complexity, the absence of short vowels, and limited annotated resources.",
+      "section": "1.0",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a gap in publicly available datasets for NER from Arabic speech.",
+      "evidence": "We introduce CV-18 NER, the first publicly available dataset for NER from Arabic speech, created by augmenting the Arabic Common Voice 18 corpus with manual NER annotations following the fine-grained Wojood schema.",
+      "section": "1.0",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenge of error propagation in cascaded pipeline systems for NER from speech needs to be addressed.",
+      "evidence": "Traditional approaches typically follow a cascaded two-stage pipeline: (i) transcribe speech to text using an Automatic Speech Recognition (ASR) system, and (ii) apply a NER model to the resulting transcription. However, this pipeline suffers from error propagation, where transcription errors negatively impact downstream entity recognition.",
+      "section": "1.0",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The need for standardized benchmarks for NER from Arabic speech is highlighted.",
+      "evidence": "In this paper, we introduce CV-18 NER, the first publicly available Standard Arabic dataset specifically designed for E2E NER from speech. We leverage the Modern Standard Arabic (MSA) subset of Common Voice 18 and manually annotate it with named entities following the Wojood annotation schema.",
+      "section": "1.0",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The lack of end-to-end models for NER from Arabic speech is noted.",
+      "evidence": "In this paper, we introduce CV-18 NER, the first publicly available dataset for NER from Arabic speech, created by augmenting the Arabic Common Voice 18 corpus with manual NER annotations following the fine-grained Wojood schema.",
+      "section": "1.0",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 55.77,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0462,
+    "context_similarity": 0.7943,
+    "avg_confidence": 0.68,
+    "problem_count": 5
+  }
+}

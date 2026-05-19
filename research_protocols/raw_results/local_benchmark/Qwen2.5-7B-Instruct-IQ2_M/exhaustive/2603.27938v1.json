@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27938v1.pdf",
+    "title": "Top-down string-to-dependency Neural Machine Translation",
+    "authors": [
+      "Shuhei Kondo; Katsuhito Sudoh; Yuji Matsumoto"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "translation of long sentences is still difficult for conventional S2S models, especially when the input is substantially longer than sentences in the training data.",
+      "evidence": "In a typical S2S model, an encoder takes a source language sequence as its input and a decoder generates its translation sequentially, referring to source representations through the attention mechanism. While they perform well on standard datasets, they can have trouble in translation of long inputs that are rare or unseen during training.",
+      "section": "Most of modern neural machine translation models are based on an encoder-decoder framework with an attention mechanism.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "translation quality of conventional S2S models starts to drop rapidly as inputs get longer beyond the threshold which they are trained with.",
+      "evidence": "In a typical S2S model, an encoder takes a source language sequence as its input and a decoder generates its translation sequentially, referring to source representations through the attention mechanism. While they perform well on standard datasets, they can have trouble in translation of long inputs that are rare or unseen during training.",
+      "section": "Most of modern neural machine translation models are based on an encoder-decoder framework with an attention mechanism.",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "translation quality of NMT models can be improved by addressing the challenge of translating long sentences.",
+      "evidence": "In a typical S2S model, an encoder takes a source language sequence as its input and a decoder generates its translation sequentially, referring to source representations through the attention mechanism. While they perform well on standard datasets, they can have trouble in translation of long inputs that are rare or unseen during training.",
+      "section": "Most of modern neural machine translation models are based on an encoder-decoder framework with an attention mechanism.",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "translation of long sentences is largely overlooked in NMT training due to the standard practice of excluding long sentences from the training data.",
+      "evidence": "There is another factor which can make translation of long sentences more challenging. It is a standard practice in NMT training to exclude long sentences from the training data since the era when statistical approaches were the mainstream. This strategy is also adopted in NMT training, mainly for computational efficiency. While such technique is prevalent, its implication for translation of long sentences has been largely overlooked.",
+      "section": "In a typical S2S model, an encoder takes a source language sequence as its input and a decoder generates its translation sequentially, referring to source representations through the attention mechanism.",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 62.09,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0463,
+    "context_similarity": 0.903,
+    "avg_confidence": 0.675,
+    "problem_count": 4
+  }
+}

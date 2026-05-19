@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29651v1.pdf",
+    "title": "Semantic Interaction for Narrative Map Sensemaking: An Insight-based Evaluation",
+    "authors": [
+      "Brian Felipe Keith-Norambuena; Fausto German; Eric Krokos; Sarah Joseph; Chris North"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is to empirically evaluate the effectiveness of Semantic Interaction (SI) for narrative map sensemaking, specifically investigating how SI supports analytical outcomes and how analysts utilize SI capabilities for narrative refinement.",
+      "evidence": "Understanding how analysts actually use SI capabilities, what strategies they develop and whether SI leads to better analytical outcomes requires user studies.",
+      "section": "Introduction/Background",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is to identify distinct interaction strategies (corrective and additive) that analysts employ when using SI, and to analyze SI's effect on exploration behavior as an alternative to parameter-based refinement.",
+      "evidence": "Qualitative analysis identified two distinct SI approaches—corrective and additive—that enable analysts to impose quality judgments and organizational structure on extracted narratives. We also find that SI users achieved comparable exploration breadth with less parameter manipulation, suggesting that SI serves as an alternative pathway for model refinement.",
+      "section": "Abstract/Results",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The background problem is the limited availability of empirical evaluations regarding the effectiveness of SI frameworks for narrative extraction in real-world sensemaking tasks.",
+      "evidence": "However, while SI frameworks for narrative maps have been proposed, empirical evaluations of their effectiveness in supporting real sensemaking tasks remain limited.",
+      "section": "Introduction/Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 101.48,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1535,
+    "context_similarity": 0.8493,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

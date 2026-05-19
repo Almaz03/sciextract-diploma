@@ -1,0 +1,54 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka.pdf",
+    "title": "ЖУРНАЛ ПРИКЛАДНЫХ ИССЛЕДОВАНИЙ",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "Automatic translation systems are limited when translating specialized texts or texts containing slang and idioms, often resulting in errors or incomprehensible translations.",
+      "evidence": "Однако автоматический перевод также имеет свои ограничения, особенно при переводе текста с высокой степенью специализации или с использованием сленга и идиом. Некоторые переводы могут также содержать ошибки или быть непонятными для носите­лей языка, что делает их менее эффектив­ными в коммуникации.",
+      "section": "1. Автоматический перевод",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Speech recognition systems suffer from accuracy and performance issues, particularly due to variations in pronunciation based on accents and dialects, as well as noise and signal distortions.",
+      "evidence": "Одной из основных проблем является различие в произношении слов в зависимости от акцента и диалекта говорящего. Также влияют на точность рас­познавания шумы и другие искажения в зву­ковом сигнале.",
+      "section": "2. Распознавание речи",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Sentiment analysis is constrained by its inability to accurately handle slang expressions, ironic statements, and the context dependence of sentiment, which can affect analysis results.",
+      "evidence": "Во-первых, он может быть затруднен при анализе сленговых выраже­ний, иронических высказываний, сарказма и т.д. Во-вторых, тональность может зависеть от контекста, что может существенно повли­ять на результаты анализа.",
+      "section": "3. Анализ тональности",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Text generation systems are limited by the potential for generating incoherent text lacking logical structure, containing factual errors, and the risk of misuse for spreading false information.",
+      "evidence": "Во-первых, сгенерирован­ный текст может быть несвязным и не иметь логической структуры. Во-вторых, некото­рые генерированные тексты могут содер­жать неправильные или ошибочные данные. В-третьих, существует проблема подделки текстовых данных, когда созданный компью­тер текст может быть использован для распространения ложной информации или манипуляции общественным мнением.",
+      "section": "4. Генерация текста",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 134.37,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1744,
+    "context_similarity": 0.3567,
+    "avg_confidence": 0.675,
+    "problem_count": 4
+  }
+}

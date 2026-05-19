@@ -1,0 +1,55 @@
+{
+  "paper_id": "2603.29497v1",
+  "language": "en",
+  "title": "Distilling Human-Aligned Privacy Sensitivity Assessment from Large Language Models",
+  "authors": "Gabriel Loiseau, Damien Sileo, Damien Riquet, Maxime Meyer, Marc Tommasi",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "нет точного и практичного метода оценки приватности текста, потому что приватность контекстуальна и не имеет единого определения.",
+      "problem_type": "benchmark_gap",
+      "evidence": "Quantifying privacy in textual data remains an open challenge due to the absence of a unified definition and the inherently contextual nature of privacy (Bambauer et al., 2022; Tesfay et al., 2016).",
+      "section": "Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "использование больших внешних LLM для оценки чувствительных данных дорого и само создаёт privacy risk.",
+      "problem_type": "data_gap",
+      "evidence": "Second, evaluating sensitive text through third-party APIs introduces additional privacy concerns, as the very data being assessed may not be shareable. This creates a paradox: using powerful external LLMs to evaluate privacy may itself compromise privacy constraints.",
+      "section": "Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "существующие privacy metrics не отражают человеческое восприятие чувствительности текста.",
+      "problem_type": "reliability",
+      "merged_from": "P4",
+      "evidence": "In privacy-preserving NLP, evaluation commonly relies on proxy metrics such as re-identification success rates, simulated attacks, plausible deniability, or semantic similarity measures (Shahriar et al., 2025). While these metrics capture specific threat models, they do not directly reflect how humans perceive the sensitivity of a text.",
+      "section": "Related Work",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

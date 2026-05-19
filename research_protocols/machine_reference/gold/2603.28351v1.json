@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Несоответствие существующих практик оценки целям моделей, чувствительных к субъективности: отсутствует ответ на вопрос, какие аспекты субъективности должны захватывать метрики оценки",
+      "evidence": "It remains a question whether our evaluation practices align with these models' objectives. This position paper proposes seven evaluation desiderata for subjectivity-sensitive models... To this end, we address the following question: which aspects of subjectivity should evaluation metrics capture?",
+      "section": "Abstract / Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Языковые модели коллапсируют к доминирующей точке зрения, подавляя голоса меньшинств из-за методов выравнивания по предпочтениям (RLHF, DPO)",
+      "evidence": "Yet, such models have been shown to collapse to a specific view (Hayati et al., 2024), typically as a consequence of how labels are presented (aggregated to a single majority label) or due to prevalent preference-tuning paradigms (such as RLHF (Ouyang et al., 2022) and DPO (Rafailov et al., 2023)) that optimize for the majority vote or general preference (Casper et al., 2023). Obfuscating minority or diverging viewpoints is problematic when deploying models in real-world settings, running the risk of further disenfranchising marginalized communities.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Различие между неоднозначностью (ambiguity) и многоголосием (polyphony) как двумя типами субъективности входных данных не выявлено и не отражено в предыдущих исследованиях и практиках оценки",
+      "evidence": "These two have been studied in isolation. As illustrated in Section 3, the two types of subjectivity can co-occur and understanding how a model handles this interplay can help in gaining broader insights into the model's sensitivity to subjective input... We characterize model behavior when dealing with different sources of subjectivity on two dimensions: ambiguity and polyphony... an aspect that has not yet been addressed in previous research.",
+      "section": "Section 3 / Section 7",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Десидерат D2 (распознавание типа субъективности) фактически не оценивается в существующих работах",
+      "evidence": "D2. Recognize which type of subjectivity is not explicitly evaluated by the papers we considered. We identified a limited number of studies that closely align with this desideratum.",
+      "section": "Section 6.2",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Десидерат D3 (распознавание причин субъективности) крайне мало исследован: только одна работа явно оценивает способность модели генерировать и распознавать устранения неоднозначности",
+      "evidence": "D3. Recognize why the input is subjective is only directly investigated in one study that measures whether a model can generate and recognize disambiguations in NLI (Liu et al., 2023).",
+      "section": "Section 6.2",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Десидерат D7 (выражение субъективности пользователю без ухудшения пользовательского опыта) полностью игнорируется в существующей литературе",
+      "evidence": "The desideratum D7.Express is unaddressed. None of the papers in our analysis studies how to express subjectivity to the user without hampering their experience. Effective modeling of subjectivity is of limited value if the outcome is not adequately conveyed to the user.",
+      "section": "Section 7",
+      "type": "secondary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Взаимодействие между различными десидератами оценки субъективности не изучается: последствия неудачи на одном уровне для последующих уровней не анализируются",
+      "evidence": "We find that papers do not evaluate the consequences of earlier desiderata on the subsequent desiderata (e.g., what is the consequence of the model performing badly on D3.Recognize why on D4.Predict?), while this is crucial for ensuring reliable deployment of such models.",
+      "section": "Section 7",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Оценка предсказания субъективности (D4) в сценариях генерации свободного текста ограничена: большинство метрик применимы только к задачам классификации",
+      "evidence": "Evaluation of D4.Predict in free-text generation scenarios is limited. Most of the metrics are directly applicable in classification scenarios, but demand additional steps for free-text generated responses.",
+      "section": "Section 7",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Агрегирование аннотаций в единую метку «золотого стандарта» через голосование большинства приводит к потере информации о разногласиях и не позволяет адекватно обучать и оценивать субъективно-чувствительные модели",
+      "evidence": "The conventional approach to building datasets in NLP is to collect n annotations per sample and aggregate them into a single 'gold' label, e.g., through majority voting. However, when there is variation in annotator response, this results in a loss of information on human disagreement.",
+      "section": "Section 2.3",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Существующие датасеты не отвечают требованиям для субъективной оценки: отсутствие диверсифицированных пулов аннотаторов, нехватка стратегий, учитывающих пересечение различных демографических и социокультурных факторов",
+      "evidence": "Current datasets still fail to meet standards for subjective evaluation. Datasets are increasingly being released with disaggregated labels and broad annotator backgrounds... However, this might not be sufficient to capture the full spectrum of perspectives. Answering questions such as who should annotate what requires interdisciplinary efforts, grounding annotation strategies in fields such as intersectional feminism, moral philosophy, or social science.",
+      "section": "Section 7",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Необходимость разграничения аннотационного шума (ошибки, дрейф внимания) от истинного сигнала разногласий при построении субъективно-чувствительных моделей",
+      "evidence": "Disagreement can also stem from annotation mistakes (e.g., due to attention drift), requiring methods (Gordon et al., 2021; Weber-Genzel et al., 2024; Jinadu and Ding, 2024; Ivey et al., 2025) and metrics (Abercrombie et al., 2025) that can distinguish such noise from actual signal.",
+      "section": "Section 2.3",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Не оценены все три операционализации плюралистического выравнивания (distributional, overton, steerable): текущие исследования смещены в сторону стирования к конкретной перспективе, а не захвата полного спектра мнений",
+      "evidence": "In general, we notice that current research directions emphasize steering or personalizing a model toward a specific perspective, rather than investigating how the model fares in capturing a wider or even the (full) spectrum of perspectives. Thus, it is essential to evaluate all three operationalizations of pluralistic alignment to make informed deployment decisions.",
+      "section": "Section 7",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Влияние данных предобучения на производительность субъективно-чувствительных моделей не исследовано: неизвестно, в какой мере предобученные модели уже подверглись воздействию множества точек зрения",
+      "evidence": "Finally, the impact of pre-training data on the performance of subjectivity-sensitive models requires further investigation. An interesting research avenue is to quantify the extent to which the pre-training data already encapsulates subjectivity, unveiling whether and how pre-trained models are already exposed to multiple viewpoints.",
+      "section": "Section 7",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие метрик для оценки разнообразия пула аннотаторов для конкретной выборки или датасета, необходимых для создания качественных субъективных представлений",
+      "evidence": "Future directions include working on metrics that can measure the diversity of the annotator distribution for a given sample or dataset to enable the creation of data and annotations that facilitate high-quality subjective representations in the model and thorough evaluation approaches.",
+      "section": "Section 7",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Отсутствие метрик для оценки того, является ли модель предсказывающей по правильным причинам (правильным источникам субъективности), а не просто воспроизводящей паттерны",
+      "evidence": "We postulate that such methods can be combined with manually annotated data to construct metrics that verify whether the model is making its predictions for the right reasons.",
+      "section": "Section 7",
+      "type": "secondary",
+      "confidence": 0.91
+    }
+  ],
+  "paper": "2603.28351v1",
+  "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 161.58,
+  "timestamp": "2026-04-12T01:23:46",
+  "authors": "Urja Khurana, Michiel van der Meer, Enrico Liscio, Antske Fokkens, Pradeep K. Murukannaiah"
+}

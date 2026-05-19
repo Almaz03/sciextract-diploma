@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29399v1.pdf",
+    "title": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+    "authors": [
+      "Christopher Zanoli; Andrea Giovannini; Tengjun Jin; Ana Klimovic; Yotam Perlitz"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The initial low success rates of AI agents on ELT-Bench suggested a significant gap in practical utility, but the actual assessment was underestimating agent capabilities due to benchmark issues.",
+      "evidence": "Yet, the initial baseline results were stark: SWE-Agent with Claude Sonnet 3.5 [4] achieved only a 37% success rate on data extraction and loading and a mere 1% on data transformation. These figures suggested that current AI agents are far from practical utility in real-world data engineering tasks.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The corrected ELT-Bench-Verified still faces challenges in transformation, with 67.5% of data models still failing, indicating ongoing difficulties in automating transformation tasks.",
+      "evidence": "While transformation remains challenging—67.5% of data models still fail—our error taxonomy and analysis of recurring failure patterns provide actionable guidance for building more effective agentic ELT systems.",
+      "section": "Results and Discussion",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 24.31,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0685,
+    "context_similarity": 0.7039,
+    "avg_confidence": 0.775,
+    "problem_count": 2
+  }
+}

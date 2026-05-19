@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf",
+    "title": "ГГТУ",
+    "authors": [
+      "Пользователь"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The application of transformer models to the classification of unstructured text.",
+      "evidence": "The goal of the paper is to apply transformer models to classify unstructured text. [1]",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.6,
+      "section": "unknown"
+    },
+    {
+      "problem": "The limitations of existing transformer-based models in achieving high accuracy for text classification tasks.",
+      "evidence": "The paper discusses that models such as BERT, GPT, and RoBERTa have low accuracy for text classification tasks. [1]",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7,
+      "section": "unknown"
+    },
+    {
+      "problem": "The importance of self-attention mechanisms in transformer models.",
+      "evidence": "The paper discusses the use of self-attention mechanisms and their limitations. [8]",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65,
+      "section": "unknown"
+    },
+    {
+      "problem": "The role of regularization techniques in preventing overfitting in transformer models.",
+      "evidence": "The paper mentions the use of dropout regularization to prevent overfitting. [38]",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.6,
+      "section": "unknown"
+    },
+    {
+      "problem": "The importance of hyperparameter tuning on model performance.",
+      "evidence": "The paper discusses the importance of hyperparameter tuning, such as learning rate and batch size, for model performance. [38]",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65,
+      "section": "unknown"
+    },
+    {
+      "problem": "The limitations of self-attention mechanisms in capturing long-range dependencies.",
+      "evidence": "The paper discusses the limitation of self-attention mechanisms in capturing long-range dependencies. [8]",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.7,
+      "section": "unknown"
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 80.43,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2408,
+    "context_similarity": 0.7911,
+    "avg_confidence": 0.65,
+    "problem_count": 6
+  }
+}

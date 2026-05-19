@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29617v1.pdf",
+    "title": "Convergent Representations of Linguistic Constructions in Human and Artificial Neural Systems",
+    "authors": [
+      "Pegah Ramezani; Thomas Kinfe; Andreas Maier; Achim Schilling; Patrick Krauss"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a gap in understanding how the brain processes and represents language, specifically focusing on Argument Structure Constructions (ASCs). While existing research explores syntactic and semantic aspects of language processing, surprisingly little is known about the neural representation of constructions as theorized in Construction Grammar. The authors state that direct neural evidence for this claim remains scarce.",
+      "evidence": "Direct neural evidence for this claim remains scarce.",
+      "section": "Understanding how the brain processes and represents language",
+      "type": "primary",
+      "marker": "remains scarce",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 34.27,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0533,
+    "context_similarity": 0.8211,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

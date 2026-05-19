@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30032v1.pdf",
+    "title": "Covertly improving intelligibility with data-driven adaptations of speech timing",
+    "authors": [
+      "Paige Tuttösí; Angelica Lim; H. Henny Yeung; Yue Wang; Jean-Julien Aucouturier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The study addresses whether targeted adjustments to speech rate significantly aid intelligibility under challenging conditions, while classical studies have struggled to establish the causal influence of speech rate effects in ecological speech.",
+      "evidence": "Despite a wealth of laboratory studies, the causal influence of speech rate effects in the comprehension of ecological speech has been difficult to establish, and may be less significant than estimated in the lab.",
+      "section": "Introduction and Discussion",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 14.8,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0886,
+    "context_similarity": 0.861,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

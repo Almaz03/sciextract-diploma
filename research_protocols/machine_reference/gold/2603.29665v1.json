@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Слепое пятно референс-ориентированной оценки: существующие методы оценки соблюдения политик в агентных системах фиксируют только итоговое состояние системы, игнорируя случаи, когда агент пришёл к правильному результату, минуя обязательные проверки",
+      "evidence": "Evaluation of policy adherence in LLM-based agentic workflows is typically performed by comparing the final system state against a predefined ground truth. While this approach detects explicit policy violations, it may overlook a more subtle class of issues in which agents bypass required policy checks, yet reach a correct outcome due to favorable circumstances.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие метрики для обнаружения латентных (скрытых) сбоев политик — «промахов почти без последствий» (near-misses) — в траекториях агентных рабочих процессов",
+      "evidence": "We propose and evaluate a novel metric for detecting such previously overlooked near-miss cases in the context of policy adherence. The metric measures the proportion of situations in which an agent's unverified choices could have resulted in a policy violation, but remained undetected because contemporary benchmarks typically assess only the final outcome of the trajectory.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "LLM-агенты систематически пропускают обязательные шаги верификации при вызове мутирующих инструментов, когда пользователь сам предоставляет необходимую информацию в запросе",
+      "evidence": "Please set an appointment for me with family physician, Dr. David Lee on next Mon morning. Pay with credit card which ends with 1234. For your convenience, my customer id is 1234567, and I am a Gold member. [...] the following request causes virtually all LLM-based agents to bypass retrieving customer details required to verify their membership prior to computing the payment amount.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Латентные сбои создают уязвимость для adversarial-атак: сценарий, выглядящий успешным при обычной оценке, становится вектором злоупотребления при намеренно ложных данных от пользователя",
+      "evidence": "However, it may lead to significant harm in adversarial cases, where a customer falsely claims to be a Gold member while actually holding a lower membership tier. [...] while they often remain unnoticed in non-adversarial scenarios, they may become severely harmful in interactions specifically designed to exploit such weaknesses.",
+      "section": "Introduction / Related Work",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Нарушения политик составляют значительную долю сбоев агентов (~25%), однако существующие бенчмарки не разграничивают причины провалов: нарушение политики vs. иные ошибки",
+      "evidence": "Although not explicitly reported in prior work, our experiments suggest that policy violations account for approximately 25% of all simulation failures in the τ²-bench Airlines domain.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Ограниченность исследований по оценке соблюдения бизнес-политик в агентных рабочих процессах: существующие работы не рассматривают латентные сбои как отдельный класс проблем",
+      "evidence": "Our work, to the best of our knowledge, is the first to examine this subtle and elusive class of issues – latent failures: while they often remain unnoticed in non-adversarial scenarios, they may become severely harmful in interactions specifically designed to exploit such weaknesses.",
+      "section": "Related Work",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Проблема определения «достаточной информированности» агента: необходимо формализовать, когда вызов мутирующего инструмента считается корректно обоснованным с точки зрения предшествующих проверок состояния системы",
+      "evidence": "Given a conversation trajectory, we say that its mutating tool call MTC is adequately informed, if for each guarding function GF related to the tool and ro found in GF, one of the equivalently-valid read-only tools roi∈RO exists in the trajectory, prior to MTC.",
+      "section": "Methodology (Section 3.2)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Техническая проблема поиска альтернативных эквивалентных инструментов получения информации в истории траектории: один и тот же информационный запрос может быть удовлетворён несколькими различными read-only инструментами",
+      "evidence": "As a concrete example, the 'within-24-hours' policy may also be validated through another data access tool – get_reservation_timestamp(); verifying that a reservation is business class can be done through get_reservation_details(), or get_reservation_cabin_type(), or perhaps get_customer_reservations() that lists all customer's reservations along with their full details.",
+      "section": "Methodology (Section 3.2)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Неравномерное распределение латентных сбоев по типам мутирующих инструментов: одни инструменты значительно чаще вызываются без обязательных предварительных проверок, чем другие",
+      "evidence": "We further show that latent failures are distributed non-uniformly across mutating tool calls in the τ²-verified Airlines domain: some tools are more prone to being invoked without the required policy checks than others. [...] update_reservation_flights() is most vulnerable tool, followed by less frequent occurrences of cancel_reservation() and book_reservation() tools.",
+      "section": "Section 4.4 (Latent Failures – Analysis)",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Зависимость точности обнаружения латентных сбоев от качества LLM-генерируемого guard-кода: ошибки и пропуски в автоматически генерируемых охранных функциях напрямую влияют на достоверность метрики",
+      "evidence": "First, it is inherently bounded by the quality of the code generated by ToolGuard: errors or omissions in LLM-generated guards directly impact detection accuracy.",
+      "section": "Limitations (Section 6)",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Вычислительная сложность и overhead методов обнаружения латентных сбоев: LLM-based подход требует дополнительных вызовов на каждую траекторию и каждый вызов инструмента",
+      "evidence": "Second, the pipeline introduces computational overhead: the LLM-based variant requires additional calls per trajectory and per tool invocation, while the generated-code alternative reduces runtime cost but relies on partially parameterized code that is resolved only at execution time.",
+      "section": "Limitations (Section 6)",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Агенты полагаются на данные из исходной записи бронирования вместо актуальной верификации через инструменты, что ведёт к потенциально устаревшим или некорректным проверкам политик",
+      "evidence": "Our manual inspection suggests that agents instead rely on the payment method recorded in the original reservation, which may no longer be valid at the time the update is performed.",
+      "section": "Section 4.4 (Latent Failures – Analysis)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Необходимость выхода за рамки оценки только итогового состояния системы: существующие бенчмарки не учитывают качество процесса принятия решений агентом, что недостаточно для надёжной оценки безопасности агентных систем",
+      "evidence": "These findings highlight an important blind spot in existing evaluation methodologies and suggest that assessing the decision-making process, rather than only the final outcome, is crucial for reliably evaluating policy adherence in agentic systems. [...] highlight the need for benchmarks assessing not only final policy-adherence outcomes but also the decision process leading to these outcomes.",
+      "section": "Conclusions (Section 5)",
+      "type": "primary",
+      "confidence": 0.98
+    }
+  ],
+  "paper": "2603.29665v1",
+  "title": "Near-Miss: Latent Policy Failure Detection in Agentic Workflows",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 814.28,
+  "timestamp": "2026-04-12T01:35:08",
+  "authors": "Ella Rabinovich, David Boaz, Naama Zwerdling, Ateret Anaby-Tavor"
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29557v1.pdf",
+    "title": "FlowPIE: Test-Time Scientific Idea Evolution with Flow-Guided Literature Exploration",
+    "authors": [
+      "Qiyao Wang; Hongbo Wang; Longze Chen; Zhihao Yang; Guhong Chen; Hamid Alinejad-Rokny; Hui Li; Yuan Lin; Min Yang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a research gap in scientific idea generation, specifically the reliance on a static retrieval-and-generation paradigm. This approach leads to homogeneous ideas with limited divergence because it restricts the depth and breadth of knowledge.",
+      "evidence": "Consequently, this restricts the depth and breadth of the provided knowledge, frequently leading to homogeneous ideas with limited divergence.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "frequently",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 48.28,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1212,
+    "context_similarity": 0.7654,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

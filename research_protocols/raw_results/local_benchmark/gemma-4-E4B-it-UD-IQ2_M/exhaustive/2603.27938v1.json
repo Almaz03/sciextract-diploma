@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27938v1.pdf",
+    "title": "Top-down string-to-dependency Neural Machine Translation",
+    "authors": [
+      "Shuhei Kondo; Katsuhito Sudoh; Yuji Matsumoto"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Conventional Neural Machine Translation (NMT) models struggle with translating long inputs because they encounter inputs that are rare or unseen during training.",
+      "evidence": "While they perform well on standard datasets, they can have trouble in translation of long inputs that are rare or unseen during training.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The standard practice of excluding long sentences from training data, adopted for computational efficiency, has led to the implication of this strategy for translating long sentences being largely overlooked.",
+      "evidence": "This strategy is also adopted in NMT training, mainly for computational efficiency. While such technique is prevalent, its implication for translation of long sentences has been largely overlooked.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Standard test sets are insufficient to capture the phenomenon of translation quality dropping rapidly when inputs become substantially longer than the training threshold.",
+      "evidence": "standard test sets are not enough to capture this phenomenon because they contain only a limited amount of long inputs.",
+      "section": "Main Contributions",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "RNN-based models (fixed-sized hidden states) and Transformer models (reliance on positional embeddings that might be unseen) cause trouble in translating long sentences.",
+      "evidence": "These can cause trouble in translation of long sentences, because the former must store all the history in a fixed-sized set of hidden states and the latter relies on positional embeddings that might be unseen during training.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 102.21,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1821,
+    "context_similarity": 0.7374,
+    "avg_confidence": 0.725,
+    "problem_count": 4
+  }
+}

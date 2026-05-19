@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28765v1.pdf",
+    "title": "Adaptive Block-Scaled Data Types",
+    "authors": [
+      "Jack Cook; Hyemin S. Lee; Kathryn Le; Junxian Guo; Giovanni Traverso; Anantha P. Chandrakasan; Song Han"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the challenge of reducing quantization error in block-scaled 4-bit formats, specifically in NVFP4, by proposing adaptive block-scaled data types that can adapt to the distribution of input values, thereby improving training and post-training accuracy.",
+      "evidence": "However, to benefit from fast hardware support, both operands of a low-precision matrix multiplication must be quantized, meaning that during training, activations, weights, and gradients would all need to be quantized. This making training with 4-bit numbers particularly challenging, as a 4-bit format can only represent 16 values. For FP4, these are ±{0, 0.5, 1, 1.5, 2, 3, 4, 6}. Despite these challenges, many researchers have started training large language models with FP4 [4, 5, 6, 3]. To work around the format’s lack of precision, several operations have become essential parts of successful FP4 training recipes. First, most works use block-scaled formats such as NVFP4 or MXFP4, which scale groups of FP4 values (containing 16 or 32 values respectively) by separately quantized FP8 scale factors, limiting each individual group to the range of FP4 but allowing a significantly larger range of values across an entire tensor [7, 3].",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 27.4,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0381,
+    "context_similarity": 0.7812,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

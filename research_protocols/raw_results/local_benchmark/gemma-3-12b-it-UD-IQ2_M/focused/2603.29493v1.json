@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29493v1.pdf",
+    "title": "MemFactory: Unified Inference & Training Framework for Agent Memory",
+    "authors": [
+      "Ziliang Guo; Ziheng Li; Zhiyu Li"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the lack of a unified infrastructure for developing and evaluating memory-augmented Large Language Models (LLMs) that utilize Reinforcement Learning (RL). The current fragmented ecosystem hinders the integration, training, and evaluation of these complex pipelines, making it difficult to reproduce or combine different memory strategies.",
+      "evidence": "“Despite these rapid advancements, the ecosystem for Memory-RL research remains heavily fragmented… A comparable unified infrastructure specifically tailored for the complex lifecycle of memory-augmented agents remains glaringly absent.”",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 28.38,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0596,
+    "context_similarity": 0.7955,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

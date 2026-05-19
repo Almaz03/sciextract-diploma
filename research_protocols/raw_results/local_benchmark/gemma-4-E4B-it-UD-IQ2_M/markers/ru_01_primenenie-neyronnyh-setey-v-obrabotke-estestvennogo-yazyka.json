@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka.pdf",
+    "title": "ЖУРНАЛ ПРИКЛАДНЫХ ИССЛЕДОВАНИЙ",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "Existing Natural Language Processing (NLP) methods, such as sentiment analysis, are limited by their inability to accurately handle complex linguistic nuances, such as slang, irony, and context dependence, which can significantly affect the analysis results.",
+      "evidence": "Однако анализ тональности имеет некоторые ограничения. Во-первых, он может быть затруднен при анализе сленговых выражений, иронических высказываний, сарказма и т.д. Во-вторых, тональность может зависеть от контекста, что может существенно повлиять на результаты анализа.",
+      "section": "3. Анализ тональности",
+      "type": "primary",
+      "marker": "Однако",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 99.64,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2736,
+    "context_similarity": 0.6749,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29112v1.pdf",
+    "title": "GISTBench: Evaluating LLM User Understanding via Evidence-Based Interest Verification",
+    "authors": [
+      "Iordanis Fostiropoulos; Muhammad Rafay Azhar; Abdalaziz Sawwan; Boyu Fang; Yuchen Liu; Jiayi Liu; Hanchao Yu; Qi Guo; Jianyu Wang; Fei Liu; Xiangjun Fan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central challenge is determining whether LLMs can accurately extract user interests from behavioral interaction histories, rather than merely generating plausible text. Existing methods typically optimize for downstream accuracy or treat the profile as a static artifact, failing to verify if the generated text is factually grounded in the user’s behavioral history.",
+      "evidence": "Existing approaches either optimize the profile for downstream recommendation accuracy or treat it as a static display artifact, without verifying whether the generated text is factually grounded in the user’s behavioral history.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is the difficulty of ensuring that extracted interests are sufficiently grounded in multiple pieces of evidence, requiring simultaneous processing of the user’s entire interaction history (UIH) to ensure grounding across heterogeneous engagement signals.",
+      "evidence": "The task also requires simultaneous processing of a user’s entire interaction history (UIH) to ensure that extracted interests are sufficiently grounded in multiple pieces of evidence.",
+      "section": "Paragraph 3",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A second secondary problem is the inability of current LLMs to accurately count and attribute engagement signals across heterogeneous interaction types, leading to challenges in evidence counting and implicit signal reasoning.",
+      "evidence": "A model that cannot count engagements, weight implicit versus explicit signals, or parse nuanced content metadata will fail our verification criteria regardless of how plausible its output reads.",
+      "section": "Paragraph 3",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 131.05,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1903,
+    "context_similarity": 0.835,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

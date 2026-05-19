@@ -1,0 +1,96 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28537v2.pdf",
+    "title": "Training data generation for context-dependent rubric-based short answer grading",
+    "authors": [
+      "Pavel Šindelář; Dávid Slivka; Christopher Bouma; Filip Prášil; Ondřej Bojar"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The grading of student answers in international assessments like PISA is challenging due to language differences and annotator bias.",
+      "evidence": "However, having to avoid language differences and annotator bias makes the grading of student answers challenging.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "There is a need for methods of automatic student answer grading, but these methods require large amounts of domain-specific data.",
+      "evidence": "For these reasons, it would be interesting to consider methods of automatic student answer grading. To train some of these methods...a large amount of domain-specific data is needed.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Access to high-quality domain-specific data is a major obstacle in natural language research, particularly for tasks with privacy regulations and intellectual property protections.",
+      "evidence": "Access to high-quality domain-specific data is commonly one of the biggest obstacles in natural language research, especially for under-explored tasks.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Training a robust evaluator for open-domain, open-ended answers requires a substantial amount of data from diverse domains, with diverse question types, and includes grading rubrics to reduce ambiguity.",
+      "evidence": "Training a robust evaluator that can consistently grade open-domain, open-ended answers requires a substantial amount of data from a variety of domains, with diverse question types, and containing both positive and negative examples. It should also include grading rubrics...",
+      "section": "Introduction",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The non-disclosure agreement (NDA) restricts the publication or sharing of the PISA dataset, hindering research reproducibility.",
+      "evidence": "However, because access to this dataset is bound by a non-disclosure agreement, it cannot be published or shared directly.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Generating proxy datasets to be used instead of the confidential data is difficult because direct use of the original data in the generation process could breach the NDA.",
+      "evidence": "However, generating this data is not as straightforward as it might first seem, because using the original data in the generation process directly is difficult and, depending on the method used, could constitute a breach under the NDA.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Generating entirely synthetic data would likely produce data that are not very similar to the reference dataset.",
+      "evidence": "Unfortunately, generating entirely synthetic data would likely produce data that are not very similar to the reference.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Comparing the proposed method using Derived Text Formats (DTFs) with other works using DTFs is difficult because the features are focused on relations between text pieces and do not easily reveal information about the original data.",
+      "evidence": "However, since these features are almost entirely focused on the relations between different pieces of text defining a datapoint, it is difficult to compare our method with most other works using DTFs.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 8,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The work aims to present a method for deriving a dataset of contexts, questions, scoring rubrics, and scored answers from a closed seed set.",
+      "evidence": "We presented a method for deriving a dataset of contexts, questions, scoring rubrics, and scored answers from a closed seed set, namely the OECD PISA test items.",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 9,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 112.25,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0295,
+    "context_similarity": 0.8468,
+    "avg_confidence": 0.7556,
+    "problem_count": 9
+  }
+}

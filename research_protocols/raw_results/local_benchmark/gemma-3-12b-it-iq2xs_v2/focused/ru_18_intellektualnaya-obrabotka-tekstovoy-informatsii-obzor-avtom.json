@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of efficiently processing and analyzing large volumes of unstructured textual information, particularly in the context of information overload and the need for rapid assessment of research topics.",
+      "evidence": "Резюме, создаваемые моделями автоматизированной суммаризации, нацелены на уменьшение времени, затрачиваемого на просмотр литературных источников, и предоставление ученым возможности быстро оценить соответствие определенной публикации исследовательским задачам.",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 30.59,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0859,
+    "context_similarity": 0.3484,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

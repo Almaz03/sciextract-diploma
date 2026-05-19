@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29375v1.pdf",
+    "title": "Deep Learning-Based Anomaly Detection in Spacecraft Telemetry on Edge Devices",
+    "authors": [
+      "Christopher Goetze; Tim Schlippe; Daniel Lakey"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the deployment of sophisticated anomaly detection models on spacecraft edge devices, given severe computational constraints.",
+      "evidence": "This paper investigates three approaches for spacecraft telemetry anomaly detection—forecasting & threshold, direct classification, and image classification—and optimizes them for edge deployment using multi-objective neural architecture optimization on the European Space Agency Anomaly Dataset.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The secondary research problem focuses on optimizing these models for edge deployment while maintaining detection performance.",
+      "evidence": "Through Pareto-optimal architecture optimization, we dramatically reduced computational requirements while maintaining capabilities—the optimized forecasting & threshold model preserved 88.8% CEF0.5 while reducing RAM usage by 97.1% to just 59 KB and operations by 99.4%.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The secondary research problem addresses the trade-offs between detection performance and computational efficiency in the context of spacecraft telemetry analysis.",
+      "evidence": "The forecasting & threshold approach consistently delivered the best balance of detection capability and resource efficiency, achieving a 92.7% CEF0.5 in its baseline form and maintaining 88.8% after optimization while reducing computational requirements by over 99%.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 48.56,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1938,
+    "context_similarity": 0.734,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

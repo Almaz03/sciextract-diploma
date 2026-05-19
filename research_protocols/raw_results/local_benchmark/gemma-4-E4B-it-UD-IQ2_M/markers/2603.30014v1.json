@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30014v1.pdf",
+    "title": "Scalable AI-assisted Workflow Management for Detector Design Optimization Using Distributed Computing",
+    "authors": [
+      "Derek Anderson; Amit Bashyal; Markus Diefenthaler; Cristiano Fanelli; Wen Guan; Tanja Horn; Alex Jentsch Meifeng Lin; Tadashi Maeno; Kei Nagai; Hemalata Nayak; Connor Pecar; Karthik Suresh; Fang-Ying Tsai; Anselm Vossen; Tianle Wang; Torre Wenaus"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research gap addressed by this work is the difficulty of efficiently exploring high-dimensional parameter spaces inherent in modern detector design, which requires a scalable, AI-assisted framework.",
+      "evidence": "The framework addresses the challenge of exploring high-dimensional parameter spaces inherent in modern detector design.",
+      "section": "Abstract/Introduction",
+      "type": "primary",
+      "marker": "addresses the challenge of",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 62.89,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2137,
+    "context_similarity": 0.9127,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

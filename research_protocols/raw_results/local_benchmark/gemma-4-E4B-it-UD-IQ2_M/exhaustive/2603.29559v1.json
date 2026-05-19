@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29559v1.pdf",
+    "title": "When Can We Trust LLM Graders? Calibrating Confidence for Automated Assessment",
+    "authors": [
+      "Robinson Ferrer; Damla Turgut; Zhongzhou Chen; Shashank Sonkar"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is determining when an LLM grader is likely to be correct, enabling selective automation where high-confidence predictions are processed automatically while uncertain cases are flagged for human review.",
+      "evidence": "Rather than attempting to improve grading accuracy directly, we address a complementary problem: predicting when an LLM grader is likely to be correct.",
+      "section": "Excerpt",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The core problem is the questionable reliability of Large Language Models (LLMs) when used for automated grading.",
+      "evidence": "Large Language Models (LLMs) are increasingly used for automated grading, but their reliability remains questionable.",
+      "section": "Excerpt",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A fundamental technical challenge is that modern neural networks tend to be poorly calibrated, often exhibiting systematic overconfidence, which persists in LLMs.",
+      "evidence": "Unfortunately, modern neural networks tend to be poorly calibrated, often exhibiting systematic overconfidence [14], and this problem persists in LLMs [35].",
+      "section": "Excerpt",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 85.7,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2452,
+    "context_similarity": 0.8854,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29765v1.pdf",
+    "title": "Training-Free Dynamic Upcycling of Expert Language Models",
+    "authors": [
+      "Eros Fanì; Oğuzhan Ersoy"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Despite the challenges in merging and aggregating expert models, the research has identified a gap in addressing the limitations of merging models without interference and scaling up the computational cost.",
+      "evidence": "However, in practice, this can be challenging due to optimization difficulties (Yu et al., 2020), like negative transfer among heterogeneous tasks, catastrophic forgetting (McCloskey and Cohen, 1989), or because of the prohibitive computational cost of scaling such models (Hoffmann et al., 2022), and the communication costs or potential privacy challenges (Zhang et al., 2020) associated with aggregating large, multi-domain datasets.",
+      "section": "Section 2",
+      "type": "primary",
+      "marker": "despite",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 40.71,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2543,
+    "context_similarity": 0.7241,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

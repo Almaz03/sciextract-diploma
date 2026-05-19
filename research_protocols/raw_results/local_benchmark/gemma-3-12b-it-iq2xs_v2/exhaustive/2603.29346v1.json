@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29346v1.pdf",
+    "title": "Paper Title (use style: paper title)",
+    "authors": [
+      "IEEE"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop a methodology for creating high-quality, structured lexical datasets for underserved languages.",
+      "evidence": "We introduce L-ReLF (Low-Resource Lexical Framework), a novel, reproducible, and accessible methodology for generating high-quality lexical datasets for underserved languages.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To address the challenges of working with low-resource data, including source identification, OCR bias, and data standardization.",
+      "evidence": "We systematically address the difficulties of working with low-resource data, including source identification, utilizing Optical Character Recognition (OCR) despite its bias towards Modern Standard Arabic, and rigorous post-processing to correct errors and standardize the data model.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "To overcome the lack of standardized terminology and inconsistent methods for creating new words in languages like Moroccan Darija.",
+      "evidence": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia, often forcing editors to rely on inconsistent, ad-hoc methods to create new words in their language.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To create a dataset compatible with Wikidata Lexemes.",
+      "evidence": "The resulting structured dataset is fully compatible with Wikidata Lexemes, serving as a vital technical resource.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 49.78,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0267,
+    "context_similarity": 0.8204,
+    "avg_confidence": 0.7875,
+    "problem_count": 4
+  }
+}

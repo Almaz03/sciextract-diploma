@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29846v1.pdf",
+    "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+    "authors": [
+      "Adar Avsian; Larry Heck"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How to enable language models to communicate information effectively to collaborators while preventing adversaries from inferring sensitive details, a challenge arising from asymmetric information in multi-agent settings.",
+      "evidence": "In such settings, an agent may need to signal information to collaborators while preventing an adversary from inferring sensitive details.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Measuring the trade-off between informativeness and secrecy in language models, specifically how well messages communicate to collaborators versus how much information they reveal to adversaries.",
+      "evidence": "utility, measuring how well the message communicates to collaborators, and leakage, measuring how much information it reveals to an adversary.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Evaluating whether language models can control how much information they reveal when communicating with other agents, as existing benchmarks primarily focus on knowledge, reasoning, or instruction following.",
+      "evidence": "Most evaluations focus on whether models can produce correct outputs—measuring knowledge, reasoning, or instruction following.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 43.62,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0351,
+    "context_similarity": 0.7428,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

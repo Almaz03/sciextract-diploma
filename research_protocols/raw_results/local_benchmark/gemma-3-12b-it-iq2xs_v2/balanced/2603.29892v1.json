@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29892v1.pdf",
+    "title": "FLEURS-Kobani: Extending the FLEURS Dataset for Northern Kurdish",
+    "authors": [
+      "Daban Q. Jaff; Mohammad Mohammadamini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To address the lack of benchmarking resources for Northern Kurdish, the paper aims to create a dataset for this language, enabling fair comparison of speech technologies.",
+      "evidence": "By releasing FLEURS-Kobani along with baseline results, our aim is to lower the barrier for future research and accelerate progress on Kurdish speech technology, with benefits for accessibility and language inclusion.",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper aims to evaluate automatic speech recognition (ASR) and speech translation (S2TT) using the newly created dataset.",
+      "evidence": "As baselines, we fine-tuned Whisper v3-large for ASR and E2E S2TT.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The paper aims to evaluate speech-to-speech translation (S2ST) using the newly created dataset.",
+      "evidence": "For E2E S2TT (KMR→EN), Whisper achieves 8.68 BLEU on test; we additionally report pivot-derived targets and a cascaded S2TT",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 42.02,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0565,
+    "context_similarity": 0.7782,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

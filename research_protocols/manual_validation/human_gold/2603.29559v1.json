@@ -1,0 +1,62 @@
+{
+  "paper_id": "2603.29559v1",
+  "language": "en",
+  "title": "When Can We Trust LLM Graders? Calibrating Confidence for Automated Assessment",
+  "authors": "Robinson Ferrer; Damla Turgut; Zhongzhou Chen; Shashank Sonkar",
+  "source": "arXiv",
+  "annotator": "draft_independent_review",
+  "status": "draft_for_human_validation",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "LLM всё чаще применяются для автоматического оценивания учебных ответов, но их решения остаются ненадёжными: они могут расходиться с человеческими оценками, ошибаться на сложных задачах и ухудшаться на низкокачественных студенческих работах, поэтому неясно, когда такому оцениванию можно доверять.",
+      "evidence": "Large Language Models (LLMs) are increasingly used for automated grading, but their reliability remains questionable. Studies have found that GPT-4 produces scores that differ from human evaluators and makes common arithmetic errors that reduce accuracy to 20% on complex problems. While LLMs can match human agreement on some dimensions, they achieve only fair agreement on others, and performance degrades substantially for low-quality student work. These limitations raise a fundamental question: when can we trust an LLM's grading decision?",
+      "section": "Introduction",
+      "problem_type": "reliability",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": "",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1
+    },
+    {
+      "problem_id": "P2",
+      "type": "primary",
+      "problem_ru": "Для selective automation в автоматическом оценивании нужна хорошо откалиброванная уверенность LLM, но современные нейросети и LLM часто плохо калиброваны и проявляют систематическую overconfidence, из-за чего заявленная уверенность не соответствует реальной точности.",
+      "evidence": "The key to effective selective automation is confidence calibration: a confidence score of 0.8 should correspond to 80% accuracy among predictions at that confidence level. Well-calibrated confidence enables principled decisions about when to trust automated grading. Unfortunately, modern neural networks tend to be poorly calibrated, often exhibiting systematic overconfidence, and this problem persists in LLMs.",
+      "section": "Introduction",
+      "problem_type": "reliability",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "Существующие способы оценки уверенности LLM-grader имеют неясное соотношение качества и стоимости: self-consistency требует многократного инференса, но может давать худшую калибровку, чем простой self-reported confidence.",
+      "evidence": "Surprisingly, self-consistency remains 38% worse despite requiring 5× the inference cost.",
+      "section": "Abstract / Results",
+      "problem_type": "efficiency",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P4",
+      "type": "secondary",
+      "problem_ru": "Уверенность LLM-grader сильно смещена к высоким значениям, создавая confidence floor: большинство predictions получают высокую confidence, поэтому пороги доверия нельзя задавать интуитивно и нужно калибровать относительно распределения конкретной модели и метода.",
+      "evidence": "Confidence is strongly top-skewed across methods, creating a 'confidence floor' that practitioners must account for when setting thresholds. Pooling self-reported and token-probability outputs, 86% of predictions exceed 0.8; only 0.62% fall below 0.2.",
+      "section": "Abstract / Results",
+      "problem_type": "reliability",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

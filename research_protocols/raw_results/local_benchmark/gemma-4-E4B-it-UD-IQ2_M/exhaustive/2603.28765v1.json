@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28765v1.pdf",
+    "title": "Adaptive Block-Scaled Data Types",
+    "authors": [
+      "Jack Cook; Hyemin S. Lee; Kathryn Le; Junxian Guo; Giovanni Traverso; Anantha P. Chandrakasan; Song Han"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing 4-bit quantization formats lack sufficient precision to deliver the promised performance gains in quantized training and inference, leading to a gap in knowledge regarding their effectiveness.",
+      "evidence": "However, it remains unclear whether existing formats will be able to deliver these promises due to the lack of precision available when limited to 4 bits per parameter.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "NVFP4 suffers from a specific error distribution, resulting in large amounts of quantization error when dealing with near-maximal values within groups of 16 values.",
+      "evidence": "recent work has shown that NVFP4 suffers from its error distribution, resulting in large amounts of quantization error on near-maximal values in each group of 16 values.",
+      "section": "Paragraph 1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 80.53,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1677,
+    "context_similarity": 0.9018,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

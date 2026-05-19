@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29755v1.pdf",
+    "title": "CausalPulse: An Industrial-Grade Neurosymbolic Multi-Agent Copilot for Causal Diagnostics in Smart Manufacturing",
+    "authors": [
+      "Chathurangi Shyalika; Utkarshani Jaimini; Cory Henson; Amit Sheth"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of achieving real-time, trustworthy, and interpretable root-cause insights in modern manufacturing environments, which is hindered by traditional analytics pipelines that treat anomaly detection, causal inference, and root-cause analysis as isolated stages.",
+      "evidence": "Modern manufacturing environments demand real-time, trustworthy, and interpretable root-cause insights to sustain productivity and quality. Traditional analytics pipelines often treat anomaly detection, causal inference, and root-cause analysis as isolated stages, limiting scalability and explainability.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 27.05,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0231,
+    "context_similarity": 0.9326,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

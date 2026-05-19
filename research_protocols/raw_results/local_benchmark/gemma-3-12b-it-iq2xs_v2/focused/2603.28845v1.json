@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28845v1.pdf",
+    "title": "OneComp: One-Line Revolution for Generative AI Model Compression",
+    "authors": [
+      "Yuma Ichikawa; Keiji Kimura; Akihiro Yoshida; Yudai Fujimoto; Hiroki Tokura; Yamato Arai; Yoshiyuki Ishii; Yusei Kawakami; Genki Shikada; Achille Jacquemond; Yoshihiko Fujisawa; Katsuki Fujisawa; Takumi Honda; Akira Sakai"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the challenge of streamlining model quantization workflows, aiming to provide a unified approach that simplifies algorithm selection, bit-width planning, and multi-stage sequencing for diverse models and hardware.",
+      "evidence": "What is needed is not another algorithm but a principled end-to-end workflow that manages complexity related to algorithm selection, bit-width planning, and multi-stage sequencing on behalf of the user.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 31.0,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1108,
+    "context_similarity": 0.6726,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

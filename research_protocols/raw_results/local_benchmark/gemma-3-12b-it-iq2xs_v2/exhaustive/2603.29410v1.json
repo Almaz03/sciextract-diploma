@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29410v1.pdf",
+    "title": "AGFT: Alignment-Guided Fine-Tuning for Zero-Shot Adversarial Robustness of Vision-Language Models",
+    "authors": [
+      "Yubo Cui; Xianchao Guan; Zijun Xiong; Zheng Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How can we improve the adversarial robustness of pre-trained vision-language models?",
+      "evidence": "In this paper, we propose an Alignment-Guided Fine-Tuning (AGFT) framework that enhances zero-shot adversarial robustness",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can we preserve the cross-modal semantic structure when fine-tuning?",
+      "evidence": "Unlike label-based methods that rely on hard labels and fail to maintain the relative relationships between image and text, AGFT leverages the probabilistic predictions of the original model for text-guided adversarial training",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can we address structural discrepancies introduced by fine-tuning?",
+      "evidence": "To address structural discrepancies introduced by fine-tuning, we introduce a distribution consistency calibration mechanism that adjusts the robust model’s output to match a temperature-scaled version of the pre-trained model’s predictions.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How can we evaluate the zero-shot adversarial robustness of vision-language models under different threat models?",
+      "evidence": "First, we will evaluate AGFT under a broader range of threat models, including ℓ2-bounded perturbations [4], text-level attacks [26], and joint text-image attacks [58].",
+      "section": "Future Work",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can we generalize AGFT to a wider variety of model architectures?",
+      "evidence": "Second, we aim to generalize AGFT to a wider variety of model architectures, extending beyond CLIP to other cross-modal models [31] and transformer-based architectures [35].",
+      "section": "Future Work",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How can we apply AGFT to a broader set of downstream multimodal tasks?",
+      "evidence": "Finally, we intend to apply AGFT to a broader set of downstream multimodal tasks, such as visual question answering and image captioning",
+      "section": "Future Work",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 68.85,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0208,
+    "context_similarity": 0.7042,
+    "avg_confidence": 0.7167,
+    "problem_count": 6
+  }
+}

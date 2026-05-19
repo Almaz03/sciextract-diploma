@@ -1,0 +1,122 @@
+{
+  "problems": [
+    {
+      "problem": "Фундаментальная процедурная амнезия LLM-агентов: повторное выведение решений с нуля для каждой задачи, даже если идентичные задачи уже решались ранее",
+      "evidence": "LLM-based autonomous agents are fundamentally stateless at the procedural level: they rederive solutions from scratch for every task, even when structurally identical tasks have been solved before.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Плоские неструктурированные представления опыта в существующих системах памяти: резюме на естественном языке отбрасывают процедурную структуру выполнения задачи — шаги планирования, историю итераций, цепочки причинно-следственных связей",
+      "evidence": "They store flat experience representations: either unstructured reflections (Shinn et al., 2023) or LLM-generated text summaries of past trajectories (Wang et al., 2025). These summaries discard the procedural structure of task execution: planning steps, entity and schema discovery, generated artifacts, iteration history, error traces, and the causal chain linking decisions to outcomes. Without this structure, retrieved memories provide narrative guidance rather than replayable procedures that an agent can directly adapt.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Отсутствие двойного обучения на основе исходов: ни одна существующая система не использует негативный опыт (неудачи) в качестве структурированных обучающих сигналов — только успехи или единый скалярный Q-value",
+      "evidence": "no existing system benefits directly from negative experiences by implementing dual-outcome learning. MemRL assigns each memory a single scalar Q-value that captures aggregate utility but encodes nothing about what specifically succeeded or failed within an execution. Systems like Voyager (Wang et al., 2023) store only successes; Reflexion (Shinn et al., 2023) stores unstructured reflections without systematic quality evaluation. No system maintains a quality-gated memory where successes serve as positive in-context examples and failures serve as negative examples with structured error annotations—the procedural equivalent of hindsight experience replay.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Невозможность межобластного структурного переноса знаний: существующие системы привязаны к поверхностному лексическому сходству и не могут передать процедуры из одной предметной области в другую при отсутствии лексического пересечения",
+      "evidence": "all existing systems lack structural transfer across domains. MemRL retrieves by embedding similarity re-ranked by Q-value, but both signals are tied to surface-level task descriptions. MemRL's own evaluation confirms this limitation: on HLE, where intra-dataset semantic similarity is low, cross-task retrieval provides no gain over single-task reflection (Wang et al., 2025). Procedures learned in one domain (e.g., querying a sports database) cannot transfer to a structurally analogous task in another domain (e.g., querying a financial database) when surface-level descriptions diverge.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Пассивный поиск по семантическому сходству без учёта фактической эффективности прошлых решений: все извлечённые воспоминания считаются одинаково полезными",
+      "evidence": "Early approaches introduced episodic narrative logs (Shinn et al., 2023), code snippet libraries (Wang et al., 2023), retrieval-augmented generation over static documents (Lewis et al., 2020), and memory stream architectures (Park et al., 2023). These systems store either unstructured natural language reflections, domain-specific code fragments, or narrative observations—and retrieve them via passive semantic similarity, treating all retrieved content as equally useful regardless of its actual effectiveness in prior executions.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие у LLM-агентов аналога буфера воспроизведения опыта из RL: агенты не имеют механизма накопления и переиспользования структурированного опыта выполнения задач",
+      "evidence": "unlike reinforcement learning (RL) agents—which maintain experience replay buffers to store past transitions and replay them during training (Lin, 1992)—LLM-based agents operate without a comparable mechanism for accumulating and reusing task execution experience. RL agents store structured tuples of (state, action, reward, next_state) and sample from them to stabilize learning. LLM agents, by contrast, are fundamentally stateless at the procedural level: each task invocation triggers the full reasoning pipeline from scratch.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие процедурно-эпизодической памяти у LLM-агентов: нет хранилища, где каждая запись одновременно является процедурной (кодирует повторно используемую процедуру) и эпизодической (фиксирует конкретный опыт с контекстом и исходом)",
+      "evidence": "Drawing on the cognitive science distinction between procedural memory (encoding how to perform tasks) and episodic memory (storing records of specific experiences)(Tulving, 1972; Squire, 2004), we observe that what LLM agents lack is precisely a procedural-episodic memory: a store where each entry is simultaneously procedural (encoding a reusable procedure) and episodic (encoding a specific experience with its context and outcome).",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Проблема холодного старта: при пустой памяти агент не имеет прошлого опыта для извлечения, что требует механизмов инициализации системы",
+      "evidence": "The Experience Memory begins empty. We address cold start through: (1) seed plans—a small set (5–20 per domain) of human-authored experiences as initial few-shot examples; (2) seed task execution—running PRGII against curated tasks to generate initial experiences; and (3) progressive enrichment—organic growth as the system processes tasks.",
+      "section": "3.6 Cold Start and Bootstrapping",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Деградация качества извлечения при росте памяти: по мере накопления опыта необходимо обеспечить сопровождение памяти без потери релевантности и актуальности хранимых процедур",
+      "evidence": "As M grows, maintenance mechanisms ensure retrieval quality. The typed graph structure enables three categories of maintenance that flat memory systems cannot support: Entity Swaps... Continuous Fresh Updates... Compaction and Cleanup.",
+      "section": "3.7 Memory Maintenance",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Вычислительная неэффективность из-за многократных итераций самокоррекции: агент тратит избыточные LLM-запросы на исправление ошибок при каждом новом запуске задачи вместо использования накопленного опыта",
+      "evidence": "Beyond improving success rates, memory accumulation reduces the computational cost of solving tasks by decreasing the number of self-correction iterations required. This represents a direct efficiency gain: fewer iterations means fewer LLM inference calls per task.",
+      "section": "5.7 Iteration Efficiency",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Утечка ответов через обратную связь судьи-модели: при оценке качества решений существует риск, что обратная связь будет содержать правильные ответы, что превратит обучение в механическое запоминание ответов вместо усвоения процедур",
+      "evidence": "A critical design property of APEX-EM is that the Judge LLM evaluates the agent's proof-of-work—the execution trace, reasoning chain, and generated artifacts—without leaking the ground-truth answer into the feedback that is stored in memory and later retrieved as in-context examples... the feedback text identifies where the reasoning went wrong rather than what the correct answer is. This ensures that learning occurs through improved reasoning processes, not answer memorization.",
+      "section": "A.6 Judge Feedback Without Answer Leakage",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Ручное проектирование таксономии структурных сигнатур ограничивает покрытие: автоматическое извлечение сигнатур из трасс выполнения могло бы улучшить обобщаемость системы",
+      "evidence": "The structural signature taxonomy is currently hand-designed; automated signature discovery from execution traces could improve coverage.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.87
+    },
+    {
+      "problem": "Отсутствие формальных гарантий сходимости для непараметрического онлайн-обучения: в отличие от MemRL с гарантиями сжатия Беллмана для сходимости Q-значений, APEX-EM не обеспечивает теоретических границ сожаления",
+      "evidence": "the system does not provide formal convergence guarantees—the 'online learning' characterization reflects the operational property of improvement through experience accumulation rather than theoretical regret bounds, unlike MemRL which provides Bellman contraction guarantees for Q-value convergence.",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.85
+    },
+    {
+      "problem": "Масштабируемость оценки качества опыта: зависимость от LLM-судьи вносит шум в оценку, тогда как привлечение экспертов-людей ограничивает масштабируемость системы",
+      "evidence": "The quality gate relies on either a Judge LLM (which may introduce evaluation noise) or human evaluators (which limits scalability).",
+      "section": "Limitations",
+      "type": "secondary",
+      "confidence": 0.89
+    },
+    {
+      "problem": "Проблема переноса процедурных знаний на незнакомые задачи без нового обучения: необходимо обеспечить обобщение накопленного опыта на принципиально новые задачи при заморозке памяти",
+      "evidence": "A critical test of any memory-augmented agent is whether knowledge learned during training generalizes to unseen tasks. We evaluate transfer by freezing the memory accumulated over 10 training epochs and running a single evaluation epoch on held-out data... No new learning occurs during transfer—the agent can only retrieve from frozen memory.",
+      "section": "5.6 Cross-Task Transfer",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Конфиденциальность и безопасность данных при хранении полных трасс выполнения: накопленные записи могут содержать чувствительную информацию из рабочей среды агента",
+      "evidence": "The APEX-EM architecture stores complete execution traces, which may contain sensitive information from the task environment. Deployments must implement appropriate access controls and data retention policies. The dual-outcome indexing of failed plans requires careful handling to prevent storage of plans that failed due to privacy violations or harmful outputs.",
+      "section": "Ethical Considerations",
+      "type": "secondary",
+      "confidence": 0.82
+    }
+  ],
+  "paper": "2603.29093v1",
+  "title": "APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Replay",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 344.52,
+  "timestamp": "2026-04-12T01:26:56",
+  "authors": "Pratyay Banerjee, Masud Moshtaghi, Ankit Chadha"
+}

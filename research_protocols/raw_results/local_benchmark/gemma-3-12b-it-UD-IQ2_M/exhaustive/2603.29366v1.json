@@ -1,0 +1,96 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29366v1.pdf",
+    "title": "AI-Generated Prior Authorization Letters: Strong Clinical Content, Weak Administrative Scaffolding",
+    "authors": [
+      "Moiz Sadiq Awan; Maryam Raza"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The challenge is not whether LLMs can write clinically adequate prior authorization letters, but whether the systems built around them can supply the administrative precision that payer workflows require.",
+      "evidence": "the challenge for clinical deployment is not whether LLMs can write clinically adequate letters, but whether the systems built around them can supply the administrative precision that payer workflows require.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "There is a lack of systematic evaluation of LLM performance on PA letter generation across multiple models and specialties.",
+      "evidence": "Despite the scale of the PA problem and the growing accessibility of LLMs, systematic evaluation of LLM performance on this specific task remains absent.",
+      "section": "...",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Existing work on LLM-assisted PA letter generation is limited to single-case demonstrations rather than structured multi-scenario evaluation.",
+      "evidence": "with existing work confined to single-case demonstrations rather than structured multi-scenario evaluation.",
+      "section": "...",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Real-world administrative requirements reveal consistent gaps in LLM-generated PA letters, including absent billing codes, missing authorization duration requests, and inadequate follow-up plans.",
+      "evidence": "These findings reframe the question: the challenge for clinical deployment is not whether LLMs can write clinically adequate letters, but whether the systems built around them can supply the administrative precision that payer workflows require.",
+      "section": "...",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A prospective evaluation using de-identified real PA submissions would test whether performance on synthetic scenarios transfers to clinical conditions with incomplete records and ambiguous histories.",
+      "evidence": "First, a prospective evaluation using de-identified real PA submissions, conducted with appropriate institutional review, would test whether performance on synthetic scenarios transfers to clinical conditions with incomplete records and ambiguous histories.",
+      "section": "...",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "A randomized study comparing LLM-assisted and standard PA workflows could quantify the relationship between AI-generated letter quality and approval rates, turnaround times, and physician time expenditure.",
+      "evidence": "Second, a randomized study comparing LLM-assisted and standard PA workflows across multiple practices could quantify the relationship between AI-generated letter quality and 9 approval rates, turnaround times, and physician time expenditure.",
+      "section": "...",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "A hybrid architecture combining LLM-generated clinical content with deterministic administrative elements from structured databases could be implemented and evaluated end-to-end.",
+      "evidence": "Third, the hybrid architecture identified by the secondary analysis, combining LLM-generated clinical content with deterministic administrative elements from structured databases, could be implemented and evaluated end-to-end.",
+      "section": "...",
+      "type": "background",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Expanding model evaluation to include open-source LLMs and additional clinical specialties would broaden generalizability and inform decisions about model accessibility for resource-constrained practices.",
+      "evidence": "Fourth, expanding the model evaluation to include open-source LLMs and additional clinical specialties would broaden generalizability and inform decisions about model accessibility for resource-constrained practices.",
+      "section": "...",
+      "type": "background",
+      "id": 8,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Systematic prompt engineering experiments could explore the denial anticipation dimension by varying the amount of insurer context provided.",
+      "evidence": "Fifth, the denial anticipation dimension could be explored through systematic prompt engineering experiments that vary the amount of insurer context provided, mapping the relationship between context availability and C4 performance.",
+      "section": "...",
+      "type": "background",
+      "id": 9,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 113.25,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.014,
+    "context_similarity": 0.8299,
+    "avg_confidence": 0.6778,
+    "problem_count": 9
+  }
+}

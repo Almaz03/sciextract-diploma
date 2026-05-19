@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29112v1.pdf",
+    "title": "GISTBench: Evaluating LLM User Understanding via Evidence-Based Interest Verification",
+    "authors": [
+      "Iordanis Fostiropoulos; Muhammad Rafay Azhar; Abdalaziz Sawwan; Boyu Fang; Yuchen Liu; Jiayi Liu; Hanchao Yu; Qi Guo; Jianyu Wang; Fei Liu; Xiangjun Fan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of evaluation metrics for accurately extracting user interests from behavioral interaction histories using LLMs.",
+      "evidence": "Despite rapid growth in LLM benchmarks for reasoning, coding, and knowledge retrieval, none evaluate whether LLMs can accurately extract user interests from behavioral interaction histories. Evaluating such text-based interest representations requires new metrics.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing approaches to user profile generation either optimize for downstream recommendation accuracy or treat profiles as static artifacts, without verifying their factual grounding in user behavior.",
+      "evidence": "Existing approaches either optimize the profile for downstream recommendation accuracy or treat it as a static display artifact, without verifying whether the generated text is factually grounded in the user’s behavioral history.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Traditional RecSys evaluation conflates user interest with confounding factors like positional bias, temporal context, and content quality.",
+      "evidence": "Such evaluations conflate user interest with confounding factors like positional bias in ranked lists, temporal context such as time of day, and variation in content production quality.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Establishing reliable ground-truth for User Understanding is difficult due to inter-annotator disagreement, the gap between expressed and behavioral preferences, and the subjective nature of interest labeling.",
+      "evidence": "Establishing reliable ground-truth for User Understanding is difficult because of inter-annotator disagreement, the gap between a user’s expressed and behavioral preferences, and the subjective nature of interest labeling.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Current xAI metrics are designed to evaluate a model’s reasoning process rather than the precision and consistency of inferred user interests.",
+      "evidence": "Existing xAI metrics, such as faithfulness and plausibility, are designed to evaluate a model’s reasoning process rather than the precision and consistency of inferred user interests.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Current LLMs struggle to accurately count and attribute engagement signals across heterogeneous interaction types, and also have difficulty with strict instruction following.",
+      "evidence": "Our findings show that current LLMs struggle to accurately count and attribute engagement signals across heterogeneous interaction types, and also have difficulty with strict instruction following.",
+      "section": "Conclusion",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 80.33,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0138,
+    "context_similarity": 0.8912,
+    "avg_confidence": 0.75,
+    "problem_count": 6
+  }
+}

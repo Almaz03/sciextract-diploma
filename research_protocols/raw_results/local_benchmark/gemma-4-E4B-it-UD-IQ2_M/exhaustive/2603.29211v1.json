@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29211v1.pdf",
+    "title": "Xuanwu: Evolving General Multimodal Models into an Industrial-Grade Foundation for Content Ecosystems",
+    "authors": [
+      "Zhiqian Zhang; Xu Zhao; Xiaoqing Xu; Guangdong Liang; Weijia Wang; Xiaolei Lv; Bo Li; Jun Gao"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Mainstream multimodal models suffer from degraded generalization and catastrophic forgetting when applied to real-world content moderation and adversarial settings, primarily due to limited fine-grained visual perception and insufficient modeling of long-tail noise.",
+      "evidence": "mainstream models still suffer from degraded generalization and catastrophic forgetting because of limited fine-grained visual perception and insufficient modeling of long-tail noise.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Very large models introduce high inference latency and compute overhead, which hinders their ability to meet the concurrency demands of large-scale social platforms.",
+      "evidence": "Very large models bring high inference latency and compute overhead, making it difficult to meet the concurrency demands of large-scale social platforms.",
+      "section": "Section 1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Mainstream models lack sufficient awareness of business-specific context (such as regional regulations, community slang, and fine-grained legal or ethical boundaries), limiting their usefulness in high-precision moderation.",
+      "evidence": "mainstream models usually have limited awareness of business-specific context, such as regional regulations, community slang, and fine-grained legal or ethical boundaries. This limits their usefulness in high-precision moderation.",
+      "section": "Section 1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Models fail to maintain robustness when confronted with adversarial content (such as low-resolution text or distorted watermarks), leading to lower recall and unstable judgments.",
+      "evidence": "When confronted with extremely low-resolution text, heavily distorted watermarks, and rapidly evolving AIGC-based adversarial samples, models trained mainly on natural images and public datasets often fail to recover the critical local features, leading to lower recall and unstable judgments.",
+      "section": "Section 1",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 122.37,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1564,
+    "context_similarity": 0.9155,
+    "avg_confidence": 0.675,
+    "problem_count": 4
+  }
+}

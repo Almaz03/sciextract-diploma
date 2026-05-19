@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_16_kontsept-predobuchennyh-yazykovyh-modeley-v-kontekste-inzhen.pdf",
+    "title": "",
+    "authors": [
+      "-"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Despite the potential of pre-trained language models (PLMs) to serve as knowledge bases, their practical application in real-world scenarios is insufficiently developed. Specifically, the current limitations of PLMs (like BERT) regarding computational resource demands and the lack of sufficient research on continuous adaptation methods prevent their effective use in real-world tasks.",
+      "evidence": "Также, исходя из рассмотренных в рамках настоящей статьи работ, следует отметить недостаточное развитие вопроса применения таких, в настоящий момент непрерывно развивающихся, методов, моделей и инструментов для решения практических задач в реальных условиях.",
+      "section": "Introduction/Literature Review",
+      "type": "primary",
+      "marker": "недостаточное развитие",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 84.1,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2996,
+    "context_similarity": 0.5973,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

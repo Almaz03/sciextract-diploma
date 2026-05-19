@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29450v1.pdf",
+    "title": "Few-shot Writer Adaptation via Multimodal In-Context Learning",
+    "authors": [
+      "Tom Simon; Stephane Nicolas; Pierrick Tranouez; Clement Chatelain; Thierry Paquet"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is achieving writer adaptation (personalizing HTR models to individual handwriting styles) using only a few examples from the target writer without requiring parameter updates or gradient computation.",
+      "evidence": "In this work, we propose a novel context-driven HTR framework inspired by multimodal in-context learning, enabling inference-time writer adaptation using only a few examples from the target writer without any parameter updates.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A fundamental limitation of current HTR models is their inability to handle rare or highly distinctive handwriting styles that are underrepresented in the training data, leading to performance degradation.",
+      "evidence": "modern HTR models often struggle with rare or highly distinctive handwriting styles that are underrepresented in the training data.",
+      "section": "Paragraph 2",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Existing writer adaptation methods (like offline fine-tuning or gradient-based updates) introduce significant computational complexity, memory overhead, and require sufficient labeled data, which limits generalization.",
+      "evidence": "Leading writer adaptation methods require either offline fine-tuning or parameter updates at inference time, both involving gradient computation and backpropagation, which increase computational costs and demand careful hyperparameter tuning.",
+      "section": "Paragraph 1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 85.1,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1537,
+    "context_similarity": 0.8969,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29755v1.pdf",
+    "title": "CausalPulse: An Industrial-Grade Neurosymbolic Multi-Agent Copilot for Causal Diagnostics in Smart Manufacturing",
+    "authors": [
+      "Chathurangi Shyalika; Utkarshani Jaimini; Cory Henson; Amit Sheth"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The current industrial copilots and diagnostic platforms lack a unified, standards-based, multi-agent framework that integrates preprocessing and multi-modal data, constrains causal analysis with domain rules, produces transparent and explainable results, supports operator-driven selection, review, and replanning at runtime, and enables easy extensibility to new use cases and manufacturing tasks.",
+      "evidence": "To address these gaps, we present CausalPulse1, an industrial-level neurosymbolic multi-agent copilot for causal diagnostics in smart manufacturing.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "gap",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 25.93,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.024,
+    "context_similarity": 0.9797,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

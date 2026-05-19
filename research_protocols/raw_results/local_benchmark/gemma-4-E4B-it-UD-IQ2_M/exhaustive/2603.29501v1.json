@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29501v1.pdf",
+    "title": "Target-Aligned Reinforcement Learning",
+    "authors": [
+      "Leonard S. Pleiss; James Harrison; Maximilian Schiffer"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The core challenge of reinforcement learning (RL) algorithms relying on target networks is the fundamental stability-recency tradeoff. While target networks stabilize training, their lagged nature causes estimates to become stale, which hinders convergence speed.",
+      "evidence": "this mechanism introduces a fundamental stability-recency tradeoff: slower target updates improve stability but reduce the recency of learning signals, hindering convergence speed.",
+      "section": "Introductory paragraphs",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A specific limitation of existing target network approaches is that the lagged estimates become stale, meaning the value predictions no longer align with the current policy or representation, leading to instability.",
+      "evidence": "By construction, their estimates are lagged relative to the online network. The lag can cause target estimates to become stale, reflecting outdated value predictions that no longer align with the current policy or representation",
+      "section": "Description of target networks",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 76.07,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2294,
+    "context_similarity": 0.8126,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

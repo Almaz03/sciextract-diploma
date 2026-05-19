@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28737v1.pdf",
+    "title": "ParaSpeechCLAP: A Dual-Encoder Speech-Text Model for Rich Stylistic Language-Audio Pretraining",
+    "authors": [
+      "Anuj Diwan; Eunsol Choi; David Harwath"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of extending existing speech-caption alignment models to support a wider range of intrinsic and situational style dimensions, particularly for freeform natural-language descriptions, to improve applications such as style-prompted text-to-speech (TTS).",
+      "evidence": "Yet, real-world speech varies along many more dimensions: pitch, texture, clarity and beyond [2]. While emotion recognition has made significant progress [3–5], support for this broader set of speech styles, especially when specified as freeform natural-language descriptions, remains lacking. Closing this gap would benefit a range of applications including style-prompted text-to-speech (TTS) [2, 6, 7], expressive speech retrieval [1, 8], speech style captioning [9,10], and expressive spoken dialog systems [11,12].",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 17.93,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0457,
+    "context_similarity": 0.6612,
+    "avg_confidence": 0.9,
+    "problem_count": 1
+  }
+}

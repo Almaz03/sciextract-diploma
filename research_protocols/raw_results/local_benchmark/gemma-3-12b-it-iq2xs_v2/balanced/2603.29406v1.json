@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29406v1.pdf",
+    "title": "PRISM: PRIor from corpus Statistics for topic Modeling",
+    "authors": [
+      "Tal Ishon; Yoav Goldberg; Uri Shaham"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop a topic modeling method that improves topic coherence and interpretability without relying on external knowledge.",
+      "evidence": "We introduce PRISM—a PRIor from corpus Statistics for topic Modeling—which enhances LDA solely through corpus-intrinsic initialization (Figure 1).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To improve topic coherence and interpretability in biological data, specifically single-cell RNA sequencing.",
+      "evidence": "We investigate the applicability of PRISM to biological data, aiming to uncover latent Biological Processes (BPs) from single-cell RNA sequencing (scRNA-seq) data.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To compare PRISM's performance against existing methods in topic modeling, including both text and single-cell specific factorization models.",
+      "evidence": "We evaluate our approach on three scRNA-seq datasets spanning human and mouse tissues.",
+      "section": "Baselines",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 41.61,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0514,
+    "context_similarity": 0.722,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

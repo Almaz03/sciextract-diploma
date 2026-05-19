@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29617v1.pdf",
+    "title": "Convergent Representations of Linguistic Constructions in Human and Artificial Neural Systems",
+    "authors": [
+      "Pegah Ramezani; Thomas Kinfe; Andreas Maier; Achim Schilling; Patrick Krauss"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Recent computational studies have shown that artificial neural language models spontaneously develop internally differentiated representations of Argument Structure Constructions (ASCs), generating specific predictions about when and how construction-level information should emerge during language processing. The present study tests these predictions in human neural activity.",
+      "evidence": "Recent computational studies have shown that artificial neural language models spontaneously develop internally differentiated representations of Argument Structure Constructions (ASCs), generating specific predictions about when and how construction-level information should emerge during language processing. The present study tests these predictions in human neural activity using electroencephalography (EEG).",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The study investigates whether human EEG signals differentiate between four Argument Structure Constructions (ASCs) — transitive, ditransitive, caused-motion, and resultative — during naturalistic auditory sentence comprehension.",
+      "evidence": "The present study addresses this gap by investigating whether human EEG signals differentiate between four ASC types — transitive, ditransitive, caused-motion, and resultative — during naturalistic auditory sentence comprehension.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.9
+    },
+    {
+      "problem": "Construction Grammar (CxG) posits that constructions themselves — not only lexemes — are psychologically real units of processing. Direct neural evidence for this claim remains scarce.",
+      "evidence": "Construction Grammar (CxG) posits that constructions themselves — not only lexemes — are psychologically real units of processing. Direct neural evidence for this claim remains scarce.",
+      "section": "Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Exploring the neural and computational mechanisms underlying the processing of these constructions can yield significant insights into language and cognition.",
+      "evidence": "Exploring the neural and computational mechanisms underlying the processing of these constructions can yield significant insights into language and cognition",
+      "section": "Introduction",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 72.23,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0201,
+    "context_similarity": 0.9424,
+    "avg_confidence": 0.7625,
+    "problem_count": 4
+  }
+}

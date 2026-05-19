@@ -1,0 +1,88 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The problem of analyzing unstructured text data, which is difficult for humans to process, is addressed.",
+      "evidence": "Поток информации из всемирной паутины труден для восприятия людьми, принимающими решения.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of using methods of intellectual text analysis to filter and make relevant information accessible.",
+      "evidence": "В компаниях становится все более привлекательным использование различных фильтров, которые определяют релевантную информацию и делают ее доступной.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of integrating natural language processing (NLP) and statistical methods for text analysis.",
+      "evidence": "Некоторые из используемых функций моделирования данных перечислены ниже: ассоциация, классификация, кластеризация и регрессия, которые требуют сложных статистических и лингвистических методов для анализа неструктурированных текстовых форматов данных.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of comparing text analysis with data analysis.",
+      "evidence": "Анализ текста и анализ данных.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.55
+    },
+    {
+      "problem": "The problem of structuring unstructured text data for analysis.",
+      "evidence": "Текстовые документы в контексте интеллектуального анализа текста обычно понимаются как неструктурированная основа анализы. Однако, если рассматривать его точно, текст не является полностью неструктурированным, но имеет неявную структуру, вытекающую из грамматики, и, в зависимости от текстового документа, явную структуру, например, из заголовков и абзацев.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of applying intellectual data analysis methods to unstructured text data.",
+      "evidence": "Анализ текста имеет дело с неструктурированными данными, поэтому, прежде чем можно будет применить какую-либо функцию моделирования данных или распознавания образов, неструктурированные данные должны быть организованы и структурированы таким образом, чтобы обеспечивалось моделирование данных и аналитика.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of integrating intellectual data analysis methods with intellectual text analysis methods.",
+      "evidence": "Это требует сложных статистических и лингвистических методов, чтобы иметь возможность анализировать широкий спектр неструктурированных текстовых форматов данных и обогащать каждый документ метаданными, такие как автор, дата, краткое содержание и релевантные ссылки.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of finding the intellectual potential of text analysis in various applications.",
+      "evidence": "Возможные задачи интеллектуального анализа текста разнообразны. Они включают, например, извлечение неявных знаний из больших объемов текстовых данных, визуализацию закономерностей и информации, представленной в текстах, оценку текстовых данных, которые не могут быть прочитаны людьми из-за их объема, структурирование и анализ научных публикаций и патентов.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 8,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 75.86,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0488,
+    "context_similarity": 0.2936,
+    "avg_confidence": 0.6812,
+    "problem_count": 8
+  }
+}

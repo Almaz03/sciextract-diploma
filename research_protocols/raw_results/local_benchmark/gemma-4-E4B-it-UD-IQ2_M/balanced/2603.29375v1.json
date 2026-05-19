@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29375v1.pdf",
+    "title": "Deep Learning-Based Anomaly Detection in Spacecraft Telemetry on Edge Devices",
+    "authors": [
+      "Christopher Goetze; Tim Schlippe; Daniel Lakey"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is demonstrating that sophisticated anomaly detection capabilities can be successfully deployed within the stringent computational constraints of spacecraft hardware.",
+      "evidence": "However, deploying sophisticated anomaly detection systems on spacecraft presents significant challenges due to the severe computational constraints of space-grade hardware [3].",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is developing a systematic methodology to optimize models for deployment on space-grade edge devices, balancing detection performance against hardware constraints.",
+      "evidence": "We employ neural architecture optimization techniques to systematically reduce model size and computational requirements while preserving detection accuracy. This optimization process leverages multi-objective frameworks that balance performance against hardware constraints, enabling deployment on severely resource-constrained spacecraft computing systems.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A second sub-problem is comparing and evaluating different deep learning approaches (forecasting & threshold, direct classification, image classification) for telemetry anomaly detection under resource constraints.",
+      "evidence": "Our experiments with three distinct anomaly detection approaches—forecasting & threshold, direct classification, and image classification—reveal important trade-offs between detection performance and computational efficiency in the context of spacecraft telemetry analysis.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 122.51,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2524,
+    "context_similarity": 0.82,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

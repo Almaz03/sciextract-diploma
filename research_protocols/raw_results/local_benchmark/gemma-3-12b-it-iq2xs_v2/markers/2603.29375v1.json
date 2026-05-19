@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29375v1.pdf",
+    "title": "Deep Learning-Based Anomaly Detection in Spacecraft Telemetry on Edge Devices",
+    "authors": [
+      "Christopher Goetze; Tim Schlippe; Daniel Lakey"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of deploying sophisticated anomaly detection models on spacecraft with limited hardware resources. It investigates and optimizes various approaches for anomaly detection, demonstrating that practical on-board anomaly detection is possible even on highly constrained hardware.",
+      "evidence": "This research demonstrates that sophisticated anomaly detection capabilities can be successfully deployed within spacecraft edge computing constraints, providing near-instantaneous detection without exceeding hardware limitations or compromising mission safety.",
+      "section": "Conclusion",
+      "type": "primary",
+      "marker": "demonstrates",
+      "id": 1,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 35.44,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0995,
+    "context_similarity": 0.8689,
+    "avg_confidence": 0.9,
+    "problem_count": 1
+  }
+}

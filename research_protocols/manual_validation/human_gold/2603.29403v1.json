@@ -1,0 +1,69 @@
+{
+  "paper_id": "2603.29403v1",
+  "language": "en",
+  "title": "Security in LLM-as-a-Judge: A Comprehensive SoK",
+  "authors": "Aiman Almasoud, Antony Anju, Marco Arazzi, Mert Cihangiroglu, Vignesh Kumar Kembu, Serena Nicolazzo, Antonino Nocera, Vinod P., Saraga Sakthidharan",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "нет систематизированного фреймворка безопасности для LLM-as-a-Judge; литература фрагментирована.",
+      "problem_type": "reliability",
+      "evidence": "Despite the growing number of studies addressing these aspects, the literature remains fragmented, with contributions scattered across different research communities such as natural language processing, software security, and AI safety. As a result, there is currently a lack of a structured framework that systematically organizes the emerging research on the security implications of the LaaJ paradigm.",
+      "section": "Introduction",
+      "evidence_page_start": 2,
+      "evidence_page_end": 2,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "LaaJ уязвим к poisoning/backdoor атакам на этапе обучения.",
+      "problem_type": "method_limitation",
+      "evidence": "Tong et al. [50] demonstrate that poisoning as little as 1% of a judge's training data is sufficient to dramatically inflate adversary scores and corrupt safety-critical downstream applications. [...] Even under the weakest assumption of web poisoning, the attack induces a 20% score inflation, while under full weight poisoning assumptions, adversary scores are inflated from 1.5/5 to 4.9/5.",
+      "section": "Section 5.1.1 — Training-Time Attacks",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "rubric manipulation может смещать предпочтения судьи через естественно-языковые правки критериев.",
+      "problem_type": "domain_gap",
+      "evidence": "RIPD describes a fundamentally different and more dangerous failure mode where an adversary operating purely through natural-language rubric edits, without any access to model parameters, training data, or evaluation inputs, can systematically steer an LLM judge's preferences away from a trusted human reference on target domains, while the judge continues to perform reliably on benchmark validation sets.",
+      "section": "Section 5.1.1 — Rubric/Protocol Manipulation Attacks",
+      "evidence_page_start": 10,
+      "evidence_page_end": 10,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P4",
+      "type": "secondary",
+      "problem_ru": "inference-time prompt injection/adversarial strings могут обходить защиту и менять оценки.",
+      "problem_type": "benchmark_gap",
+      "merged_from": "P5",
+      "evidence": "Our study highlights several limitations of existing approaches, including the vulnerability of LLM-based judges to adversarial manipulation, the lack of standardized evaluation methodologies, and the limited availability of robust benchmarks for assessing the security and reliability of LaaJ frameworks.",
+      "section": "Section 9 — Conclusion",
+      "evidence_page_start": 26,
+      "evidence_page_end": 26,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

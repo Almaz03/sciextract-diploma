@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya.pdf",
+    "title": "Самигулин Т.Р., Джурабаев А.Э.У. Анализ тональности текста методами",
+    "authors": [
+      "Светлана"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper aims to review and compare the methods (traditional machine learning and deep learning) used to solve the classification challenge of text sentiment analysis (tonality analysis).",
+      "evidence": "В статье рассматриваются основные методы и подходы к задаче анализа тональности текста на естественном языке.",
+      "section": "Introduction/Review Scope",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 66.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3298,
+    "context_similarity": 0.2786,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

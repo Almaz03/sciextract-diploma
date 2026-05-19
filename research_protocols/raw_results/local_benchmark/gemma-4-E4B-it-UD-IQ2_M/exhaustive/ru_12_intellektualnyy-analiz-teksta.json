@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The flow of information from the World Wide Web is difficult for decision-makers to perceive, necessitating methods to extract relevant information from large volumes of text.",
+      "evidence": "Поток информации из всемирной паутины труден для восприятия людьми, принимающими решения.",
+      "section": "Introduction/Analysis of Text",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Manual analysis of text is a laborious process that exceeds human capacity to read, mark, or sort terabytes of textual data.",
+      "evidence": "Ручной анализ текста это трудоемкий процесс, который превышает человеческую способность читать, маркировать или сортировать терабайты текстовых данных.",
+      "section": "Analysis of Text",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Unstructured textual data requires complex statistical and linguistic methods to be organized and structured before it can be used for modeling and analysis.",
+      "evidence": "неструктурированные данные должны быть организованы и структурированы таким образом, чтобы обеспечивалось моделирование данных и аналитика.",
+      "section": "Analysis of Text",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 91.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1943,
+    "context_similarity": 0.216,
+    "avg_confidence": 0.6333,
+    "problem_count": 3
+  }
+}

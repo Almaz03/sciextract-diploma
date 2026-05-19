@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29211v1.pdf",
+    "title": "Xuanwu: Evolving General Multimodal Models into an Industrial-Grade Foundation for Content Ecosystems",
+    "authors": [
+      "Zhiqian Zhang; Xu Zhao; Xiaoqing Xu; Guangdong Liang; Weijia Wang; Xiaolei Lv; Bo Li; Jun Gao"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop an industrial-grade foundation model for content ecosystems, the paper aims to address the challenges of degraded generalization and catastrophic forgetting in multimodal large models.",
+      "evidence": "In recent years, multimodal large models have continued to improve on general benchmarks. However, in real-world content moderation and adversarial settings, mainstream models still suffer from degraded generalization and catastrophic forgetting because of limited fine-grained visual perception and insufficient modeling of long-tail noise.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The paper aims to balance business specialization with the retention of general capabilities.",
+      "evidence": "To balance business specialization with the retention of general capabilities, we developed a data iteration and curation mechanism and trained the model through a progressive three-stage pipeline: pre-training, mid-training, and post-training.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper aims to address the challenges of inference cost bottlenecks and long-tail knowledge forgetting in content understanding.",
+      "evidence": "In recent years, general multimodal large language models... Inference Cost Bottlenecks and Long-Tail Knowledge Forgetting in Content Understanding.",
+      "section": "4.1",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper aims to address the challenges of insufficient granularity in moderation knowledge.",
+      "evidence": "Insufficient Granularity in Moderation Knowledge: To preserve broad open-domain capabilities, mainstream models usually have limited awareness of business-specific context, such as regional regulations, community slang, and fine-grained legal or ethical boundaries.",
+      "section": "4.1",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper aims to address the challenges of weak robustness under adversarial content.",
+      "evidence": "Weak Robustness under Adversarial Content: When confronted with extremely low-resolution text, heavily distorted watermarks, and rapidly evolving AIGC-based adversarial samples, models trained mainly on natural images and public datasets often fail to recover the critical local features, leading to lower recall and unstable judgments.",
+      "section": "4.1",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 89.0,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0274,
+    "context_similarity": 0.7209,
+    "avg_confidence": 0.77,
+    "problem_count": 5
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "paper_id": "2603.28643v1",
+  "language": "en",
+  "title": "The Ultimate Tutorial for AI-driven Scale Development in Generative Psychometrics: Releasing AIGENIE",
+  "authors": "Lara Russell-Lasalandra, Hudson Golino, Luis Eduardo Garrido, Alexander P. Christensen",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "традиционная разработка psychological scales дорогая и трудоёмкая.",
+      "problem_type": "efficiency",
+      "evidence": "Traditional scale development typically requires a team of content experts to draft items, multiple rounds of review and revision, and large-scale pilot testing before psychometric evaluation can even begin — a process that can span months or years and cost tens of thousands of dollars (Fenn et al., 2020).",
+      "section": "Discussion",
+      "evidence_page_start": 34,
+      "evidence_page_end": 34,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "нет автоматизированного pipeline, объединяющего LLM item generation и psychometric structural validation.",
+      "problem_type": "method_limitation",
+      "evidence": "In AIGENIE, item content produced by LLMs (or by humans) is subjected to rigorous quantitative evaluation prior to any human data collection, enabling the development and structural validation of entire scales in silico.",
+      "section": "Introduction",
+      "evidence_page_start": 2,
+      "evidence_page_end": 2,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "сгенерированные item pools страдают redundancy.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "UVA is used iteratively to detect and remove items with excessive semantic overlap. UVA identifies redundant item pairs or sets based on weighted topological overlap (wTO) within the network, retaining only the most unique representative from each redundant cluster.",
+      "section": "Introduction (Step 3 of pipeline)",
+      "evidence_page_start": 4,
+      "evidence_page_end": 4,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

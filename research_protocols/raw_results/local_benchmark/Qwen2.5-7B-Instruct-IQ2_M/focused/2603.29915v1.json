@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29915v1.pdf",
+    "title": "Uncertainty Gating for Cost-Aware Explainable Artificial Intelligence",
+    "authors": [
+      "Georgii Mikriukov; Grégoire Montavon; Marina M. -C. Höhne"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the challenge of deciding how much computational effort to invest in generating explanations before doing so, particularly in regions where explanations are inherently unstable and unfaithful, by proposing a framework that uses epistemic uncertainty as a low-cost proxy for explanation reliability.",
+      "evidence": "Thus, current XAI lacks a low-cost mechanism to decide how much computational effort to invest in an explanation before generating it.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 12.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0807,
+    "context_similarity": 0.8378,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

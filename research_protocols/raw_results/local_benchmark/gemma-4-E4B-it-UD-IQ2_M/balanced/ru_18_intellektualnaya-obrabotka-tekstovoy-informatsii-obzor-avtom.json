@@ -1,0 +1,46 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is the need for effective automated summarization methods to manage the increasing volume of unstructured data and overcome information overload.",
+      "evidence": "Автоматизированная суммаризация – важный инструмент в различных областях, требующих эффективного анализа и обработки больших объемов текстовой информации.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary challenge is overcoming the limitations of extractive models, which often produce summaries that are incoherent and illogical due to following rigid algorithms.",
+      "evidence": "Однако, следуя жестко заданным алгоритмам, экстрактивные модели часто упускают важные нюансы и создают резюме, которые могут быть несвязными и нелогичными.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Another challenge is managing the risk of distortion when using abstractive models, which can lead to the generation of new text that may distort the original content.",
+      "evidence": "Однако способность модели к созданию нового текста может приводить к искажению исходного содержания, что требует внимательного подхода к выбору модели суммаризации в зависимости от специфики задачи и сложности текста.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 82.56,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2861,
+    "context_similarity": 0.2203,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

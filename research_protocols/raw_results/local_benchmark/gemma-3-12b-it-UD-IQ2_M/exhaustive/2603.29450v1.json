@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29450v1.pdf",
+    "title": "Few-shot Writer Adaptation via Multimodal In-Context Learning",
+    "authors": [
+      "Tom Simon; Stephane Nicolas; Pierrick Tranouez; Clement Chatelain; Thierry Paquet"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Modern HTR models struggle with rare or highly distinctive handwriting styles that are underrepresented in the training data.",
+      "evidence": "Despite these advances, modern HTR models often struggle with rare or highly distinctive handwriting styles that are underrepresented in the training data.",
+      "section": "2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Writer adaptation techniques are needed to handle unseen and atypical writers.",
+      "evidence": "To handle unseen and atypical writers, writer adaptation techniques personalize HTR models to individual handwriting styles.",
+      "section": "1",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing writer adaptation methods involve computationally expensive offline fine-tuning or parameter updates at inference time.",
+      "evidence": "Leading writer adaptation methods require either offline fine-tuning or parameter updates at inference time, both involving gradient computation and backpropagation, which increase computational costs and demand careful hyperparameter tuning.",
+      "section": "1",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Fine-tuning requires a sufficient amount of labeled data and risks overfitting to a particular writing style.",
+      "evidence": "While effective, this specialization requires a sufficient amount of labeled data [36] and introduces the risk of overfitting to a particular writing style, thereby reducing the model’s ability to generalize to unseen styles.",
+      "section": "2",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing few-shot adaptation strategies rely on gradient-based parameter updates at inference time, introducing architectural complexity and memory overhead.",
+      "evidence": "However, the best-performing writer-adaptation approaches typically rely on gradient-based parameter updates at inference time.",
+      "section": "2",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The requirement for labeled context transcriptions Yc at inference time is a limitation.",
+      "evidence": "A current limitation of our approach is the requirement for labeled context transcriptions Yc at inference time.",
+      "section": "2",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 70.0,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0182,
+    "context_similarity": 0.8615,
+    "avg_confidence": 0.6583,
+    "problem_count": 6
+  }
+}

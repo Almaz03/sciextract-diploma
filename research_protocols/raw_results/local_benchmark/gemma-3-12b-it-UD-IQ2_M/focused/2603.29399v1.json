@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29399v1.pdf",
+    "title": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+    "authors": [
+      "Christopher Zanoli; Andrea Giovannini; Tengjun Jin; Ana Klimovic; Yotam Perlitz"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the inaccurate initial assessment of AI agents' capabilities in constructing Extract-Load-Transform (ELT) pipelines, which significantly underestimated their performance due to issues with the ELT-Bench benchmark and subsequent model improvements.",
+      "evidence": "We revisit these findings and show that this assessment was premature, driven by two compounding factors.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 27.36,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0575,
+    "context_similarity": 0.8214,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

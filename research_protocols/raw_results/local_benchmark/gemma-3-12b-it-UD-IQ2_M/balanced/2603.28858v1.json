@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28858v1.pdf",
+    "title": "OptiMer: Optimal Distribution Vector Merging Is Better than Data Mixing for Continual Pre-Training",
+    "authors": [
+      "Haiyue Song; Masao Utiyama"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central challenge addressed is the sensitive and expensive hyperparameter tuning of data mixture ratios in continual pre-training (CPT) for large language models (LLMs). The authors aim to decouple ratio selection from training, enabling post-hoc optimization via Bayesian optimization.",
+      "evidence": "Continual pre-training is widely used to adapt LLMs to target languages and domains, yet the mixture ratio of training data remains a sensitive hyperparameter that is expensive to tune: they must be fixed before training begins, and a suboptimal choice can waste weeks of compute.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary problem is the need to optimize the composition weights of distribution vectors extracted from individual CPT models, allowing for flexible and efficient adaptation to various objectives without retraining.",
+      "evidence": "the same vector pool can be re-optimized for a given objective without any retraining, producing target-tailored models on demand.",
+      "section": "1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 46.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0513,
+    "context_similarity": 0.7416,
+    "avg_confidence": 0.725,
+    "problem_count": 2
+  }
+}

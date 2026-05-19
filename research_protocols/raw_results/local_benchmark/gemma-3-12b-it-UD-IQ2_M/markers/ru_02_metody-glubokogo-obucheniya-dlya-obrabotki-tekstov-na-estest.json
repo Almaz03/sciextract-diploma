@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_02_metody-glubokogo-obucheniya-dlya-obrabotki-tekstov-na-estest.pdf",
+    "title": "Секция систем автоматического управления",
+    "authors": [
+      "Алексей-Наталия"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a research gap in the comparative performance analysis of neural networks used in natural language processing. It highlights that a thorough investigation of how different neural network methods perform in this context is lacking and requires future research.",
+      "evidence": "Мы не обсуждали вопросы сравнения производительности нейронных сетей, связанных с методами глубокого обучения, используемыми для задач обработки естественного языка. Это следует всесторонне изучить в рамках будущих исследований.",
+      "section": "БИБЛИОГРАФИЧЕСКИЙ СПИСОК",
+      "type": "primary",
+      "marker": "Это следует всесторонне изучить",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 53.76,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0854,
+    "context_similarity": 0.5887,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf",
+    "title": "Basic architecture, methods and algorithms of system for temporal information extraction from natural language texts",
+    "authors": [
+      "Yury Serdyuk"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of effective methods for extracting temporal information from text sources in the natural language.",
+      "evidence": "The work is part of the research program 'Modelling modal-temporal aspects of descriptions of situations in the problem of text information extraction'.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The secondary research problem is the need for more robust models that can handle uncertainty and variability in temporal data.",
+      "evidence": "The document discusses the challenges in identifying events and temporal links within text, and the need for more robust models.",
+      "section": "2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The background research problem is the lack of sufficient annotated datasets, especially in Russian, to train effective models.",
+      "evidence": "The document mentions the limitations of current approaches and the need for more robust models.",
+      "section": "3",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 50.11,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2624,
+    "context_similarity": 0.4936,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

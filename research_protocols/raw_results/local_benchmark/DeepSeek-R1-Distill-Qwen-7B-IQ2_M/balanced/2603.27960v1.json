@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27960v1.pdf",
+    "title": "Efficient Inference of Large Vision Language Models",
+    "authors": [
+      "Surendra Pathak"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem addressed in this paper is the computational and memory challenges in Large Vision Language Model (LVLM) inference, particularly due to the quadratic complexity of attention mechanisms and high-resolution visual input data. The authors aim to address these challenges through comprehensive survey and categorization of optimization frameworks.",
+      "evidence": "The research community has developed several optimization frameworks to address these issues, but the massive computational requirements remain a bottleneck.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.95
+    },
+    {
+      "problem": "The paper identifies limitations in the categories of optimization frameworks proposed, such as visual token compression, memory management, and serving, which remain areas for improvement.",
+      "evidence": "The paper critically examines the limitations of current methodologies and identifies critical open problems to inspire future research directions.",
+      "section": "Methodology",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper highlights open problems in visual context inference that require further research to advance efficient multimodal systems.",
+      "evidence": "The paper points out limitations of current approaches and identifies critical open problems to inspire future research directions.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 50.7,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2388,
+    "context_similarity": 0.802,
+    "avg_confidence": 0.8333,
+    "problem_count": 3
+  }
+}

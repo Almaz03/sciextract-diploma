@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29570v1.pdf",
+    "title": "Generating Key Postures of Bharatanatyam Adavus with Pose Estimation",
+    "authors": [
+      "Jagadish Kashinath Kamble; Jayanta Mukhopadhyay; Debaditya Roy; Partha Pratim Das"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Current AI models struggle to replicate the nuanced emotional expressions and precise eye movements essential to Bharatanatyam's abhinaya, limiting the fidelity and expressiveness of generated dance poses. This gap hinders the effective preservation and dissemination of this cultural heritage.",
+      "evidence": "Despite these hurdles, the integration of AI-driven models in Bharatanatyam has the potential to revolutionize the preservation and dissemination of this cultural heritage, ensuring its relevance and appreciation in the digital and global era.",
+      "section": "Challenges",
+      "type": "primary",
+      "marker": "Despite",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 34.63,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0422,
+    "context_similarity": 0.7587,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

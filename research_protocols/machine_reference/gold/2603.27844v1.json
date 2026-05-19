@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Коррелированность ошибок при мажоритарном голосовании (self-consistency) ограничивает эффективный размер выборки и снижает практическую пользу от увеличения числа попыток",
+      "evidence": "In practice, errors are correlated. The same model with the same prompt makes the same systematic mistakes regardless of random seed. The effective sample size becomes Neff = N / (1 + (N−1)ρ) where ρ is the mean pairwise error correlation. At ρ = 0.3, eight attempts reduce to 2.6 effective votes.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Может ли разнообразие промптов (Diverse Prompt Mixer) декоррелировать ошибки между попытками и улучшить точность мажоритарного голосования на задачах олимпийского уровня",
+      "evidence": "The natural fix: assign different reasoning strategies to different voters. If 'small cases first' and 'work backwards' lead the model through different paths, their errors should be less correlated. We call this Diverse Prompt Mixer. The idea is intuitive. It is also wrong. This paper explains why.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Обеспечивает ли высокотемпературная генерация (T=1.0) уже достаточную декорреляцию ошибок, делая дополнительное разнообразие промптов избыточным",
+      "evidence": "At T=1.0, the model explores substantially different reasoning paths even with identical prompts... Adding prompt diversity on top of high temperature is redundant — stochastic diversity already achieves most of the achievable decorrelation.",
+      "section": "Section 4.1 — Temperature Already Decorrelates",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Является ли реальная попарная корреляция ошибок ρ между попытками модели близкой к нулю или отрицательной, что лишает стратегии декорреляции смысла",
+      "evidence": "We compute this across all three models... All eight are negative. The five estimates from models with N ≥ 7 are ρ̂ ∈ {−0.167, −0.167, −0.100, −0.067, −0.067}, mean −0.113... This leaves no correlation headroom for diversity strategies to exploit. Diverse prompts cannot decorrelate what is already at or below zero.",
+      "section": "Section 4.2 — Pairwise Correlation Is Already Near Zero",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Компенсирует ли снижение корреляции от разнообразных промптов потерю точности на одну попытку, вызванную использованием более слабых стратегий",
+      "evidence": "The Mixer modifies two parameters simultaneously: it reduces ρ (intended) but also reduces p̄ (unintended: weaker prompts lower per-attempt accuracy). For the intervention to succeed, decorrelation must exceed accuracy loss. The critical test is E10: Equal mix (2+2+2+2) at T=0.5, where prompt diversity should help most (low stochastic diversity). It scores 36 — worse than T=0.5 alone (38).",
+      "section": "Section 4.3 — Weaker Strategies Reduce Accuracy",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Доминирует ли возможность (capability) модели над всеми методами оптимизации на этапе инференса при решении задач уровня МОШ в условиях ограниченных вычислительных ресурсов",
+      "evidence": "Across a 17-point model capability gap and every inference-time optimization we tried, model capability dominates by an order of magnitude... The 17-point gap between gpt-oss-120b (p̂=0.69) and all alternatives dwarfs every prompt optimization tested (±2 points). Inference-time tricks cannot bridge a capability gap.",
+      "section": "Abstract / Section 4.4 — Model Capability Dominates",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Имеет ли место ограничение применимости масштабирования тестового времени (inference-time scaling) для задач вблизи границы возможностей модели",
+      "evidence": "Recent work on scaling test-time compute suggests that repeated sampling with selection can substitute for model scaling. Our results qualify this: on IMO-level problems near the capability frontier (p̂ ≈ 0.69), repeated sampling with majority voting works, but modifying the sampling (prompt diversity, temperature tuning, strategy mixing) does not improve over vanilla self-consistency. The returns to inference-time optimization flatten once the base system is reasonably configured.",
+      "section": "Section 7.2 — Inference-Time Scaling",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Является ли недостаточная робастность моделей к изменению формата инструкций (prompt robustness) фундаментальным барьером для эффективности разнообразия промптов",
+      "evidence": "Most mathematical reasoning models are trained on datasets with very few instruction formats: NuminaMath uses two (CoT, TIR), OpenMathInstruct-2 uses one (CoT), and OpenMathReasoning uses three (CoT, TIR, GenSelect). A model trained exclusively on these formats has not learned to maintain accuracy under format perturbation. When a different strategy prompt — 'Work Backwards' or 'Small Cases First' — is substituted, accuracy drops not because the math is harder but because the instruction distribution has shifted.",
+      "section": "Section 10 — When Might It Work",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "При каких условиях разнообразие промптов может оказаться полезным (низкая температура, лёгкие задачи, prompt-robust модели), и существуют ли границы применимости данного подхода",
+      "evidence": "Prompt diversity is not universally useless. It may help when: (1) temperature is low (T ≤ 0.3), leaving insufficient stochastic diversity; (2) problems are easier, so weaker strategies still achieve high p; (3) diverse prompts can be designed with comparable accuracy to the original; or (4) the model is prompt-robust — its accuracy p remains stable across diverse instruction formats. On IMO-level problems at T=1.0 with a model near its capability frontier, conditions 1–3 do not hold.",
+      "section": "Section 10 — When Might It Work",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Как правильно учитывать вычислительный конфаунд (число попыток N) при межмодельном сравнении, чтобы изолировать реальный разрыв в возможностях моделей",
+      "evidence": "The cross-model comparison is confounded and should not be read as a clean capability ranking... The most likely cause of Nemotron-Super-120B's 23/50 on AIMO 3 is compute budget: N=3 attempts under time constraints vs. gpt-oss-120b's N=8... To partially address the compute-budget confound, we run gpt-oss-120b at N=3 (E11): LB score 36/50. At equal compute (N=3), gpt-oss-120b (36) outperforms Nemotron-Super-120B (23) by 13 points.",
+      "section": "Section 4.4 — Model Capability Dominates",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Как инфраструктурный шум на общем GPU-оборудовании влияет на воспроизводимость и достоверность результатов бенчмарков, и как его митигировать",
+      "evidence": "Benchmark scores on shared GPU infrastructure exhibit significant variance from non-algorithmic sources: resource contention, memory allocation timing, and kernel scheduling can shift scores by ∼6 percentage points. Our 13-run baseline (σ = 1.7, range 37–44) likely reflects a combination of genuine sampling variance and infrastructure noise. We mitigate this by reporting 13-run statistics rather than single-run scores, and by cross-validating findings across 3 different models.",
+      "section": "Section 9 — Infrastructure Noise",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Какова оптимальная стратегия подачи решений в соревновательных условиях при наличии стохастической дисперсии результатов — использование лотерейных попыток с базовой системой или инженерия промптов",
+      "evidence": "With µ̂ = 39.7 and σ̂ = 1.7 over 13 baseline runs, each submission is a lottery ticket: P(score ≥ 44 | single) ≈ 0.6%... The Mixer reduces expected score (µ drops to ∼39.0) without improving tail probability... There is no advantage to mixing. The optimal strategy is to submit the unmodified baseline repeatedly.",
+      "section": "Section 8 — Submission as Lottery",
+      "type": "secondary",
+      "confidence": 0.9
+    }
+  ],
+  "paper": "2603.27844v1",
+  "title": "Model Capability Dominates: Inference-Time Optimization Lessons from AIMO 3",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 105.62,
+  "timestamp": "2026-04-12T01:22:49",
+  "authors": "Natapong Nitarach"
+}

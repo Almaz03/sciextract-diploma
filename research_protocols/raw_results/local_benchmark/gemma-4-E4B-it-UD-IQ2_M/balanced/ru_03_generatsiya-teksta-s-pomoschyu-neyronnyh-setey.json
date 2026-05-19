@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey.pdf",
+    "title": "Национальная ассоциация ученых (НАУ) # 90, 2023",
+    "authors": [
+      "Катя Басаранович"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To overcome the limitations of current language models, which require massive computational power and large datasets, for effective text generation.",
+      "evidence": "Обучение хороших языковых моделей требует невероятных мощностей и большого количества машинного времени. Всё это доступно только крупным компаниям. Также к недостаткам можно отнести требования больших массивов текста для обучения модели.",
+      "section": "Цель исследования / Однако у третьего способа имеются и недостатки.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 100.02,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3006,
+    "context_similarity": 0.331,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

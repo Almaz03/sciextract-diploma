@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_05_metody-izvlecheniya-informatsii-iz-teksta.pdf",
+    "title": "ВЕС ТНИ К П ЕР МСК О ГО  У НИ ВЕР СИ Т ЕТ А",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a core challenge in information extraction: the automated construction of knowledge bases from unstructured text. While various methods exist, key problems related to this construction remain unsolved, particularly in areas like open domain knowledge extraction, time-localized fact finding, and named entity extraction.",
+      "evidence": "Несмотря на разнообразие существующих методов извлечения информации из неструктурированных данных, а именно текстовых корпусов, до сих пор не решены ключевые проблемы информационного поиска, связанные с автоматическим построением баз знаний.",
+      "section": "full_document",
+      "type": "primary",
+      "marker": "Несмотря на",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 36.54,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0716,
+    "context_similarity": 0.4172,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

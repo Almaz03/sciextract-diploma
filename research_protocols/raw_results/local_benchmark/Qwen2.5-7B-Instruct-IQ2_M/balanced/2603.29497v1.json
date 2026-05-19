@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29497v1.pdf",
+    "title": "Distilling Human-Aligned Privacy Sensitivity Assessment from Large Language Models",
+    "authors": [
+      "Gabriel Loiseau; Damien Sileo; Damien Riquet; Maxime Meyer; Marc Tommasi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How can large language models (LLMs) be effectively transferred to smaller models without sacrificing alignment with human judgments for privacy evaluation?",
+      "evidence": "Our central research question is whether the privacy reasoning capabilities of LLMs can be transferred to smaller models without sacrificing alignment with human judgments.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How can the computational and privacy concerns of deploying LLMs for privacy assessment be addressed?",
+      "evidence": "Yet, deploying frontier LLMs for privacy assessment poses two central challenges. First, their computational and financial costs limit large-scale use. Second, evaluating sensitive text through third-party APIs introduces additional privacy concerns, as the very data being assessed may not be shareable.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 21.65,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0419,
+    "context_similarity": 0.8449,
+    "avg_confidence": 0.825,
+    "problem_count": 2
+  }
+}

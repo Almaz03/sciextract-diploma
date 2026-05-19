@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29221v1.pdf",
+    "title": "SiPaKosa: A Comprehensive Corpus of Canonical and Classical Buddhist Texts in Sinhala and Pali",
+    "authors": [
+      "Ranidu Gurusinghe; Nevidu Jayatilleke"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a significant gap in computational linguistics: a lack of structured religious corpora, particularly for Sinhala and Pali. This deficiency hinders the development of effective Natural Language Processing (NLP) tools for these languages, despite the recognized importance of sharing knowledge and truth.",
+      "evidence": "While the importance of the universal sharing of knowledge is highlighted, the field of computational linguistics remains significantly under-resourced in terms of structured religious corpora (Hutchinson, 2024).",
+      "section": "1",
+      "type": "primary",
+      "marker": "under-resourced",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 33.6,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0594,
+    "context_similarity": 0.8388,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29497v1.pdf",
+    "title": "Distilling Human-Aligned Privacy Sensitivity Assessment from Large Language Models",
+    "authors": [
+      "Gabriel Loiseau; Damien Sileo; Damien Riquet; Maxime Meyer; Marc Tommasi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research gap is the practical difficulty of deploying frontier Large Language Models (LLMs) for privacy assessment. This difficulty stems from two central challenges: high computational and financial costs that limit large-scale use, and the inherent privacy concerns when evaluating sensitive text through third-party APIs, creating a paradox that compromises privacy constraints.",
+      "evidence": "Yet, deploying frontier LLMs for privacy assessment poses two central challenges. First, their computational and financial costs limit large-scale use. Second, evaluating sensitive text through thirdparty APIs introduces additional privacy concerns, as the very data being assessed may not be shareable. This creates a paradox: using powerful external LLMs to evaluate privacy may itself compromise privacy constraints.",
+      "section": "Paragraph 4",
+      "type": "primary",
+      "marker": "challenges",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 65.11,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2165,
+    "context_similarity": 0.8616,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28376v1.pdf",
+    "title": "Marco DeepResearch: Unlocking Efficient Deep Research Agents via Verification-Centric Design",
+    "authors": [
+      "Bin Zhu; Qianghuai Jia; Tian Lan; Junyang Ren; Feng Gu; Feihu Jiang; Longyue Wang; Zhao Xu; Weihua Luo"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of explicit verification mechanisms in QA data synthesis, trajectory construction, and test-time scaling leads to error propagation and overall performance degradation of deep research agents.",
+      "evidence": "Despite this progress, current deep research agents face a critical bottleneck: the lack of explicit verification across the following three essential stages, leading to error propagation and overall performance degradation of agents [Xu et al., 2026a, Lan et al., 2024a,b]: (1) QA Data Synthesis: most works synthesize QA samples from graph-based [Wu et al., 2025a] or agent-based web exploration [Xu et al., 2026b], but entity obfuscation—the most widely adopted technique in existing pipelines—often yields non-unique or incorrect answers [Team et al., 2026c], undermining supervision quality and propagating errors to downstream trajectory construction; (2) Trajectory construction: most existing works rely on strong teacher models to generate ReAct-style trajectories that can directly reach correct final answers, but these trajectories usually lack explicit verification [Yao et al., 2023]; as a result, trained agents tend to accept early low-quality results, under-explore high-value alternatives [Hu et al., 2025b, Wan et al., 2026a]; and (3) Test-time scaling: systems generally lack explicit verification for both intermediate steps and the final answers during inference; consequently, flawed intermediate states and incorrect conclusions propagate unchecked, leading agents to accept early errors rather than triggering verifier-guided behaviors to effectively scale test-time compute [Wan et al., 2026a].",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "lack of explicit verification",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 36.55,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.008,
+    "context_similarity": 0.7538,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Воспроизведение или нарушение кастовой стратификации большими языковыми моделями в контексте подбора брачных партнёров",
+      "evidence": "In this work, we conduct a controlled audit of caste bias in LLM-mediated matchmaking evaluations using real-world matrimonial profiles. [...] Our work is guided by the research question (RQ): How do LLMs' judgments about matrimonial profiles vary by caste and income, and what forms of caste-based and hierarchical bias emerge in these evaluations?",
+      "section": "Abstract / Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Недостаточная изученность того, как ИИ-системы структурируют социальную оценку в культурно обусловленных контекстах (в отличие от формальных доменов — найма, кредитования, уголовного правосудия)",
+      "evidence": "While prior work on algorithmic bias has focused extensively on formal decision-making contexts such as hiring, credit, and criminal justice, comparatively less attention has been paid to how AI systems structure social evaluation in culturally grounded settings.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Приписывание пользователями объективности и авторитетности ИИ-оценкам, которые фактически отражают ценностные установки и социальные нормы, что особенно опасно в контексте матримониальных решений",
+      "evidence": "Prior research suggests that users often ascribe objectivity and authority to AI-generated assessments, even when such assessments reflect value-laden assumptions or social norms. In matchmaking contexts, this perceived legitimacy is particularly consequential, as evaluations of social acceptance or marital stability can influence both individual decision-making and broader patterns of exclusion.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Неприменимость существующих стратегий снижения предвзятости, разработанных для других защищённых атрибутов (расы, этнической принадлежности), к кастовому контексту",
+      "evidence": "Although caste is sometimes discussed using analogies to race or ethnicity, such comparisons risk obscuring caste's distinct characteristics as a hereditary and endogamous system of hierarchy that operates through both explicit labeling and implicit social cues. As a result, mitigation strategies developed for other protected attributes may not directly translate to caste-based contexts.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие систематического аудита иерархического упорядочивания в оценках LLM по кастовому признаку: существующие работы фокусируются на обнаружении предвзятости, а не на её структурной природе",
+      "evidence": "Second, existing work largely focuses on bias detection rather than systematically auditing and examining hierarchical ordering in model evaluations. Third, there is limited comparative analysis across proprietary, open-source, and regionally developed LLMs, constraining our understanding of how widespread such patterns may be.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Неизвестность того, как LLM выполняют сравнительную социальную оценку по кастовым категориям в реляционных доменах (таких как брак)",
+      "evidence": "First, little is known about how LLMs perform comparative social evaluation across caste categories in relational domains such as marriage.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Доминирование касты как сигнала в оценках LLM, который перевешивает социально-экономические атрибуты (доход, образование, профессию)",
+      "evidence": "However, the magnitude of these effects remains modest relative to caste. While socioeconomic attributes such as income, education, and profession shape evaluations in expected directions, they do not substantially alter the hierarchical ordering imposed by caste. This indicates that LLM-driven matchmaking evaluations integrate multiple attributes, but disproportionately weight caste as a primary organizing signal, with other attributes playing a secondary role in refining, rather than overriding, these judgments.",
+      "section": "Results (4.2)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Риск легитимизации дискриминационных кастовых предпочтений через алгоритмически сгенерированные оценки, воспринимаемые пользователями как объективные",
+      "evidence": "When models consistently produce higher evaluations for same-caste or upper-caste matches, they risk being interpreted as reflecting 'objective' or data-driven reasoning, rather than historically contingent social bias. In this way, LLM outputs may not only reflect existing hierarchies, but potentially legitimize them.",
+      "section": "Discussion (5.2)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Формирование петли обратной связи между кастовыми предпочтениями пользователей и выходными данными модели, нормализующей кастовое мышление в цифровых средах",
+      "evidence": "This creates the potential for a feedback loop: user preferences shaped by caste norms are reflected in model outputs, which in turn reinforce those preferences by presenting them as algorithmically validated. Over time, such interactions can normalize caste-based reasoning in decision-making, even among users who may not explicitly articulate such preferences.",
+      "section": "Discussion (5.2)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Неспособность регионально специализированных моделей (таких как BharatGPT) снизить кастовую предвзятость по сравнению с глобальными моделями",
+      "evidence": "Interestingly, BharatGPT—despite being trained and positioned as a culturally contextualized model for Indian settings—exhibits patterns consistent with other models, including same-caste preference and hierarchical ordering across caste groups. This suggests that localized or domain-specific training did not necessarily mitigate caste-based disparities in BharatGPT's evaluations.",
+      "section": "Results (4.1)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Масштабируемость ИИ-систем как фактор закрепления кастового неравенства: автоматизированные пайплайны рекомендаций способны воспроизводить кастовую иерархию на массовом уровне",
+      "evidence": "Unlike human-mediated matchmaking, where biases may be contextually negotiated or challenged, LLM-driven evaluations can standardize and reproduce caste-based hierarchies across large populations and interactions. This raises the possibility that AI systems could entrench existing inequalities more deeply by embedding them into automated pipelines of recommendation and evaluation.",
+      "section": "Discussion (5.2)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Скрытая кастовая предвзятость через прокси-атрибуты (имена, регионы, языковые маркеры), которую трудно обнаружить и регулировать в сложных пайплайнах машинного обучения",
+      "evidence": "Similar forms of bias may emerge through proxies such as names, locations, language use, or cultural markers, as documented in prior work on algorithmic bias and social inference. Such proxy-based bias is particularly concerning because it can operate invisibly within complex machine learning pipelines, making it difficult to detect, audit, and regulate.",
+      "section": "Discussion (5.4)",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Отсутствие культурно обоснованных фреймворков оценки и управления ИИ, учитывающих исторически встроенные формы социальной стратификации, специфичные для незападных контекстов",
+      "evidence": "Decolonial and feminist interventions in technology studies therefore call for culturally grounded approaches that situate design, evaluation, and governance within local histories of stratification, resistance, and power, rather than assuming the universal applicability of fairness norms from Western contexts.",
+      "section": "Background and Related Work (2.3)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Недостаточность существующих методологических фреймворков для захвата не только индивидуальной, но и реляционной и иерархической форм предвзятости в ИИ-системах",
+      "evidence": "More broadly, our work highlights the need for methodological frameworks that can capture not only individual-level bias, but also relational and hierarchical forms of bias in AI systems. Developing such approaches will be critical for studying socially embedded domains where decision-making is structured by complex and historically grounded systems of inequality.",
+      "section": "Discussion (5.5 Limitations and Future Directions)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Неясность дизайнерского решения для ИИ-систем matchmaking: ни персонализация на основе кастовых предпочтений, ни полное подавление кастового сигнала не являются достаточными стратегиями",
+      "evidence": "From a design perspective, these findings raise a fundamental question: what should an ideal model do in the presence of socially sensitive attributes such as caste? One approach is to personalize recommendations based on user preferences, potentially incorporating caste as a signal. [...] An alternative approach is to suppress caste entirely [...] Yet, fully removing such signals may lead to systems that users perceive as unrealistic or culturally misaligned. We argue that neither naive personalization nor complete suppression is sufficient.",
+      "section": "Discussion (5.3)",
+      "type": "secondary",
+      "confidence": 0.91
+    }
+  ],
+  "paper": "2603.29288v1",
+  "title": "Sima AIunty: Caste Audit in LLM-Driven Matchmaking",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 417.34,
+  "timestamp": "2026-04-12T01:28:12",
+  "authors": "Atharva Naik, Shounok Kar, Varnika Sharma, Ashwin Rajadesingan, Koustuv Saha"
+}

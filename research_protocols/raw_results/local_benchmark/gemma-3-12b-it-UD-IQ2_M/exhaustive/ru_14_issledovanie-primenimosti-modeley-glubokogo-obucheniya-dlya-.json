@@ -1,0 +1,104 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf",
+    "title": "Microsoft Word - Будыльский_Подвесовский",
+    "authors": [
+      "Артур"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The problem of non-fixed dimensionality of processed data.",
+      "evidence": "Пусть w ∈ ℝ – размерность векторного представления текстового токена [14], тогда текстовый фрагмент длиной n токенов представляет собой матрицу ℝn×w.",
+      "section": "...",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The lack of applicability of machine learning models with a fixed number of input features to the task of analyzing text with a non-fixed sequence of input data.",
+      "evidence": "Так как n различно для каждого из примеров обучающей выборки, то ряд моделей машинного обучения, для которых фиксированное количество входных признаков является критически важным, попросту неприменимы к подобной задаче.",
+      "section": "...",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To address the problem of non-fixed input sequences, recurrent neural networks (RNNs) are a class of models.",
+      "evidence": "Классом моделей, успешно решающих проблему нефиксированной последовательности входных данных, являются рекуррентные нейронные сети (Recurrent Neural Network, RNN) [4; 7].",
+      "section": "...",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To evaluate the feasibility of various neural network models (simple recurrent neural network, GRU, LSTM, convolutional neural network) in solving the task of sentiment analysis of text data in Russian.",
+      "evidence": "Четыре описанные модели (простая рекуррентная нейронная сеть, GRU, LSTM, сверточная нейронная сеть) необходимо проверить на практике, оценив их возможность решать задачу аспектного анализа тональности текстовых данных на русском языке.",
+      "section": "...",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To determine the sentiment tone of each aspect (Food, Interior, Service, Price) of restaurant reviews.",
+      "evidence": "Задача состояла в определении тональной оценки каждого из аспектов: кухня (Food), интерьер (Interior), сервис (Service), цена (Price).",
+      "section": "...",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To assess the performance of convolutional and recurrent models in sentiment analysis of restaurant reviews.",
+      "evidence": "На рис. 4 представлены значения macro F1 для задачи аспектного анализа тональности ресторанных отзывов при помощи сверточных и рекуррентных моделей.",
+      "section": "...",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To investigate the impact of vector representation dimensionality (w) and the number of neurons in the hidden layer (c) on model performance.",
+      "evidence": "Для сравнения моделей между собой были зафиксированы параметры коэффициента обучения α=0,1 и коэффициента регуляризации λ=0,0001. В экспериментах изменялись параметры w и c в пределах от 20 до 100 с шагом 20.",
+      "section": "...",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To improve the accuracy of sentiment analysis models by using pre-trained word embeddings (word2vec or GloVe).",
+      "evidence": "Другим направлением является использование векторных представлений, предварительно обученных с помощью методов word2vec [3] или GloVe [13].",
+      "section": "...",
+      "type": "background",
+      "id": 8,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To improve the accuracy of sentiment analysis models by using multi-layered neural networks.",
+      "evidence": "Многослойные нейросетевые модели являются более гибкими и могут показать лучшие результаты.",
+      "section": "...",
+      "type": "background",
+      "id": 9,
+      "confidence": 0.6
+    },
+    {
+      "problem": "To improve the accuracy of sentiment analysis models by increasing the volume of training data.",
+      "evidence": "И вполне естественным является предположение, что увеличение объемов обучающих данных приведет к увеличению показателей точности.",
+      "section": "...",
+      "type": "background",
+      "id": 10,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 152.89,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.023,
+    "context_similarity": 0.3446,
+    "avg_confidence": 0.67,
+    "problem_count": 10
+  }
+}

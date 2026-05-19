@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29950v1.pdf",
+    "title": "Physiological and Semantic Patterns in Medical Teams Using an Intelligent Tutoring System",
+    "authors": [
+      "Xiaoshan Huang; Conrad Borchers; Jiayi Zhang; Susanne P. Lajoie"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of integrated methods to capture complex collaborative dynamics (Socially Shared Regulation of Learning, SSRL) when relying solely on either physiological or semantic data, necessitating a holistic view provided by integrating both modalities.",
+      "evidence": "Yet, despite their promise, semantic models have rarely been integrated with physiological measures to examine how meaning-making and embodied coordination unfold together during collaboration.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 82.43,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2429,
+    "context_similarity": 0.6365,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

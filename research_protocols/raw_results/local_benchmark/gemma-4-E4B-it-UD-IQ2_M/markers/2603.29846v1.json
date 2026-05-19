@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29846v1.pdf",
+    "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+    "authors": [
+      "Adar Avsian; Larry Heck"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Current language model benchmarks primarily evaluate standard capabilities like reasoning or factual knowledge, but they fail to measure the strategic communication capability—specifically, the ability of models to selectively share information with collaborators while simultaneously preventing adversaries from inferring sensitive details. This lack of measurement tools means that strategic communication under asymmetric information remains an underexplored and challenging capability for current systems.",
+      "evidence": "However, existing LLM benchmarks primarily evaluate capabilities such as reasoning, factual knowledge, or instruction following, and do not directly measure strategic communication under asymmetric information.",
+      "section": "Introduction/Benchmark Description",
+      "type": "primary",
+      "marker": "do not directly measure",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 61.11,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1976,
+    "context_similarity": 0.7024,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_15_sistema-izvlecheniya-upominaniy-simptomov-iz-tekstov-na-este.pdf",
+    "title": "Система извлечения упоминаний симптомов из текстов на естественном языке с помощью нейронных сетей",
+    "authors": [
+      "Ю. П. Сердюк; Н. А. Власова; С. Р. Момот"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses a limitation in existing approaches to symptom extraction from medical texts. While methods exist for extracting symptoms and their values, the task of extracting symptoms *with* their values is complex, requiring a 'two-dimensional' annotation and resembling event extraction or semantic relation extraction. The authors focus on the simpler task of extracting symptom mentions.",
+      "evidence": "Второй, более общем и сложном случае, выражение, представляющее собой описание симптома, рассматривается в структурированном виде, а именно в виде пары ⟨название симптома, значение симптома⟩... Соответственно, в первом случае при аннотировании упоминаний симптомов в тексте достаточно отметить начало и конец размечаемого выражения, что делает задачу извлечения упоминания симптомов схожей с задачей извлечения именованных сущностей (NER — named entity recognition)... В данной работе мы представляем решение первой задачи— извлечения упоминаний симптомов.",
+      "section": "Unspecified",
+      "type": "primary",
+      "marker": "Второй",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 69.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0735,
+    "context_similarity": 0.1765,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

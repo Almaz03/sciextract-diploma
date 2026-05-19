@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se.pdf",
+    "title": "№6(9) 2017",
+    "authors": [
+      "пользователь Microsoft Office"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies that while the implemented convolutional neural network classifier shows promise for text classification in chatbot applications, its performance can be significantly improved. Specifically, the authors highlight that improvements in parameters, symbolic preprocessing of data, and increasing the size of the initial text corpus could lead to a substantial increase in the classifier's characteristics.",
+      "evidence": "Улучшение параметров модели, посимвольная предподготовка данных [8], а также увеличение размера исходного корпуса текстов позволит значительно повысить характеристики классификатора.",
+      "section": "В рамках поставленной задачи",
+      "type": "primary",
+      "marker": "позволит",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 41.01,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1034,
+    "context_similarity": 0.3917,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29552v1.pdf",
+    "title": "Bringing Up a Bilingual BabyLM: Investigating Multilingual Language Acquisition Using Small-Scale Models",
+    "authors": [
+      "Linda Zeng; Steven Y. Feng; Michael C. Frank"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Despite the prevalence of multilingual environments, significant uncertainty remains regarding multilingual acquisition and the environments that best support it. Existing evidence comes from correlational studies of natural language environments, where experimental control is inherently limited: children cannot be randomly assigned to language exposure conditions, and it is impossible to control the quantity, content, and social context of linguistic input across individuals and languages.",
+      "evidence": "Neural language models trained on synthetic data provide a potential approach to this problem, providing a setting in which the structure of linguistic input can be manipulated in highly controlled ways while keeping the learner fixed.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "uncertainty",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 17.77,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0295,
+    "context_similarity": 0.8906,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

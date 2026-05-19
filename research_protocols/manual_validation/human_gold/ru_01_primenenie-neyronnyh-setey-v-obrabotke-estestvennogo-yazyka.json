@@ -1,0 +1,55 @@
+{
+  "paper_id": "ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka",
+  "language": "ru",
+  "title": "Применение нейронных сетей в обработке естественного языка",
+  "authors": "Тюрина Д.А., Пальмов С.В.",
+  "source": "КиберЛенинка",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "нужна систематизация neural network approaches для NLP.",
+      "problem_type": "method_limitation",
+      "evidence": "Одним из наиболее перспективных и развивающихся подходов к обработке естественного языка являются нейронные сети. [...] В данной статье мы рассмотрим основные достижения в этой области и примеры применения нейронных сетей.",
+      "section": "Аннотация / Введение",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "MT плохо работает со specialized texts, slang, idioms.",
+      "problem_type": "method_limitation",
+      "evidence": "Однако автоматический перевод также имеет свои ограничения, особенно при переводе текста с высокой степенью специализации или с использованием сленга и идиом. Некоторые переводы могут также содержать ошибки или быть непонятными для носителей языка, что делает их менее эффективными в коммуникации.",
+      "section": "Раздел 1. Автоматический перевод",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "speech recognition страдает от accents, dialects и noise.",
+      "problem_type": "domain_gap",
+      "merged_from": "P4, P5",
+      "evidence": "Несмотря на значительный прогресс в области распознавания речи, существуют некоторые проблемы, связанные с точностью и производительностью. Одной из основных проблем является различие в произношении слов в зависимости от акцента и диалекта говорящего. Также влияют на точность распознавания шумы и другие искажения в звуковом сигнале.",
+      "section": "Раздел 2. Распознавание речи",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

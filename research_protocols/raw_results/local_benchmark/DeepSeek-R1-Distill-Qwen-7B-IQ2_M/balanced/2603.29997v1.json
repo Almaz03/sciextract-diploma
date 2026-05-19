@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29997v1.pdf",
+    "title": "Enhancing Structural Mapping with LLM-derived Abstractions for Analogical Reasoning in Narratives",
+    "authors": [
+      "Mohammadhossein Khojasteh; Yifan Jiang; Stefano De Giorgis; Frank van Harmelen; Filip Ilievski"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is to enhance structural mapping with LLM-derived abstractions to improve analogical reasoning in narratives. This involves proposing a modular framework named YARN that decomposes narratives into units, abstracts these units, and passes them to a mapping component for analogical reasoning.",
+      "evidence": "This gap motivates a key question: What is the impact of enhancing structural mapping with LLM-derived abstractions on their analogical reasoning ability in narratives?",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A secondary research problem is the operationalization of four levels of abstraction that capture both the general meaning of units and their roles in the story, grounded in prior work on framing.",
+      "evidence": "We define and operationalize four levels of abstraction that capture both the general meaning of units and their roles in the story, grounded in prior work on framing.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Another secondary research problem is the remaining challenges in abstraction at the right level, incorporating implicit causality, and emerging categorization of analogical patterns in narratives.",
+      "evidence": "Closer error analysis reveals the remaining challenges in abstraction at the right level, in incorporating implicit causality, and an emerging categorization of analogical patterns in narratives.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 57.44,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2099,
+    "context_similarity": 0.8785,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28643v1.pdf",
+    "title": "The Ultimate Tutorial for AI-driven Scale Development in Generative Psychometrics: Releasing AIGENIE from its Bottle",
+    "authors": [
+      "Lara Russell-Lasalandra; Hudson Golino; Luis Eduardo Garrido; Alexander P. Christensen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How to automate the early stages of scale development, including item generation and psychometric evaluation, to reduce the time and financial burden.",
+      "evidence": "The AIGENIE R package implements the AI-GENIE framework (Automatic Item Generation with Network-Integrated Evaluation) which integrates large language model (LLM) text generation with network psychometric methods to automate the early stages of scale development.",
+      "section": "1.0",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How to ensure the structural validity of generated item pools without human data collection.",
+      "evidence": "The resulting item pool is a concise, structurally validated set ready for empirical testing. The efficacy of AIGENIE has been demonstrated through multiple large-scale Monte Carlo simulations across several LLMs and temperature settings, with results showing consistent improvements in structural validity across all conditions.",
+      "section": "1.0",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 31.58,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0525,
+    "context_similarity": 0.679,
+    "avg_confidence": 0.65,
+    "problem_count": 2
+  }
+}

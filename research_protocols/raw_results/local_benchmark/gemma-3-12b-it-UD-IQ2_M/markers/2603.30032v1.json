@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30032v1.pdf",
+    "title": "Covertly improving intelligibility with data-driven adaptations of speech timing",
+    "authors": [
+      "Paige Tuttösí; Angelica Lim; H. Henny Yeung; Yue Wang; Jean-Julien Aucouturier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "While laboratory studies demonstrate speech rate effects on speech perception, it remains unclear how these effects translate to real-world speech conditions and how strategic manipulation of speech rate can improve comprehension. Furthermore, observed effects contradict pragmatic strategies used by fluent speakers and the underlying temporal mechanisms of speech perception utilizing rate information are largely unknown.",
+      "evidence": "Yet, despite a wealth of laboratory studies, the causal influence of speech rate effects in the comprehension of ecological speech (i.e., speech with diverse lexical content and in varied listening conditions) has been difficult to establish, and may be less significant than estimated in the lab 17.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "Yet",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 38.25,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0919,
+    "context_similarity": 0.8642,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

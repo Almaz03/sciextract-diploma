@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29410v1.pdf",
+    "title": "AGFT: Alignment-Guided Fine-Tuning for Zero-Shot Adversarial Robustness of Vision-Language Models",
+    "authors": [
+      "Yubo Cui; Xianchao Guan; Zijun Xiong; Zheng Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Pre-trained vision-language models exhibit strong zero-shot generalization but remain vulnerable to adversarial perturbations.",
+      "evidence": "Pre-trained vision-language models (VLMs) exhibit strong zero-shot generalization but remain vulnerable to adversarial perturbations. Existing classification-guided adversarial fine-tuning methods often disrupt pre-trained crossmodal alignment, weakening visual-textual correspondence and degrading zero-shot performance.",
+      "section": "Pre-trained vision-language models",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing classification-guided adversarial fine-tuning methods often disrupt pre-trained crossmodal alignment, weakening visual-textual correspondence and degrading zero-shot performance.",
+      "evidence": "Existing classification-guided adversarial fine-tuning methods often disrupt pre-trained crossmodal alignment, weakening visual-textual correspondence and degrading zero-shot performance.",
+      "section": "Pre-trained vision-language models",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Label-based methods rely on hard labels and fail to maintain the relative relationships between image and text.",
+      "evidence": "Unlike label-based methods that rely on hard labels and fail to maintain the relative relationships between image and text, AGFT leverages the probabilistic predictions of the original model for text-guided adversarial training.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The AGFT framework aims to enhance zero-shot adversarial robustness while preserving the cross-modal semantic structure.",
+      "evidence": "In this paper, we propose an Alignment-Guided Fine-Tuning (AGFT) framework that enhances zero-shot adversarial robustness while preserving the cross-modal semantic structure.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The proposed distribution consistency calibration ensures the integrity of the visual-textual correspondence structure.",
+      "evidence": "Additionally, the proposed distribution consistency calibration ensures the integrity of the visual-textual correspondence structure.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "AGFT outperforms state-of-the-art methods in both robustness and clean accuracy.",
+      "evidence": "Extensive experiments across multiple zero-shot benchmarks demonstrate that AGFT outperforms state-of-the-art methods while significantly improving zero-shot adversarial robustness.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 40.93,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0243,
+    "context_similarity": 0.8422,
+    "avg_confidence": 0.7167,
+    "problem_count": 6
+  }
+}

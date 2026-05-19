@@ -1,0 +1,55 @@
+{
+  "paper_id": "ru_20_mashinnoe-obuchenie-v-zadachah-obrabotki-estestvennogo-yazyk",
+  "language": "ru",
+  "title": "Машинное обучение в задачах обработки естественного языка: обзор",
+  "authors": "Найденова К.А., Невзорова О.А.",
+  "source": "КиберЛенинка",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "ML methods for NLP сложны и трудоёмки для реального применения.",
+      "problem_type": "method_limitation",
+      "evidence": "Методы машинного обучения, хотя и находят всё большее применение для различных задач обработки ЕЯ-текстов, пока ещё остаются чрезвычайно сложными и трудоёмкими для реального применения. Это объясняется не столько сложностью алгоритмов обучения, сколько, возможно, неудачными методологическими подходами к обучению.",
+      "section": "Заключение",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "эффективность зависит от больших размеченных corpora, ontologies и thesauri.",
+      "problem_type": "data_gap",
+      "evidence": "Эффективность разработки напрямую связана с наличием больших и сверхбольших ресурсов — размеченных корпусов текстов, онтологий и тезаурусов.",
+      "section": "Введение",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "ML часто применяется к отдельным этапам pipeline, а не end-to-end.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "Задачи обучения применяются фрагментарно, к какому-либо отдельному этапу последовательного процесса обработки текста. Именно поэтому приходится заниматься ручной разметкой, а не использовать результаты предыдущего обучения системы на предшествующих и взаимосвязанных этапах обработки.",
+      "section": "Заключение",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

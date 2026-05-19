@@ -1,0 +1,87 @@
+{
+  "problems": [
+    {
+      "problem": "Зависимость современных методов тематического моделирования от внешних знаний ограничивает их применимость в новых и слабоизученных доменах",
+      "evidence": "While recent methods often incorporate external knowledge (e.g., pre-trained embeddings), such reliance limits applicability in emerging or underexplored domains.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Предобученные представления могут кодировать артефакты и смещения данных предобучения, а также вносить индуктивные смещения, несовместимые с целевым корпусом",
+      "evidence": "they can encode pretraining-data artifacts and biases and introduce inductive biases that are misaligned with the target corpus (Belém et al., 2024; Ghate et al., 2025).",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "В новых научных доменах, в частности в биологии, крупномасштабные предобученные представления могут не быть оптимизированы для целевой модальности, а доменные знания остаются неполными или развивающимися",
+      "evidence": "Corpus-intrinsic topic modeling can be particularly attractive in emerging scientific domains where large-scale pretrained representations may not be explicitly optimized for the target modality, and domain knowledge remains incomplete or evolving. In biology, for example, key regulatory genes and functional proteins may be undiscovered or poorly characterized, limiting the reliability of external knowledge sources.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Стандартный LDA использует симметричный скалярный параметр Дирихле β, не отражающий семантическую структуру словаря, что ограничивает качество тем",
+      "evidence": "PRISM replaces the symmetric β with β̂ while leaving the generative process unchanged.",
+      "section": "Introduction / Figure 1 caption",
+      "type": "primary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Существующие методы калибровки гиперпараметров Дирихле в LDA регулируют лишь уровни сглаживания, но не накладывают семантическую структуру на уровне словаря на априорное распределение тем–слов",
+      "evidence": "While these recent updates allow for more flexible gradients and improved global sparsity, they still primarily calibrate smoothing levels rather than imposing vocabulary-level semantic structure on the topic–word prior.",
+      "section": "Related Work (2.2)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Внешние ресурсы и предобученная семантика могут быть ненадёжными в гетерогенных биологических модальностях с шумными измерениями, что снижает стабильность методов, использующих внешние знания",
+      "evidence": "when such information is incomplete or weakly aligned–as can occur in heterogeneous, measurement-noisy biological modalities (e.g., single-cell gene expression)–these assumptions may be less stable (Kedzierska et al., 2025), motivating corpus-intrinsic alternatives.",
+      "section": "Related Work (2.1)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Тематическое моделирование данных одноклеточного РНК-секвенирования (scRNA-seq) с использованием общих текстовых методов даёт неудовлетворительные результаты из-за отсутствия доменно-специфичной индуктивной предвзятости",
+      "evidence": "Methods geared toward text without biological inductive bias (ProdLDA, NMF) perform poorly across datasets–exhibiting low coherence and no enrichment–whereas corpus-intrinsic, count-based topic models (MALLET, PRISM) and single-cell specific baselines (scHPF, cNMF) recover biologically meaningful structure.",
+      "section": "Biological Experiments (Results)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Классический LDA не учитывает высокопорядковые косвенные семантические связи между словами (словами, появляющимися в схожих контекстах, но редко сочетающимися напрямую)",
+      "evidence": "two words may be related even without direct co-occurrence if their contextual associations overlap; for example, surgeon and physician may seldom co-occur yet both associate with patient, hospital, and diagnosis.",
+      "section": "Preliminaries (3.2)",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Оценка интерпретируемости тем требует масштабируемого автоматизированного подхода, заменяющего ресурсоёмкую ручную аннотацию в задаче Word Intrusion Detection",
+      "evidence": "Recent studies have proposed leveraging large language models (LLMs) to automate WID (Garg et al., 2023), enabling scalable, consistent, and human-aligned evaluation.",
+      "section": "Experiments (Metrics) / Appendix B.2",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Необходимость априорного задания числа тем K ограничивает полную автоматизацию тематического моделирования на гетерогенных корпусах",
+      "evidence": "PRISM, like classical topic models, requires a priori selection of K, treated as a tunable hyperparameter; while this may limit full automation across heterogeneous corpora, our experiments indicate robustness across a practical range of K.",
+      "section": "Conclusion (7.1 Limitations and Future Directions)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствует корпусно-ориентированная инициализация априорного распределения тем–документов (параметра α), что ограничивает адаптивность разреженности и интерпретируемость модели",
+      "evidence": "A natural extension is a corpus-driven initialization for the document–topic prior α, aiming to adapt sparsity and enhance interpretability, and potentially further stabilizing training across datasets.",
+      "section": "Conclusion (7.1 Limitations and Future Directions)",
+      "type": "secondary",
+      "confidence": 0.88
+    }
+  ],
+  "paper": "2603.29406v1",
+  "title": "PRISM: PRIor from corpus Statistics for topic Modeling",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 536.62,
+  "timestamp": "2026-04-12T01:30:18",
+  "authors": "Tal Ishon, Yoav Goldberg, Uri Shaham"
+}

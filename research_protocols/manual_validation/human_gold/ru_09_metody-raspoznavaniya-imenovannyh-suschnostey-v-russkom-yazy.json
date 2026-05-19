@@ -1,0 +1,55 @@
+{
+  "paper_id": "ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy",
+  "language": "ru",
+  "title": "Методы распознавания именованных сущностей в русском языке",
+  "authors": "Маслова М.А., Дмитриев А.С., Холкин Д.О.",
+  "source": "КиберЛенинка",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "нужен эффективный метод NER для русского языка.",
+      "problem_type": "domain_gap",
+      "evidence": "Цель данной работы - разработать эффективный метод для решения задачи распознавания именованных сущностей в русском языке.",
+      "section": "Введение",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "русский язык морфологически и грамматически богат, что усложняет NER.",
+      "problem_type": "domain_gap",
+      "evidence": "Русский язык весьма богат как грамматически, так и морфологически. Исходя из этого, для более точного распознавания именованных сущностей, добавим к двунаправленной рекуррентной нейронной сети CRF-модель с выходными весами этой нейронной сети.",
+      "section": "Условные случайные поля",
+      "evidence_page_start": 3,
+      "evidence_page_end": 3,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "RNN страдают от vanishing gradients при долгих зависимостях.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "Данного вида сети очень неэффективны в ситуациях, когда необходимо учитывать предыдущую информацию из последовательности для расчёта текущего выхода. Это происходит из-за влияния скрытого состояния или входа с шага t на последующие состояния рекуррентной сети. Сеть экспоненциально затухает.",
+      "section": "Рекуррентная нейронная сеть",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1,
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

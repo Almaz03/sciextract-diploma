@@ -1,0 +1,890 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "SciExtract API",
+    "description": "API для извлечения научных проблем из академических публикаций.\n\n## Быстрый старт\n\n### Локально (LLM на хосте)\n```bash\nmake dev          # Go-бэкенд на :8000\nllama-server -m model.gguf -c 16384 --port 8080\n```\n\n### Docker (LLM на хосте)\n```bash\ndocker run -p 8000:8000 \\\n  --add-host=host.docker.internal:host-gateway \\\n  -e LLM_SERVER_URL=http://host.docker.internal:8080 \\\n  ghcr.io/almaz03/sciextract-go:latest\n```\n\nВ Docker-контейнере `localhost` указывает на сам контейнер, а не на хост.\nИспользуйте `host.docker.internal` для доступа к LLM-серверу на хосте.\n\n## Стратегии извлечения\n\n| Стратегия | Описание | Кол-во проблем |\n|-----------|----------|----------------|\n| **focused** | Одна главная проблема | 1 |\n| **balanced** | Основная + до 2 подпроблем | 1–3 |\n| **exhaustive** | Все проблемы из доступных секций | 3–6+ |\n| **markers** | Research Gap по лингвистическим маркерам | 1 |\n\n## Архитектура\n\n- **Backend**: Go 1.25 (chi, slog, чистая архитектура)\n- **LLM**: любой OpenAI-совместимый сервер (llama.cpp, Ollama, vLLM)\n- **PDF**: pdftotext (poppler-utils)\n- **Frontend**: React 19 + TypeScript",
+    "version": "2.0.0",
+    "contact": {
+      "name": "Акбаралыев Алмаз",
+      "url": "https://github.com/almaz03/diploma"
+    }
+  },
+  "servers": [
+    {
+      "url": "http://localhost:8000",
+      "description": "Локальный сервер разработки"
+    }
+  ],
+  "paths": {
+    "/api/health": {
+      "get": {
+        "summary": "Проверка состояния сервиса",
+        "description": "Проверяет доступность API-сервера и LLM-сервера (llama.cpp). Возвращает статус подключения и название загруженной модели.",
+        "operationId": "getHealth",
+        "tags": [
+          "Мониторинг"
+        ],
+        "parameters": [
+          {
+            "name": "server_url",
+            "in": "query",
+            "description": "URL LLM-сервера. Локально: http://localhost:8080. В Docker: http://host.docker.internal:8080",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "default": "http://localhost:8080"
+            },
+            "example": "http://localhost:8080"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Статус сервиса",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HealthResponse"
+                },
+                "example": {
+                  "status": "ok",
+                  "llm_server": "reachable",
+                  "model_name": "gemma-3-12b-it"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/llm-progress": {
+      "get": {
+        "summary": "Прогресс генерации LLM",
+        "description": "Возвращает текущий прогресс генерации токенов на LLM-сервере. Используется для отображения прогресс-бара в UI. Определяет фазу: prompt (обработка промпта), generation (генерация), verification (проход верификации).",
+        "operationId": "getLLMProgress",
+        "tags": [
+          "Мониторинг"
+        ],
+        "parameters": [
+          {
+            "name": "server_url",
+            "in": "query",
+            "description": "URL LLM-сервера. Локально: http://localhost:8080. В Docker: http://host.docker.internal:8080",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "default": "http://localhost:8080"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Прогресс генерации",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LLMProgressResponse"
+                },
+                "examples": {
+                  "active": {
+                    "summary": "Генерация активна",
+                    "value": {
+                      "active": true,
+                      "phase": "generation",
+                      "progress": 0.45,
+                      "tokens_generated": 128,
+                      "tokens_remaining": 256,
+                      "max_tokens": 4096
+                    }
+                  },
+                  "idle": {
+                    "summary": "LLM в ожидании",
+                    "value": {
+                      "active": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/config/defaults": {
+      "get": {
+        "summary": "Настройки по умолчанию",
+        "description": "Возвращает текущие настройки пайплайна по умолчанию: URL сервера, температуру, стратегию промпта, флаг верификации. Также возвращает список доступных стратегий с описаниями.",
+        "operationId": "getConfigDefaults",
+        "tags": [
+          "Конфигурация"
+        ],
+        "responses": {
+          "200": {
+            "description": "Настройки по умолчанию",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConfigDefaultsResponse"
+                },
+                "example": {
+                  "server_url": "http://localhost:8080",
+                  "temperature": 0.1,
+                  "prompt_strategy": "focused",
+                  "use_verification": true,
+                  "strategies": [
+                    {
+                      "value": "focused",
+                      "label": "Focused",
+                      "description": "Одна главная проблема"
+                    },
+                    {
+                      "value": "balanced",
+                      "label": "Balanced",
+                      "description": "Главная + до 2 подпроблем"
+                    },
+                    {
+                      "value": "exhaustive",
+                      "label": "Exhaustive",
+                      "description": "Все проблемы"
+                    },
+                    {
+                      "value": "markers",
+                      "label": "Markers",
+                      "description": "Поиск по GAP-маркерам"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/extract": {
+      "post": {
+        "summary": "Извлечение научных проблем",
+        "description": "Основной эндпоинт. Загружает PDF-файл научной статьи и запускает пайплайн извлечения научных проблем. Процесс включает: парсинг PDF, разбиение на чанки, генерацию через LLM, постобработку и дедупликацию. Поддерживает до 4 параллельных запросов.",
+        "operationId": "extractProblems",
+        "tags": [
+          "Извлечение"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "file"
+                ],
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary",
+                    "description": "PDF-файл научной статьи"
+                  },
+                  "server_url": {
+                    "type": "string",
+                    "description": "URL LLM-сервера",
+                    "default": "http://localhost:8080"
+                  },
+                  "temperature": {
+                    "type": "number",
+                    "description": "Температура генерации (0.0 - 2.0)",
+                    "default": 0.1
+                  },
+                  "prompt_strategy": {
+                    "type": "string",
+                    "description": "Стратегия извлечения",
+                    "enum": [
+                      "focused",
+                      "balanced",
+                      "exhaustive",
+                      "markers"
+                    ],
+                    "default": "focused"
+                  },
+                  "use_verification": {
+                    "type": "string",
+                    "description": "Включить проход верификации (true/false)",
+                    "default": "true"
+                  },
+                  "sections_only": {
+                    "type": "string",
+                    "description": "Анализировать только ключевые секции (true/false)",
+                    "default": "false"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Результат извлечения",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExtractionResult"
+                },
+                "example": {
+                  "source": "article.pdf",
+                  "problems": [
+                    {
+                      "id": 1,
+                      "problem": "Существующие методы извлечения информации из текста не учитывают контекстуальные зависимости между предложениями",
+                      "evidence": "Current approaches fail to capture long-range dependencies...",
+                      "section": "introduction",
+                      "type": "main",
+                      "marker": "fail to",
+                      "confidence": 0.92
+                    }
+                  ],
+                  "metadata": {
+                    "title": "Deep Learning for NLP",
+                    "authors": [
+                      "Ivanov A.",
+                      "Petrov B."
+                    ],
+                    "num_pages": 12,
+                    "strategy": "focused"
+                  },
+                  "metrics": {
+                    "total_time_sec": 45.2,
+                    "chunks_processed": 3,
+                    "tokens_generated": 512
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Ошибка валидации (не PDF, повреждённый файл)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "example": {
+                  "detail": "Only PDF files are accepted."
+                }
+              }
+            }
+          },
+          "502": {
+            "description": "LLM-сервер недоступен",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "example": {
+                  "detail": "connection refused: http://localhost:8080"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/parse-pdf": {
+      "post": {
+        "summary": "Парсинг PDF-файла",
+        "description": "Извлекает текст, заголовок и авторов из PDF-файла без запуска LLM. Полезно для предварительного просмотра содержимого документа.",
+        "operationId": "parsePDF",
+        "tags": [
+          "Утилиты"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "file"
+                ],
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "format": "binary",
+                    "description": "PDF-файл для парсинга"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Извлечённые данные из PDF",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ParsePDFResponse"
+                },
+                "example": {
+                  "text": "Deep Learning for Natural Language Processing...",
+                  "title": "Deep Learning for NLP",
+                  "authors": [
+                    "Ivanov A.",
+                    "Petrov B."
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Ошибка парсинга",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "example": {
+                  "detail": "Only PDF files are accepted."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/similarity": {
+      "post": {
+        "summary": "Вычисление семантической близости",
+        "description": "Вычисляет косинусное сходство между текстом статьи и списком извлечённых проблем. Использует sentence-transformers (all-MiniLM-L6-v2) для получения эмбеддингов.",
+        "operationId": "computeSimilarity",
+        "tags": [
+          "Утилиты"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SimilarityRequest"
+              },
+              "example": {
+                "text": "This paper investigates the application of transformer models to scientific text analysis...",
+                "problems": [
+                  "Недостаточная точность существующих методов извлечения информации",
+                  "Отсутствие специализированных инструментов для анализа научных текстов"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Результаты вычисления близости",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SimilarityResponse"
+                },
+                "example": {
+                  "overall_similarity": 0.7234,
+                  "per_problem": [
+                    {
+                      "problem": "Недостаточная точность существующих методов извлечения информации",
+                      "similarity": 0.8123
+                    },
+                    {
+                      "problem": "Отсутствие специализированных инструментов для анализа научных текстов",
+                      "similarity": 0.6345
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Невалидный запрос",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "example": {
+                  "detail": "Both text and problems are required."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/chat": {
+      "post": {
+        "summary": "Чат с LLM-ассистентом",
+        "description": "Отправляет сообщение научному ассистенту на базе LLM. Поддерживает историю сообщений и контекст документа. Модель отвечает на языке пользователя.",
+        "operationId": "chat",
+        "tags": [
+          "Чат"
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ChatRequest"
+              },
+              "example": {
+                "messages": [
+                  {
+                    "role": "user",
+                    "content": "Какие основные проблемы рассмотрены в статье?"
+                  }
+                ],
+                "context": "This paper presents a novel approach to...",
+                "server_url": "http://localhost:8080",
+                "temperature": 0.3
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Ответ ассистента",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ChatResponse"
+                },
+                "example": {
+                  "role": "assistant",
+                  "content": "В статье рассмотрены следующие научные проблемы..."
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Невалидный запрос",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          },
+          "502": {
+            "description": "LLM-сервер недоступен",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                },
+                "example": {
+                  "detail": "LLM сервер недоступен."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "HealthResponse": {
+        "type": "object",
+        "required": [
+          "status",
+          "llm_server"
+        ],
+        "properties": {
+          "status": {
+            "type": "string",
+            "description": "Статус API-сервера",
+            "example": "ok"
+          },
+          "llm_server": {
+            "type": "string",
+            "description": "Статус LLM-сервера (reachable / unreachable)",
+            "example": "reachable"
+          },
+          "model_name": {
+            "type": "string",
+            "nullable": true,
+            "description": "Название загруженной модели",
+            "example": "gemma-3-12b-it"
+          }
+        }
+      },
+      "LLMProgressResponse": {
+        "type": "object",
+        "required": [
+          "active"
+        ],
+        "properties": {
+          "active": {
+            "type": "boolean",
+            "description": "Выполняется ли генерация в данный момент"
+          },
+          "phase": {
+            "type": "string",
+            "nullable": true,
+            "description": "Фаза генерации: prompt, generation, verification",
+            "enum": [
+              "prompt",
+              "generation",
+              "verification"
+            ]
+          },
+          "progress": {
+            "type": "number",
+            "nullable": true,
+            "description": "Прогресс от 0.0 до 1.0",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "tokens_generated": {
+            "type": "integer",
+            "nullable": true,
+            "description": "Количество сгенерированных токенов"
+          },
+          "tokens_remaining": {
+            "type": "integer",
+            "nullable": true,
+            "description": "Количество оставшихся токенов"
+          },
+          "max_tokens": {
+            "type": "integer",
+            "nullable": true,
+            "description": "Максимальное количество токенов"
+          }
+        }
+      },
+      "ConfigDefaultsResponse": {
+        "type": "object",
+        "required": [
+          "server_url",
+          "temperature",
+          "prompt_strategy",
+          "use_verification",
+          "strategies"
+        ],
+        "properties": {
+          "server_url": {
+            "type": "string",
+            "description": "URL LLM-сервера по умолчанию"
+          },
+          "temperature": {
+            "type": "number",
+            "description": "Температура генерации по умолчанию"
+          },
+          "prompt_strategy": {
+            "type": "string",
+            "description": "Стратегия промпта по умолчанию"
+          },
+          "use_verification": {
+            "type": "boolean",
+            "description": "Использовать ли проход верификации"
+          },
+          "strategies": {
+            "type": "array",
+            "description": "Список доступных стратегий",
+            "items": {
+              "$ref": "#/components/schemas/StrategyInfo"
+            }
+          }
+        }
+      },
+      "StrategyInfo": {
+        "type": "object",
+        "required": [
+          "value",
+          "label",
+          "description"
+        ],
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "Идентификатор стратегии"
+          },
+          "label": {
+            "type": "string",
+            "description": "Отображаемое название"
+          },
+          "description": {
+            "type": "string",
+            "description": "Описание стратегии"
+          }
+        }
+      },
+      "ExtractionResult": {
+        "type": "object",
+        "required": [
+          "source",
+          "problems"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "Имя исходного файла"
+          },
+          "problems": {
+            "type": "array",
+            "description": "Список извлечённых проблем",
+            "items": {
+              "$ref": "#/components/schemas/Problem"
+            }
+          },
+          "metadata": {
+            "type": "object",
+            "description": "Метаданные документа (title, authors, num_pages, strategy)",
+            "additionalProperties": true
+          },
+          "metrics": {
+            "type": "object",
+            "description": "Метрики выполнения (total_time_sec, chunks_processed, tokens_generated)",
+            "additionalProperties": true
+          }
+        }
+      },
+      "Problem": {
+        "type": "object",
+        "required": [
+          "id",
+          "problem",
+          "evidence",
+          "section",
+          "type",
+          "confidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "description": "Порядковый номер проблемы"
+          },
+          "problem": {
+            "type": "string",
+            "description": "Формулировка научной проблемы"
+          },
+          "evidence": {
+            "type": "string",
+            "description": "Цитата из текста, подтверждающая проблему"
+          },
+          "section": {
+            "type": "string",
+            "description": "Секция документа, где найдена проблема"
+          },
+          "page_start": {
+            "type": "integer",
+            "description": "Начальная страница evidence в PDF (1-based)",
+            "minimum": 1
+          },
+          "page_end": {
+            "type": "integer",
+            "description": "Конечная страница evidence в PDF (1-based)",
+            "minimum": 1
+          },
+          "type": {
+            "type": "string",
+            "description": "Тип проблемы (main, sub, gap)",
+            "enum": [
+              "main",
+              "sub",
+              "gap"
+            ]
+          },
+          "marker": {
+            "type": "string",
+            "description": "GAP-маркер (если найден)"
+          },
+          "confidence": {
+            "type": "number",
+            "description": "Уверенность модели (0.0 - 1.0)",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      },
+      "ParsePDFResponse": {
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "properties": {
+          "text": {
+            "type": "string",
+            "description": "Извлечённый текст документа"
+          },
+          "title": {
+            "type": "string",
+            "nullable": true,
+            "description": "Заголовок статьи (если определён)"
+          },
+          "authors": {
+            "type": "array",
+            "description": "Список авторов (если определены)",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "SimilarityRequest": {
+        "type": "object",
+        "required": [
+          "text",
+          "problems"
+        ],
+        "properties": {
+          "text": {
+            "type": "string",
+            "description": "Текст статьи или его фрагмент"
+          },
+          "problems": {
+            "type": "array",
+            "description": "Список формулировок проблем",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "ProblemSimilarity": {
+        "type": "object",
+        "required": [
+          "problem",
+          "similarity"
+        ],
+        "properties": {
+          "problem": {
+            "type": "string",
+            "description": "Формулировка проблемы"
+          },
+          "similarity": {
+            "type": "number",
+            "description": "Косинусное сходство (0.0 - 1.0)"
+          }
+        }
+      },
+      "SimilarityResponse": {
+        "type": "object",
+        "required": [
+          "overall_similarity",
+          "per_problem"
+        ],
+        "properties": {
+          "overall_similarity": {
+            "type": "number",
+            "description": "Среднее сходство по всем проблемам"
+          },
+          "per_problem": {
+            "type": "array",
+            "description": "Сходство для каждой проблемы отдельно",
+            "items": {
+              "$ref": "#/components/schemas/ProblemSimilarity"
+            }
+          }
+        }
+      },
+      "ChatMessage": {
+        "type": "object",
+        "required": [
+          "role",
+          "content"
+        ],
+        "properties": {
+          "role": {
+            "type": "string",
+            "description": "Роль отправителя (user / assistant)",
+            "enum": [
+              "user",
+              "assistant"
+            ]
+          },
+          "content": {
+            "type": "string",
+            "description": "Содержимое сообщения"
+          }
+        }
+      },
+      "ChatRequest": {
+        "type": "object",
+        "required": [
+          "messages"
+        ],
+        "properties": {
+          "messages": {
+            "type": "array",
+            "description": "История сообщений",
+            "items": {
+              "$ref": "#/components/schemas/ChatMessage"
+            }
+          },
+          "context": {
+            "type": "string",
+            "description": "Контекст документа (до 12000 символов)",
+            "default": ""
+          },
+          "server_url": {
+            "type": "string",
+            "description": "URL LLM-сервера",
+            "default": "http://localhost:8080"
+          },
+          "temperature": {
+            "type": "number",
+            "description": "Температура генерации",
+            "default": 0.3
+          }
+        }
+      },
+      "ChatResponse": {
+        "type": "object",
+        "required": [
+          "role",
+          "content"
+        ],
+        "properties": {
+          "role": {
+            "type": "string",
+            "description": "Роль (всегда assistant)",
+            "example": "assistant"
+          },
+          "content": {
+            "type": "string",
+            "description": "Текст ответа ассистента"
+          }
+        }
+      },
+      "ErrorResponse": {
+        "type": "object",
+        "required": [
+          "detail"
+        ],
+        "properties": {
+          "detail": {
+            "type": "string",
+            "description": "Описание ошибки"
+          }
+        }
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "Извлечение",
+      "description": "Основной пайплайн извлечения научных проблем"
+    },
+    {
+      "name": "Мониторинг",
+      "description": "Проверка состояния сервисов и прогресса"
+    },
+    {
+      "name": "Конфигурация",
+      "description": "Настройки пайплайна"
+    },
+    {
+      "name": "Утилиты",
+      "description": "Вспомогательные операции (парсинг, эмбеддинги)"
+    },
+    {
+      "name": "Чат",
+      "description": "Интерактивный чат с LLM-ассистентом"
+    }
+  ]
+}

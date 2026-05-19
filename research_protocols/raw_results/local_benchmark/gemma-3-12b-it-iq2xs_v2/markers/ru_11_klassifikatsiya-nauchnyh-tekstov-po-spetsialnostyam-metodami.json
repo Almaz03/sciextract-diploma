@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_11_klassifikatsiya-nauchnyh-tekstov-po-spetsialnostyam-metodami.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the need for further exploration of methods for classifying scientific texts by specialty. The author acknowledges that existing methods, while showing promise, are limited by their reliance on a single model and lack of comprehensive analysis.",
+      "evidence": "Некоторыми авторами [3] описана разработка системы классификации тестов по научным специальностям. Для формирования модели машинного обучения применена многоклассовая логистическая регрессия. Недостаток в том, что автор использовал только одну модель, но реализовал результат модели в виде веб-приложения.",
+      "section": "Сопутствующие работы",
+      "type": "primary",
+      "marker": "Недостаток",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 33.93,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1106,
+    "context_similarity": 0.6725,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

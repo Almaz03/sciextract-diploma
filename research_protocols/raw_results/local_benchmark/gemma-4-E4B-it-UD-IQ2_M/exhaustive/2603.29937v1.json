@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29937v1.pdf",
+    "title": "Rewrite the News: Tracing Editorial Reuse Across News Agencies",
+    "authors": [
+      "Soveatin Kuntur; Nina Smirnova; Anna Wroblewska; Philipp Mayr; Sebastijan Razboršek Maček"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper investigates the mechanisms of cross-lingual news dissemination and the need for computational methods capable of tracing multilingual content transformation, which is essential for transparency and efficiency in global journalism.",
+      "evidence": "Analyzing text reuse in this setting uncovers the mechanisms of cross-lingual news dissemination and highlights the need for computational methods capable of tracing multilingual content transformation, essential for transparency and efficiency in global journalism.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The authors address the specific questions regarding how content is merged from multiple sources, where text reuse occurs (lead, middle, or end), and which article parts are reused most frequently in multilingual news articles.",
+      "evidence": "Specifically, we address the following research questions. For English-language news articles published by the Slovenian Press Agency (STA)1, we examine: (1) How is content merged from multiple sources? (2) Is text reuse more common in lead paragraphs, the middle of the article or at the end? (3) Which article parts are being reused more frequently?",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing surface-level similarity approaches are insufficient for accurately modeling content reuse, necessitating the development of discourse-aware, multilingual NLP tools.",
+      "evidence": "These findings reveal the limitations of surface-level similarity approaches and emphasize the need for discourse-aware, multilingual NLP tools.",
+      "section": "Paragraph 3",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The primary challenge lies in developing effective methodology for detecting text reuse across multilingual data, as current approaches often fail to distinguish between paraphrased and non-paraphrased text due to high similarity scores.",
+      "evidence": "The mean similarity score for both paraphrased and non-paraphrased samples exceeds 0.7, implying that the current approach is ineffective for distinguishing paraphrased from non-paraphrased text. Therefore, this approach cannot be applied to differentiate the stance through which the information was conveyed.",
+      "section": "Paragraph 7",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 107.88,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1397,
+    "context_similarity": 0.8767,
+    "avg_confidence": 0.7125,
+    "problem_count": 4
+  }
+}

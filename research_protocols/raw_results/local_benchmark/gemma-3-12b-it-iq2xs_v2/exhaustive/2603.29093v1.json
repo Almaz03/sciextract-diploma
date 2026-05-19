@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29093v1.pdf",
+    "title": "APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Replay",
+    "authors": [
+      "Pratyay Banerjee; Masud Moshtaghi; Ankit Chadha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To address the fundamental statelessness of LLM-based autonomous agents, even when faced with structurally identical tasks.",
+      "evidence": "LLM-based autonomous agents are fundamentally stateless at the procedural level: they rederive solutions from scratch for every task, even when structurally identical tasks have been solved before.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The challenge of accumulating and reusing task execution experience in LLM agents.",
+      "evidence": "Unlike reinforcement learning (RL) agents—which maintain experience replay buffers to store past transitions and replay them during training (Lin, 1992)—LLM-based agents operate without a comparable mechanism for accumulating and reusing task execution experience.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need for a system that functions as an experience replay buffer for LLM agents, implementing a form of non-parametric online learning.",
+      "evidence": "To address these limitations, we present APEX-EM, a non-parametric online learning framework...",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The challenge of storing flat experience representations, either unstructured natural language reflections or LLM-generated text summaries of past trajectories.",
+      "evidence": "We have presented APEX-EM, a non-parametric online learning framework that enables LLM-based agents to accumulate, retrieve, and reuse structured procedural experience without model weight modification.",
+      "section": "3.2",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenge of structural transfer across domains, where procedures learned in one domain cannot transfer to a structurally analogous task when surface-level descriptions diverge.",
+      "evidence": "Drawing on the cognitive science distinction between procedural memory (encoding how to perform tasks) and episodic memory (storing records of specific experiences)... procedures learned in one domain (e.g., querying a sports database) cannot transfer to a structurally analogous task in another domain (e.g., querying a financial database) when surface-level descriptions diverge.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 86.52,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.042,
+    "context_similarity": 0.8085,
+    "avg_confidence": 0.77,
+    "problem_count": 5
+  }
+}

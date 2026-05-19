@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29828v1.pdf",
+    "title": "Owl-AuraID 1.0: An Intelligent System for Autonomous Scientific Instrumentation and Scientific Data Analysis",
+    "authors": [
+      "Han Deng; Anqi Zou; Hanling Zhang; Ben Fei; Chengyu Zhang; Haobo Wang; Xinru Guo; Zhenyu Li; Xuzhu Wang; Peng Yang; Fujian Zhang; Weiyu Guo; Xiaohong Shao; Zhaoyang Liu; Shixiang Tang; Zhihui Wang; Wanli Ouyang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem addressed in this work is the gap between computational and experimental methods in scientific discovery.",
+      "evidence": "Recent advances in AI4Science have dramatically expanded our ability to generate scientific hypotheses and explore vast candidate spaces in biology, chemistry, and materials science.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A secondary research problem is the difficulty in automating scientific characterization due to heterogeneous instruments and vendor-specific software.",
+      "evidence": "High-precision characterization is essential for connecting experimental outcomes to material structures, chemical states, and functional properties, but it remains one of the least standardized stages of laboratory automation.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Another research problem is the integration of characterization into existing laboratory systems that rely on pre-integrated hardware-software stacks.",
+      "evidence": "This challenge is not merely a hardware integration problem, but also a software interaction problem.",
+      "section": "Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A research problem is the rigidity of existing approaches in laboratory systems and their reliance on pre-integrated device APIs.",
+      "evidence": "Most current approaches still rely on pre-integrated device APIs, custom middleware, or tightly engineered hardware-software stacks.",
+      "section": "Background",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A research problem is the need for a GUI-native characterization system that can adapt to the same interfaces used by human experts.",
+      "evidence": "Existing approaches have been effective in purpose-built automation settings, but are considerably harder to deploy in real-world heterogeneous environments.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A research problem is the development of a collaborative system like Owl-AuraID that combines software-hardware interaction for scientific characterization.",
+      "evidence": "To realize this paradigm in practice, we introduce Owl-AuraID (Aura AI for Identification), a software-hardware collaborative embodied system built around a scientific agent runtime and a reusable skill-centric capability framework.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 68.64,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1877,
+    "context_similarity": 0.6721,
+    "avg_confidence": 0.725,
+    "problem_count": 6
+  }
+}

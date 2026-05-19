@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29861v1.pdf",
+    "title": "Towards Empowering Consumers through Sentence-level Readability Scoring in German ESG Reports",
+    "authors": [
+      "Benjamin Josef Schüßler; Jakob Prange"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is to assess the readability of German ESG reports and develop models to predict sentence-level readability, addressing the need for clear and accessible information for non-expert consumers.",
+      "evidence": "In this work, we focus on clarity as a fundamental requirement for consumer accessibility, and evaluate automatic readability scorers against the judgments of layperson readers (figure 1). We aim to answer two questions: RQ1: How readable are German sustainability reports? And RQ2: How to model sentence-level readability?",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A secondary problem is to compare and evaluate different model types (LLMs, regressions, classifiers) for predicting sentence-level readability, identifying the most effective approach for this task.",
+      "evidence": "We applied different readability scoring methods and evaluate them regarding their prediction error and correlation with human rankings.",
+      "section": "1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Another secondary problem is to identify and prioritize syntactic features that contribute to sentence-level readability prediction.",
+      "evidence": "We contribute… an ablation of syntactic features, highlighting their relative importance in sentence-level readability prediction;",
+      "section": "1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 47.88,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0478,
+    "context_similarity": 0.7586,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

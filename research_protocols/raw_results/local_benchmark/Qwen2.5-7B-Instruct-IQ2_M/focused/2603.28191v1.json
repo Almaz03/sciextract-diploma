@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28191v1.pdf",
+    "title": "DongYuan: An LLM-Based Framework for Integrative Chinese and Western Medicine Spleen-Stomach Disorders Diagnosis",
+    "authors": [
+      "Hua Li; Yingying Li; Xiaobin Feng; Xinyi Fu; Lifeng Dong; Qingfeng Yang; Yanzhe Chen; Xiaoju Feng; Zhidong Cao; Jianbin Guo; Yanru Du"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The study aims to address the challenges in intelligent diagnosis of spleen-stomach disorders under the Integrative Chinese and Western Medicine (ICWM) paradigm, by proposing DongYuan, a unified framework that integrates specialized datasets, domain-adapted models, and a standardized evaluation benchmark.",
+      "evidence": "The study targets the core challenges in intelligent diagnosis of spleen-stomach disorders under the Integrative Chinese and Western Medicine (ICWM) paradigm, and proposes DongYuan, a unified framework that integrates specialized datasets, domain-adapted models, and a standardized evaluation benchmark.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 16.32,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0269,
+    "context_similarity": 0.9946,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya.pdf",
+    "title": "Самигулин Т.Р., Джурабаев А.Э.У. Анализ тональности текста методами",
+    "authors": [
+      "Светлана"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper aims to identify and characterize effective methods for sentiment analysis in natural language processing.",
+      "evidence": "В статье рассматриваются основные методы и подходы к задаче анализа тональности текста на естественном языке.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The paper addresses the challenge of scaling sentiment analysis across different subject areas, as linguistic approaches struggle with this.",
+      "evidence": "Второй недостаток — это плохая масштабируемость, нельзя использовать один и тот же словарь для разных предметных областей.",
+      "section": "Лингвистический подход",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Prior work has shown that different terms can have different emotional weights in different subject areas.",
+      "evidence": "Одинаковые термины в различных областях могут вносить разный вес в степень эмоциональной окраски [2].",
+      "section": "Лингвистический подход",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 40.58,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0433,
+    "context_similarity": 0.2642,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

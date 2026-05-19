@@ -1,0 +1,66 @@
+{
+  "paper_id": "2603.29541v1",
+  "language": "en",
+  "title": "Can LLM Agents Identify Spoken Dialects like a Linguist?",
+  "authors": "Tobias Bystrich; Lukas Hamm; Maria Hassan; Lea Fischbach; Lucie Flek; Akbar Karimi",
+  "source": "arXiv",
+  "annotator": "draft_independent_review",
+  "status": "draft_for_human_validation",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "Классификация разговорных диалектов по аудио остаётся сложной задачей из-за дефицита размеченной диалектной речи, особенно для языковых вариантов вроде швейцарского немецкого.",
+      "evidence": "Due to the scarcity of labeled dialectal speech, audio dialect classification is a challenging task for most languages, including Swiss German.",
+      "section": "Abstract",
+      "problem_type": "data_gap",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": "",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1
+    },
+    {
+      "problem_id": "P2",
+      "type": "primary",
+      "problem_ru": "Способность LLM решать низкоресурсные и лингвистически grounded задачи, такие как spoken dialect identification по фонетическим представлениям, остаётся недостаточно изученной; базовые LLM без дополнительной лингвистической информации показывают около случайного уровня, что указывает на недостаточность их предварительных знаний для этой специализированной задачи.",
+      "evidence": "However, their performance in low-resource and linguistically grounded tasks, such as spoken dialect identification, remains underexplored. ... whether modern LLMs can differentiate between dialects using phonetic representations is under-explored. The LLM baseline shows results around 50%, suggesting it does not have adequate previous knowledge for this task.",
+      "section": "Introduction",
+      "problem_type": "domain_gap",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": "",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "Неясно, насколько добавление лингвистических ресурсов — карт диалектных признаков, истории гласных и правил — помогает LLM использовать фонетические транскрипции для классификации диалектов.",
+      "evidence": "Our findings indicate that, when linguistic information is provided, the LLM predictions improve. ... we provide the model with linguistic information to enable it to go beyond its pretrained knowledge.",
+      "section": "Abstract / Methodology",
+      "problem_type": "method_limitation",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": "",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1
+    },
+    {
+      "problem_id": "P4",
+      "type": "secondary",
+      "problem_ru": "Качество автоматических фонетических транскрипций ограничивает последующую диалектную классификацию: высокий phone error rate и ошибки ASR снижают надёжность как LLM-агентов, так и человеческой классификации по транскриптам.",
+      "evidence": "The reported phone error rate (PER) for zero-shot transcription without an LLM is 33.3%. ... The dialect recognition with linguistic resources was likely affected by ASR performance.",
+      "section": "Methodology / Discussion",
+      "problem_type": "reliability",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

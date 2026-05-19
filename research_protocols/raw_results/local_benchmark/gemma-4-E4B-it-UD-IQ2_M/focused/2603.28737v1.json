@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28737v1.pdf",
+    "title": "ParaSpeechCLAP: A Dual-Encoder Speech-Text Model for Rich Stylistic Language-Audio Pretraining",
+    "authors": [
+      "Anuj Diwan; Eunsol Choi; David Harwath"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of support for rich, diverse, and complex stylistic attributes in existing speech-caption alignment models. The authors aim to address this gap by introducing a dual-encoder model (ParaSpeechCLAP) that maps speech and text style descriptions into a common embedding space, thereby enabling support for a wide range of intrinsic and situational descriptors beyond what current models can handle.",
+      "evidence": "Existing speech-caption alignment models [1] handle only a narrow set of stylistic attributes. Yet, real-world speech varies along many more dimensions: pitch, texture, clarity and beyond [2]. While emotion recognition has made significant progress [3–5], support for this broader set of speech styles, especially when specified as freeform natural-language descriptions, remains lacking.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 58.79,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1784,
+    "context_similarity": 0.8324,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

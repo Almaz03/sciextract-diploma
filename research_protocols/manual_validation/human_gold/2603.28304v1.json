@@ -1,0 +1,55 @@
+{
+  "paper_id": "2603.28304v1",
+  "language": "en",
+  "title": "The Necessity of Setting Temperature in LLM-as-a-Judge",
+  "authors": "Lujun Li, Lama Sleem, Yangjie Xu, Yewei Song, Aolin Jia, Jerome Francois, Radu State",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "выбор temperature в LLM-as-a-Judge обычно эмпирический и не имеет принципиального обоснования.",
+      "problem_type": "method_limitation",
+      "evidence": "researchers commonly employ fixed temperature configurations during the evaluation process — with values of 0.1 and 1.0 being the most prevalent choices — a convention that is largely empirical rather than principled.",
+      "section": "Abstract",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "неизвестно, влияет ли temperature на judge quality и нужны ли разные значения для разных задач.",
+      "problem_type": "method_limitation",
+      "evidence": "Does the temperature setting influence the evaluative performance of LLM judges, and is it necessary to configure different temperatures for evaluation?",
+      "section": "Introduction / Research Question",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "temperature снижает reproducibility: вызывает volatility, positional bias и inconsistency.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "existing research reveals that LLM-based evaluation outcomes are susceptible to influences from generation parameters, such as sampling temperature (Du et al., 2025), which can induce score volatility, positional bias and decreased consistency, thus undermining the interpretability and reliability of the assessments.",
+      "section": "Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

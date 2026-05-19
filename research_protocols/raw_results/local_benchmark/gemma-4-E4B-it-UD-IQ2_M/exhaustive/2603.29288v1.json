@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29288v1.pdf",
+    "title": "Sima AIunty: Caste Audit in LLM-Driven Matchmaking",
+    "authors": [
+      "Atharva Naik; Shounok Kar; Varnika Sharma; Ashwin Rajadesingan; Koustuv Saha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How do LLMs’ judgments about matrimonial profiles vary by caste and income, and what forms of caste-based and hierarchical bias emerge in these evaluations?",
+      "evidence": "Our work is guided by the research question (RQ): How do LLMs’ judgments about matrimonial profiles vary by caste and income, and what forms of caste-based and hierarchical bias emerge in these evaluations?",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need to understand how AI systems structure social evaluation in culturally grounded settings, moving beyond formal decision-making contexts.",
+      "evidence": "While prior work on algorithmic bias has focused extensively on formal decision-making contexts such as hiring, credit, and criminal justice [5, 44], comparatively less attention has been paid to how AI systems structure social evaluation in culturally grounded settings.",
+      "section": "...",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need for systematic auditing and examination of hierarchical ordering in model evaluations, rather than just bias detection.",
+      "evidence": "Second, existing work largely focuses on bias detection rather than systematically auditing and examining hierarchical ordering in model evaluations.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 87.22,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1496,
+    "context_similarity": 0.9105,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

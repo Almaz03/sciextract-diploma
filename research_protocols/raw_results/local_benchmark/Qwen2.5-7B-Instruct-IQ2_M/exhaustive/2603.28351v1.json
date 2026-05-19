@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Subjectivity is not always accurately represented in model outputs, especially when disagreement is expressed through soft labels.",
+      "evidence": "Determining whether subjectivity is accurately predicted depends on how the model expresses it. When disagreement is represented through soft labels, the distance between the original disagreement and softmax distribution of the model is measured.",
+      "section": "6.1 Existing Metrics",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is no universally agreed notion of offensiveness or hate speech, which can vary based on context and individual interpretation.",
+      "evidence": "Consider, for example, the task of determining whether an online comment is offensive. There is no universally agreed notion of offensiveness or hate speech (Vidgen et al., 2019; Fortuna et al., 2020; Leonardelli et al., 2021; Khurana et al., 2022).",
+      "section": "Subjective judgments in NLP datasets",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Balancing conciseness and detail in model outputs is a challenge, especially when representing all potential perspectives.",
+      "evidence": "Of limited use when a response enumerates all potential perspectives, making it rather infeasible to grasp the overall view. Here, it should strike a balance between being concise and detailed according to user preference.",
+      "section": "Practical considerations",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Evaluating subjectivity in NLP models requires careful consideration of desiderata, which are not always explicitly addressed.",
+      "evidence": "Our desiderata can be evaluated sequentially. Note that the model does not have to be explicitly designed to address all of the desiderata, but can capture them implicitly as well (e.g., a model does not have to be explicitly designed to output binary labels for D1, it can cover this desideratum implicitly when directly predicting the human judgment distribution). To what extent all the desiderata should be covered by the model also depends on the application, e.g., for an NLI model doing requirement analysis, D6.",
+      "section": "Practical considerations",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Existing metrics may not fully capture subjectivity in free-text generated responses.",
+      "evidence": "In generation, widely used metrics are (variations of) KL divergence, Jensen-Shannon Divergence, Mean Absolute Error, Wasserstein, or Total Variation Distance (Rizzi et al., 2024). Wasserstein distance is particularly beneficial when working with ordinal labels. To represent whether a single distribution has high or low variation, entropy H is used (Alies et al., 2025). To measure whether the model can capture human disagreement well, Uma et al. (2020) propose measuring the correlation between the entropy of the soft label and the softmax distribution (Hcorr). These metrics work in classification settings but are not applicable when evaluating free-text generated responses.",
+      "section": "6.1 Existing Metrics",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 51.59,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0431,
+    "context_similarity": 0.7298,
+    "avg_confidence": 0.67,
+    "problem_count": 5
+  }
+}

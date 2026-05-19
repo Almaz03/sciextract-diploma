@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29407v1.pdf",
+    "title": "Hybrid Quantum-Classical Spatiotemporal Forecasting for 3D Cloud Fields",
+    "authors": [
+      "Fu Wang; Qifeng Lu; Xinyu Long; Meng Zhang; Xiaofei Yang; Weijia Cao; Xiaowen Chu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Forecasting three-dimensional (3D) cloud fields is challenging due to cloud evolution involving cross-layer interactions, nonlocal dependencies, and multiscale spatiotemporal dynamics.",
+      "evidence": "forecasting of three-dimensional (3D) cloud fields is important for atmospheric analysis and short-range numerical weather prediction, yet it remains challenging because cloud evolution involves cross-layer interactions, nonlocal dependencies, and multiscale spatiotemporal dynamics.",
+      "section": "introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "evidence": "Existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "section": "introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Multiscale cloud dynamics involve highly coupled nonlinear interactions, which are not always well preserved by purely classical latent representations.",
+      "evidence": "Second, multiscale cloud dynamics involve highly coupled nonlinear interactions, which are not always well preserved by purely classical latent representations.",
+      "section": "introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Many existing studies focus on simplified cloud descriptors, such as cloud-top properties or bulk cloud content, rather than directly modeling the full spatiotemporal evolution of volumetric cloud structure.",
+      "evidence": "Many existing studies focus on simplified cloud descriptors, such as cloud-top properties or bulk cloud content, rather than directly modeling the full spatiotemporal evolution of volumetric cloud structure.",
+      "section": "related work",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Deep spatiotemporal forecasting models face limitations in capturing long-range dependencies across distant cloud regions and vertical layers due to local receptive fields or locality-constrained attention mechanisms.",
+      "evidence": "First, most of them are dominated by local receptive fields or locality-constrained attention mechanisms, which makes it difficult to capture long-range dependencies across distant cloud regions and vertical layers.",
+      "section": "related work",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The objective is to investigate whether shallow quantum-inspired latent transformations can provide a compact mechanism for modeling nonlocal correlations and cross-layer interactions in volumetric cloud fields.",
+      "evidence": "Our objective is not to claim practical quantum advantage, but to investigate whether shallow quantum-inspired latent transformations can provide a compact mechanism for modeling nonlocal correlations and cross-layer interactions in volumetric cloud fields.",
+      "section": "introduction",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 89.33,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0088,
+    "context_similarity": 0.9452,
+    "avg_confidence": 0.7333,
+    "problem_count": 6
+  }
+}

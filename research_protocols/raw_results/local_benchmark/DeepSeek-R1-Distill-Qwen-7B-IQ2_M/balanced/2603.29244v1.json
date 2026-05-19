@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29244v1.pdf",
+    "title": "The Thiomi Dataset: A Large-Scale Multimodal Corpus for Low-Resource African Languages",
+    "authors": [
+      "Hillary Mutisya; John Mugane; Gavin Nyamboga; Brian Chege; Maryruth Gathoni"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of sufficient data resources for African languages, particularly those with limited speaker populations, which hinder the deployment of modern NLP technologies.",
+      "evidence": "The paper states that fewer than 100 languages have substantial NLP resources, and African languages, despite being spoken by billions of people, are underrepresented.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The dataset addresses the gap by providing a community-sourced multimodal corpus, but it highlights that most existing datasets cover only text modalities or focus on languages already well-served by international NLP programs.",
+      "evidence": "The paper mentions that evaluation benchmarks have grown faster than training data, and many datasets cover only text modalities or focus on languages already well-served by international NLP programs.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The dataset focuses on ten languages selected for their combined speaker population, geographic coverage, and current data scarcity, but it does not cover all ten languages equally.",
+      "evidence": "The paper mentions that the dataset targets ten languages selected for their combined speaker population, geographic coverage, and current data scarcity, but it does not cover all ten languages equally.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 51.44,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2284,
+    "context_similarity": 0.8024,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

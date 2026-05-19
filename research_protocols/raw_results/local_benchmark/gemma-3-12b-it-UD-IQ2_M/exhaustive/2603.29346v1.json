@@ -1,0 +1,96 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29346v1.pdf",
+    "title": "Paper Title (use style: paper title)",
+    "authors": [
+      "IEEE"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of standardized terminology for underserved languages, such as Moroccan Darija, hinders knowledge equity in platforms like Wikipedia, forcing editors to rely on inconsistent, ad-hoc methods for terminology creation.",
+      "evidence": "The lack of standardized terminology, exemplified by Moroccan Darija, poses a critical barrier to knowledge equity in platforms like Wikipedia, often forcing editors to rely on inconsistent, ad-hoc methods to create new words in their language.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The digital age has amplified the academic and technological dominance of high-resource languages, creating a significant linguistic disparity that hinders global knowledge equity.",
+      "evidence": "The digital age has amplified the academic and technological dominance of high-resource languages, notably English, creating a significant linguistic disparity that hinders global knowledge equity [1, 2].",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Underrepresented, unstandardized languages often lack the formal, structured lexical resources necessary to articulate modern scientific and technical concepts.",
+      "evidence": "This challenge is particularly acute for underrepresented, unstandardized languages, which often lack the formal, structured lexical resources necessary to articulate modern scientific and technical concepts [3].",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Editors working in languages like Moroccan Darija are forced to rely on ad-hoc methods for terminology creation, leading to inconsistencies, edit conflicts, and hindering the development of comprehensive and trustworthy knowledge bases.",
+      "evidence": "Editors working in languages such as Moroccan Darija—our paper’s case study—are forced to rely on ad-hoc methods for terminology creation, leading to widespread inconsistencies, frustrating edit conflicts, and ultimately, hampering the development of comprehensive and trustworthy knowledge bases.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The lack of linguistic expertise among volunteer editors in Wikimedia projects hinders the creation of high-quality lexical resources.",
+      "evidence": "An additional complexity comes from the fact that most editors are volunteer non-subject matter experts, who do not have the necessary tools in terms of linguistics to conduct such complex tasks.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The absence of established academics' participation in Wikimedia projects leads to a lack of their important perspectives and knowledge in the world's largest encyclopedia.",
+      "evidence": "On the other hand, established academics do not participate in big numbers in Wikimedia projects (mostly for the claim of its lack of credibility) [4], making their important perspectives and knowledge missing in the biggest encyclopedia in the world [5].",
+      "section": "Introduction",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To address the critical gap, we introduce L-ReLF (Low-Resource Lexical Framework), a novel, reproducible, and accessible methodology for generating high-quality lexical datasets for underserved languages.",
+      "evidence": "To address this critical gap, we introduce L-ReLF (Low-Resource Lexical Framework), a novel, reproducible, and accessible methodology for generating high-quality lexical datasets for underserved languages.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The quality and structure of the initial data determine the success of all downstream NLP applications.",
+      "evidence": "This framework is crucial because the quality and structure of the initial data determine the success of all downstream NLP applications.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 8,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Working with imperfect Optical Character Recognition (OCR) and integrating web-scraped data requires solutions for data standardization and linguistic structuring.",
+      "evidence": "We detail the technical challenges encountered, such as working with imperfect Optical Character Recognition (OCR) and integrating web-scraped data and present our solutions for data standardization and linguistic structuring.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 9,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 120.02,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.018,
+    "context_similarity": 0.9065,
+    "avg_confidence": 0.7722,
+    "problem_count": 9
+  }
+}

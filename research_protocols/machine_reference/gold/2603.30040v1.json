@@ -1,0 +1,73 @@
+{
+  "problems": [
+    {
+      "problem": "Автоматическое определение параллелизуемых участков кода (циклов) остаётся нерешённой задачей в программной инженерии и оптимизации компиляторов",
+      "evidence": "Automatic parallelization remains a key challenge in software engineering and compiler optimization, as it directly impacts application performance on modern multi-core and heterogeneous architectures.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Традиционные методы статического анализа (анализ зависимостей, полиэдральные модели) неприменимы к нерегулярным, неаффинным и динамически структурированным программам реального мира",
+      "evidence": "Traditional static analysis techniques, such as dependence analysis and polyhedral frameworks, rely on precise code representations including abstract syntax trees (ASTs) and control-flow graphs to determine whether loop iterations can be executed in parallel without conflicts. However, these approaches often face limitations when dealing with irregular, non-affine, or highly dynamic code structures, which are common in real-world software systems.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Существующие подходы на основе структурных представлений кода (AST, графовые эмбеддинги) требуют сложных конвейеров предобработки и глубокой экспертизы в предметной области",
+      "evidence": "Despite these advances, many existing approaches for detecting parallelizable code still rely on structured representations, such as ASTs or graph-based embeddings, which require complex preprocessing pipelines and substantial domain expertise.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Предшествующие токен-ориентированные подходы (DNN/CNN) требовали внешних шагов предобработки и снижения размерности (PCA) и не использовали контекстуальные представления кода, способные моделировать дальние зависимости",
+      "evidence": "While the results demonstrated that token-level representations contain relevant information for parallelism classification, the approach required external preprocessing steps and dimensionality reduction techniques such as principal component analysis (PCA), and did not exploit contextual representations of code.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Крупные трансформерные модели (CodeBERT, GraphCodeBERT) вычислительно затратны и неприменимы в условиях ограниченных ресурсов",
+      "evidence": "Despite their effectiveness, these models are typically large and computationally demanding, which may limit their applicability in scenarios with constrained resources.",
+      "section": "Related Works",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Высокий уровень ложноположительных классификаций (FPR) является критической ошибкой в задаче автоматической параллелизации: ошибочная классификация зависимого кода как параллелизуемого ведёт к небезопасному или неэффективному выполнению",
+      "evidence": "incorrectly classifying dependent code as parallelizable may lead to unsafe or inefficient execution. [...] A high FPR would lead to false alarms, unnecessarily increasing the inspection effort and causing inefficient allocation of maintenance resources.",
+      "section": "Introduction / Results (Section 4.3)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Противоречие между критериями выбора модели: минимизация ошибки валидации не совпадает с минимизацией прикладного критического показателя (FPR), что затрудняет выбор модели для практического применения",
+      "evidence": "the comparison between validation error and application-critical metrics reveals an important trade-off: the model with the lowest validation loss is not necessarily the one that minimizes false positives. This finding highlights the relevance of considering multiple evaluation criteria when selecting models for practical deployment.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Ограниченное покрытие реального кода в наборах данных: синтетически сгенерированные циклы не охватывают сложные трансформации (fusion, unrolling, tiling) и разнообразие паттернов реальных программ",
+      "evidence": "The scope of this study is restricted to loop-level analysis and does not account for more advanced loop transformations, such as fusion, unrolling, or tiling. In addition, although the inclusion of real-world code samples enhances representativeness, the dataset remains limited to a specific set of programming patterns and languages.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Необходимость балансировки между репрезентативностью обучающей выборки и трудозатратами на ручную аннотацию реального кода для задачи классификации параллелизуемости",
+      "evidence": "To complement the synthetic data and enhance the database's representativeness, we collected 340 real code samples from public GitHub repositories and examples available on the internet. Each real code sample underwent a thorough manual analysis conducted by the authors.",
+      "section": "Methodology (Section 3.1.2)",
+      "type": "secondary",
+      "confidence": 0.88
+    }
+  ],
+  "paper": "2603.30040v1",
+  "title": "Automatic Identification of Parallelizable Loops Using Transformer-Based Source Code Representations",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 1009.67,
+  "timestamp": "2026-04-12T01:38:33",
+  "authors": "Izavan dos S. Correia, Henrique C. T. Santos, Tiago A. E. Ferreira"
+}

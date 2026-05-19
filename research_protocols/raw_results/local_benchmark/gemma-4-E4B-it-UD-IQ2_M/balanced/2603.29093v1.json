@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29093v1.pdf",
+    "title": "APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Replay",
+    "authors": [
+      "Pratyay Banerjee; Masud Moshtaghi; Ankit Chadha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "LLM-based agents are fundamentally stateless at the procedural level, meaning they rederive solutions from scratch for every task, even when structurally identical tasks have been solved before.",
+      "evidence": "LLM-based agents are fundamentally stateless at the procedural level: they rederive solutions from scratch for every task, even when structurally identical tasks have been solved before.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing memory systems fail to provide structured, multi-dimensional feedback (dual-outcome learning) necessary for systematic error avoidance.",
+      "evidence": "No existing system benefits directly from negative experiences by implementing dual-outcome learning.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Current memory approaches lack the ability to facilitate structural transfer of procedural knowledge across domains.",
+      "evidence": "Procedures learned in one domain (e.g., querying a sports database) cannot transfer to a structurally analogous task in another domain (e.g., querying a financial database) when surface-level descriptions diverge.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 105.12,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2198,
+    "context_similarity": 0.73,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

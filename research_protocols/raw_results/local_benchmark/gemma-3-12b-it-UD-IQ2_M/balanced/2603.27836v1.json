@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27836v1.pdf",
+    "title": "Q-Bridge: Code Translation for Quantum Machine Learning via LLMs",
+    "authors": [
+      "Runjia Zeng; Priyabrata Senapati; Ruixiang Tang; Dongfang Liu; Qiang Guan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the need for principled design automation and robust workflow tooling when deploying variational quantum algorithms (VQAs) for real tasks, due to challenges like non-convex optimization, measurement overhead, and trainability issues such as barren plateaus.",
+      "evidence": "These realities underline the need for principled design automation and robust workflow tooling when deploying VQAs for real tasks.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The paper aims to lower barriers for non-quantum specialists while accelerating exploration of quantum-ready formulations by serving as a bridge between classical ML (CML) workflows and quantum ML (QML) implementations.",
+      "evidence": "Crucially, this bridge can lower barriers for non-quantum specialists while accelerating exploration of quantum ready formulations.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The paper seeks to improve accessibility for ML practitioners to experiment with QML and enhance efficiency by reusing established CML design patterns while highlighting quantum-specific trade-offs.",
+      "evidence": "We evaluate the approach across representative tasks, analyzing fidelity to specification and failure modes, and position LLMs as a practical bridge between CML workflows and quantum-native implementations [8, 12].",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 53.81,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0198,
+    "context_similarity": 0.7859,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

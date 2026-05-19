@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29902v1.pdf",
+    "title": "ATP-Bench: Towards Agentic Tool Planning for MLLM Interleaved Generation",
+    "authors": [
+      "Yinuo Liu; Zi Qian; Heng Zhou; Jiahao Zhang; Yajie Zhang; Zhihang Li; Mengyu Zhou; Erchao Zhao; Xiaoxi Jiang; Guanjun Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How can multimodal large language models (MLLMs) effectively coordinate tools to produce coherent interleaved content?",
+      "evidence": "We identify Agentic Tool Planning as a key next step for interleaved generation, where MLLMs autonomously coordinate tools to produce interleaved tool plans.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can we evaluate the effectiveness of tool planning in interleaved generation?",
+      "evidence": "We introduce ATP-Bench, the first benchmark that unifies hybrid image sourcing and dual query types under expert-annotated visual-critical intents.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can we accurately assess the quality of tool calls and responses in interleaved generation?",
+      "evidence": "We further propose MAM, a Multi-Agent MLLM-as-a-Judge framework that disentangles tool-call precision, missed images, and response quality.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 33.43,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0302,
+    "context_similarity": 0.6759,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

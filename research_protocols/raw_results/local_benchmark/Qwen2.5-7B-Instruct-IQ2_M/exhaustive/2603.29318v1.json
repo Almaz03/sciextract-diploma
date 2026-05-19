@@ -1,0 +1,88 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29318v1.pdf",
+    "title": "PSPA-Bench: A Personalized Benchmark for Smartphone GUI Agent",
+    "authors": [
+      "Hongyi Nie; Xunyuan Liu; Yudong Bai; Yaqing Wang; Yang Liu; Quanming Yao; Zhen Wang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The problem of personalization in smartphone GUI agents is systematically formalized, highlighting the scarcity of personalized user data and the lack of evaluation metrics as core challenges.",
+      "evidence": "However, considering both the sparsity of user data and the absence of suitable metrics for personalized evaluation, the systematic assessment of GUI agents’ personalization capabilities remains largely unexplored.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The problem of evaluating personalization in smartphone GUI agents is addressed through the introduction of PSPA-BENCH, a benchmark that utilizes the Task Decomposition Graph (TDG) to represent personalized task structures.",
+      "evidence": "To address this gap, we introduce PSPA-BENCH, a benchmark for evaluating personalization in smartphone GUI agents. PSPA-BENCH uses the Task Decomposition Graph (TDG) to explicitly represent the structure of personalized GUI tasks.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.9
+    },
+    {
+      "problem": "The problem of evaluating existing GUI agents under personalized settings is identified, showing that they perform poorly.",
+      "evidence": "We evaluate 11 state-of-the-art GUI agents and find that existing methods perform poorly under personalized settings, with even the best agent achieving limited success.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The problem of limited user-specific data in existing benchmarks is highlighted, as they do not adequately represent personalized task execution.",
+      "evidence": "Existing benchmarks evaluate GUI agents from different perspectives. For example, Mobile-Bench (Deng et al., 2024), AndroidWorld (Rawles et al., 2025) and Spa-Bench (Chen et al., 2025a), focus on the general task-execution capabilities of GUI agents; TransBench (Lu et al., 2025) emphasize the transferability of GUI agents; AEIA-MN (Chen et al., 2025b) and Mobile Safety Bench (Lee et al., 2024a) focus on the safety of GUI agents. However, considering both the sparsity of user data and the absence of suitable metrics for personalized evaluation, the systematic assessment of GUI agents’ personalization capabilities remains largely unexplored.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The problem of evaluating personalization in GUI agents is addressed through the introduction of PSPA-BENCH, which provides a large-scale, privacy-compliant testbed.",
+      "evidence": "With the proposed PSPA-BENCH, we conduct comprehensive evaluations with 11 GUI agents, and the evaluation results from PSPA-BENCH demonstrate that there is still a long way for the development of personalized GUI agents.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The problem of extending the benchmark to broader application domains and platforms is identified.",
+      "evidence": "While PSPA-BENCH provides a broad benchmark for evaluating personalization in smartphone GUI agents, several limitations should be noted. First, although the benchmark covers 22 apps across 10 representative scenarios, this is still a limited subset of the vast mobile application ecosystem, and the findings may not fully generalize to other domains such as healthcare, finance, or specialized professional tools.",
+      "section": "Limitations",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The problem of real user data incorporation in user personas and preferences is highlighted.",
+      "evidence": "Second, the user personas and preferences in PSPA-BENCH are synthetically generated based on predefined templates rather than collected from real users, which may not fully capture the complexity, inconsistency, and evolving nature of authentic user behaviors.",
+      "section": "Limitations",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of TDG construction for real-world usage is identified.",
+      "evidence": "Finally, the task decomposition graphs are manually constructed by domain experts, which, while ensuring quality, may not cover all possible task variations or edge cases that arise in real-world usage.",
+      "section": "Limitations",
+      "type": "secondary",
+      "id": 8,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 73.66,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0413,
+    "context_similarity": 0.7823,
+    "avg_confidence": 0.7937,
+    "problem_count": 8
+  }
+}

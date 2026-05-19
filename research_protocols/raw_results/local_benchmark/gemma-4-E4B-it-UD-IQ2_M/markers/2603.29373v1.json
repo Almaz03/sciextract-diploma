@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29373v1.pdf",
+    "title": "Beyond Idealized Patients: Evaluating LLMs under Challenging Patient Behaviors in Medical Consultations",
+    "authors": [
+      "Yahan Li; Xinyi Jie; Wanjia Ruan; Xubei Zhang; Huaijie Zhu; Yicheng Gao; Chaohao Du; Ruishan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Current evaluations of medical LLMs often assume idealized and well-posed patient questions, failing to capture the complexity and unpredictability of real-world patient inputs (such as unclear, inconsistent, or misleading information). This lack of evaluation in imperfect settings limits the realism and safety of clinical reasoning.",
+      "evidence": "However, most existing medical LLM evaluations assume idealized and well-posed patient questions, which limits their realism.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "marker": "However, most existing medical LLM evaluations assume idealized and well-posed patient questions",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 69.23,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1999,
+    "context_similarity": 0.8701,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

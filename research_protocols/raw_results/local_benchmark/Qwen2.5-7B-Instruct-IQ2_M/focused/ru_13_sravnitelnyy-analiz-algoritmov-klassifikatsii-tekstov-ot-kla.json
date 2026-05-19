@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "Какие методы машинного обучения наиболее эффективны для классификации текстовых документов, и каковы преимущества и недостатки различных подходов, включая классические алгоритмы и современные нейросетевые модели?",
+      "evidence": "Классификация текстовых документов – ключевая задача обработки естественного языка и машинного обучения, имеющая множество приложений. Цель такой задачи – обучить модель, способную автоматически присваивать документу правильную категорию на основании его содержимого.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 21.18,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0618,
+    "context_similarity": 0.8102,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

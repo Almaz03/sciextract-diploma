@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_15_sistema-izvlecheniya-upominaniy-simptomov-iz-tekstov-na-este.pdf",
+    "title": "Система извлечения упоминаний симптомов из текстов на естественном языке с помощью нейронных сетей",
+    "authors": [
+      "Ю. П. Сердюк; Н. А. Власова; С. Р. Момот"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Работа не исследует симптомы других типов заболеваний, кроме аллергических, пульмонологических и коронавирусной инфекции.",
+      "evidence": "Работа не исследует симптомы других типов заболеваний, кроме аллергических, пульмонологических и коронавирусной инфекции.",
+      "section": "Общее описание системы",
+      "type": "primary",
+      "marker": "ограничен тремя видами заболеваний",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 26.93,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0561,
+    "context_similarity": 1.0,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

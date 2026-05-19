@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28924v1.pdf",
+    "title": "CrossTrace: A Cross-Domain Dataset of Grounded Scientific Reasoning Traces for Hypothesis Generation",
+    "authors": [
+      "Andrew Bouras; OMS-II Research Fellow"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a bottleneck in scientific research stemming from the inability of researchers to synthesize vast amounts of literature to identify cross-domain insights. This is exacerbated by the sheer volume of scientific publications, making it difficult for individual researchers to identify novel research directions.",
+      "evidence": "The pace of scientific publishing has made it increasingly difficult for researchers to identify novel research directions by reading the literature alone. Over 2 million biomedical articles are indexed annually in PubMed, and the rate of AI/ML preprints on arXiv has grown exponentially.",
+      "section": "Recent work",
+      "type": "primary",
+      "marker": "bottleneck",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 34.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0735,
+    "context_similarity": 0.8005,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

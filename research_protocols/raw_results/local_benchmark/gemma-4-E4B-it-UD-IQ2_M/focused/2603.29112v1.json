@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29112v1.pdf",
+    "title": "GISTBench: Evaluating LLM User Understanding via Evidence-Based Interest Verification",
+    "authors": [
+      "Iordanis Fostiropoulos; Muhammad Rafay Azhar; Abdalaziz Sawwan; Boyu Fang; Yuchen Liu; Jiayi Liu; Hanchao Yu; Qi Guo; Jianyu Wang; Fei Liu; Xiangjun Fan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of reliable evaluation metrics to determine if Large Language Models (LLMs) can accurately and factually extract user interests from complex behavioral interaction histories, moving beyond simple prediction accuracy.",
+      "evidence": "Existing approaches either optimize the profile for downstream recommendation accuracy or treat it as a static display artifact, without verifying whether the generated text is factually grounded in the user’s behavioral history.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 57.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2582,
+    "context_similarity": 0.7205,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

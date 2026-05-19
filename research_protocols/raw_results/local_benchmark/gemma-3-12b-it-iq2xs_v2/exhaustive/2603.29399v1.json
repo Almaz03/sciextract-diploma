@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29399v1.pdf",
+    "title": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+    "authors": [
+      "Christopher Zanoli; Andrea Giovannini; Tengjun Jin; Ana Klimovic; Yotam Perlitz"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Develop automated ELT pipelines for data integration.",
+      "evidence": "Constructing Extract-Load-Transform (ELT) pipelines—the backbone of modern data integration—remains one of the most laborintensive tasks in data engineering.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Evaluate the performance of AI agents in constructing ELT pipelines.",
+      "evidence": "On ELT-Bench, the first and only benchmark for evaluating AI agents on end-to-end ELT pipeline construction, agents achieved low success rates that suggested they are far from practical utility.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Identify factors that led to an underestimation of agent capabilities.",
+      "evidence": "We revisit these results and identify two factors that led to a substantial underestimation of agent capabilities.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 43.93,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0365,
+    "context_similarity": 0.8848,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

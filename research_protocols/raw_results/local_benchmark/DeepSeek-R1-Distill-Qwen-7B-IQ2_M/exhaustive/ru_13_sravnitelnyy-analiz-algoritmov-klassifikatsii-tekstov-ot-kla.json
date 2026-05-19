@@ -1,0 +1,46 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The evolution and comparison of classification methods from traditional algorithms to modern deep learning models.",
+      "evidence": "The publication presents a comprehensive review of the evolution of methods for text classification, highlighting the transition from classical algorithms like Naive Bayes, SVM, and Random Forest to modern deep learning models such as BERT.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The impact of class imbalance on the performance of classification models.",
+      "evidence": "The publication discusses the challenges posed by class imbalance in text classification datasets, noting that models may perform better on balanced datasets but struggle with imbalanced ones.",
+      "section": "Background",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenges in representing text data for various algorithms.",
+      "evidence": "The publication explains how text data is transformed into numerical features using methods like the Bag-of-Words model and TF-IDF, which can lead to high-dimensional sparse vectors.",
+      "section": "Methodology",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 56.1,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2459,
+    "context_similarity": 0.6119,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

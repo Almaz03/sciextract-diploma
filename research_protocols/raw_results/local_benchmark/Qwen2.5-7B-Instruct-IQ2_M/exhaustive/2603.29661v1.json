@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29661v1.pdf",
+    "title": "Agenda-based Narrative Extraction: Steering Pathfinding Algorithms with Large Language Models",
+    "authors": [
+      "Brian Felipe Keith-Norambuena; Carolina Inés Rojas-Córdova; Claudio Juvenal Meneses-Villegas; Elizabeth Johanna Lam-Esquenazi; Angélica María Flores-Bustos; Ignacio Alejandro Molina-Villablanca; Joshua Emanuel Leyton-Vallejos"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Narrative Maps supports rich interaction but generates multiple storylines at the expense of individual path coherence.",
+      "evidence": "Narrative Maps supports rich interaction and generates multiple storylines as a byproduct of its coverage constraints, though this comes at the cost of individual path coherence.",
+      "section": "Existing narrative extraction methods",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Narrative Trails achieves high coherence but lacks mechanisms for user guidance or multiple perspectives.",
+      "evidence": "Narrative Trails achieves high coherence through maximum capacity path optimization but provides no mechanism for user guidance or multiple perspectives.",
+      "section": "Existing narrative extraction methods",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need for a method that bridges the gap between interactivity and coherence in narrative extraction.",
+      "evidence": "We introduce agenda-based narrative extraction, a method that bridges this gap by integrating large language models into the Narrative Trails pathfinding process to steer storyline construction toward user-specified perspectives.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need for a method that can generate different storylines through the same corpus based on varying user agendas.",
+      "evidence": "Running the algorithm with different agendas yields different storylines through the same corpus.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need to evaluate the approach on a news article corpus to measure coherence and agenda alignment.",
+      "evidence": "We evaluated our approach on a news article corpus using LLM judges with Claude Opus 4.5 and GPT 5.1, measuring both coherence and agenda alignment across 64 endpoint pairs and 6 agendas.",
+      "section": "Evaluation",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to ensure that steering does not fabricate unsupported narratives.",
+      "evidence": "Counter-agendas that contradict the source material score uniformly low (2.2-2.5) across all methods, confirming that steering cannot fabricate unsupported narratives.",
+      "section": "Evaluation",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 46.95,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0329,
+    "context_similarity": 0.8322,
+    "avg_confidence": 0.6833,
+    "problem_count": 6
+  }
+}

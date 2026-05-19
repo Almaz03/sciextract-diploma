@@ -1,0 +1,96 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27949v1.pdf",
+    "title": "EnsemJudge: Enhancing Reliability in Chinese LLM-Generated Text Detection through Diverse Model Ensembles",
+    "authors": [
+      "Zhuoshang Wang; Yubing Ren; Guoyu Zhao; Xiaowei Zhu; Hao Li; Yanan Cao"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The problem of detecting LLM-generated text, especially in real-world scenarios involving out-of-domain inputs or adversarial samples, is addressed.",
+      "evidence": "Furthermore, real-world scenarios often involve out-of-domain inputs or adversarial samples, which can affect the performance of detection methods to varying degrees.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The problem of robust LLM-generated text detection, particularly for languages other than English, is addressed.",
+      "evidence": "Furthermore, most existing research has focused on English texts, with limited work addressing Chinese text detection.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The problem of developing an effective ensemble-based framework for LLM-generated text detection is addressed.",
+      "evidence": "In this paper, we propose an ensemble-based framework for LLM-generated text detection, aiming to optimize overall detection performance across diverse scenarios.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The problem of integrating multiple detection models to achieve robust performance is addressed.",
+      "evidence": "We propose an ensemble-based detection framework, EnsemJudge, which effectively integrates the strengths of multiple models by applying tailored strategies and ensemble voting rules to different types of text.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The problem of addressing the limitations of existing detection methods, such as rule-based and training-based approaches, is addressed.",
+      "evidence": "Nevertheless, these methods often suffer from notable limitations: rule-based approaches are labor-intensive and rely heavily on handcrafted rules; training-based methods tend to struggle with generalization to out-of-domain data; and training-free methods are sensitive to factors such as text length, making them less reliable for real-world deployment.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.9
+    },
+    {
+      "problem": "The problem of ensuring robust performance across diverse scenarios, including normal and adversarial texts, is addressed.",
+      "evidence": "Evaluation results show that our system achieves the highest macro F1 score compared to baseline models on the test set, which includes normal and adversarial texts.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The problem of optimizing detection performance for different types of text inputs is addressed.",
+      "evidence": "EnsemJudge effectively leverages the strengths of different models on different text types, ensuring robust and reliable performance across many real-world conditions.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The problem of addressing the limitations of existing datasets, such as the lack of adversarial samples, is addressed.",
+      "evidence": "The test set differs significantly from the training set in terms of data distribution, and its construction methodology is entirely unknown to participants before the release of evaluation results.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 8,
+      "confidence": 0.9
+    },
+    {
+      "problem": "The problem of ensuring robust detection performance in the presence of unknown adversarial samples is addressed.",
+      "evidence": "System optimization relies solely on anticipating potential adversarial strategies.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 9,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 72.28,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0567,
+    "context_similarity": 0.6952,
+    "avg_confidence": 0.8556,
+    "problem_count": 9
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29247v1.pdf",
+    "title": "MemRerank: Preference Memory for Personalized Product Reranking",
+    "authors": [
+      "Zhiyuan Peng; Xuyang Wu; Huaixiao Tou; Yi Fang; Yi Gong"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The challenge of effectively utilizing long purchase histories and multi-turn interactions for personalization in shopping agents, where naively appending raw history to prompts can be ineffective due to noise, length, and relevance mismatch.",
+      "evidence": "We propose MEMRERANK, a preference memory framework that distills user purchase history into concise, query-independent signals for personalized product reranking.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need for a structured repository of memory that captures short-term context, episodic experiences, and semantic knowledge for agentic recommender systems.",
+      "evidence": "Recent perspective papers on multi-agent recommender systems argue that the next generation of RS will be agentic: driven by a language core, a suite of tools, and a hierarchical memory that captures short-term context, episodic experiences, and semantic knowledge (Maragheh and Deldjoo, 2025; Huang et al., 2025a).",
+      "section": "Background",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The challenge of balancing autonomy with controllability, incorporating external knowledge, and evaluating dynamic multimodal settings in agentic recommender systems.",
+      "evidence": "Broader surveys on agentic recommender systems emphasise that balancing autonomy with controllability, incorporating external knowledge, and evaluating dynamic multimodal settings remain open challenges(Huang et al., 2025a).",
+      "section": "Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenge of compressing long and noisy historical behavior into a concise, query-independent preference memory.",
+      "evidence": "Compared with directly appending raw purchase history into the reranking prompt, our framework explicitly compresses long and noisy historical behavior into a concise, query-independent preference memory.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 67.3,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0299,
+    "context_similarity": 0.848,
+    "avg_confidence": 0.725,
+    "problem_count": 4
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Существенная недооценка реальных возможностей ИИ-агентов из-за проблем качества бенчмарка ELT-Bench",
+      "evidence": "We revisit these results and identify two factors that led to a substantial underestimation of agent capabilities. First, re-evaluating ELT-Bench with the same agent framework but upgrading only the underlying large language model reveals that the extraction and loading stage is largely solved, while transformation performance improves dramatically. Second, we develop an Auditor-Corrector methodology... to systematically audit benchmark quality.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Использование устаревшей модели LLM в оригинальной оценке ELT-Bench привело к преждевременным выводам о непригодности агентов для практического применения",
+      "evidence": "Yet, the initial baseline results were stark: SWE-Agent with Claude Sonnet 3.5 achieved only a 37% success rate on data extraction and loading and a mere 1% on data transformation. These figures suggested that current AI agents are far from practical utility in real-world data engineering tasks.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Повсеместное распространение ошибок аннотации в бенчмарках для задач инженерии данных как системная проблема, искажающая оценку прогресса в области ИИ",
+      "evidence": "More broadly, our findings echo recent observations of pervasive annotation errors in text-to-SQL benchmarks, suggesting that benchmark quality issues are a systemic problem across data engineering evaluation. Systematic quality auditing should become standard practice, especially for benchmarks that evaluate complex, multi-step agentic tasks.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие масштабируемой и валидированной методологии аудита качества сложных исполняемых бенчмарков для агентных задач",
+      "evidence": "To establish a reliable measure of AI capabilities in data engineering, we introduce a two-stage Auditor-Corrector framework—a general, human-validated methodology for auditing complex data engineering benchmarks at scale.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Чрезмерно жёсткие скрипты оценки в ELT-Bench ошибочно классифицируют семантически корректные выходные данные агентов как ошибки (ложноотрицательные срабатывания)",
+      "evidence": "Evaluation False Positives (23.6%). These occur when an agent's output is semantically correct but is flagged as a failure due to rigid evaluation scripts. A representative case is the GNP_GROWTH_RATE column in the world database... The two representations are mathematically equivalent—every value differs by exactly a factor of 100—yet the evaluation script performs an exact string comparison, yielding a 0% match rate across all 178 non-null countries.",
+      "section": "Audit Findings / Section 4.2",
+      "type": "secondary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Наличие некорректных значений эталонных ответов (ground truth) в ELT-Bench, которые невозможно вывести ни из одной разумной интерпретации спецификации задачи",
+      "evidence": "Ground Truth Calculation Errors (4.5%). These are non-mitigable errors where the ground-truth data contains values that cannot be derived from any reasonable query over the available schema. For example, in the codebase_community database, a column defined as 'set to 1 if the post was posted by the most influential user' has ground truth values that match only when 'most influential' is operationalized as users with the specific reputation score of 995—ranking 306th out of all users—while users with reputations exceeding 87,000 are labeled as non-influential.",
+      "section": "Audit Findings / Section 4.2",
+      "type": "secondary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Неоднозначность спецификаций задач в ELT-Bench, не позволяющая агентам однозначно определить правильную семантику вычислений",
+      "evidence": "Ambiguous Data Model Description. Schema documentation provides unclear, misleading, or insufficient column descriptions that prevent accurate interpretation of intended semantics. For example, a column described as 'total amount' might ambiguously refer to pre-tax totals, post-tax totals, or totals including shipping—with ground truth assuming one interpretation without specification.",
+      "section": "Error Taxonomy / Section 4.1.2",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Значительный разрыв между успешностью на стадии извлечения/загрузки данных и на стадии трансформации указывает на нерешённую проблему автоматической генерации сложной SQL-логики агентами",
+      "evidence": "Despite this substantial improvement, a 22.66% transformation success rate appears surprisingly low given that modern approaches to related tasks such as text-to-SQL generation now exceed 81% execution accuracy. This gap led us to question whether we had reached the ceiling of the agent's capabilities, or the ceiling of the benchmark's validity.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Концентрация ошибок агентов в конкретных паттернах конструирования SQL (ошибки JOIN, агрегации при наличии связей, обработка NULL, строковая точность данных)",
+      "evidence": "Our taxonomy reveals that agent failures are heavily concentrated in two categories: Flawed SQL Logic (33.5% of all errors) and JOIN Type Errors (23.8%), which together account for 57.3% of all agent-attributable failures. Importantly, these are not failures of task comprehension—agents generally understand what to compute—but rather failures of SQL construction.",
+      "section": "Discussion / Section 7.3",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Высокая трудоёмкость и экспертоёмкость построения ELT-пайплайнов препятствует их автоматизации с помощью ИИ-агентов при отсутствии надёжных метрик прогресса",
+      "evidence": "However, constructing these pipelines remains a highly manual, labor-intensive process requiring expertise across diverse data sources, cloud warehouses like Snowflake, and transformation frameworks like dbt. The prospect of automating this workflow with AI agents is a major goal for data engineering.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие в существующих бенчмарках (BIRD, Spider 2.0, TPC-DI) покрытия полного цикла ELT-пайплайна — этапов извлечения, загрузки и конфигурации инструментов",
+      "evidence": "Widely adopted benchmarks such as BIRD and Spider 2.0 have been central to measuring progress in SQL generation, but they evaluate only the transformation stage in isolation, assuming data is already available in queryable form. The extraction, loading, and tool configuration stages that precede transformation in real ELT workflows fall outside their scope.",
+      "section": "Related Work / Section 6",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Проблема надёжного установления эталонных ответов для задач с принципиально неоднозначной интерпретацией при формировании и верификации бенчмарков",
+      "evidence": "Pairwise inter-annotator agreement ranges from 46.7% to 70.0%, with an average of 57.8%. This level of disagreement among domain experts with full access to the source data indicates that no unambiguous correction exists for these columns... Replacing the original erroneous values with the auditor's proposals would therefore not constitute a correction but merely a substitution of one unreliable value for another.",
+      "section": "Methodology / Section 3.2.2",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Высокая вычислительная стоимость оценки агентных систем на ELT-задачах ограничивает возможности исчерпывающего многоагентного аудита бенчмарков",
+      "evidence": "We focus on a single model upgrade rather than evaluating multiple model–agent combinations due to the substantial computational cost of each full evaluation run: a single SWE-Agent run across all 100 tasks requires 2 days, 7 hours and 16 minutes of wall-clock time and costs $343 in API fees... The cumulative cost of the two runs reported in this paper alone exceeds 3 days and $635.",
+      "section": "Revisiting ELT-Bench / Section 2.1",
+      "type": "secondary",
+      "confidence": 0.91
+    }
+  ],
+  "paper": "2603.29399v1",
+  "title": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 538.56,
+  "timestamp": "2026-04-12T01:30:19",
+  "authors": "Christopher Zanoli, Andrea Giovannini, Tengjun Jin, Ana Klimovic, Yotam Perlitz"
+}

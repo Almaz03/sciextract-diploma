@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29892v1.pdf",
+    "title": "FLEURS-Kobani: Extending the FLEURS Dataset for Northern Kurdish",
+    "authors": [
+      "Daban Q. Jaff; Mohammad Mohammadamini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of sufficient data for Northern Kurdish to benchmark speech technologies (ASR, S2TT, S2ST) in existing multi-language systems.",
+      "evidence": "FLEURS offers n-way parallel speech for 100+ languages, but Northern Kurdish is not one of them, which limits benchmarking for automatic speech recognition and speech translation tasks in this language.",
+      "section": "Implicitly, throughout the text",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The general lack of high-quality, standardized evaluation benchmarks in low-resource multilingual NLP.",
+      "evidence": "A major obstacle in low-resource and multilingual NLP is not only training data scarcity, but also the lack of high-quality, standardized evaluation benchmarks that enable fair comparison across languages and research groups.",
+      "section": "Implicitly, throughout the text",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 66.6,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1782,
+    "context_similarity": 0.8712,
+    "avg_confidence": 0.65,
+    "problem_count": 2
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_02_metody-glubokogo-obucheniya-dlya-obrabotki-tekstov-na-estest.pdf",
+    "title": "Секция систем автоматического управления",
+    "authors": [
+      "Алексей-Наталия"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the challenge of enabling machines to solve complex, previously intractable tasks (such as Natural Language Processing or computer vision) by leveraging the generalized capabilities of Deep Learning architectures.",
+      "evidence": "These architectures allowed solving a wide spectrum of tasks, previously not effectively solvable, such as in computer vision, machine translation, speech recognition, and natural language processing.",
+      "section": "Раздел III. Алгоритмы обработки информации",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 86.11,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.4496,
+    "context_similarity": 0.6472,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

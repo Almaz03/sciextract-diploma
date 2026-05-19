@@ -1,0 +1,55 @@
+{
+  "paper_id": "2603.28351v1",
+  "language": "en",
+  "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+  "authors": "Urja Khurana, Michiel van der Meer, Enrico Liscio, Antske Fokkens, Pradeep K. Murukannaiah",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "существующие evaluation practices не отвечают, какие аспекты subjectivity должна захватывать метрика.",
+      "problem_type": "benchmark_gap",
+      "evidence": "It remains a question whether our evaluation practices align with these models' objectives. This position paper proposes seven evaluation desiderata for subjectivity-sensitive models... To this end, we address the following question: which aspects of subjectivity should evaluation metrics capture?",
+      "section": "Abstract / Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "LMs collapse к dominant viewpoint и подавляют minority voices из-за preference alignment.",
+      "problem_type": "method_limitation",
+      "evidence": "Yet, such models have been shown to collapse to a specific view (Hayati et al., 2024), typically as a consequence of how labels are presented (aggregated to a single majority label) or due to prevalent preference-tuning paradigms (such as RLHF (Ouyang et al., 2022) and DPO (Rafailov et al., 2023)) that optimize for the majority vote or general preference (Casper et al., 2023). Obfuscating minority or diverging viewpoints is problematic when deploying models in real-world settings, running the risk of further disenfranchising marginalized communities.",
+      "section": "Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "ambiguity и polyphony смешиваются, хотя это разные типы subjective input.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "These two have been studied in isolation. As illustrated in Section 3, the two types of subjectivity can co-occur and understanding how a model handles this interplay can help in gaining broader insights into the model's sensitivity to subjective input... We characterize model behavior when dealing with different sources of subjectivity on two dimensions: ambiguity and polyphony... an aspect that has not yet been addressed in previous research.",
+      "section": "Section 3 / Section 7",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

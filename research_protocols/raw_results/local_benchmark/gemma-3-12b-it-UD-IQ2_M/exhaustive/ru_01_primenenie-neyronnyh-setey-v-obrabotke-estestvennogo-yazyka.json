@@ -1,0 +1,70 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka.pdf",
+    "title": "ЖУРНАЛ ПРИКЛАДНЫХ ИССЛЕДОВАНИЙ",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper explores the development and application of neural networks in natural language processing (NLP), identifying automation of tasks related to textual information as a key opportunity.",
+      "evidence": "“Одним из наиболее перспективных и развивающихся подходов к обработке естественного языка являются нейронные сети.”",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper addresses the challenge of improving automated translation, acknowledging its limitations, particularly with specialized text, slang, and idioms.",
+      "evidence": "“Однако автоматический перевод также имеет свои ограничения, особенно при переводе текста с высокой степенью специализации или с использованием сленга и идиом.”",
+      "section": "1. Автоматический перевод",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The paper investigates the challenges and advancements in speech recognition, including variations in pronunciation and noise interference.",
+      "evidence": "“Одной из основных проблем является различие в произношении слов в зависимости от акцента и диалекта говорящего.”",
+      "section": "2. Распознавание речи",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper examines the limitations of sentiment analysis, particularly regarding slang, irony, and contextual nuances.",
+      "evidence": "“Во-первых, он может быть затруднен при анализе сленговых выражений, иронических высказываний, сарказма и т.д.”",
+      "section": "3. Анализ тональности",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The paper addresses the challenges of generating coherent and accurate text, including issues of lack of logical structure and potential errors.",
+      "evidence": "“Другим методом генерации текста является модель автокодировщика (Autoencoder). Эта модель используется для генерации текстовых данных, которые похожи на имеющиеся в обучающей выборке.”",
+      "section": "4. Генерация текста",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The paper explores the development of question-answering systems (QA) and their limitations, including the need for accurate matching and semantic understanding.",
+      "evidence": "“Этот подход используется для ответов на вопросы, связанные с знаниями.”",
+      "section": "5. Вопросно-ответные системы",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 104.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0552,
+    "context_similarity": 0.509,
+    "avg_confidence": 0.75,
+    "problem_count": 6
+  }
+}

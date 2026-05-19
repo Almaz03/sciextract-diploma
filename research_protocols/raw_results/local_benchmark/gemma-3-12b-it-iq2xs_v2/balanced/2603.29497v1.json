@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29497v1.pdf",
+    "title": "Distilling Human-Aligned Privacy Sensitivity Assessment from Large Language Models",
+    "authors": [
+      "Gabriel Loiseau; Damien Sileo; Damien Riquet; Maxime Meyer; Marc Tommasi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is to develop efficient privacy evaluation methods for textual data, addressing the computational cost and impracticality of using large language models (LLMs) for privacy assessment.",
+      "evidence": "We address this gap by distilling the privacy assessment capabilities of Mistral Large 3 (675B) into lightweight encoder models with as few as 150M parameters.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.9
+    },
+    {
+      "problem": "To validate the distilled models and demonstrate their practical utility as an evaluation metric for de-identification systems.",
+      "evidence": "We validate our approach on human-annotated test data and demonstrate its practical utility as an evaluation metric for de-identification systems.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To determine whether privacy reasoning capabilities of LLMs can be transferred to smaller models without sacrificing alignment with human judgments.",
+      "evidence": "Our central research question is whether the privacy reasoning capabilities of LLMs can be transferred to smaller models without sacrificing alignment with human judgments.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 45.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0323,
+    "context_similarity": 0.8017,
+    "avg_confidence": 0.7833,
+    "problem_count": 3
+  }
+}

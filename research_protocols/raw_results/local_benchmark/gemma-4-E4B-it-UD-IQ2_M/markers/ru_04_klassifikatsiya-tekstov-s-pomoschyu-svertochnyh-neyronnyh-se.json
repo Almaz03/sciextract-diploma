@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se.pdf",
+    "title": "№6(9) 2017",
+    "authors": [
+      "пользователь Microsoft Office"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The current implementation uses a simple CNN architecture, and the classifier's characteristics can be significantly improved by optimizing model parameters, using character-level preprocessing, and increasing the size of the initial text corpus.",
+      "evidence": "Важно отметить, что в данной работе реализована простая архитектура сверточной нейронной сети. Улучшение параметров модели, посимвольная предподготовка данных [8], а также увеличение размера исходного корпуса текстов позволит значительно повысить характеристики классификатора.",
+      "section": "Methodology/Discussion",
+      "type": "primary",
+      "marker": "limitation",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 79.59,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3197,
+    "context_similarity": 0.4535,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

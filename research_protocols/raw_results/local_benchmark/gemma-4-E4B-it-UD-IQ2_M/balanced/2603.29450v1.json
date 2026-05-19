@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29450v1.pdf",
+    "title": "Few-shot Writer Adaptation via Multimodal In-Context Learning",
+    "authors": [
+      "Tom Simon; Stephane Nicolas; Pierrick Tranouez; Clement Chatelain; Thierry Paquet"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How to enable writer adaptation for Handwritten Text Recognition (HTR) models to handle rare or highly distinctive handwriting styles that are underrepresented in the training data.",
+      "evidence": "modern HTR models often struggle with rare or highly distinctive handwriting styles that are underrepresented in the training data.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How to achieve writer adaptation using only a few examples from the target writer without requiring gradient-based parameter updates, thereby eliminating computational overhead.",
+      "evidence": "Our approach achieves inference-time writer adaptation using only a few in-context examples from the target writer, eliminates the need for parameter updates.",
+      "section": "Paragraph 6",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How to design a compact, lightweight architecture that can still perform effective few-shot in-context adaptation.",
+      "evidence": "While previous models leveraging multimodal incontext learning techniques were based on architectures with more than 100 million parameters [34,44], we design a compact 8 million parameters CNN-Transformer model that enables few-shot in-context adaptation.",
+      "section": "Paragraph 7",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 117.43,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2157,
+    "context_similarity": 0.8122,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

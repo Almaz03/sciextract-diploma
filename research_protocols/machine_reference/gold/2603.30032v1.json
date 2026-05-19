@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Неэффективность глобального замедления речи как стратегии улучшения разборчивости для слушателей с трудностями восприятия",
+      "evidence": "Human talkers often address listeners with language-comprehension challenges, such as hard-of-hearing or non-native adults, by globally slowing down their speech. However, it remains unclear whether this strategy actually makes speech more intelligible.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие «алгоритмической теории» использования информации о темпе речи для повышения разборчивости в произвольных предложениях",
+      "evidence": "In short, we are lacking an 'algorithmic theory' of how rate information is used to make speech clearer.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Неясность точных временны́х механизмов восприятия темпа речи в контексте предложений произвольной длины",
+      "evidence": "Third, the exact temporal mechanisms by which the speech perception system may take in rate information remains mostly unknown when extended to sentences of arbitrary length. Depending on the type of laboratory task and/or stimuli, the observed influence of speech rate on subsequent phoneme distinction has either been shown to accumulate over several sentences, or to be limited to a temporal window of one or two adjacent phonemes.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Трудность установления причинно-следственного влияния эффектов темпа речи на понимание экологической речи (с разнообразным лексическим содержанием и в различных условиях прослушивания)",
+      "evidence": "Yet, despite a wealth of laboratory studies, the causal influence of speech rate effects in the comprehension of ecological speech (i.e., speech with diverse lexical content and in varied listening conditions) has been difficult to establish, and may be less significant than estimated in the lab.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Противоречие между лабораторными данными об эффектах темпа речи и прагматикой реального поведения говорящих при адаптации речи к слушателям",
+      "evidence": "Second, speech-rate effects observed in the laboratory strikingly contradict the pragmatics of how fluent speakers manipulate speed to optimize speech comprehension. For instance, when speakers attempt to direct 'clear speech' to hard-of-hearing or non-native listeners, they overwhelmingly do this by slowing down their production regardless of phonemic content – a strategy that context research predicts to be maladaptive, as it would systematically bias perception towards shorter over longer sounds.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Методологическая неприменимость гипотезоориентированных экспериментов для одновременной оценки относительного веса нескольких временны́х областей влияния на восприятие речи",
+      "evidence": "While hypothesis-driven experiments can establish the causal influence of specific cues on word contrasts by systematically varying their magnitude, simultaneously assessing the relative weight of several temporal regions of interest becomes quickly impractical. To document such temporal dynamics, several studies have relied on eye-tracking in visual search tasks... However, this type of information does not directly translate to a causal mechanism that can be implemented and tested on listeners, especially across multiple languages or language proficiencies.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Недостаточная изученность универсальности эффектов контекстного темпа речи у носителей разных языков (L2-слушателей с разными L1)",
+      "evidence": "The scissor-shaped kernels were strikingly preserved across both L1-English and L2-English listeners with French, Mandarin and Japanese as their L1s (Study 1c), even though these 4 languages widely differ in how they use duration... It is therefore striking that, despite this linguistic variability, all three English-L2 populations relied on contextual speech-rate in the same manner as English-L1 listeners.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Неизученность условий, при которых носители языка (L1) начинают использовать темп речи как стратегию восприятия (в отличие от L2-слушателей)",
+      "evidence": "English-L1 results were in stark contrast with English-L2, because these participants remained remarkably insensitive to the kernel manipulations for all three words... This suggested that, while L1-speakers do not typically rely on speech-rate to facilitate word perception, they may start using duration cues as a fall-back strategy in situations where timbral information is ambiguous or masked.",
+      "section": "Results / Study 2b",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Расхождение между субъективной оценкой разборчивости речи слушателями и объективными показателями разборчивости (Word Error Rate)",
+      "evidence": "Strikingly, our results showed that listeners failed to correctly identify our proposed model as optimal for comprehension, and rated models that stretched lax targets as significantly more intelligible than baseline... although these strategies actually increased WER... In short, participants declarative knowledge on what constitutes clear speech contradicted what actually helped them comprehend speech.",
+      "section": "Results / Study 3b",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Несоответствие механизмов обработки длительности звука у людей и современных систем автоматического распознавания речи (ASR)",
+      "evidence": "Strikingly though, we did not see the same improvements in WER with our proposed scissor model that we did for L2 listeners: for machine ASR, 'stretch-everywhere' improved WER the most... In sum, state-of-art machine ASR does not rely on the same duration mechanisms as humans when facing ambiguous pairs of words.",
+      "section": "Results / Study 3c",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Недостаточная доступность (accessibility) машинно-генерируемой речи для слушателей с трудностями восприятия — неносителей языка, пожилых, слабослышащих",
+      "evidence": "More generally, this paper provides a data-driven methodology to improve the accessibility of machine-generated speech which can be extended to other aspects of speech comprehension and a wide variety of listeners and environments.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие надёжного способа переноса данных о восприятии темпа речи из лабораторных условий в реальный синтез произвольной речи",
+      "evidence": "A key breakthrough would be to determine what parametric temporal contours of rate information may be causal for speech perception, in a way that can then be algorithmically 'synthesized' to generate novel speech.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Некорректность использования ASR в качестве автоматического прокси для оценки разборчивости синтезированной речи",
+      "evidence": "In any case, the fact that Whisper ASR does not scale intelligibility/word-error-rate in the same manner as human listeners when speech rate is varied should prompt caution when using ASR as a proxy to automatically evaluate the intelligibility of speech synthesis algorithms, which is a common practice in the speech technology community.",
+      "section": "Discussion",
+      "type": "secondary",
+      "confidence": 0.92
+    }
+  ],
+  "paper": "2603.30032v1",
+  "title": "Covertly improving intelligibility with data-driven adaptations of speech timing",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 1028.16,
+  "timestamp": "2026-04-12T01:38:50",
+  "authors": "Paige Tuttösí, Angelica Lim, H. Henny Yeung, Yue Wang, Jean-Julien Aucouturier"
+}

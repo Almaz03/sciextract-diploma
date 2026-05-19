@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29025v1.pdf",
+    "title": "The Model Says Walk: How Surface Heuristics Override Implicit Constraints in LLM Reasoning",
+    "authors": [
+      "Yubo Li; Lu Zhang; Tianchong Jiang; Ramayya Krishnan; Rema Padman"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint.",
+      "evidence": "When salient surface cues conflict with unstated feasibility constraints, LLMs systematically follow the heuristic.",
+      "section": "2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "No prior study has provided a systematic analysis that (i) identifies which surface features trigger the heuristic, (ii) measures how robustly it persists under controlled perturbation, or (iii) characterises the reasoning traces that distinguish correct from incorrect responses.",
+      "evidence": "no prior study has provided a systematic analysis that (i) identifies which surface features trigger the heuristic, (ii) measures how robustly it persists under controlled perturbation, or (iii) characterises the reasoning traces that distinguish correct from incorrect responses.",
+      "section": "2",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The problem is diagnostic because it is simple: no specialised knowledge, no multi-step arithmetic, no ambiguous premises—just a conflict between a surface heuristic (short distance ⇒walk) and an implicit constraint (the car must be co-located with the wash).",
+      "evidence": "The problem is diagnostic because it is simple: no specialised knowledge, no multi-step arithmetic, no ambiguous premises—just a conflict between a surface heuristic (short distance ⇒walk) and an implicit constraint (the car must be co-located with the wash).",
+      "section": "2",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A recent viral test crystallized this gap with striking clarity.",
+      "evidence": "A recent viral test crystallized this gap with striking clarity.",
+      "section": "2",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Unlike factual hallucinations, reasoning errors—cases where the model draws an incorrect conclusion from correctly perceived premises—are harder to detect because the output sounds plausible and internally consistent.",
+      "evidence": "Unlike factual hallucinations, reasoning errors—cases where the model draws an incorrect conclusion from correctly perceived premises—are harder to detect because the output sounds plausible and internally consistent.",
+      "section": "1",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "A growing body of work documents shortcut learning—models exploiting surface-level statistical regularities rather than performing the intended computation.",
+      "evidence": "A growing body of work documents shortcut learning—models exploiting surface-level statistical regularities rather than performing the intended computation.",
+      "section": "1",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 82.84,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0086,
+    "context_similarity": 1.0,
+    "avg_confidence": 0.6583,
+    "problem_count": 6
+  }
+}

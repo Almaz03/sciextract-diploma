@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29661v1.pdf",
+    "title": "Agenda-based Narrative Extraction: Steering Pathfinding Algorithms with Large Language Models",
+    "authors": [
+      "Brian Felipe Keith-Norambuena; Carolina Inés Rojas-Córdova; Claudio Juvenal Meneses-Villegas; Elizabeth Johanna Lam-Esquenazi; Angélica María Flores-Bustos; Ignacio Alejandro Molina-Villablanca; Joshua Emanuel Leyton-Vallejos"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Our work falls within the event-based narrative extraction paradigm, where we operationalize events at the document level and aim to bridge the gap between the benefits of interactivity and coherence in narrative extraction methods by introducing agenda-based narrative extraction that integrates large language models into the Narrative Trails pathfinding process.",
+      "evidence": "Our work falls within the event-based narrative extraction paradigm [4], where we operationalize events at the document level...",
+      "section": "event-based narrative extraction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 29.31,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3157,
+    "context_similarity": 0.8846,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

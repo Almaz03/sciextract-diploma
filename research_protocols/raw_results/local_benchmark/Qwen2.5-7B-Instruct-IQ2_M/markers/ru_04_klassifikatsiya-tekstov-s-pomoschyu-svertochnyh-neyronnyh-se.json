@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se.pdf",
+    "title": "№6(9) 2017",
+    "authors": [
+      "пользователь Microsoft Office"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "研究数据集中的类分布不均衡，导致模型在某些类别的性能不佳。",
+      "evidence": "распределение классов сообщений в базе данных может быть не均匀分布，即数据集中的类分布不均衡，导致模型在某些类别的性能不佳。",
+      "section": "数据收集和准备",
+      "type": "primary",
+      "marker": "不均匀分布",
+      "id": 1,
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 16.31,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2092,
+    "context_similarity": 0.6635,
+    "avg_confidence": 0.6,
+    "problem_count": 1
+  }
+}

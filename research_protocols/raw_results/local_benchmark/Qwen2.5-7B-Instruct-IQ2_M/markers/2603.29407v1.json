@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29407v1.pdf",
+    "title": "Hybrid Quantum-Classical Spatiotemporal Forecasting for 3D Cloud Fields",
+    "authors": [
+      "Fu Wang; Qifeng Lu; Xinyu Long; Meng Zhang; Xiaofei Yang; Weijia Cao; Xiaowen Chu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "evidence": "existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 19.4,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0245,
+    "context_similarity": 0.9989,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

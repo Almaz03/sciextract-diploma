@@ -1,0 +1,54 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The challenge of efficiently analyzing and processing large volumes of textual information.",
+      "evidence": "Автоматизированная суммаризация – важный инструмент в различных областях, требующих эффективного анализа и обработки больших объемов текстовой информации.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How to create summaries that accurately reflect the meaning of the original text.",
+      "evidence": "Резюме, создаваемые моделями автоматизированной суммаризации, нацелены на уменьшение времени, затрачиваемого на просмотр литературных источников, и предоставление ученым возможности быстро оценить соответствие определенной публикации исследовательским задачам.",
+      "section": "Second Paragraph",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenge of creating summaries that are coherent and meaningful, while avoiding distortions of the original text.",
+      "evidence": "Способность модели к созданию нового текста может приводить к искажению исходного содержания, что требует внимательного подхода к выбору модели суммаризации в зависимости от специфики задачи и сложности текста.",
+      "section": "Second Paragraph",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need for new technological approaches and digital tools to handle large amounts of unstructured information.",
+      "evidence": "Ключевые слова: ... Информационный шум затрудняет обработку получаемых данных и выявление значимых исследований и создают проблему информационной перегрузки.",
+      "section": "Second Paragraph",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 60.17,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0584,
+    "context_similarity": 0.2435,
+    "avg_confidence": 0.7125,
+    "problem_count": 4
+  }
+}

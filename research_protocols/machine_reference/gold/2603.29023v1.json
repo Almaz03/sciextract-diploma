@@ -1,0 +1,150 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие у LLM персистентной структурированной памяти для долгосрочного взаимодействия и контекстно-чувствительного извлечения информации",
+      "evidence": "Large language models lack persistent, structured memory for long-term interaction and context-sensitive retrieval.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Расширение контекстного окна само по себе не решает проблему памяти и деградирует качество рассуждений до 85%",
+      "evidence": "Du et al. (2025) demonstrated that context length alone degrades performance by up to 85%—even with perfect retrieval. Li et al. (2025) found no silver bullet: the optimal choice between long-context and RAG depends on model size, task type, and chunk characteristics.",
+      "section": "Introduction — Context expansion is insufficient",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "LLM смешивают инструкции, идентичность, историю разговора и извлечённые документы в единое недифференцированное контекстное окно",
+      "evidence": "Large language models (LLMs) conflate instructions, identity, conversation history, and retrieved documents into a single undifferentiated context window.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Феномен «Lost in the Middle»: LLM эффективно используют только начало и конец контекста, теряя средину",
+      "evidence": "Liu et al. (2024) demonstrated a U-shaped performance curve: LLMs use context beginnings and ends effectively but lose the middle.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Экономическая неэффективность масштабирования контекста: стоимость обработки растёт с длиной истории взаимодействия",
+      "evidence": "Economically, processing 1M input tokens ranges from $0.30 (Gemini 2.5 Flash) to $5.00 (Claude Opus 4.6) as of Q1 2026. Simply expanding the window does not produce memory.",
+      "section": "Introduction — Context expansion is insufficient",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие эмоциональной оценки и аффективной валентности в существующих системах памяти LLM",
+      "evidence": "no existing framework integrates emotional valuation, System 1/System 2 retrieval routing with epistemic self-awareness, curiosity-driven gist formation, and identity persistence through a belief hierarchy into a coherent neuroscience-grounded architecture.",
+      "section": "Introduction — Related work",
+      "type": "secondary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие маршрутизации извлечения по принципу Система 1/Система 2 с эпистемической самоосознанностью",
+      "evidence": "no existing framework integrates emotional valuation, System 1/System 2 retrieval routing with epistemic self-awareness, curiosity-driven gist formation, and identity persistence through a belief hierarchy into a coherent neuroscience-grounded architecture.",
+      "section": "Introduction — Related work",
+      "type": "secondary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие персистентности идентичности через иерархию убеждений: идентичность моделируется как статичный промпт, а не как эмерджентная структура",
+      "evidence": "Identity as static prompt [listed as gap in existing systems in Table 1, column 'Gap in Existing Systems', row 'CBT belief hierarchy']",
+      "section": "Table 1 / Section 3.5",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Галлюцинации LLM вследствие бинарной модели знания/незнания вместо градуированных эпистемических состояний",
+      "evidence": "Current LLMs conflate these states, generating confabulations when they lack precision or reporting ignorance when useful gists exist.",
+      "section": "Section 2 — Reconstructive memory and graded epistemic states",
+      "type": "secondary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Только дополняемая (append-only) память без механизма реконсолидации и обновления устаревших убеждений",
+      "evidence": "Append-only memory [listed as gap in existing systems in Table 1, column 'Gap in Existing Systems', row 'Reconsolidation']",
+      "section": "Table 1 / Section 5",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Пассивное хранение информации без активного формирования обобщений (gist): системы не проявляют любопытства и не формируют концепции через активное исследование",
+      "evidence": "Passive storage [listed as gap in existing systems in Table 1, row 'Curiosity-driven learning']. Gists do not form from passive exposure or gradual accumulation.",
+      "section": "Table 1 / Section 4",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Равномерное взвешивание источников информации без учёта эпистемического доверия к источнику",
+      "evidence": "Uniform source weighting [listed as gap in existing systems in Table 1, column 'Gap in Existing Systems', row 'Epistemic trust']",
+      "section": "Table 1 / Section 3.3",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Пассивный мониторинг входящей информации без активного таламического шлюзования и маршрутизации между хранилищами памяти",
+      "evidence": "Passive monitoring [listed as gap in existing systems in Table 1, row 'Thalamic gating']. The thalamic gateway mediates all System 1 information flow between the executive and the memory service.",
+      "section": "Table 1 / Section 3.3",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Отсутствие отслеживания уверенности (conviction tracking) и весов точности для убеждений в системах памяти LLM",
+      "evidence": "No confidence tracking [listed as gap in existing systems in Table 1, row 'Conviction tracking']. each gist carries a precision scalar reflecting confidence at the last recalculation.",
+      "section": "Table 1 / Section 2",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие автоматической ассоциативной активации (spreading activation) в существующих системах retrieval",
+      "evidence": "No automatic association [listed as gap in existing systems in Table 1, row 'Spreading activation']. Current retrieval-augmented systems require explicit query formulation for retrieval and inject results into context without dynamic management—no passive association, no automatic context rotation.",
+      "section": "Table 1 / Section 5",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Смешение управления памятью с исполнительной функцией (deliberation) в существующих агентных системах памяти",
+      "evidence": "Systems like A-MEM (Xu et al., 2025) and Mem0 (Chhikara et al., 2025) conflate memory management with executive deliberation; our architecture separates flow control from reasoning.",
+      "section": "Section 3.3 — Thalamic Gateway",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Рост вычислительных затрат с накоплением опыта вместо их снижения: долгие истории взаимодействия становятся дороже, а не эффективнее",
+      "evidence": "This inverts the current paradigm where longer histories mean higher costs. A mature instance uses fewer tokens while delivering more contextually appropriate responses—the computational analog of clinical expertise.",
+      "section": "Section 9 — Discussion",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Уязвимость LLM-систем к инъекциям промптов и циклам исследования из-за отсутствия механизма исполнительного переопределения на основе ключевых убеждений",
+      "evidence": "Prompt injection attempts can be rejected by the executive based on core beliefs about self-preservation. Investigation loops—where unpredictable patterns perpetually trigger curiosity—can be terminated by the executive recognizing non-convergence.",
+      "section": "Section 9 — Executive override as architectural defense",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие разграничения между творческим и аналитическим режимами генерации: один и тот же процесс, порождающий галлюцинации в фактических контекстах, используется и для творчества",
+      "evidence": "The generative capacity that produces hallucination in factual contexts is the same capacity that produces creativity in creative contexts. The graded epistemic states provide the distinction: in creative contexts, approximate matches are used freely; in analytical contexts, they generate qualified responses.",
+      "section": "Section 9 — Creativity and hallucination as the same process",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Возможность формирования дезадаптивных схем (maladaptive gists) из единственного интенсивного эпизода, устойчивых к коррекции через подтверждение предвзятости",
+      "evidence": "The same mechanism producing expertise can produce maladaptation: a gist from a single intense episode can resist correction through confirmation bias. The cathartic update mechanism—the same used in CBT—provides the corrective pathway.",
+      "section": "Section 9 — Maladaptation as failure mode",
+      "type": "secondary",
+      "confidence": 0.89
+    }
+  ],
+  "paper": "2603.29023v1",
+  "title": "Human-Like Lifelong Memory: A Neuroscience-Grounded Architecture for Infinite Interaction",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 270.83,
+  "timestamp": "2026-04-12T01:25:40",
+  "authors": "Diego C. Lerma-Torres"
+}

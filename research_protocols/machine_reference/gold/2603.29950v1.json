@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Обнаружение моментов совместной саморегуляции обучения (SSRL) в автономных коллаборативных средах остаётся центральной проблемой для искусственного интеллекта в образовании",
+      "evidence": "However, detecting when SSRL occurs remains a central challenge for AI in education (AIED), particularly in autonomous collaborative settings.",
+      "section": "Introduction & Related Work",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Физиологическая синхрония сложна для самостоятельной интерпретации без дополнительного контекста и требует интеграции с другими данными",
+      "evidence": "Physiological synchrony (i.e., longitudinal alignment in physiological signals) can indicate these states, but is hard to interpret on its own.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Семантические модели на основе эмбеддингов редко интегрировались с физиологическими измерениями для совместного изучения процессов смыслообразования и воплощённой координации в ходе коллаборации",
+      "evidence": "Yet, despite their promise, semantic models have rarely been integrated with physiological measures to examine how meaning-making and embodied coordination unfold together during collaboration.",
+      "section": "Introduction & Related Work",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Связь семантических сдвигов в диалоге с физиологической синхронией и SSRL-взаимодействиями в командах при решении медицинских задач",
+      "evidence": "RQ1. How semantic shifts in dialogue relate to physiological synchrony and SSRL interactions.",
+      "section": "Introduction & Related Work",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Понимание того, как команды переживают «ключевые моменты» совместной работы с точки зрения субъективного опыта участников",
+      "evidence": "RQ2. how teams experience pivotal collaborative moments.",
+      "section": "Introduction & Related Work",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Ограниченная способность эмбеддингов обнаруживать когнитивные процессы без дополнительных источников данных для контекстуализации высказываний",
+      "evidence": "Despite preliminary success, the ability to detect cognitive processes depends on the constructs (which may vary in concreteness and level of abstraction; [14]) as well as the availability of additional sources of data to contextualize the utterances [20].",
+      "section": "Introduction & Related Work — Semantic Embeddings for Cognitive Processes",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Методологический пробел в интерпретации физиологической синхронии в контексте взаимодействия медицинских специалистов",
+      "evidence": "These findings address a significant methodological gap in interpreting physiological synchrony within the context of medical practitioners' interaction [19] and advance natural language processing application in AIED.",
+      "section": "Discussion and Implications — Identifying Maladaptive SSRL Behaviors",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Выявление дезадаптивных паттернов регуляции обучения в командах для своевременного педагогического вмешательства с помощью целевых подсказок",
+      "evidence": "The findings suggest that beyond verbal observations guided by the SSRL framework, investigating semantic dynamics using AI can facilitate customized team scaffolding. This is essential for identifying maladaptive regulation where targeted prompts and hints can be deployed to intervene and support the team.",
+      "section": "Discussion and Implications — Identifying Maladaptive SSRL Behaviors",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие интеллектуальных обучающих систем, способных в реальном времени распознавать «ключевые переходные моменты» и реагировать на них через интеграцию физиологических и вербальных сигналов",
+      "evidence": "Our results suggest that physiological synchrony peaks offer a promising signal for identifying when these pivotal transitions are occurring, while semantic features provide insight into what teams are doing during those moments. These findings support a future direction for collaborative tutoring systems: monitoring 'team vital signs' through integrated physiological and verbal signals.",
+      "section": "Discussion and Implications — Toward a Multimodal Bio-Responsive Intelligent Tutoring",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Проблема различения продуктивной и непродуктивной физиологической синхронии: пики синхронии не являются универсальными маркерами продуктивности и требуют семантической контекстуализации",
+      "evidence": "Qualitative results from RQ2 indicate that PS peaks are not universal markers of productivity; they reflect either shared discovery or stalled regulation, contingent on performance. Consequently, bio-responsive interventions should be contextualized using dialogue-level semantic and regulatory indicators.",
+      "section": "Discussion and Implications — Toward a Multimodal Bio-Responsive Intelligent Tutoring",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Ограниченность подходов, анализирующих физиологические или языковые данные по отдельности, без совместного мультимодального анализа",
+      "evidence": "The study concludes that integrating physiological signals with semantic analysis provides a holistic view of 'team vital signs' that is superior to analyzing either modality in isolation.",
+      "section": "Discussion and Implications — Summary and Conclusions",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Неясность того, какие именно временны́е характеристики физиологической синхронии (среднее, минимум, максимум) наиболее информативны для выявления значимых моментов взаимодействия",
+      "evidence": "When PS was summarized using average or minimum values, no reliable semantic differences emerged between high-coordination segments and the rest of the dialogue. In contrast, strong effects appeared when synchrony was indexed by maximum values.",
+      "section": "Results — Mapping Physiological and Semantic Patterns with SSRL",
+      "type": "secondary",
+      "confidence": 0.92
+    }
+  ],
+  "paper": "2603.29950v1",
+  "title": "Physiological and Semantic Patterns in Medical Teams Using an Intelligent Tutoring System",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 973.74,
+  "timestamp": "2026-04-12T01:37:53",
+  "authors": "Xiaoshan Huang, Conrad Borchers, Jiayi Zhang, Susanne P. Lajoie"
+}

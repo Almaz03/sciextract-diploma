@@ -1,0 +1,72 @@
+{
+  "paper_id": "2603.29801v1",
+  "language": "en",
+  "title": "ENEIDE: A High Quality Silver Standard Dataset for Named Entity Recognition and Linking in Historical Italian",
+  "authors": "Cristian Santini; Sebastian Barzaghi; Paolo Sernani; Emanuele Frontoni; Laura Melosi; Mehwish Alam",
+  "source": "arXiv",
+  "annotator": "draft_independent_review",
+  "status": "draft_for_human_validation",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "Современные системы Named Entity Recognition и Entity Linking заметно деградируют на исторических документах из-за языковой вариативности, OCR-шума и слабой представленности исторических вариантов языка в обучающих корпусах современных моделей.",
+      "evidence": "State-of-The-Art (SoTA) systems for Named Entity Recognition (NER) and Entity Linking (EL) (together NERL) demonstrate significant performance degradation when applied to historical documents. This degradation stems from multiple factors: the linguistic complexity and variation of historical texts, the presence of noise introduced by Optical Character Recognition (OCR), and the scarce representation of historical language varieties in modern web-crawled corpora used to train contemporary language models.",
+      "section": "Introduction",
+      "problem_type": "domain_gap",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "primary",
+      "problem_ru": "Для исторического итальянского языка не хватает публичных многодоменных NERL-датасетов с train/dev/test разбиением, пригодных не только для оценки, но и для обучения моделей.",
+      "evidence": "Historical Italian exemplifies this challenge: currently, only one dataset, i.e., MHERCL, provides NERL annotations for historical Italian texts. However, this resource is domain-specific (music periodicals from the 20th century), contains only a test split, and therefore offers limited utility for training purposes.",
+      "section": "Introduction",
+      "problem_type": "data_gap",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "Создание исторических NERL-ресурсов затруднено отсутствием общепринятых стандартов аннотации и высокой стоимостью ручной экспертной разметки, что ограничивает интероперабельность, переиспользование и масштабирование корпусов.",
+      "evidence": "First, the field lacks widely adopted community standards for annotation schemas and guidelines, limiting interoperability and reusability across projects. Second, the time and cost required for expert human annotation create a significant bottleneck, leaving many historical language varieties severely under-resourced.",
+      "section": "Introduction",
+      "problem_type": "standardization",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P4",
+      "type": "secondary",
+      "problem_ru": "Научные цифровые издания содержат качественные экспертные аннотации сущностей, но остаются недостаточно использованным ресурсом для NLP, поскольку требуется методология систематического извлечения и преобразования SDE-аннотаций в переиспользуемые NERL-датасеты.",
+      "evidence": "In this landscape, Scholarly Digital Editions (SDEs) emerge as a promising yet underutilized resource. SDEs are digital resources that provide manually curated annotations of named entities in TEI/XML format, created by domain experts. ... However, the systematic extraction and transformation of SDE annotations into reusable datasets remains an open methodological challenge.",
+      "section": "Introduction",
+      "problem_type": "method_limitation",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P5",
+      "type": "secondary",
+      "problem_ru": "В исторических текстах часть сущностей отсутствует в Wikidata и других графах знаний, поэтому NERL-системам требуется поддержка NIL prediction для обнаружения сущностей, не сопоставимых с существующими идентификаторами.",
+      "evidence": "Moreover, some entities do not exist in Wikidata. This last category requires NIL prediction: the ability to identify entities that cannot be mapped to any KG entry.",
+      "section": "Dataset",
+      "problem_type": "data_gap",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 2,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

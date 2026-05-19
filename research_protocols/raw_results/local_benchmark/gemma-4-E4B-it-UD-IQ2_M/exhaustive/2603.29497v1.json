@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29497v1.pdf",
+    "title": "Distilling Human-Aligned Privacy Sensitivity Assessment from Large Language Models",
+    "authors": [
+      "Gabriel Loiseau; Damien Sileo; Damien Riquet; Maxime Meyer; Marc Tommasi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Accurate privacy evaluation of textual data remains a critical challenge in privacy-preserving natural language processing.",
+      "evidence": "Accurate privacy evaluation of textual data remains a critical challenge in privacy-preserving natural language processing.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Existing privacy evaluation methods capture specific, well-defined threat models rather than the broader, human-perceived notion of what constitutes sensitive content.",
+      "evidence": "However, these approaches capture specific, welldefined threat models rather than the broader, human-perceived notion of what constitutes sensitive content.",
+      "section": "Quantifying privacy in textual data remains an open challenge...",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The computational cost and impracticality of using frontier LLMs limit their real-world deployment for privacy assessment.",
+      "evidence": "Yet, deploying frontier LLMs for privacy assessment poses two central challenges. First, their computational and financial costs limit large-scale use. Second, evaluating sensitive text through thirdparty APIs introduces additional privacy concerns, as the very data being assessed may not be shareable.",
+      "section": "Yet, deploying frontier LLMs for privacy assessment poses two central challenges.",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The core challenge is transferring the nuanced privacy reasoning capabilities of large language models to smaller, efficient models without losing alignment with human judgments.",
+      "evidence": "Our central research question is whether the privacy reasoning capabilities of LLMs can be transferred to smaller models without sacrificing alignment with human judgments.",
+      "section": "In this work, we address this deployment gap through knowledge distillation.",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 108.75,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1665,
+    "context_similarity": 0.8627,
+    "avg_confidence": 0.725,
+    "problem_count": 4
+  }
+}

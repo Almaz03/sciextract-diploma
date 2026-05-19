@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29247v1.pdf",
+    "title": "MemRerank: Preference Memory for Personalized Product Reranking",
+    "authors": [
+      "Zhiyuan Peng; Xuyang Wu; Huaixiao Tou; Yi Fang; Yi Gong"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of effectively personalizing product recommendations when using long purchase histories and multi-turn interactions, which are often ineffective due to noise, length, and relevance mismatch when naively appended to LLM prompts.",
+      "evidence": "We propose MEMRERANK, a preference memory framework that distills user purchase history into concise, query-independent signals for personalized product reranking. To study this problem, we build an end-to-end benchmark and evaluation framework...",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 31.66,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0373,
+    "context_similarity": 0.7635,
+    "avg_confidence": 0.9,
+    "problem_count": 1
+  }
+}

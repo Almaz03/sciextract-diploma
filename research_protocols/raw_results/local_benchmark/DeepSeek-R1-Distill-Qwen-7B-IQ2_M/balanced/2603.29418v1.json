@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29418v1.pdf",
+    "title": "Adversarial Prompt Injection Attack on Multimodal Large Language Models",
+    "authors": [
+      "Meiwen Ding; Song Xia; Chenqi Kong; Xudong Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem addressed in this paper is the vulnerability of multimodal large language models (MLLMs) to imperceptible prompt injection attacks, which pose a significant security risk.",
+      "evidence": "Existing prompt injection methods predominantly rely on textual prompts or perceptible visual prompts that are observable by human users. In this work, we study imperceptible visual prompt injection against powerful closed-source MLLMs, where adversarial instructions are hidden in the visual modality.",
+      "section": "2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The secondary research problem addressed in this paper is the limitation of previous adversarial attacks on MLLMs, which often rely on explicit textual or visual prompts that are easily detectable.",
+      "evidence": "While such attacks can partially bypass alignment safeguards, they typically rely on explicit instruction payloads that are visually or textually apparent to human users (Liu et al., 2023b; 2024b; Yi et al., 2025; Shi et al., 2024; Lu et al., 2025).",
+      "section": "2",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The secondary research problem addressed in this paper is the design of an adaptive target image that is semantically consistent with the targeted text, enabling a coherent cross-modal supervision signal for guiding the update of adversarial perturbations on the source image.",
+      "evidence": "We introduce a dynamic targeted image scheme that initializes a base image and iteratively refines it throughout the attack to improve the effectiveness of cross-modal representations.",
+      "section": "2",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 66.63,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2172,
+    "context_similarity": 0.8732,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

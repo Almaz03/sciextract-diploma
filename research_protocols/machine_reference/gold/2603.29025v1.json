@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Систематический сбой LLM при конфликте поверхностной эвристики с неявным ограничением выполнимости: модели следуют статистически доминирующему поверхностному сигналу, игнорируя невысказанное предусловие",
+      "evidence": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint. [...] Every model recommended walking; the correct answer is to drive, because you cannot wash a car that is not at the car wash.",
+      "section": "Abstract / Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующая литература измеряет опору на эвристики исключительно через точность (бинарный сигнал), не объясняя механизм сбоя: фиксируется факт ошибки, но не её причина",
+      "evidence": "Yet this literature overwhelmingly measures shortcut reliance through accuracy—a binary signal that reveals that the model fails but not why.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие систематического анализа того, какие именно поверхностные признаки активируют эвристическое переопределение в рассуждениях LLM",
+      "evidence": "However, no prior study has provided a systematic analysis that (i) identifies which surface features trigger the heuristic, (ii) measures how robustly it persists under controlled perturbation, or (iii) characterises the reasoning traces that distinguish correct from incorrect responses.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Неизвестна устойчивость эвристического переопределения при контролируемом возмущении входных данных: насколько стабильно доминирование эвристики при изменении формулировки задачи",
+      "evidence": "no prior study has provided a systematic analysis that [...] (ii) measures how robustly it persists under controlled perturbation",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие характеристики трассировок рассуждений, отличающих правильные ответы от неправильных при наличии конфликта эвристики и ограничения",
+      "evidence": "no prior study has provided a systematic analysis that [...] (iii) characterises the reasoning traces that distinguish correct from incorrect responses.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие специализированного бенчмарка для измерения эвристического переопределения: имеющиеся тесты не перекрывают пространство типов эвристик и ограничений систематически",
+      "evidence": "We introduce HOB to test whether this extends to other heuristic types (cost, efficiency, semantic match) and constraint types (capability, validity, scope, procedural). [...] HOB—500 instances spanning 4 heuristic × 5 constraint families with minimal pairs and explicitness gradients—demonstrates generality across 14 models.",
+      "section": "Abstract / Section 2.2",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Проблема узкого места вывода: модели обладают необходимыми знаниями, но не активируют их самостоятельно без явной подсказки — неявные ограничения не извлекаются в процессе рассуждения",
+      "evidence": "The explicitness gradient reveals an inference bottleneck: accuracy jumps +15.3 pp on average (59.2% →74.5%) from a single subtle hint [...], suggesting models can access the relevant knowledge under facilitated conditions but fail to activate it autonomously.",
+      "section": "Section 3.2",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Консервативное смещение (conservative bias): большинство «правильных» ответов моделей на задачи с ограничениями маскируют не подлинное рассуждение, а склонность к более сложному варианту действия по умолчанию",
+      "evidence": "The minimal-pair asymmetry exposes conservative bias: 12 of 14 models perform worse when the constraint is removed (drops up to −38.5 pp), revealing that many 'correct' base answers default to the harder option rather than reasoning about the constraint.",
+      "section": "Section 3.2",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Нестохастичность (ненадёжность) рассуждений: модели дают правильные ответы на отдельных попытках, но не воспроизводят их устойчиво, что свидетельствует о случайном, а не детерминированном характере правильных выводов",
+      "evidence": "Trial-level accuracy is substantially higher (70.3%–86.0%; Appendix F.1), indicating that models often answer correctly on individual trials but do so inconsistently—the gap between trial-level and strict accuracy reflects stochastic rather than reliable constraint reasoning.",
+      "section": "Section 3.2",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Неизвестна обобщаемость паттерна сигмоидной эвристики за пределы близости (proximity): неясно, воспроизводится ли тот же тип переопределения для эвристик стоимости, эффективности и семантического сходства",
+      "evidence": "Parametric probes confirm the sigmoid pattern generalises to cost, efficiency, and semantic-similarity heuristics [...] We extend the parametric sweep to three additional H × C combinations (Appendix G) to test whether other heuristic types produce the same sigmoid signature observed for distance.",
+      "section": "Abstract / Section 3.3",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Практическая невидимость сбоев для стандартной оценки: модели выдают уверенные, грамматически корректные и внутренне связные, но ошибочные ответы в ситуациях конфликта эвристики и ограничения",
+      "evidence": "This failure is invisible to standard evaluation: models produce fluent, confident, wrong responses. In domains where unstated constraints compete with salient surface features—medical triage, legal reasoning, financial planning—the same pattern can produce systematically incorrect recommendations.",
+      "section": "Section 4 (Discussion — Deployment implications)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Разграничение эвристического переопределения от shortcut learning и distractibility: в отличие от известных феноменов, здесь оба компонента (эвристика и ограничение) являются неотъемлемыми частями запроса, и их нельзя просто «удалить» для исправления поведения",
+      "evidence": "Unlike shortcut learning (Geirhos et al., 2020), where a spurious feature is removed to fix performance, and distractibility (Shi et al., 2023), where extraneous noise is filtered, our setting requires composing two integral prompt components: an unstated constraint must override a statistically dominant cue. Our minimal-pair results confirm the distinction: removing the heuristic cue makes models worse, not better—the opposite of the shortcut learning prediction.",
+      "section": "Section 4 (Discussion — Distinction from shortcut learning)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Неравномерная трудность разных типов ограничений: ограничения присутствия (C-pres) значительно сложнее для преодоления, чем ограничения способности (C-cap), и причины этой иерархии требуют объяснения",
+      "evidence": "C-pres (presence) is universally the hardest constraint family (44.4% averaged across heuristic types; individual cells range from 40.7% to 46.2%; Figure 4), directly validating the car wash pattern at scale; C-cap (capability) is easiest at 71.6%.",
+      "section": "Section 3.2 / Appendix F.3",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Нелинейная зависимость точности от силы эвристического сигнала: даже слабые эвристические подсказки достаточны для блокировки рассуждения об ограничении, что указывает на узкое место в активации пути вывода ограничений, а не в конкуренции сигналов",
+      "evidence": "Contrary to expectation, stronger heuristic cues do not reliably produce lower accuracy [...] even weak heuristic cues are sufficient to override constraint inference. The bottleneck appears to be in activating the constraint reasoning pathway, not in the competition between heuristic and constraint signals.",
+      "section": "Section 3.2 / Appendix F.5",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Отсутствие эффективного и лёгкого метода митигации эвристического переопределения: необходима проверка того, позволяет ли принудительное перечисление предусловий (goal-decomposition prompting) компенсировать сбой",
+      "evidence": "goal-decomposition prompting recovers +6–9 pp by forcing models to enumerate preconditions before answering. [...] We test a goal-decomposition prompt on Gemini 3.1 Pro, GPT-5.4, and Llama 4 Scout across all 500 HOB instances (N=10) to probe whether forcing precondition enumeration alleviates the failure.",
+      "section": "Abstract / Section 3.4",
+      "type": "secondary",
+      "confidence": 0.93
+    }
+  ],
+  "paper": "2603.29025v1",
+  "title": "The Model Says Walk: How Surface Heuristics Override Implicit Constraints in LLM Reasoning",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 285.7,
+  "timestamp": "2026-04-12T01:25:55",
+  "authors": "Yubo Li, Lu Zhang, Tianchong Jiang, Ramayya Krishnan, Rema Padman"
+}

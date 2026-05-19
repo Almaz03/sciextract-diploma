@@ -1,0 +1,129 @@
+{
+  "problems": [
+    {
+      "problem": "Деградация обобщающей способности и катастрофическое забывание общих знаний при развёртывании универсальных мультимодальных моделей в промышленных сценариях модерации контента",
+      "evidence": "in real-world content moderation and adversarial settings, mainstream models still suffer from degraded generalization and catastrophic forgetting because of limited fine-grained visual perception and insufficient modeling of long-tail noise.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Высокие вычислительные затраты на инференс больших моделей, не позволяющие обеспечить необходимую пропускную способность для крупномасштабных социальных платформ",
+      "evidence": "Very large models bring high inference latency and compute overhead, making it difficult to meet the concurrency demands of large-scale social platforms. Direct domain adaptation can also trigger severe catastrophic forgetting, especially on long-tail knowledge, and weaken the model's original general vision-language representations.",
+      "section": "Introduction — Inference Cost Bottlenecks and Long-Tail Knowledge Forgetting",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Недостаточная гранулярность знаний о предметной области модерации: отсутствие осведомлённости о региональных регуляциях, сленге и тонких правовых и этических границах",
+      "evidence": "To preserve broad open-domain capabilities, mainstream models usually have limited awareness of business-specific context, such as regional regulations, community slang, and fine-grained legal or ethical boundaries. This limits their usefulness in high-precision moderation.",
+      "section": "Introduction — Insufficient Granularity in Moderation Knowledge",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Слабая устойчивость моделей к состязательному контенту: низкоразрешённому тексту, искажённым водяным знакам и AIGC-генерируемым подделкам",
+      "evidence": "When confronted with extremely low-resolution text, heavily distorted watermarks, and rapidly evolving AIGC-based adversarial samples, models trained mainly on natural images and public datasets often fail to recover the critical local features, leading to lower recall and unstable judgments.",
+      "section": "Introduction — Weak Robustness under Adversarial Content",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Проблема баланса между бизнес-специализацией модели и сохранением общих мультимодальных способностей в рамках ограниченного бюджета параметров (~2B)",
+      "evidence": "To balance business specialization with the retention of general capabilities, we developed a data iteration and curation mechanism and trained the model through a progressive three-stage pipeline... under a limited parameter budget, Xuanwu VL-2B achieves a practical balance among business alignment, visual perception, general capability retention, and deployment cost.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Недостаточность крупных систем класса CLIP для тонкозернистого извлечения визуальных признаков в сценариях состязательного контента: акцент на грубом семантическом выравнивании вместо детальных локальных особенностей",
+      "evidence": "Highly deceptive scenarios, such as adversarial content, distorted text, and AIGC-generated forged images, place stringent demands on the fine-grained feature extraction capability of the vision encoder. Traditional CLIP-style models generally emphasize coarse semantic alignment and are often insufficient for these settings.",
+      "section": "Model Architecture — Vision Encoder Exploration and Selection",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Потеря детальной визуальной информации при использовании фиксированного разрешения изображений, что критично для обнаружения мелкого вредоносного текста и мини-водяных знаков в промышленных сценариях",
+      "evidence": "In real-world industrial adversarial defense, challenges such as tiny malicious watermarks in image corners and extremely small distorted text in dense layouts continually test the model's ability to capture fine-grained details. Simply resizing every image to a fixed 448×448 resolution causes severe loss of local visual information.",
+      "section": "Model Architecture — Dynamic High-Resolution Perception Mechanism",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Неустойчивость обучения и проблемы маршрутизации при использовании архитектур MoE в мультимодальных моделях промышленного масштаба",
+      "evidence": "ST-MoE and StableMoE further show that sparse expert models often suffer from unstable training, uncertain fine-tuning behavior, and routing fluctuation, and may require auxiliary losses or staged training. In multimodal settings, LIMoE and MM1 likewise indicate that stable optimization and balanced expert or modality usage remain key challenges.",
+      "section": "Model Architecture — Architecture Design",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Отсутствие промышленно-ориентированной системы оценки, охватывающей одновременно понимание контента, его модерацию и защиту от состязательного контента при ограниченном бюджете параметров",
+      "evidence": "existing work advances general multimodal capability, efficient deployment, safety evaluation, and OCR perception, but still leaves open the industrial setting we target: simultaneously balancing content understanding, content moderation, and adversarial-content defense under a limited parameter budget and practical deployment constraints.",
+      "section": "Introduction — Related Work",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Высокая стоимость ручной разметки данных для обучения модели в условиях специфических бизнес-сценариев модерации и дефицит высококачественных обучающих данных",
+      "evidence": "In the SFT stage, we started from approximately 8 million raw samples under a setting where full manual annotation would have been prohibitively expensive. We therefore built an automated data-cleaning pipeline centered on a model-in-the-loop workflow.",
+      "section": "Three-Stage Training — Supervised Fine-Tuning",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Непрозрачность (black-box) моделей модерации контента: отсутствие объяснимых цепочек рассуждений затрудняет доверие операторов и проведение апелляций",
+      "evidence": "In complex business security scenarios, a black-box model that only outputs a final interception label is often difficult for stakeholders to trust and analyze. We therefore introduced a large amount of structured Chain-of-Thought (CoT) data during both SFT and RL.",
+      "section": "Three-Stage Training — Explainability and Chain-of-Thought",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Неэффективность мультиэнкодерных архитектур (Dual-ViT) для задач OCR: взаимодополняющие визуальные представления не трансформируются в реальный прирост точности распознавания текста при увеличении накладных расходов на инференс",
+      "evidence": "both dual-encoder variants improve several understanding-oriented metrics... However, on OCRBench, which is the most critical metric for our target scenario, both dual-encoder variants underperform the single-encoder baseline and fail to deliver the expected OCR gains. Since the dual-encoder design also increases inference overhead, the results suggest that complementary visual representations have not yet translated into better OCR performance under the current fusion and alignment setup.",
+      "section": "Selection and Ablation Studies — Dual-ViT Fusion",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Деградация текстовых способностей модели вследствие доминирования бизнес-ориентированных данных в процессе промежуточного обучения (mid-training)",
+      "evidence": "The largest declines appear on C-Eval (-10.94), BBH (-3.17), and several math- or code-related tasks... We attribute this mainly to two factors: (1) the large amount of business-domain data introduced during mid-training partially compresses general academic knowledge; and (2) about 8% of outputs do not strictly follow the required answer format.",
+      "section": "Evaluation Framework — General Benchmarks",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Пропуски нарушений в экстремальных пограничных случаях: физические ограничения рецептивного поля и гранулярности токенизации не позволяют обнаруживать сверхплотные наложения водяных знаков и пиксельно-скрытый текст",
+      "evidence": "Under extreme adversarial tactics such as ultra-dense overlapping watermarks or pixel-level hidden text that is nearly invisible to the human eye, the model may still occasionally miss violations because of the physical limits of the 448 × 448 local receptive field and Pixel Unshuffle feature granularity.",
+      "section": "Conclusion — Limitations and Potential Risks",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Галлюцинации и логические «срезки пути» в длинных цепочках рассуждений при модерации: модель может переоценивать локальные высокорисковые признаки, игнорируя полный контекст",
+      "evidence": "In some long-context moderation chains of thought, the base model may occasionally make logical jumps and produce plausible but incorrect violation attributions under specific long-tail rules. For example, when the main image is benign but the border contains several weakly related marketing phrases or disguised aliases, the model may overemphasize local high-risk cues and underweight the full context, leading to category errors.",
+      "section": "Conclusion — Limitations and Potential Risks",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Дисбаланс распределения данных и коллапс на доминирующих кластерах при обучении на крупномасштабных мультимодальных корпусах из разнородных источников",
+      "evidence": "To address complex multimodal distribution bias, we use high-quality BGE embeddings for text and models such as Qwen-VL to extract global visual representations... To avoid collapse on long-tail data, we apply balanced downsampling to extremely frequent head clusters, such as white-background product images or selfie portraits.",
+      "section": "Appendix — Data Processing Pipeline (Stage 4: Clustering & Sampling)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Сложность обнаружения нарушений, закодированных в мультимодальных комбинациях (текст + символы + семантика изображения), не поддающихся стандартным OCR-системам прямого распознавания",
+      "evidence": "This is a typical multimodal combination-camouflage attack. The violator relies on authoritative scene semantics to create a seemingly safe context, while using image symbols for semantic indirection: the bird icon hints at QQ's penguin logo, and the Mahjong tiles are mapped to digits according to tile pattern and suit. This cross-modal conversion from object symbols to diversion numbers allows the attack to evade direct text detection by standard OCR systems.",
+      "section": "Appendix — Qualitative Results (Combination Camouflage Attack)",
+      "type": "secondary",
+      "confidence": 0.9
+    }
+  ],
+  "paper": "2603.29211v1",
+  "title": "Xuanwu: Evolving General Multimodal Models into an Industrial-Grade Foundation for Content Ecosystems",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 359.97,
+  "timestamp": "2026-04-12T01:27:13",
+  "authors": "Zhiqian Zhang, Xu Zhao, Xiaoqing Xu, Guangdong Liang, Weijia Wang, Xiaolei Lv, Bo Li, Jun Gao"
+}

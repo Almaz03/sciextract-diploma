@@ -1,0 +1,104 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02156v1.pdf",
+    "title": "AstroConcepts: A Large-Scale Multi-Label Classification Corpus for Astrophysics",
+    "authors": [
+      "Atilla Kaan Alkan; Felix Grezes; Sergi Blanco-Cuaresma; Jennifer Lynn Bartlett; Daniel Chivvis; Anna Kelbert; Kelly Lockhart; Alberto Accomazzi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Scientific multi-label text classification poses significant challenges due to extreme class imbalance, with specialized terminology exhibiting severe power-law distributions that challenge standard classification methods.",
+      "evidence": "Scientific multi-label text classification suffers from extreme class imbalance, where specialized terminology exhibits severe power-law distributions that challenge standard classification approaches.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Existing scientific corpora lack comprehensive controlled vocabularies, focusing instead on broad categories and limiting systematic study of extreme imbalance.",
+      "evidence": "Existing scientific corpora lack comprehensive controlled vocabularies, focusing instead on broad categories and limiting systematic study of extreme imbalance.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The corpus exhibits severe label imbalance, with 76% of concepts having fewer than 50 training examples.",
+      "evidence": "The corpus exhibits severe label imbalance, with 76% of concepts having fewer than 50 training examples.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "This limitation is particularly problematic for comprehensive scientific text classification, where controlled vocabularies organize thousands of specialized concepts with naturally occurring power-law distributions.",
+      "evidence": "This limitation is particularly problematic for comprehensive scientific text classification, where controlled vocabularies organize thousands of specialized concepts with naturally occurring power-law distributions.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To provide the community with essential resources for investigating extreme multi-label classification in scientific domains, we introduce AstroConcepts, a corpus of 21,702 astrophysics papers labeled with the complete UAT vocabulary (2,367 concepts).",
+      "evidence": "To provide the community with essential resources for investigating extreme multi-label classification in scientific domains, we introduce AstroConcepts, a corpus of 21,702 astrophysics papers labeled with the complete UAT vocabulary (2,367 concepts).",
+      "section": "full_document",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "RQ1 How do traditional methods, supervised neural models, and vocabulary-constrained LLMs compare for handling extreme label imbalance in scientific classification?",
+      "evidence": "RQ1 How do traditional methods, supervised neural models, and vocabulary-constrained LLMs compare for handling extreme label imbalance in scientific classification?",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "RQ2 Does domain-specific pretraining provide uniform benefits across frequency bins, or do improvements concentrate in specific regions of the label distribution?",
+      "evidence": "RQ2 Does domain-specific pretraining provide uniform benefits across frequency bins, or do improvements concentrate in specific regions of the label distribution?",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "RQ3 Can vocabulary-constrained LLMs achieve competitive performance with domain-adapted models in astrophysics classification?",
+      "evidence": "RQ3 Can vocabulary-constrained LLMs achieve competitive performance with domain-adapted models in astrophysics classification?",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 8,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing datasets that provide controlled vocabulary coverage either operate at prohibitive computational scales or focus on limited subsets of domain terminology, thereby preventing systematic investigation of how different approaches address the fundamental challenge of learning from severely imbalanced specialized terminologies.",
+      "evidence": "Existing datasets that provide controlled vocabulary coverage either operate at prohibitive computational scales or focus on limited subsets of domain terminology, thereby preventing systematic investigation of how different approaches address the fundamental challenge of learning from severely imbalanced specialized terminologies.",
+      "section": "full_document",
+      "type": "background",
+      "id": 9,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The Unified Astronomy Thesaurus (UAT) organizes 2,367 concepts across 11 hierarchical levels, creating a comprehensive controlled vocabulary that exhibits natural power-law distributions characteristic of scientific domains.",
+      "evidence": "The Unified Astronomy Thesaurus (UAT) organizes 2,367 concepts across 11 hierarchical levels, creating a comprehensive controlled vocabulary that exhibits natural power-law distributions characteristic of scientific domains.",
+      "section": "full_document",
+      "type": "background",
+      "id": 10,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 71.17,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0138,
+    "context_similarity": 0.9996,
+    "avg_confidence": 0.675,
+    "problem_count": 10
+  }
+}

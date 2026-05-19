@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29353v1.pdf",
+    "title": "Nomad: Autonomous Exploration and Discovery",
+    "authors": [
+      "Bokang Jia; Samta Kamboj; Satheesh Katipomu; Seung Hun Han; Neha Sengupta; Andrew Jackson"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How to build a system that autonomously explores a corpus, expands the space of candidate research directions, and produces many distinct, evidence-backed insights.",
+      "evidence": "We therefore study a different problem: how to build a system that autonomously explores a corpus, expands the space of candidate research directions, and produces many distinct, evidence-backed insights (Figure 1).",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Addressing the combinatorial nature of the corpus space to ensure comprehensive coverage of potential topics and connections.",
+      "evidence": "The first is coverage. The space of possible topics, hypotheses, and cross-document connections is combinatorial, so naive sampling does not explore it well.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Ensuring that discovered insights are trustworthy and grounded by filtering out unsupported or weakly grounded claims.",
+      "evidence": "The second is verifiability. A discovery system must not only generate interesting claims; it must also filter unsupported or weakly grounded ones.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 111.72,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.206,
+    "context_similarity": 0.7251,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

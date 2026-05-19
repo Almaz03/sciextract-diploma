@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29651v1.pdf",
+    "title": "Semantic Interaction for Narrative Map Sensemaking: An Insight-based Evaluation",
+    "authors": [
+      "Brian Felipe Keith-Norambuena; Fausto German; Eric Krokos; Sarah Joseph; Chris North"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Empirical evaluations of semantic interaction (SI) frameworks for narrative extraction remain limited.",
+      "evidence": "While SI frameworks for narrative extraction have been proposed, empirical evaluations of their effectiveness remain limited.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Understanding how analysts actually use SI capabilities, what strategies they develop and whether SI leads to better analytical outcomes requires user studies.",
+      "evidence": "Understanding how analysts actually use SI capabilities, what strategies they develop and whether SI leads to better analytical outcomes requires user studies.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The study was underpowered to detect statistically significant differences between the SI-enabled and basic map conditions.",
+      "evidence": "Differences between the map conditions were not statistically significant but showed large effect sizes (𝑑> 0.8), suggesting that the study was underpowered to detect them.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Identifying distinct SI strategies that analysts employ for narrative refinement.",
+      "evidence": "Qualitative analysis identified two distinct SI approaches—corrective and additive—that enable analysts to impose quality judgments and organizational structure on extracted narratives.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Investigating the relationship between perceived system responsiveness and model trust.",
+      "evidence": "Additionally, the observed pattern of trust ratings suggests that the relationship between perceived system responsiveness and model trust merits further investigation, potentially through integration with explainability approaches.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 57.05,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0152,
+    "context_similarity": 0.8774,
+    "avg_confidence": 0.71,
+    "problem_count": 5
+  }
+}

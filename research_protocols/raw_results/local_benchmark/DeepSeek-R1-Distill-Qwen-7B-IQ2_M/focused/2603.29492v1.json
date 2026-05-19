@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29492v1.pdf",
+    "title": "Calibrated Confidence Expression for Radiology Report Generation",
+    "authors": [
+      "David Bani-Harouni; Chantal Pellegrini; Julian Lüers; Su Hwan Kim; Markus Baalmann; Benedikt Wiestler; Rickmer Braren; Nassir Navab; Matthias Keicher"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Improving confidence calibration in radiology report generation addresses the gap in reliable confidence indicators for AI-generated outputs, ensuring clinical reliability.",
+      "evidence": "Current state-of-the-art language models are often overconfident, leading to incorrect clinical decisions. ConRad introduces a reinforcement learning framework to calibrate confidence estimates alongside radiology reports, using a logarithmic scoring rule and clinical report quality metrics.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 36.69,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3028,
+    "context_similarity": 0.889,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

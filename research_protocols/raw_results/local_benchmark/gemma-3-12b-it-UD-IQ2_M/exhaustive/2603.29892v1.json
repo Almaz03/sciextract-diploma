@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29892v1.pdf",
+    "title": "FLEURS-Kobani: Extending the FLEURS Dataset for Northern Kurdish",
+    "authors": [
+      "Daban Q. Jaff; Mohammad Mohammadamini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of Northern Kurdish speech data in existing benchmarks limits the ability to benchmark automatic speech recognition and speech translation tasks in this language.",
+      "evidence": "FLEURS offers n-way parallel speech for 100+ languages, but Northern Kurdish is not one of them, which limits benchmarking for automatic speech recognition and speech translation tasks in this language.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The underrepresentation of Northern Kurdish in widely used benchmarking suites hinders the development of Kurdish speech technologies.",
+      "evidence": "However, while the FLEURS benchmark includes Central Kurdish (ISO 639-3 CKB), it does not include Northern Kurdish, leaving it underrepresented in widely used benchmarking suites.",
+      "section": "Background",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "A major obstacle in low-resource and multilingual NLP is not only training data scarcity, but also the lack of high-quality, standardized evaluation benchmarks that enable fair comparison across languages and research groups.",
+      "evidence": "A major obstacle in low-resource and multilingual NLP is not only training data scarcity, but also the lack of high-quality, standardized evaluation benchmarks that enable fair comparison across languages and research groups.",
+      "section": "Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to lower the barrier for future research and accelerate progress on Kurdish speech technology, with benefits for accessibility and language inclusion.",
+      "evidence": "By releasing FLEURS-Kobani along with baseline results, our aim is to lower the barrier for future research and accelerate progress on Kurdish speech technology, with benefits for accessibility and language inclusion.",
+      "section": "Conclusion",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need for a more granular evaluation at the speaker level, and an analysis of regional dialect variability in comparison to the written form, to provide a clearer view of the obtained results.",
+      "evidence": "Since there are two variables—fluency and dialect—in the utterances, a more granular evaluation at the speaker level, as well as an analysis of regional dialect variability in comparison to the written form, will provide a clearer view of the obtained",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 73.37,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0199,
+    "context_similarity": 0.866,
+    "avg_confidence": 0.69,
+    "problem_count": 5
+  }
+}

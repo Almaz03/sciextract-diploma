@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27960v1.pdf",
+    "title": "Efficient Inference of Large Vision Language Models",
+    "authors": [
+      "Surendra Pathak"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The massive computational demands and memory constraints of Large Vision Language Models (LVLMs) limit their real-world deployment.",
+      "evidence": "their adoption is constrained by their enormous computational demands.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The quadratic complexity of attention mechanisms and the visual token length increase in LVLMs exacerbate computational and memory constraints.",
+      "evidence": "the massive amount of visual tokens from high-resolution input data aggravates the situation due to the quadratic complexity of attention mechanisms.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Mitigating memory and computational bottlenecks through efficient inference optimizations is necessary to enable scalable and real-time applications of LVLMs.",
+      "evidence": "mitigating these memory and computational bottlenecks through efficient inference optimizations has become imperative to enable scalable and real-time application of LVLMs.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 19.69,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0559,
+    "context_similarity": 0.8778,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

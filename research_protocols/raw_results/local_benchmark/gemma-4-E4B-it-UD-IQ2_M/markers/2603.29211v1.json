@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29211v1.pdf",
+    "title": "Xuanwu: Evolving General Multimodal Models into an Industrial-Grade Foundation for Content Ecosystems",
+    "authors": [
+      "Zhiqian Zhang; Xu Zhao; Xiaoqing Xu; Guangdong Liang; Weijia Wang; Xiaolei Lv; Bo Li; Jun Gao"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "General-purpose multimodal models, while performing well on public benchmarks, often fail to maintain robustness and generalization when deployed in real-world content moderation and adversarial scenarios, leading to significant domain adaptation challenges.",
+      "evidence": "However, when these general-purpose models are deployed in real-world content moderation and adversarial scenarios, such as filtering heavily distorted diversion images or identifying policy-violating text hidden in AIGC-generated forgeries, they often face clear domain adaptation challenges.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "However",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 82.67,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1812,
+    "context_similarity": 0.6794,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28858v1.pdf",
+    "title": "OptiMer: Optimal Distribution Vector Merging Is Better than Data Mixing for Continual Pre-Training",
+    "authors": [
+      "Haiyue Song; Masao Utiyama"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central problem is to find an efficient method for selecting data mixture ratios in continual pre-training, traditionally a pre-training decision.",
+      "evidence": "Our work establishes that data mixture ratio selection, traditionally a pre-training decision, can be reformulated as a post-hoc optimization over distribution vectors, offering a more flexible paradigm for continual pre-training.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "How can we efficiently search for optimal composition weights post-hoc?",
+      "evidence": "Search for optimal ratios after training.",
+      "section": "Figure 1",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.5
+    },
+    {
+      "problem": "How can we efficiently optimize the Bayesian Optimization via TPE?",
+      "evidence": "We solve Eq. (3) using the Tree-structured Parzen Estimator (Bergstra et al., 2011), a Bayesian optimization method implemented in Optuna (Akiba et al., 2019).",
+      "section": "Algorithm 1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 49.78,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0526,
+    "context_similarity": 0.6876,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

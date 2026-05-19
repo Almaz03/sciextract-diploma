@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02200v1.pdf",
+    "title": "Towards Position-Robust Talent Recommendation via Large Language Models",
+    "authors": [
+      "Silin Du; Hongyan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Improving the efficiency of talent recruitment has become a major research focus due to high recruitment costs and long hiring cycles.",
+      "evidence": "Therefore, improving the efficiency of talent recruitment has become a major research focus.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Developing a recommender system to recommend a small number of suitable candidates to HR staff for efficient screening.",
+      "evidence": "Therefore, a recommender system is necessary to recommend a small number of suitable candidates to the company’s human resources (HR) staff for efficient screening.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Addressing the limitations of existing LLM-based models, which are pointwise methods that repeatedly call LLMs to process the same job posting, consuming more tokens and resources.",
+      "evidence": "Besides, the pointwise setting makes LLM unable to capture the relationship among talents in the candidate list, potentially resulting in ineffective performance",
+      "section": "...",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Mitigating position bias and token bias issues in LLMs when handling multiple long documents (resumes and job postings) in listwise talent recommendation.",
+      "evidence": "Besides, Shi et al. [53] reveals that LLM-as-a-judge suffers from non-random position bias, where judgments are influenced by candidate ordering.",
+      "section": "...",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Addressing the significant gap between language modeling tasks and recommendation tasks, necessitating a fine-tuning step.",
+      "evidence": "Due to the significant gap between the language modeling task and the recommendation task, it is quite necessary to introduce a fine-tuning step [3].",
+      "section": "...",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 66.52,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0285,
+    "context_similarity": 0.8509,
+    "avg_confidence": 0.69,
+    "problem_count": 5
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28737v1.pdf",
+    "title": "ParaSpeechCLAP: A Dual-Encoder Speech-Text Model for Rich Stylistic Language-Audio Pretraining",
+    "authors": [
+      "Anuj Diwan; Eunsol Choi; David Harwath"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing speech-caption alignment models handle only a narrow set of stylistic attributes, failing to support the broader range of real-world speech dimensions (such as pitch, texture, and clarity) when specified using freeform natural-language descriptions.",
+      "evidence": "Existing speech-caption alignment models [1] handle only a narrow set of stylistic attributes. Yet, real-world speech varies along many more dimensions: pitch, texture, clarity and beyond [2].",
+      "section": "Contextual",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The specialized models (like ParaSpeechCLAP-Intrinsic and ParaSpeechCLAP-Situational) require selecting the appropriate variant at inference time, which remains an open challenge for the unified model.",
+      "evidence": "A practical limitation of the specialized models is that they require selecting the appropriate variant at inference time; closing the gap between ParaSpeechCLAP-Combined and the specialized models remains an open challenge.",
+      "section": "Contextual",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Current best-of-N guidance strategies suffer from linear scaling in inference cost, necessitating more efficient approaches like guided decoding.",
+      "evidence": "Extending the best-of-N guidance strategy (which currently scales linearly with N in inference cost) to more efficient approaches such as guided decoding are also a promising future direction.",
+      "section": "Contextual",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 107.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1653,
+    "context_similarity": 0.911,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

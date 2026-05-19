@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29570v1.pdf",
+    "title": "Generating Key Postures of Bharatanatyam Adavus with Pose Estimation",
+    "authors": [
+      "Jagadish Kashinath Kamble; Jayanta Mukhopadhyay; Debaditya Roy; Partha Pratim Das"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Preserving Intangible Cultural Dances: The complexity and symbolic intricacy of classical dances, such as Bharatanatyam, pose significant barriers to access and documentation, especially in the absence of personalized guidance.",
+      "evidence": "Preserving and studying such dances is essential not only for cultural continuity but also for understanding the nuanced ways in which tradition is embodied and transmitted.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Lack of High-Quality Datasets: A key bottleneck is the absence of high-quality datasets specifically curated for classical dance postures, which hinders effective documentation and analysis.",
+      "evidence": "A key bottleneck is the absence of high-quality datasets specifically curated for classical dance postures.",
+      "section": "Challenges",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Facial Expressions in Bharatanatyam: Models struggle with replicating facial expressions essential to Bharatanatyam’s abhinaya, as models struggle with nuanced emotions and eye movements.",
+      "evidence": "Despite advancements, challenges remain in replicating facial expressions essential to Bharatanatyam’s abhinaya, as models struggle with nuanced emotions and eye movements.",
+      "section": "2",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 29.36,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0557,
+    "context_similarity": 0.8978,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

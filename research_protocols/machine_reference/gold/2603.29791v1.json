@@ -1,0 +1,157 @@
+{
+  "problems": [
+    {
+      "problem": "Дефицит специализированных данных для обучения мультимодальных моделей ИИ в нишевых и чувствительных к приватности областях",
+      "evidence": "Although many AI applications of interest require specialized multi-modal models, relevant data to train such models is inherently scarce or inaccessible. Filling these gaps with human annotators is prohibitively expensive, error-prone, and time-consuming, leading model builders to increasingly consider synthetic data as a scalable alternative.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие методы генерации синтетических данных ограничены по масштабируемости, объяснимости и управляемости из-за зависимости от ручных промптов, эволюционных алгоритмов или обширных seed-данных",
+      "evidence": "However, existing synthetic data generation methods often rely on manual prompts, evolutionary algorithms, or extensive seed data from the target distribution – limiting their scalability, explainability, and control.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие консенсуса относительно того, как наилучшим образом сбалансировать различные критерии качества синтетических данных при масштабировании",
+      "evidence": "Nevertheless, how to best balance the various desiderata of synthetic data generation at scale remains an open question.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Высокая стоимость ручного сбора данных создаёт экономический порог, маргинализирующий участие широкого исследовательского сообщества",
+      "evidence": "The high cost of manual data collection creates an economic threshold that marginalizes contributions from the broader research community (Chen et al., 2023).",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Реактивный подход к безопасности ИИ из-за зависимости от реальных данных: модели могут защищаться от редких граничных случаев только после наблюдения сбоев в продакшене",
+      "evidence": "This dependency also enforces a reactive approach to safety; models can only be hardened against rare edge cases after failures are observed in deployment, a practice untenable for safety-critical systems.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Непрозрачность реальных данных делает борьбу с социальными предубеждениями и вопросами авторского права практически неразрешимыми",
+      "evidence": "Furthermore, the \"black box\" nature of real data makes mitigating societal biases and untangling ownership rights intractable issues that are addressable by design when the data generation process is fully controlled.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Отсутствие чёткого определения понятия «качественные синтетические данные» — размытость критериев качества, разнообразия и сложности, их взаимозависимость и неоднозначность",
+      "evidence": "Using synthetic data to solve the specialized data bottleneck faces three distinct challenges concerning (i) the definition of \"good\" synthetic data... Generally, \"good\" synthetic data is discussed along the axes of \"quality, diversity, and complexity\" (Havrilla et al., 2024). ... Most work on synthetic data focuses on how to best interpret \"good\" data, often only optimizing for a subset of the above desiderata.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие чётких механизмических критериев для генерации хороших данных в реалистичных условиях развёртывания: сочетание масштабируемости, объяснимости и управляемости",
+      "evidence": "The requirements of the second synthetic data challenge are less commonly discussed, namely, what are the mechanism criteria for generating good data? We posit that realistic deployment conditions require a mechanism that works at scale while maintaining explainability and control.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Методы на основе ручных промптов не масштабируются, а методы на основе эволюционных алгоритмов не обеспечивают прозрачных «следов аудита»",
+      "evidence": "Scalability is a non-negotiable: scaling-law research has repeatedly vindicated the bitter lesson that more good data improves outcomes... this quickly disqualifies methods that rely on elaborate custom prompts... Legal and operational requirements further dictate the need for transparent \"audit traces\"... This is problematic for methods based on stochastic, evolutionary algorithms.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Проблема оценки синтетических данных: существующие эталонные датасеты неполны, содержат ошибки в разметке, несбалансированы и рискуют быть «утечены» в предобучающие датасеты, что ведёт к переобучению",
+      "evidence": "However, benchmark datasets are incomplete samples of a target domain, often contain incorrect labels (Northcutt et al., 2021), are unbalanced (van Breugel et al., 2024), \"under annotated\"... and risk being leaked into pre-training datasets. Hence, naively optimizing the data generative process toward a benchmark dataset can be deceiving. It can lead to overfitting, where synthetic data is optimized to fit the specific quirks of a benchmark dataset, which may not be representative of the target domain.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Проблема измерения и контроля покрытия датасета: без структурированного подхода случайная выборка создаёт кластеры вокруг семантических мод и пропускает граничные случаи",
+      "evidence": "Due to the under-specification of y, it is infeasible to exhaustively describe the space of all datasets Y, that fit this description. This is problematic as it prevents us from developing an actionable notion of coverage, i.e., given a dataset Dy ∼ Y, what area of Y does it represent?",
+      "section": "Section 2 / Figure 1 caption",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Потеря покрытия при расширении таксономий: с каждым расширением существует риск пропустить важные узлы концептуального пространства",
+      "evidence": "However, this granularity comes at a potential cost: with every taxonomy expansion we risk \"missing\" nodes of interest (e.g., the \"shorthair\" branch), resulting in the progressive coverage loss depicted in Figure 1.c.",
+      "section": "Section 2.1",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Проблема коллапса мод при генерации локально разнообразных данных: при большом числе мета-промптов на один набор узлов независимая генерация приводит к всё более похожим примерам",
+      "evidence": "However, for larger values of N/V, independently generating meta prompts from fixed requirements can lead to mode collapse, i.e., increasingly similar meta prompts.",
+      "section": "Section 2.2",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Проблема систематической ошибки угодливости (sycophancy bias) при оценке корректности генерируемых данных языковыми моделями",
+      "evidence": "For tasks requiring outputs with a defined notion of correctness (e.g., classification or multiple-choice questions), the system employs an additional \"double-critic\" step, which independently assesses correctness and incorrectness to mitigate sycophancy bias (Sharma et al., 2024).",
+      "section": "Section 2.2",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие надёжного метода оценки сложности синтетических данных: сложность является относительным понятием, синтетические данные не размечены, а прямые оценки моделей плохо откалиброваны",
+      "evidence": "This presents several challenges: (i) synthetic data generation is unsupervised, (ii) real data is generally not annotated for complexity, and (iii) \"complexity\" is a relative concept that depends on the domain and task at hand... Because models are generally poorly calibrated (Zheng et al., 2023; Tian et al., 2023; Xiong et al., 2024), and difficulty is a relative concept, such absolute scores can be noisy.",
+      "section": "Section 2.3 / Appendix A.1",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Большинство датасетов слабо размечены с использованием высокоуровневых семантических описаний, что усложняет курирование оптимальных корпусов и выявление несоответствий между обучающими и тестовыми наборами",
+      "evidence": "Despite their vital role, most datasets are sparsely labeled using high-level semantic descriptions, e.g., a \"math\" question, a \"harmful\" comment, a \"cat\" image, etc., or not labeled at all. This complicates efforts to curate optimal corpora, allocate resources (Qian et al., 2024), and catch potential misalignment between train and test sets (van Breugel et al., 2024).",
+      "section": "Section 2.3",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Проблема оценки качества таксономий: отсутствие стандартизированных критериев и методов для сравнения автоматически генерируемых таксономий с экспертными",
+      "evidence": "Evaluating the quality of taxonomies is inherently challenging due to the lack of standardized criteria and methods (Szopinski et al., 2020; Kaplan et al., 2022; Kundisch et al., 2021).",
+      "section": "Section 3.1",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Ограниченность существующих метрик встраивания для оценки разнообразия данных: cosine distance не даёт действенных семантических инсайтов и не разграничивает глобальное и локальное разнообразие",
+      "evidence": "In practice, cosine distance scores are coarse metrics that do not provide actionable insights to improve diversity... Without grouping the data using an appropriate clustering step, e.g., semantic clusters, average statistics are sensitive to outliers and fail to differentiate between global and local diversity. Crucially, such diversity statistics provide few semantic, actionable insights.",
+      "section": "Section 3.3 / Appendix A.1",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Нелинейное и контекстно-зависимое влияние сложности данных на производительность downstream-модели: при слабом учителе высокая сложность данных может наносить вред обучению",
+      "evidence": "Conversely, for the LEXam dataset, only the Low Complexity split demonstrates improved performance with scale. We hypothesize that this is a consequence of weaker teacher performance, which leads to diminished accuracy on more complex data.",
+      "section": "Section 4.3",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Разрыв в производительности между студентом и учителем ограничивает масштабирование синтетических данных: производительность насыщается при достижении определённого процента разрыва между моделями",
+      "evidence": "We see that downstream performance of the student model at different data scales is impacted by the relative difference against the teacher's performance. In the case of CTI RCM, we see that performance saturates at around 128k, after bridging 65−40/70−40 ≃ 83% of the performance gap between the starting point of the student (40%) and the teacher (70%) model.",
+      "section": "Section 4.3",
+      "type": "secondary",
+      "confidence": 0.89
+    },
+    {
+      "problem": "Двойственный потенциал использования инструментов генерации синтетических данных: те же механизмы тонкого контроля факторов вариации могут использоваться злоумышленниками для создания вредоносного контента или усиления предубеждений",
+      "evidence": "Simula is a general-purpose framework for generating synthetic datasets. By offering fine-grained control and steerability, Simula introduces a dual-use potential... the ability to precisely manipulate factors of variation could be used to generate datasets that promote harmful stereotypes or misinformation, depending on the intentions of the steering agent.",
+      "section": "Broader Impact Statement",
+      "type": "secondary",
+      "confidence": 0.88
+    }
+  ],
+  "paper": "2603.29791v1",
+  "title": "Reasoning-Driven Synthetic Data Generation and Evaluation",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 901.53,
+  "timestamp": "2026-04-12T01:36:38",
+  "authors": "Tim R. Davidson, Benoit Seguin, Enrico Bacis, Cesar Ilharco, Hamza Harkous"
+}

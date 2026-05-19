@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29077v1.pdf",
+    "title": "Dual Perspectives in Emotion Attribution: A Generator-Interpreter Framework for Cross-Cultural Analysis of Emotion in LLMs",
+    "authors": [
+      "Aizirek Turdubaeva; Uichin Lee"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of consideration for cultural differences in the generators and interpreters of emotional expressions in large language models (LLMs).",
+      "evidence": "Prior work on emotion attribution has overlooked the cultural background of emotion generators, assuming universality neglects variation across nations.",
+      "section": "Primary",
+      "type": "primary|secondary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The secondary research problem is the limitation of the dataset in covering nuanced emotion categories and generalizability across diverse cultural regions.",
+      "evidence": "The ISEAR dataset covers only seven basic emotion categories based on Ekman’s theory, which may fail to capture fine-grained, nuanced emotion categories, and our findings may not generalize to underrepresented regions.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 39.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2515,
+    "context_similarity": 0.7542,
+    "avg_confidence": 0.725,
+    "problem_count": 2
+  }
+}

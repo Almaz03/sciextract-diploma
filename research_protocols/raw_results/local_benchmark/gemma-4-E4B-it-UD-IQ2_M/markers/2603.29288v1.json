@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29288v1.pdf",
+    "title": "Sima AIunty: Caste Audit in LLM-Driven Matchmaking",
+    "authors": [
+      "Atharva Naik; Shounok Kar; Varnika Sharma; Ashwin Rajadesingan; Koustuv Saha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research gap lies in the lack of systematic understanding regarding how AI systems structure and evaluate social norms in culturally grounded, relational domains. Specifically, while prior work focuses on formal decision-making contexts (like hiring or credit), there is insufficient research on how AI systems participate in the construction and reinforcement of social hierarchies in culturally sensitive settings, such as caste-based matchmaking.",
+      "evidence": "comparatively less attention has been paid to how AI systems structure social evaluation in culturally grounded settings.",
+      "section": "Introduction/Literature Review",
+      "type": "primary",
+      "marker": "comparatively less attention has been paid to",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 65.5,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2702,
+    "context_similarity": 0.7476,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

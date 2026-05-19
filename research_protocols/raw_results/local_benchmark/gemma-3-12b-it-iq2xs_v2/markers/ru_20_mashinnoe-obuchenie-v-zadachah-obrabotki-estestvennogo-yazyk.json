@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_20_mashinnoe-obuchenie-v-zadachah-obrabotki-estestvennogo-yazyk.pdf",
+    "title": "Íåâçîðîâà.dvi",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper highlights a gap in applying machine learning methods to natural language processing tasks, specifically concerning morphological and syntactical analysis. This suggests a need for further research into these areas.",
+      "evidence": "various classif tasks of natural language processing are considered",
+      "section": "X.A",
+      "type": "primary",
+      "marker": "gap",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 17.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1134,
+    "context_similarity": 0.6375,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

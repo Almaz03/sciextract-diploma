@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Недостаточность стандартных представлений смысла (MR) для генерации языка: необходимо определить, улучшает ли включение демонстратора задачи (обогащённого MR) качество генерации по сравнению с базовыми MR-входами",
+      "evidence": "our objective is to analyse whether providing a task demonstrator to the generator enhances the generations of a fine-tuned model. This demonstrator is an MR–sentence pair extracted from the original dataset that enriches the input at training and inference time. Specifically, we investigate whether these one-shot representations improve generation compared to inputs containing only the MR.",
+      "section": "Abstract / Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Галлюцинации, дезинформация и дефицит семантического вывода у больших языковых моделей в диалоговых системах",
+      "evidence": "In conversational systems, a major concern is their tendency to hallucinate, generate misinformation and lack reasoning. Furthermore, while LLMs could recognise lexical and structural patterns, they struggle with semantic inferences and extralinguistic reasoning essential for real-world knowledge tasks [Lappin, 2024].",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Сложность достижения когерентности и интерпретируемости диалога в сквозных (end-to-end) архитектурах диалоговых систем",
+      "evidence": "Although end-to-end architectures have advanced in the design of dialogue systems [...], they still have difficulty achieving dialogue coherence and interpretability. In this context, the concepts of dialogue acts (DA), which represent a sentence's intentionality or purpose, and meaning representation (MR), which adds specific attributes and entities in the shape of slot-value pairs, remain essential for managing conversational flow.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Неадекватность классических лексических метрик (основанных на n-gram overlap, в частности BLEU) для оценки качества генерации NLG в диалоговых задачах",
+      "evidence": "In NLG, classic metrics, some originally from translation or language model evaluation, do not always capture relevant differences in generated sentences. Nevertheless, each metric assesses a different generation aspect, making their comparison essential for an in-depth study like ours.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие сравнительного анализа дискриминирующей способности различных метрик NLG (лексических, семантических, reference-free) применительно к диалоговым задачам",
+      "evidence": "Our goal is to analyse each metric's ability to identify differences in sentences generated from the proposed MR formats... unlike previous works that primarily validate models and methodologies through metrics, we explore metrics' focus and provide a detailed analysis of how these metrics interact with features of representations, datasets and tasks to shape outcomes.",
+      "section": "Introduction / Section 2.4",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Необходимость сравнения семантических метрик (BLEURT, обученной на человеческих оценках, и LaBSE, основанной на эмбеддингах): их сравнение в предыдущих исследованиях не проводилось",
+      "evidence": "While conceptually distinct, BLEURT and LaBSE have not yet been compared in detail regarding their performance in prior research.",
+      "section": "Section 2.4",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Недостаточная изученность метрики Dialogue Act Accuracy (DAC) как инструмента оценки соответствия генерируемых предложений коммуникативному намерению входного MR",
+      "evidence": "Based on the findings of these works, we incorporated the underexplored DAC along with Slot Accuracy to broaden the scope of our analysis.",
+      "section": "Section 2.4",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Влияние характеристик корпуса (количество референций, количество атрибутов в MR) на оценочные показатели метрик NLG",
+      "evidence": "we focus on two features shaped by the design and acquisition protocols of the datasets: the number of references and the number of attributes per MR. The number of references determines how many reference sentences are available for comparison in reference-driven metrics, potentially influencing these scores.",
+      "section": "Section 6.4",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Ограниченность вычислительных ресурсов при использовании новейших LLM (GPT-4, Gemini, LLaMA 3) и необходимость улучшения генеративных возможностей моделей среднего размера через обогащённые входные представления",
+      "evidence": "However, the computational requirements of these new LLMs pose significant challenges, such as hardware requirements, memory constraints or real-time performance. Consequently, some authors still prefer using smaller models, such as GPT-2. Liu et al. [2023], Vázquez et al. [2023] have demonstrated that enriched inputs with task demonstrators enhance the generation capabilities of these models.",
+      "section": "Section 2.1",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Недостаточная изученность подхода к дообучению (fine-tuning) с обогащёнными представлениями смысла, включающими демонстраторы задачи, на нескольких доменах и наборах данных",
+      "evidence": "we perform a detailed study of the impact of enriched MRs in the performance of GPT-2 models, with the innovation of fine-tuning with these representations—a relatively underexplored approach.",
+      "section": "Section 2.1",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Зависимость эффективности обогащённых представлений смысла от характеристик набора данных: размера корпуса, вариативности MR, семантической сложности задачи и лексического разнообразия предложений",
+      "evidence": "our proposed inputs are particularly helpful in complex domains and small datasets with high variability in terms of MRs, as well as the lexicon and semantics of their sentences. They also show zero-shot capabilities across domains.",
+      "section": "Introduction / Section 6",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Способность обогащённых MR активировать zero-shot возможности генеративных моделей среднего размера без дополнительного обучения",
+      "evidence": "All the learning curves present higher values for the Prompt representations than for the Baseline before training (epoch 0)... the zero-shot capabilities of the generative models are activated by the enriched representations. Even in datasets that do not benefit from these representations after fine-tuning, this improvement is observed in the zero-shot setting. Therefore, we show that basic enriched inputs with a single task demonstrator can improve generation quality before training, even in moderately sized models like GPT-2.",
+      "section": "Section 6.2",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблема «эффекта забывания» (forgetting effect) при использовании обогащённых MR на корпусах с высокой плотностью семантического содержания во входных данных",
+      "evidence": "Prompt representations produce omissions in ViGGO generations with Prompt 3 tend to be shorter and contain omissions when the inputs contain high semantic context, i.e, a high number of attributes... we may assume that concatenating the MR and the task demonstrator in the Prompt 3 representation results in an excessively long input, which makes the model omit some information.",
+      "section": "Section 6.5",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Проблема искусственно завышенных оценок метрик в малых наборах данных с ограниченным количеством референций и сложными MR (артефакт копирования демонстратора)",
+      "evidence": "these perfect scores come from MRs with a single reference that also appears in the task demonstrator of the Prompt 3 representation. In these cases, the model simply copies the demonstrator sentence, which matches the only reference used for evaluation, leading to artificially perfect scores... these observations suggest that datasets that include complex MRs with few references may benefit from preprocessing steps such as paraphrasing or other data augmentation techniques to reduce this behaviour.",
+      "section": "Section 6.4",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Отсутствие комплексного межкорпусного анализа влияния форм представления смысла на качество генерации NLG с учётом разных доменов, характеристик корпусов и используемых метрик",
+      "evidence": "To the best of our knowledge, this is the first in-depth study on NLG in the context of dialogue, implementing a comparative analysis of the impact of meaning representations on the generation quality. This thorough analysis involves multiple domains, tasks, and corpora characteristics, as well as the metrics used to evaluate these generations.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    }
+  ],
+  "paper": "2603.29518v1",
+  "title": "Impact of enriched meaning representations for language generation in dialogue tasks: A comprehensive exploration of the relevance of tasks, corpora and metrics",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 690.19,
+  "timestamp": "2026-04-12T01:32:55",
+  "authors": "Alain Vázquez, Maria Inés Torres"
+}

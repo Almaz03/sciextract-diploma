@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29375v1.pdf",
+    "title": "Deep Learning-Based Anomaly Detection in Spacecraft Telemetry on Edge Devices",
+    "authors": [
+      "Christopher Goetze; Tim Schlippe; Daniel Lakey"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge of achieving sophisticated anomaly detection capabilities within the severe computational constraints of spacecraft hardware.",
+      "evidence": "However, deploying sophisticated anomaly detection systems on spacecraft presents significant challenges due to the severe computational constraints of space-grade hardware [3].",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need for a systematic framework to balance detection performance against hardware constraints, enabling deployment of sophisticated anomaly detection even on platforms with severe computational limitations.",
+      "evidence": "We employ neural architecture optimization techniques to systematically reduce model size and computational requirements while preserving detection accuracy. This optimization process leverages multi-objective frameworks that balance performance against hardware constraints, enabling deployment on severely resource-constrained spacecraft computing systems.",
+      "section": "...",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Traditional ground-based anomaly detection approaches introduce critical delays and are hampered by bandwidth limitations.",
+      "evidence": "Traditional ground-based anomaly detection approaches process telemetry data after transmission to Earth, introducing potentially critical delays ranging from seconds for low-Earth orbit missions to hours for deep space missions [3]. These delays can be substantially longer if there are significant periods when the spacecraft is outside of ground-station visibility [6], [7], potentially compromising mission safety when immediate intervention is required [8]. Moreover, bandwidth limitations often necessitate downsampling or selective transmission of telemetry data, potentially obscuring subtle anomalies [8].",
+      "section": "...",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 87.28,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2633,
+    "context_similarity": 0.7693,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

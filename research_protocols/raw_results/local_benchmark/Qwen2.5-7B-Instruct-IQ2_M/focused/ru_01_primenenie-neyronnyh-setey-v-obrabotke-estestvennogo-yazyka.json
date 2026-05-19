@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_01_primenenie-neyronnyh-setey-v-obrabotke-estestvennogo-yazyka.pdf",
+    "title": "ЖУРНАЛ ПРИКЛАДНЫХ ИССЛЕДОВАНИЙ",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper aims to address the development and application of neural networks in natural language processing, with a focus on their potential to improve accuracy, efficiency, and effectiveness in various NLP tasks such as automatic translation, speech recognition, sentiment analysis, text generation, and question-answing systems.",
+      "evidence": "В статье рассмотрены развитие и применение нейронных сетей в обработке естественного языка.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 33.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.098,
+    "context_similarity": 0.7902,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

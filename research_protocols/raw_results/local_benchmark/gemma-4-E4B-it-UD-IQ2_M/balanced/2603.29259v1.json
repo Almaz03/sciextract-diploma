@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29259v1.pdf",
+    "title": "Aligning Multimodal Sequential Recommendations via Robust Direct Preference Optimization with Sparse MoE",
+    "authors": [
+      "Hejin Huang; Jusheng Zhang; Kaitong Cai; Jian Wang; Rong Pan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central challenge is adapting Direct Preference Optimization (DPO) to multimodal sequential recommendation (MSR) systems under implicit feedback, where the standard practice of mining hard negatives can lead to erroneous preference gradients because unobserved items are mistakenly treated as negative.",
+      "evidence": "In implicit-feedback recommendation, by contrast, an unclicked item is not necessarily disliked—it may simply be unobserved. Consequently, standard DPO practices such as mining hard negatives... can mistakenly choose unobserved positives and then aggressively suppress them. This introduces erroneous preference gradients, distorts ranking space, and leads to severe performance degradation.",
+      "section": "In multimodal sequential recommendation (MSR)",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary challenge is determining how negative selection strategies can be optimized to balance the intensity of hard negatives while mitigating the risk of false negatives caused by implicit feedback.",
+      "evidence": "We identify false negatives as the key source of DPO brittleness under implicit feedback, and show that negative selection is critical. Specifically, we identify a simple modification—Stochastic Top-K Negative Sampling... as the optimal strategy.",
+      "section": "In this work, we answer this question by systematically examining negative-selection strategies",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 103.43,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1979,
+    "context_similarity": 0.712,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

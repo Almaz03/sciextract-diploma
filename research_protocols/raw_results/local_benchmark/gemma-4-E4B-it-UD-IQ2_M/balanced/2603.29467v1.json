@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29467v1.pdf",
+    "title": "M-MiniGPT4: Multilingual VLLM Alignment via Translated Data",
+    "authors": [
+      "Seung Hun Han; Youssef Mohamed; Mohamed Elhoseiny"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central challenge is the scarcity of high-quality, multilingual multimodal data and the lack of models inherently designed for multilingual capabilities, leading to limited language coverage.",
+      "evidence": "high-quality multilingual multimodal data is scarce, and parallel multilingual multimodal datasets are virtually nonexistent.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is overcoming the limitations of relying solely on machine translation, which fails to capture the cultural and linguistic nuances present in natively collected data.",
+      "evidence": "translated data does not account for the cultural and linguistic nuances that manifest only in natively collected datasets. As a result, relying solely on translation can result in sub-optimal multilingual VLLMs.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary problem is improving the multilingual alignment of VLLMs by leveraging parallel text corpora alongside nonparallel text-only data.",
+      "evidence": "To address this, we leverage parallel text corpora used for training machine translation models, as well as multilingual nonparallel text-only data, to improve the multilingual alignment of our models.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 99.62,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2188,
+    "context_similarity": 0.8129,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

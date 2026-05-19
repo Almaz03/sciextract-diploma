@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29025v1.pdf",
+    "title": "The Model Says Walk: How Surface Heuristics Override Implicit Constraints in LLM Reasoning",
+    "authors": [
+      "Yubo Li; Lu Zhang; Tianchong Jiang; Ramayya Krishnan; Rema Padman"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint, leading to a systematic reasoning vulnerability.",
+      "evidence": "Large language models systematically fail when a salient surface cue conflicts with an unstated feasibility constraint.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing literature overwhelmingly measures shortcut reliance only through binary accuracy, which reveals that the model fails but not the specific reason why.",
+      "evidence": "Yet this literature overwhelmingly measures shortcut reliance through accuracy—a binary signal that reveals that the model fails but not why.",
+      "section": "Paragraph 2",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a lack of systematic analysis that identifies which surface features trigger the heuristic, measures how robustly it persists under controlled perturbation, or characterizes the reasoning traces that distinguish correct from incorrect responses.",
+      "evidence": "However, no prior study has provided a systematic analysis that (i) identifies which surface features trigger the heuristic, (ii) measures how robustly it persists under controlled perturbation, or (iii) characterises the reasoning traces that distinguish correct from incorrect responses.",
+      "section": "Paragraph 2",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 88.15,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1449,
+    "context_similarity": 0.9376,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

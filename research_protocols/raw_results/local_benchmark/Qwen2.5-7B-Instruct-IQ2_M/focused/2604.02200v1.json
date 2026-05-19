@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02200v1.pdf",
+    "title": "Towards Position-Robust Talent Recommendation via Large Language Models",
+    "authors": [
+      "Silin Du; Hongyan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "There is a need to explore the existence of position-related biases and token biases in listwise talent recommendation tasks and to develop strategies to mitigate them.",
+      "evidence": "Furthermore, LLMs suffer from position bias and token bias issue. This issue manifests across various scenarios. In recommendation tasks, LLMs exhibit inconsistent performance when the order of candidates in a list is changed [24], i.e., position bias. Hence, there is a strong need to explore the existence of these biases as well as strategies to mitigate them.",
+      "section": "bias issues in listwise recommendation tasks",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 17.4,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0587,
+    "context_similarity": 0.7535,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

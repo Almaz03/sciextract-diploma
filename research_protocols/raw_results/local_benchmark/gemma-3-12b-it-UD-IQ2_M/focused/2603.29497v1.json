@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29497v1.pdf",
+    "title": "Distilling Human-Aligned Privacy Sensitivity Assessment from Large Language Models",
+    "authors": [
+      "Gabriel Loiseau; Damien Sileo; Damien Riquet; Maxime Meyer; Marc Tommasi"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the challenge of deploying large language models (LLMs) for privacy evaluation due to their computational cost and privacy concerns associated with using third-party APIs. It investigates whether the privacy reasoning capabilities of LLMs can be transferred to smaller models through knowledge distillation without sacrificing alignment with human judgments.",
+      "evidence": "In this work, we address this deployment gap through knowledge distillation... Our central research question is whether the privacy reasoning capabilities of LLMs can be transferred to smaller models without sacrificing alignment with human judgments.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.95
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 28.78,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0333,
+    "context_similarity": 0.8603,
+    "avg_confidence": 0.95,
+    "problem_count": 1
+  }
+}

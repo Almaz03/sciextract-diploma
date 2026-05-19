@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27844v1.pdf",
+    "title": "Model Capability Dominates: Inference-Time Optimization Lessons from AIMO 3",
+    "authors": [
+      "Natapong Nitarach"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Majority voting across multiple LLM attempts improves mathematical reasoning, but correlated errors limit the effective sample size. The proposed solution, Diverse Prompt Mixer, fails to decorrelate errors sufficiently.",
+      "evidence": "The same model with the same prompt makes the same systematic mistakes regardless of random seed. The effective sample size becomes Neff = N / (1 + (N −1)ρ) (1) where ρ is the mean pairwise error correlation. At ρ = 0.3, eight attempts reduce to 2.6 effective votes.",
+      "section": "Majority voting across N inference attempts — self-consistency [Wang et al., 2023] — is the standard approach for competition mathematics. It rests on the Condorcet Jury Theorem [de Condorcet, 1785]: with per-attempt accuracy p > 0.5 and independent errors, the majority converges to the correct answer as N grows.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "High-temperature sampling already decorrelates errors sufficiently; weaker prompt strategies reduce per-attempt accuracy more than they reduce correlation.",
+      "evidence": "Across a 17-point model capability gap and every inference-time optimization we tried, model capability dominates by an order of magnitude.",
+      "section": "Majority voting across N inference attempts — self-consistency [Wang et al., 2023] — is the standard approach for competition mathematics. It rests on the Condorcet Jury Theorem [de Condorcet, 1785]: with per-attempt accuracy p > 0.5 and independent errors, the majority converges to the correct answer as N grows.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 66.89,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1682,
+    "context_similarity": 0.9415,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28596v1.pdf",
+    "title": "Moving Beyond Review: Applying Language Models to Planning and Translation in Reflection",
+    "authors": [
+      "Seyed Parsa Neshaei; Richard Lee Davis; Tanja Käser"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper investigates the effects of AI support during reflective writing, specifically focusing on the planning and translation stages of reflective writing, informed by the Cognitive Process Theory of writing.",
+      "evidence": "We propose the first application of LLMs to the planning and translation steps of reflective writing.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The paper explores how AI support shapes reflection processes and learner experience.",
+      "evidence": "Analyses of learner behavior and perceptions further illustrate how CPT-aligned conversational support shapes reflection processes and learner experience.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The paper investigates whether AI support improves reflection depth and structure during reflective writing.",
+      "evidence": "Results show significantly greater reflection depth and structural quality when learners receive support during planning and translation stages of CPT.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 44.85,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0714,
+    "context_similarity": 0.7349,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

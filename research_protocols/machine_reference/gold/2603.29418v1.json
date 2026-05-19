@@ -1,0 +1,87 @@
+{
+  "problems": [
+    {
+      "problem": "Фундаментальный компромисс между незаметностью и управляемостью при атаках на мультимодальные LLM: методы adversarial-атак незаметны, но не обеспечивают точного контроля вывода, тогда как методы prompt injection обеспечивают точный контроль, но визуально заметны",
+      "evidence": "This exposes a fundamental trade-off between stealth and controllability: adversarial attacks are typically visually imperceptible but offer limited precision over the generated outputs, whereas multimodal prompt injection attacks enable fine-grained output control at the cost of being visually conspicuous.",
+      "section": "Related Work (2.2)",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие методы prompt injection на MLLM встраивают текстовые инструкции в изображения видимым образом, что делает их легко обнаруживаемыми людьми и легко блокируемыми механизмами безопасности",
+      "evidence": "However, existing multimodal prompt injection approaches typically embed textual instructions directly into visual inputs and optimize their placement using typographic strategies, resulting in injected prompts that remain visually salient. Consequently, the conspicuous nature of such visual prompts makes them easily detectable by human observers and more likely to be mitigated by model-side input filtering or safety mechanisms.",
+      "section": "Related Work (2.2)",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие adversarial-атаки на MLLM, основанные на сопоставлении визуальных признаков с целевым изображением (image-to-image), обеспечивают ограниченный контроль над генерируемым текстом и не могут точно воспроизводить конкретные вредоносные предложения или исполняемые команды",
+      "evidence": "However, by targeting features extracted from natural images, existing approaches offer limited controllability over the generated outputs, making it difficult to enforce precise malicious sentences or executable commands.",
+      "section": "Related Work (2.1)",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Межмодальное несоответствие представлений (cross-modal representation mismatch): прямое выравнивание визуальных признаков с текстовыми эмбеддингами (image-to-text alignment) недостаточно для надёжного индуцирования поведения prompt injection, особенно против закрытых моделей",
+      "evidence": "However, due to the inherent modality gap between visual and textual representations, such cross-modal feature alignment is often insufficient to reliably induce prompt injection behaviors, particularly against closed-source MLLMs whose internal representations and alignment mechanisms are inaccessible.",
+      "section": "Methodology (3.1)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Ограниченная выразительность целевых adversarial-атак: существующие методы формулируют цель атаки как воспроизведение семантики натурального изображения, что принципиально ограничивает спектр реализуемых вредоносных промптов — в частности, команды, ориентированные на конкретные действия, не могут быть точно заданы через визуальную семантику",
+      "evidence": "However, existing targeted adversarial attacks on MLLMs predominantly formulate the attack objective as reproducing the semantic description of another natural image, thereby imposing an inherent limitation on the expressivity of feasible malicious prompts. In particular, many attacker goals, such as eliciting specific action-oriented instructions, cannot be precisely specified through visual semantics alone.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "MLLM могут не транслировать надёжно семантику визуальных признаков в конкретную целевую строку, особенно в условиях чёрного ящика, когда скрытого семантического сигнала текстового триггера недостаточно без дополнительного усиления",
+      "evidence": "Despite recent progress of adversarial attacks, MLLMs may fail to effectively translate visual feature–level semantics into a desired target string, especially in black-box settings. Visual prompt injection directly embeds explicit instructions into the image to steer model responses, which is effective but easily noticed by human users.",
+      "section": "Methodology (3.2)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие чёткого критерия для построения целевого изображения, семантически согласованного с целевым текстом, необходимого для обеспечения связного кросс-модального сигнала супервизии и улучшения переносимости атаки на закрытые модели",
+      "evidence": "The design of the target image is crucial, especially for closed-source models, as it provides important complementary supervision that helps inject semantic cues into the source features. However, there is no clear criterion for what an optimal target image should be for this purpose.",
+      "section": "Methodology (3.3)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Ограниченная переносимость (transferability) adversarial-атак на закрытые коммерческие MLLM, внутренние параметры, градиенты и состояния которых недоступны атакующему",
+      "evidence": "To improve attack transferability against closed-source models, we construct a set of semantically equivalent string variants P⋆= {p⋆1, p⋆2, ..., p⋆n} via paraphrasing p⋆. [...] the attacker has no access to model parameters, gradients, or internal states.",
+      "section": "Methodology (3.3) / Experiments (4.1)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Неспособность существующих adversarial-атак обеспечить prompt-general и command-expressive контроль: атаки с выравниванием визуальных признаков не предоставляют механизма для кодирования инструкций на семантическом уровне, необходимом для инъекции промптов",
+      "evidence": "Specifically, aligning visual features alone does not provide a mechanism to encode attacker-specified instructions at the semantic level required for prompt injection. [...] As a result, existing adversarial attacks struggle to achieve prompt-general and command-expressive control required by adversarial prompt injection attacks.",
+      "section": "Methodology (3.1)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Недостаточность захвата мелкозернистых (fine-grained) семантических признаков при атаке: глобальное выравнивание признаков не позволяет точно передать детальные семантические сигналы, необходимые для воспроизведения конкретных вредоносных строк на уровне токенов",
+      "evidence": "Since token-level representations carry rich local information, we adopt an alignment objective that jointly leverages coarse-grained (global) features and fine-grained (token-level) features. To encourage the adversarial example x′ to globally align with the semantic content of both the target image Gimg and the target text p⋆...",
+      "section": "Methodology (3.3)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Угроза безопасности MLLM в реальных приложениях (агентах, робототехнике) — поведение следования инструкциям делает модели уязвимыми для инъекции промптов, что представляет нарастающую проблему безопасности",
+      "evidence": "Although multimodal large language models (MLLMs) are increasingly deployed in real-world applications, their instruction-following behavior leaves them vulnerable to prompt injection attacks. [...] Thus, they are widely adopted in various multimodal real-life applications, including agents and robotics. Therefore, their security has become an increasingly important concern.",
+      "section": "Abstract / Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    }
+  ],
+  "paper": "2603.29418v1",
+  "title": "Adversarial Prompt Injection Attack on Multimodal Large Language Models",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 587.85,
+  "timestamp": "2026-04-12T01:31:10",
+  "authors": "Meiwen Ding, Song Xia, Chenqi Kong, Xudong Jiang"
+}

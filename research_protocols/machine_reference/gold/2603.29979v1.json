@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие систематического научного подхода к структурной оптимизации контента для генеративных поисковых систем: создатели контента лишены научно обоснованного руководства по структурной оптимизации",
+      "evidence": "The critical gap in existing GEO research lies in the systematic analysis of content structural features and their quantifiable impact on LLM citation performance. [...] Yet no systematic framework exists for quantifying how these structural features specifically influence citation behavior across different LLM platforms, leaving content creators without scientific guidance for structural optimization strategies that could complement existing semantic GEO approaches.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие GEO-исследования сосредоточены исключительно на семантических модификациях контента и игнорируют структурные факторы как самостоятельный объект оптимизации",
+      "evidence": "While existing GEO research has demonstrated content modification strategies yielding up to 40% improvements in citation rates, current approaches primarily focus on semantic content alterations, such as adding statistics, quotations, and authoritative language, rather than systematic structural optimization.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Непредсказуемость и непрозрачность механизма принятия решений LLM о цитировании источников (black-box природа) делает невозможным контроль над видимостью контента традиционными методами",
+      "evidence": "However, the black-box nature of LLM citation decisions poses fundamental challenges for content creators seeking predictable optimization strategies. Unlike traditional SEO where ranking factors can be reverse-engineered through systematic experimentation, LLM systems employ complex multi-layer attention mechanisms across ensemble models, making citation behavior difficult to predict or control through conventional content modification approaches alone.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Смена экономической модели видимости контента: переход от «экономики кликов» к «экономике цитирований» требует принципиально новых стратегий для создателей контента",
+      "evidence": "This paradigm shift has created an urgent transformation in content visibility economics: the traditional 'clicks' model has evolved into a 'citations' economy where being referenced in LLM-generated responses becomes more valuable than website traffic.",
+      "section": "I. INTRODUCTION",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Традиционные метрики SEO утрачивают релевантность в условиях доминирования генеративных поисковых систем: органический CTR для первых позиций снизился с 28% до 19%, а более 58% запросов стали zero-click",
+      "evidence": "Recent industry analysis reveals that organic click-through rates have declined from 28% to 19% for position-one results due to AI Overviews, while zero-click searches now comprise over 58% of all queries. The emergence of LLM-powered search engines has rendered many traditional SEO metrics irrelevant, as user behavior shifts from link-clicking to information consumption within LLM-generated summaries.",
+      "section": "II. RELATED WORK — B. Generative Engine Optimization",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Существующие GEO-исследования рассматривают генеративный движок как чёрный ящик без учёта его архитектурных особенностей, что ведёт к слабой обобщаемости методов оптимизации",
+      "evidence": "However, current GEO research focuses primarily on semantic content alterations while treating the generative engine itself as a black box, with little attention to its underlying architecture. This limited perspective weakens the consideration of structural features and contributes to poor generalization across different contexts.",
+      "section": "II. RELATED WORK — B. Generative Engine Optimization",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие понимания того, как различные архитектуры генеративных движков (Search-then-Synthesize, Iterative Refinement, Integrated Search-Generation) по-разному реагируют на структурные характеристики контента",
+      "evidence": "Different generative engine architectures exhibit distinct structural preferences due to their underlying retrieval-generation mechanisms. [...] as we will demonstrate, these distinct flows necessitate fundamentally different strategies for GEO.",
+      "section": "III. PRELIMINARIES — A. Generative Engine Formulation / IV. STRUCTURAL FEATURE ENGINEERING FOR GEO",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Структурная оптимизация контента противоречит требованию сохранения семантической целостности: трансформации документа рискуют изменить смысловое содержание при улучшении структурных характеристик",
+      "evidence": "learn a structural transformation function T : C → C′ such that the transformed content C′ = {T(c)|c ∈ C} achieves maximal visibility across generative engines while preserving semantic integrity: T∗ = arg maxT [...] s.t. Sem(T(c)) = Sem(c) where Sem(·) ensures semantic equivalence between original and transformed content.",
+      "section": "III. PRELIMINARIES — D. Problem Statement",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "LLM демонстрируют архитектурные ограничения при обработке сложных структур: деградация внимания в средних сегментах длинных текстов и потеря производительности при неструктурированном вводе",
+      "evidence": "Despite these capabilities, LLMs exhibit architectural constraints in processing complex structures. [...] Performance also depends critically on information positioning, peaking when relevant content appears at sequence boundaries rather than middle positions.",
+      "section": "II. RELATED WORK — C. Structured Text and LLM Processing",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Невозможность количественного предсказания вероятности цитирования контента в зависимости от его структурных характеристик и типа генеративной архитектуры",
+      "evidence": "We develop predictive models capturing architecture-specific citation behavior. [...] We employ gradient boosting models to predict citation probability given structural features and architecture type: P(cite|SF, A) = σ(wᵀ_A SF + b_A) where A ∈ {STS, IR, ISG} denotes architecture type and wA represents architecture-specific feature weights learned from training data.",
+      "section": "IV. STRUCTURAL FEATURE ENGINEERING FOR GEO — C. Architecture-Specific Citation Prediction",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие методологии оценки субъективного воспринимаемого качества оптимизированного контента наряду с объективными метриками цитирования",
+      "evidence": "Beyond objective metrics, we employ G-Eval to assess seven subjective dimensions using Gemini 2.5 Pro: Relevance, Influence, Uniqueness, Subjective Position, Subjective Count, Click Probability, and Diversity.",
+      "section": "V. EXPERIMENTAL EVALUATION — A. Experimental Setup",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Отсутствие понимания относительного вклада различных иерархических уровней структуры документа (макро-, мезо-, микроуровень) в общее улучшение показателей цитирования",
+      "evidence": "To isolate structural feature contributions, we systematically remove each hierarchical level from optimization. [...] Ablation analysis reveals that macro-structure contributes 44.9% of total gains, meso-structure 39.7%, and micro-structure 15.4%, with individual contributions summing to 100.0% indicating these structural levels operate largely independently in their optimization impact.",
+      "section": "V. EXPERIMENTAL EVALUATION — C. Ablation Analysis",
+      "type": "secondary",
+      "confidence": 0.92
+    }
+  ],
+  "paper": "2603.29979v1",
+  "title": "Structural Feature Engineering for Generative Engine Optimization: How Content Structure Shapes Citation Behavior",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 988.82,
+  "timestamp": "2026-04-12T01:38:09",
+  "authors": "Junwei Yu, Mufeng Yang, Yepeng Ding, Hiroyuki Sato"
+}

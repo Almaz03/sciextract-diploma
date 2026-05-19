@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29038v1.pdf",
+    "title": "Trojan-Speak: Bypassing Constitutional Classifiers with No Jailbreak Tax via Adversarial Finetuning",
+    "authors": [
+      "Bilgehan Sel; Xuanli He; Alwin Peng; Ming Jin; Jerry Wei"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Fine-tuning APIs offered by major AI providers create new attack surfaces where adversaries can bypass safety measures through targeted finetuning.",
+      "evidence": "Fine-tuning APIs offered by major AI providers now offer fine-tuning APIs for their frontier models (OpenAI, 2023; Google Cloud, 2024). Finetuning has seen rapid adoption, with hundreds of thousands of customized models trained through these services (OpenAI, 2024). While this enables valuable customization for domain-specific tasks, it also creates a new attack surface: adversaries may attempt to fine-tune models to bypass safety measures and produce dangerous content, including detailed instructions for weapons synthesis and other catastrophic risks.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Adversaries do not need to trade off between evasion effectiveness and model utility when they have access to fine-tune the model.",
+      "evidence": "Our findings demonstrate that adversaries do not need to trade off between evasion effectiveness and model utility when they have access to fine-tune the model.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Adversarial fine-tuning represents a qualitatively different threat from inference-time attacks.",
+      "evidence": "Trojan-Speak demonstrates that adversarial fine-tuning represents a qualitatively different threat from inference-time attacks.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Adversaries may attempt to bypass Anthropic’s Constitutional Classifiers.",
+      "evidence": "We introduce Trojan-Speak, an adversarial fine-tuning method that bypasses Anthropic’s Constitutional Classifiers.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "LLM-based content classifiers alone are insufficient for preventing dangerous information disclosure when adversaries have fine-tuning access.",
+      "evidence": "Our findings reveal that LLM-based content classifiers alone are insufficient for preventing dangerous information disclosure when adversaries have fine-tuning access.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 48.74,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0284,
+    "context_similarity": 0.9074,
+    "avg_confidence": 0.65,
+    "problem_count": 5
+  }
+}

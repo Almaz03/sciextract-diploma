@@ -1,0 +1,96 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_17_sravnitelnyy-analiz-modeley-transformera-dlya-klassifikatsii.pdf",
+    "title": "ГГТУ",
+    "authors": [
+      "Пользователь"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The increasing amount of unstructured textual information necessitates powerful tools for analysis and classification.",
+      "evidence": "[1]. В результате необходимы мощные инструменты для анализа и классификации текстов, которые могут быть применены в широком спектре областей, таких как маркетинг, журналистика, научные исследования, правоохранительные органы и т. д.",
+      "section": "...",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The goal of this article is to investigate the application of transformers for classifying unstructured textual information.",
+      "evidence": "Целью данной статьи является исследование применения трансформеров для классификации неструктурированной текстовой информации.",
+      "section": "...",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "It is necessary to consider their (transformers) main principles of operation, architecture, and methods of application for solving classification tasks.",
+      "evidence": "Для этого необходимо рассмотреть их основные принципы работы, архитектуру, а также способы применения для решения задач классификации.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The experimental part requires training a model on a real dataset and analyzing the obtained results using various performance metrics.",
+      "evidence": "В рамках экспериментальной части необходимо обучить модель на реальном наборе данных и проанализировать полученные результаты с использованием различных метрик производительности.",
+      "section": "...",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to determine the feasibility of further application in the task of text classification.",
+      "evidence": "По результатам проведенного исследования можно будет оценить эффективность моделей и определить возможность для дальнейшего применения в задаче классификации текстов.",
+      "section": "...",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to determine the optimal architecture of the transformer (BERT, GPT, RoBERTa, etc.) for a specific task and available data.",
+      "evidence": "выбор архитектуры трансформера: необходимо определить, какая архитектура трансформера (BERT, GPT, RoBERTa и т. д.) лучше всего подходит для задачи и доступных данных",
+      "section": "...",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to determine the dimensionality of the model and the number of layers.",
+      "evidence": "размерность модели и число слоев: более крупные модели и большее количество слоев могут привести к лучшей производительности, но также потребуют больше вычислительных ресурсов и времени на обучение",
+      "section": "...",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to use regularization methods to prevent overfitting of the model.",
+      "evidence": "необходимо использовать методы регуляризации, такие как «dropout», для предотвращения переобучения модели",
+      "section": "...",
+      "type": "secondary",
+      "id": 8,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to determine the optimal batch size to ensure efficient training and resource utilization.",
+      "evidence": "необходимо определить оптимальный размер батча, чтобы обеспечить эффективное обучение и использование ресурсов",
+      "section": "...",
+      "type": "secondary",
+      "id": 9,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 114.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0244,
+    "context_similarity": 0.2804,
+    "avg_confidence": 0.6556,
+    "problem_count": 9
+  }
+}

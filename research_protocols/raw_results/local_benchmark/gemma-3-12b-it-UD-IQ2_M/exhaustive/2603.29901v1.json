@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29901v1.pdf",
+    "title": "Less Is More? Selective Visual Attention to High-Importance Regions for Multimodal Radiology Summarization",
+    "authors": [
+      "Mst. Fahmida Sultana Naznin; Adnan Ibney Faruq; Mushfiqur Rahman; Niloy Kumar Mondal; Md. Mehedi Hasan Shawon; Md Rakibul Hasan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Automated radiology report summarization struggles with visual noise and fails to meaningfully improve over strong text-only baselines in the FINDINGS →IMPRESSION transformation.",
+      "evidence": "Automated radiology report summarization aims to distill verbose findings into concise clinical impressions, but existing multimodal models often struggle with visual noise and fail to meaningfully improve over strong text-only baselines in the FINDINGS →IMPRESSION transformation.",
+      "section": "1",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The assumption that more visual input is always better for radiology report summarization.",
+      "evidence": "We challenge two prevailing assumptions: (1) that more visual input is always better...",
+      "section": "1",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The assumption that multimodal models add limited value when findings already contain rich image-derived detail.",
+      "evidence": "We challenge two prevailing assumptions: (2) that multimodal models add limited value when findings already contain rich image-derived detail.",
+      "section": "1",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Irrelevant regions frequently introduce visual noise that can dilute cross-modal alignment and degrade factual accuracy in radiology report summarization.",
+      "evidence": "even irrelevant regions frequently introduce visual noise that can dilute cross-modal alignment and degrade factual accuracy",
+      "section": "2",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Radiology report summarization is essential for distilling verbose diagnostic findings into concise, actionable impressions, thereby supporting clinical decision-making and reducing radiologist workload.",
+      "evidence": "Radiology report summarization is essential for distilling verbose diagnostic findings into concise, actionable impressions, thereby supporting clinical decision-making and reducing radiologist workload",
+      "section": "1",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 63.55,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0093,
+    "context_similarity": 0.9102,
+    "avg_confidence": 0.66,
+    "problem_count": 5
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29493v1.pdf",
+    "title": "MemFactory: Unified Inference & Training Framework for Agent Memory",
+    "authors": [
+      "Ziliang Guo; Ziheng Li; Zhiyu Li"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Memory-augmented LLMs need to possess the ability to maintain long-term context, accumulate historical experiences, and personalize their behaviors over continuous interactions to evolve into fully autonomous AI agents.",
+      "evidence": "to evolve from simple conversational interfaces into fully autonomous AI agents, these models must possess the ability to maintain long-term context, accumulate historical experiences, and personalize their behaviors over continuous interactions.",
+      "section": "Paragraph 2",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing methods (like static RAG or heuristic-based memory updates) often struggle with memory redundancy, conflicting information, and context-limit constraints during prolonged execution.",
+      "evidence": "While early approaches predominantly relied on static Retrieval-Augmented Generation (RAG) paradigms or heuristic-based memory updating rules, these methods often struggle with memory redundancy, conflicting information, and context-limit constraints during prolonged execution.",
+      "section": "Paragraph 2",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The primary challenge is the lack of a unified infrastructure for memory-augmented RL research, where existing implementations are fragmented, task-specific, and lack streamlined integration, training, and evaluation capabilities.",
+      "evidence": "However, existing implementations remain highly fragmented and task-specific, lacking a unified infrastructure to streamline the integration, training, and evaluation of these complex pipelines.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary challenge is the high engineering effort required by researchers to reproduce or combine different memory modules, due to the fragmented and customized nature of current memory-RL research.",
+      "evidence": "For researchers and developers, reproducing these memory strategies, or combining different modules (e.g., swapping a retrieval module in Memory-R1 with an LRM-based reranker) requires non-trivial and redundant engineering efforts.",
+      "section": "Paragraph 4",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 105.02,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1401,
+    "context_similarity": 0.789,
+    "avg_confidence": 0.675,
+    "problem_count": 4
+  }
+}

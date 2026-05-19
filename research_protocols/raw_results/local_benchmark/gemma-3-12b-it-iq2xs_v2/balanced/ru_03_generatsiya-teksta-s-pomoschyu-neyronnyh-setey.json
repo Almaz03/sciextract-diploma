@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey.pdf",
+    "title": "Национальная ассоциация ученых (НАУ) # 90, 2023",
+    "authors": [
+      "Катя Басаранович"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Developing a model for text generation that continues a phrase based on a corpus of texts.",
+      "evidence": "Цель исследования Реализация модели генерации текста, продолжающей по смыслу фразу на основе корпуса текстов с помощью языка программирования Python.",
+      "section": "Цель исследования",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Improving the quality of text generation by using neural networks.",
+      "evidence": "В данный работе мы рассматриваем третий способ (генерация с помощью нейронных сетей), поскольку он является самым современным.",
+      "section": "Объектом нашего исследования",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Addressing the challenges of using neural networks for text generation, such as the need for large amounts of training data and computational power.",
+      "evidence": "Обучение хороших языковых моделей требует невероятных мощностей и большого количества машинного времени.",
+      "section": "Недостатки",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 47.9,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0503,
+    "context_similarity": 0.2878,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29997v1.pdf",
+    "title": "Enhancing Structural Mapping with LLM-derived Abstractions for Analogical Reasoning in Narratives",
+    "authors": [
+      "Mohammadhossein Khojasteh; Yifan Jiang; Stefano De Giorgis; Frank van Harmelen; Filip Ilievski"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "What is the impact of enhancing structural mapping with LLM-derived abstractions on their analogical reasoning ability in narratives?",
+      "evidence": "This gap motivates a key question: What is the impact of enhancing structural mapping with LLM-derived abstractions on their analogical reasoning ability in narratives?",
+      "section": "Yet, analogies between narrative structures remain challenging for machines. Cognitive engines for structural mapping are not directly applicable, as they assume pre-extracted entities, whereas LLMs’ performance is sensitive to prompt format and the degree of surface similarity between narratives.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can abstractions at different levels improve model performance in analogical reasoning?",
+      "evidence": "We define and operationalize four levels of abstraction that capture both the general meaning of units and their roles in the story, grounded in prior work on framing.",
+      "section": "YIELDING ABSTRACTIONS FOR REASONING IN NARRATIVES, which uses LLMs to decompose narratives into units, abstract these units, and then passes them to a mapping component that aligns elements across stories to perform analogical reasoning.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "What are the remaining challenges in abstraction at the right level, in incorporating implicit causality, and categorization of analogical patterns in narratives?",
+      "evidence": "Closer error analysis reveals the remaining challenges in abstraction at the right level, in incorporating implicit causality, and an emerging categorization of analogical patterns in narratives.",
+      "section": "1",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "How can a modular framework enable systematic variation of experimental settings to analyze component contributions?",
+      "evidence": "YARN enables systematic variation of experimental settings to analyze component contributions, and to support future work, we make the code for YARN openly available.",
+      "section": "YARN enables systematic variation of experimental settings to analyze component contributions, and to support future work, we make the code for YARN openly available.",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 38.82,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0275,
+    "context_similarity": 0.7846,
+    "avg_confidence": 0.6875,
+    "problem_count": 4
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+    "title": "3509",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of determining the measure of semantic similarity of natural language sentences, specifically using neural network architectures like BERT.",
+      "evidence": "Annotation: The article analyzes the BERT model as a tool for determining the measure of semantic similarity of natural language sentences.",
+      "section": "Annotation",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 30.27,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0313,
+    "context_similarity": 0.8395,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

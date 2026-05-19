@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие публично доступного датасета для Сирийского арабского языка жестов (SyArSL)",
+      "evidence": "Currently, there is no publicly available dataset for Syrian Arabic Sign Language (SyArSL). To overcome this gap, we introduce SyriSign, a dataset comprising 1500 video samples across 150 unique lexical signs, designed for text-to-SyArSL translation tasks.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Коммуникационные барьеры для глухих и слабослышащих (DHH) в Сирии: недоступность новостей и общественных объявлений",
+      "evidence": "The Deaf and Hard-of-Hearing (DHH) community in Syria faces substantial challenges in accessing local news. A study in 2021 estimates that approximately 8% of Syrians over the age of 17 suffer from partial or complete hearing loss. As the majority of local news is delivered in spoken Arabic, DHH individuals are often excluded unless captions are provided. Moreover, this challenge is compounded by the fact that many members of the community do not achieve full proficiency in written Arabic.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Критическая нехватка профессиональных сурдопереводчиков SyArSL для живых трансляций и публичных мероприятий",
+      "evidence": "Despite its importance, professional SyArSL interpreters remain critically scarce, with only 10 officially registered sworn interpreters in Syria. This shortage limits real-time interpretation for live broadcasts and public announcements. Furthermore, digital platforms rarely provide content in SyArSL, forcing deaf Syrians to rely on limited and inconsistently provided news or completely lose their rightful access to local news.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Недостаточная представленность низкоресурсных языков жестов, в частности арабского, в существующих бенчмарках и датасетах",
+      "evidence": "While there are numerous benchmarks for high-resource sign languages, low-resource languages like Arabic remain underrepresented.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Глосс-ориентированные подходы к производству языка жестов создают информационные узкие места и не позволяют достичь плавных, естественных жестов",
+      "evidence": "a recent work used progressive transformers suggests that glosses may actually introduce information bottlenecks rather than improving. This critique motivated subsequent gloss-free research for the shift toward modern gloss-free architectures. [...] Gloss-Based methods often struggle with expanding datasets to accommodate a dynamic sign language vocabulary and tend to suffer from information loss during the glossing stage.",
+      "section": "II. LITERATURE REVIEW — B. State-of-the-art Models",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Генеративные модели синтеза движений (T2M-GPT) крайне зависимы от масштаба данных и плохо обобщаются в условиях ограниченного датасета",
+      "evidence": "T2M-GPT struggled due to the limited dataset size since Text-to-motion generation is highly data-dependent, the diversity and richness of motion patterns directly affect model generalization. While generative methods such as T2M-GPT show promising qualitative behavior their performance as mentioned are highly dependent on dataset scale, and in this low resource setting retrieval-based approaches demonstrated more stable outputs.",
+      "section": "V. DISCUSSION",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Неточное моделирование рук при перекрытии (overlap) в 3D-модели SMPL-X, требующее альтернативных методов скелетного представления",
+      "evidence": "SMPL-X (Skinned Multi-Person Linear eXtended) which is a 3D model that represents the human body motion, produced poor results when the hands overlapped, leading to inaccurate hand modeling. In contrast, MediaPipe demonstrated consistent and accurate representations for hands, making it more suitable for our application.",
+      "section": "V. DISCUSSION",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Нелингвистические (невербальные) признаки языка жестов — мимика и немануальные элементы — трудно поддаются захвату и часто теряются при упрощении входных данных",
+      "evidence": "Facial landmarks were excluded to reduce dimensionality and improve reconstruction stability in a low-resource setting. However, this simplification removes important non-manual linguistic features, which are essential in sign language. Future work will include full facial features to improve linguistic completeness [...] the models are not expected to generalize to a sentence level SLP, or capture full linguistic features especially for non-manual ones such as facial expressions.",
+      "section": "III. PROPOSED METHODOLOGY — C. Models Architectures / V. DISCUSSION",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Ограниченность датасетов на уровне слов (word-level) для задач производства языка жестов на уровне предложений (sentence-level SLP)",
+      "evidence": "This work operates under significant constraints including limited dataset size and a word-level scope and thus the models are not expected to generalize to a sentence level SLP [...] moving on from word-based to sentence-based datasets while increasing its scale will be more efficient for our research goal.",
+      "section": "V. DISCUSSION",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие стандартизированных метрик оценки производства языка жестов, что затрудняет сравнение моделей",
+      "evidence": "Additionally, the evaluation is limited to proxy metrics due to the nature of sign language ambiguity. As this study does not include standardized production metrics or human evaluation, comparisons between models should be interpreted with caution.",
+      "section": "V. DISCUSSION",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Недостаточное разнообразие подписантов (signers) в датасете и отсутствие протокола оценки независимости от конкретного подписанта",
+      "evidence": "While this setup provides a degree of signer diversity, a fully signer-independent evaluation protocol was not enforced due to the limited number of participants.",
+      "section": "IV. RESULTS",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие языковых ресурсов и моделей, адаптированных к сирийскому диалекту арабского языка жестов, требующее использования ближайшего доступного прокси (иорданский язык жестов)",
+      "evidence": "The ISO 639-3 code for Jordanian Sign Language, <jos>, is used as the closest sign language to Syrian Sign Language. Both languages are considered dialects of the Levantine Sign Language with slight vocabulary differences.",
+      "section": "III. PROPOSED METHODOLOGY — C. Models Architectures — 3) SignCLIP",
+      "type": "secondary",
+      "confidence": 0.9
+    }
+  ],
+  "paper": "2603.29219v1",
+  "title": "Paper Title (use style: paper title)",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 356.72,
+  "timestamp": "2026-04-12T01:27:10",
+  "authors": "IEEE"
+}

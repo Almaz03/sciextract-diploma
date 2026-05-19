@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29520v1.pdf",
+    "title": "TrafficMoE: Heterogeneity-aware Mixture of Experts for Encrypted Traffic Classification",
+    "authors": [
+      "Qing He; Xiaowei Fu; Lei Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The occlusion of payload semantics by encryption severely challenges standard modeling approaches.",
+      "evidence": "While deep learning has advanced this field, the occlusion of payload semantics by encryption severely challenges standard modeling approaches.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Most existing frameworks rely on static and homogeneous pipelines that apply uniform parameter sharing and static fusion strategies across all inputs.",
+      "evidence": "Most existing frameworks rely on static and homogeneous pipelines that apply uniform parameter sharing and static fusion strategies across all inputs.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "By forcing structured headers and randomized payloads into a unified processing pipeline, it inevitably entangles the raw protocol signals with stochastic encryption noise, thereby degrading the fine-grained discriminative features.",
+      "evidence": "By forcing structured headers and randomized payloads into a unified processing pipeline, it inevitably entangles the raw protocol signals with stochastic encryption noise, thereby degrading the fine-grained discriminative features.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Current limitations arise from uniform parameter sharing, the inability to decouple headers and payloads, and static fusion strategies that overlook sample-specific context.",
+      "evidence": "Specifically, uniform parameter sharing constrains modeling capacity, failing to decouple the deterministic syntax of headers from the stochastic patterns of payloads. Second, indiscriminate processing treats all tokens equally, allowing inherent encryption noise to propagate and degrade feature quality. Third, static fusion strategies overlook the samplespecific context and the varying discriminative utility of headers as well as payloads across flows.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Encrypted traffic is inherently heterogeneous, with distinct modalities of headers and payloads exhibiting varying discriminative properties.",
+      "evidence": "However, encrypted traffic is inherently heterogeneous. A typical flow comprises two distinct modalities: headers, which encapsulate deterministic protocol logic, and encrypted payloads, which exhibit high-entropy and stochastic characteristics. Moreover, the discriminative properties of these components are not uniform, which fluctuates depending on the application type and encryption settings.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Uniform mechanisms conflate protocol logic with random encryption noise, diminishing the model’s sensitivity to fine-grained features.",
+      "evidence": "Specifically, uniform mechanisms inherently conflate protocol logic with random encryption noise, thereby diminishing the model’s sensitivity to fine-grained features.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Future investigation is needed to incorporate structural priors into expert routing, extend the framework to continual or open-world traffic scenarios, and explore more principled uncertainty estimation strategies.",
+      "evidence": "Despite its effectiveness, several directions remain for future investigation. First, current expert routing is learned in a datadriven manner without explicit structural priors. Incorporating protocol-level or temporal constraints into the routing process may further enhance interpretability and stability. Second, extending the framework to continual or open-world traffic scenarios, where traffic distributions evolve over time, is challenging, unexplored and an promising direction. Finally, exploring more principled uncertainty estimation strategies beyond entropy-based interaction measures may provide deeper theoretical grounding for reliability-aware modeling in encrypted environments.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 108.62,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0139,
+    "context_similarity": 0.8699,
+    "avg_confidence": 0.7571,
+    "problem_count": 7
+  }
+}

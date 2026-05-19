@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_07_effektivnost-neyrosetevyh-algoritmov-v-avtomaticheskom-refer.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the challenge of achieving high-quality automatic text abstracting and summarization. The paper addresses the gap in understanding how neural network algorithms (like Transformer, BERT, and GPT) can effectively solve complex NLP tasks, specifically overcoming limitations related to understanding context, maintaining coherence, and adapting to diverse linguistic styles.",
+      "evidence": "Многие разработчики и пользователи технологий NLP нередко сталкиваются с проблемами при автоматическом реферировании и резюмировании текстов, включая понимание контекста и иронии, сохранение связности и логичности изложения, адаптацию к различным языкам и стилям письма.",
+      "section": "Introduction/Discussion",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 67.69,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2795,
+    "context_similarity": 0.7457,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

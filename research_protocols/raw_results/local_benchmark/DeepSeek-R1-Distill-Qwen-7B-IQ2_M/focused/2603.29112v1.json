@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29112v1.pdf",
+    "title": "GISTBench: Evaluating LLM User Understanding via Evidence-Based Interest Verification",
+    "authors": [
+      "Iordanis Fostiropoulos; Muhammad Rafay Azhar; Abdalaziz Sawwan; Boyu Fang; Yuchen Liu; Jiayi Liu; Hanchao Yu; Qi Guo; Jianyu Wang; Fei Liu; Xiangjun Fan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Establishing reliable evaluation criteria for LLMs' ability to accurately extract user interests from behavioral interaction histories without relying on ground-truth labels, considering confounding factors such as temporal context and content quality.",
+      "evidence": "Our benchmark avoids these confounds by evaluating interest extraction directly: given a complete interaction history with heterogeneous engagement signals, can the model identify what the user genuinely cares about, independent of how individual items were surfaced?",
+      "section": "The task also requires simultaneous processing of a user’s entire interaction history (UIH) to ensure that extracted interests are sufficiently grounded in multiple pieces of evidence.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 41.71,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2326,
+    "context_similarity": 0.8441,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

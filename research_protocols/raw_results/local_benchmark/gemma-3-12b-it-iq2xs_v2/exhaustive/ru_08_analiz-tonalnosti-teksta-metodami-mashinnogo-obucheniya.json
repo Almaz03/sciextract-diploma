@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya.pdf",
+    "title": "Самигулин Т.Р., Джурабаев А.Э.У. Анализ тональности текста методами",
+    "authors": [
+      "Светлана"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is to classify text according to its sentiment, which involves identifying opinions, attitudes, and emotions expressed in the text.",
+      "evidence": "Анализ тональности текста – это подраздел обработки естественного языка (NLP) целью которого является классификация текста по тональности.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "A secondary problem is the identification of nuanced sentiment beyond simple positive/negative distinctions, such as detecting user ratings like 'Excellent', 'Good', 'Bad', etc.",
+      "evidence": "Но также может добавляться нейтральный класс или стоять более сложная задача, допустим выявление оценок, которые поставит пользователь: «Отлично», «Хорошо», «Плохо» и другие.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The challenge lies in developing methods for sentiment analysis that can be applied across different domains and contexts.",
+      "evidence": "Второй недостаток — это плохая масштабируемость, нельзя использовать один и тот же словарь для разных предметных областей.",
+      "section": "Methods",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 43.77,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0601,
+    "context_similarity": 0.2737,
+    "avg_confidence": 0.7833,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29373v1.pdf",
+    "title": "Beyond Idealized Patients: Evaluating LLMs under Challenging Patient Behaviors in Medical Consultations",
+    "authors": [
+      "Yahan Li; Xinyi Jie; Wanjia Ruan; Xubei Zhang; Huaijie Zhu; Yicheng Gao; Chaohao Du; Ruishan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "This paper addresses the gap in existing medical LLM evaluations, which typically assume idealized patient questions and overlook the challenges posed by real-world patient behaviors like inconsistencies, inaccuracies, and resistance. The study aims to investigate how LLMs perform when faced with these 'challenging patient behaviors' and to identify failure patterns in such scenarios.",
+      "evidence": "However, most existing medical LLM evaluations assume idealized and well-posed patient questions, which limits their realism... We study this gap through the notion of challenging patient behaviors... Such misalignment requires clarification, verification, or negotiation before appropriate actions can be taken.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.95
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 32.78,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0519,
+    "context_similarity": 0.8435,
+    "avg_confidence": 0.95,
+    "problem_count": 1
+  }
+}

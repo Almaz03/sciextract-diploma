@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Неэффективность поточечной (pointwise) парадигмы LLM-рекомендаций: многократная обработка одного и того же текста вакансии для каждого кандидата приводит к избыточному потреблению токенов и высоким вычислительным затратам",
+      "evidence": "most prior approaches follow a pointwise paradigm, which requires LLMs to repeatedly process some text and fails to capture the relationships among candidates in the list, resulting in higher token consumption and suboptimal recommendations",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Позиционное смещение (position bias) в LLM при ранжировании: модели демонстрируют нестабильную производительность в зависимости от порядка кандидатов во входном списке",
+      "evidence": "LLMs exhibit position bias and the lost-in-the-middle issue when answering multiple-choice questions and processing multiple long documents... In recommendation tasks, LLMs exhibit inconsistent performance when the order of candidates in a list is changed [24], i.e., position bias.",
+      "section": "Abstract / Introduction / Section 2.3",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Токенное смещение (token bias) в LLM: модели проявляют предпочтение к определённым идентификационным токенам (например, «A», «B», «D») вне зависимости от содержания соответствующих кандидатов",
+      "evidence": "token bias refers to the model's preference toward specific identifier tokens (e.g., option labels such as 'A', 'B', 'C', 'D') due to token-level priors learned during pretraining. These biases are closely intertwined in list-based tasks, as the model's preference for certain tokens can interact with the positional arrangement of contents, jointly influencing the final decision.",
+      "section": "Section 2.3",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Проблема «потерянного в середине» (lost-in-the-middle): LLM при обработке множества длинных документов игнорируют документы, расположенные в средних позициях входной последовательности",
+      "evidence": "In retrieval-augmented generation (RAG) tasks, LLMs are required to understand multiple long documents, but they may get lost in the middle, neglecting documents located in the middle positions [35].",
+      "section": "Introduction / Section 2.3",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Сложность применения функции потерь для дообучения LLM в задаче листового (listwise) ранжирования: текстовые выходы не дифференцируемы, а парсинг результатов ненадёжен",
+      "evidence": "For pointwise methods, the recommendation task can be reformulated to prompt the LLM to output a specific token (e.g., 'yes' or 'no'), allowing direct training with a text generation loss. In contrast, listwise recommendation tasks expect a ranked list as output, which makes it difficult to apply text generation loss directly.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Несоответствие размеров кандидатских множеств между фазой обучения и фазой инференса: модель не встречает во время обучения все ID-токены, используемые при инференсе",
+      "evidence": "As N_train < N, IDs of some resumes during inference may not have appeared during training. The assigned ID of each resume is crucial when calculating the matching score based on Eq. (3). Therefore, this mismatch issue (N_train < N) poses challenges for LLMs to predict the matching scores of resumes whose IDs do not appear during training.",
+      "section": "Section 4.2",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Долгосрочное затухание (long-term decay) в позиционном кодировании RoPE: внимание между токенами вакансии и токенами дальних резюме ослабевает из-за большого расстояния, усиливая позиционное смещение",
+      "evidence": "Common positional encoding methods such as RoPE [55] often exhibit long-term decay, which means the inner product (the core operation in self-attention) decays when the relative distance between tokens increases... In our context, this property weakens the interaction between the job posting and the distant resumes, thereby amplifying this position bias and constituting a severe constraint on modeling capabilities.",
+      "section": "Section 4.4",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Неспособность поточечных методов учитывать сравнительные отношения между несколькими кандидатами в одном списке, что снижает качество ранжирования",
+      "evidence": "Despite these advances, most existing talent recommendation models rely on pointwise matching between a job and a single resume. Such approaches evaluate candidates independently and therefore fail to capture the comparative relationships among multiple candidates within a recommendation list. Consequently, developing recommendation methods that can jointly model multiple candidates remains an important yet underexplored direction.",
+      "section": "Section 2.1",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Избыточные вычислительные затраты стандартного причинного внимания при листовой обработке резюме: квадратичные попарные взаимодействия между токенами всех резюме создают вычислительную перегрузку и разбавляют значимые отношения",
+      "evidence": "the default causal attention mechanisms treat all tokens equally. This indiscriminate full attention leads to two issues: (i) substantial computational overhead due to quadratic interactions among all resume tokens, and (ii) dilution of meaningful job–resume and resume–resume relationships. In particular, the model may overemphasize local details within individual resumes, while overlooking the higher-level relational structure across resumes.",
+      "section": "Section 4.3",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Отсутствие практичных методов оценки позиционного и токенного смещения, применимых к листовым рекомендациям с длинными текстовыми кандидатами: существующие методы, разработанные для MCQ, неприменимы в данном контексте",
+      "evidence": "Zheng et al. [85] remove ID tokens in MCQs and prompt LLMs to output the option contents. This way can eliminate the impact of token bias, leaving only position bias. However, in listwise talent recommendations, it's impractical to expect LLMs to output the entire selected resume due to its excessive length. Therefore, we propose more reasonable and practical methods to estimate the position and token bias in our scenario.",
+      "section": "Section 5.1",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Разрыв между задачей языкового моделирования и задачей рекомендации: без специальной адаптации LLM показывают субоптимальные результаты в рекомендательных задачах",
+      "evidence": "Although LLMs show promising results on several recommendation tasks [12], the mismatch between recommendation and the language model task hinders the performance of LLM-based recommenders [3, 80]. Thus, we utilize fine-tuning to bridge the gap.",
+      "section": "Section 4.2",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Высокая стоимость рекрутинга и длительный цикл найма: индустриальная проблема, мотивирующая разработку автоматических систем рекомендации талантов",
+      "evidence": "recruitment imposes substantial costs on organizations, with the average cost per hire exceeding $4,700. Meanwhile, the survey in the U.S. shows the continuous rise in the separation rate, which has led to the growing demand for talent recruitment... employers often encounter issues such as high recruitment costs and long hiring cycles [62].",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Совместное и взаимоусиливающее проявление позиционного и токенного смещений в листовых рекомендательных сценариях с длинными текстовыми кандидатами остаётся малоисследованным",
+      "evidence": "Different from these settings, listwise talent recommendation combines both characteristics: the input involves multiple long textual candidates, while the decision-making process relies on understanding long text and output ID tokens (option labels). This hybrid nature suggests that two types of biases may simultaneously arise and interact, jointly affecting recommendation outcomes. However, how these biases manifest and interact in LLM-based listwise recommendation remains largely unexplored.",
+      "section": "Section 2.3",
+      "type": "secondary",
+      "confidence": 0.96
+    }
+  ],
+  "paper": "2604.02200v1",
+  "title": "Towards Position-Robust Talent Recommendation via Large Language Models",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 1071.36,
+  "timestamp": "2026-04-12T01:39:36",
+  "authors": "Silin Du, Hongyan Liu"
+}

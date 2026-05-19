@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29466v1.pdf",
+    "title": "An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms",
+    "authors": [
+      "Nils Grünefeld; Jes Frellsen; Christian Hardmeier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing methods for quantifying predictive uncertainty in neural networks are either computationally intractable for large language models or require access to training data that is typically unavailable.",
+      "evidence": "Existing methods for quantifying predictive uncertainty in neural networks are either computationally intractable for large language models or require access to training data that is typically unavailable.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "A fundamental requirement is the ability to assess when a model’s predictions may be unreliable, yet contemporary LLMs provide no built-in mechanism for distinguishing what they know from what they do not.",
+      "evidence": "A fundamental requirement is the ability to assess when a model’s predictions may be unreliable, yet contemporary LLMs provide no built-in mechanism for distinguishing what they know from what they do not, invariably delivering outputs with the same authoritative tone regardless of whether their training provides adequate foundation for the claims they make.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Unreliable predictions can arise for two fundamentally different reasons: inherent ambiguity that no amount of additional training data would resolve, and a gap in knowledge that more data could, in principle, fill. These two sources are known as aleatoric and epistemic uncertainty, respectively.",
+      "evidence": "Unreliable predictions can arise for two fundamentally different reasons. Some predictions are uncertain because the question itself admits multiple valid answers, an inherent ambiguity that no amount of additional training data would resolve. Others are uncertain because the model has seen too little relevant training data to have settled on a reliable answer, a gap in knowledge that more data could, in principle, fill. These two sources are known as aleatoric and epistemic uncertainty, respectively.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The Bayesian framework provides a natural language for quantifying both sources of uncertainty, but applying it is intractable for modern neural networks, and existing approximations impose severe practical limitations.",
+      "evidence": "The Bayesian framework provides a natural language for quantifying both sources of uncertainty, but applying it is intractable for modern neural networks, and existing approximations—deep ensembles, Monte Carlo dropout, Laplace approximations—each impose severe practical limitations: training multiple models, requiring architectural support, or computing Hessian matrices from training data that is typically unavailable for contemporary LLMs.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The isotropy assumption is the key simplification that allows for the derivation of uncertainty estimators from a first-order Taylor expansion, providing a complete uncertainty decomposition from a single forward-backward pass through an unmodified pretrained model.",
+      "evidence": "The isotropy assumption is the key simplification: we argue that proxy covariance estimates built from non-training data can introduce structured distortions worse than isotropy’s uniform error, supported by theoretical results on Hessian spectra at scale and empirical precedent across adjacent fields.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Validation against reference MCMC estimates on synthetic problems shows strong correspondence in classification, with an improving trend at larger model sizes.",
+      "evidence": "Validation against reference MCMC estimates on synthetic problems shows strong correspondence in classification (Spearman ρ of 0.44–0.99 across settings), with an improving trend at larger model sizes that supports the isotropy assumption.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The downstream question answering experiments reveal that uncertainty estimates are most informative when the model faces genuine conflict between plausible parameterizations, rather than when correctness depends on factual memorization.",
+      "evidence": "The downstream question answering experiments reveal that uncertainty estimates are most informative when the model faces genuine conflict between plausible parameterizations (as on TruthfulQA, where at least one uncertainty estimate exceeds all baselines for every model), rather than when correctness depends on factual memorization.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 70.47,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0225,
+    "context_similarity": 0.9082,
+    "avg_confidence": 0.6857,
+    "problem_count": 7
+  }
+}

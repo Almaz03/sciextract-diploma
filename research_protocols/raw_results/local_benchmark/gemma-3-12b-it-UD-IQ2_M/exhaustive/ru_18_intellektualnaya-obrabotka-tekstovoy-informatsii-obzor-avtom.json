@@ -1,0 +1,62 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The increasing volume of unstructured data necessitates efficient analysis and processing techniques, leading to a problem of information overload.",
+      "evidence": "ментам обработки информации значительно возрос в связи с необходимостью управления большими массивами неструктурированных данных...Информационный шум затрудняет обработку получаемых данных и выявление значимых исследований и создают проблему информационной перегрузки",
+      "section": "...",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Researchers struggle to keep up with the rapid growth of available information, leading to potential isolation from key scientific trends.",
+      "evidence": "С ростом доступности интернет-ресурсов и цифровых технологий многократно увеличился и объем доступной информации...что вызывает некоторые сложности у исследователей в обновлении своих знаний.",
+      "section": "...",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need for new technological approaches and digital tools to process vast amounts of unstructured text data.",
+      "evidence": "Эпоха экспонентного развития технологий требует нового технологического подхода и новых цифровых инструментов при обработке огромного количества неструктурированной информации, которую представляют собой тексты и документы",
+      "section": "...",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The challenge of selecting an appropriate summarization model (extractive vs. abstractive) based on the specific task and text complexity to ensure accuracy and meaningful processing.",
+      "evidence": "Для достижения оптимальных результатов важно учитывать специфику задачи и выбирать подходящую модель суммаризации: экстративную – для краткости и точности; абстративную – для более глубокой смысловой обработки текстовых данных.",
+      "section": "...",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need to analyze the linguistic products of automated summarization to understand how algorithms process and transform text, and to study the patterns of machine language understanding.",
+      "evidence": "Интересным аспектом для дальнейших исследований является анализ созданных резюме...",
+      "section": "...",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.6
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 74.65,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0383,
+    "context_similarity": 0.254,
+    "avg_confidence": 0.66,
+    "problem_count": 5
+  }
+}

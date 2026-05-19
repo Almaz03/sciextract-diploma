@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29244v1.pdf",
+    "title": "The Thiomi Dataset: A Large-Scale Multimodal Corpus for Low-Resource African Languages",
+    "authors": [
+      "Hillary Mutisya; John Mugane; Gavin Nyamboga; Brian Chege; Maryruth Gathoni"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop resources for African languages, which are dramatically underrepresented in NLP.",
+      "evidence": "African languages — spoken by over 1.4 billion people across more than 2,000 distinct languages — are dramatically underrepresented.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To address the exclusion of speakers of African languages from the benefits of modern NLP.",
+      "evidence": "Automated speech recognition, machine translation, and text-to-speech systems are deployed at scale for European and Asian languages, but speakers of African languages are largely excluded from the benefits of modern NLP.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To create a large-scale multimodal corpus for African languages.",
+      "evidence": "We present the Thiomi Dataset, a community-sourced multimodal corpus built through a dedicated data collection platform.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To validate the dataset's utility through ASR, MT, and TTS models.",
+      "evidence": "To validate the dataset’s utility, we train and evaluate ASR, MT, and TTS models, establishing baselines across all ten languages.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To improve upon existing speech recognition benchmarks for African languages.",
+      "evidence": "Our best ASR system achieves 3.24% WER on Swahili (Common Voice), reducing prior academic SOTA from 8.3% to 3.24%",
+      "section": "Results",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 54.47,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0373,
+    "context_similarity": 0.7488,
+    "avg_confidence": 0.74,
+    "problem_count": 5
+  }
+}

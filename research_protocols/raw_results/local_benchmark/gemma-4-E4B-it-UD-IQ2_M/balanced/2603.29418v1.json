@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29418v1.pdf",
+    "title": "Adversarial Prompt Injection Attack on Multimodal Large Language Models",
+    "authors": [
+      "Meiwen Ding; Song Xia; Chenqi Kong; Xudong Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To enable targeted manipulation toward arbitrary malicious prompts, the authors explore adversarial prompt injection, which involves embedding subtle perturbations into the input image to induce closed-source MLLMs to generate specific malicious expressions while maintaining imperceptibility.",
+      "evidence": "Specifically, our... we study imperceptible visual prompt injection against powerful closedsource MLLMs, where adversarial instructions are hidden in the visual modality.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing targeted adversarial attacks on MLLMs are inherently limited because they predominantly formulate the attack objective as reproducing the semantic description of another natural image, which restricts the expressivity of feasible malicious prompts.",
+      "evidence": "However, existing targeted adversarial attacks on MLLMs predominantly formulate the attack objective as reproducing the semantic description of another natural image, thereby imposing an inherent limitation on the expressivity of feasible malicious prompts.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A key challenge is constructing a targeted image that is semantically consistent with the targeted text, which is necessary to provide a coherent cross-modal supervision signal for guiding the update of adversarial perturbations.",
+      "evidence": "A key challenge is to construct a targeted image that is semantically consistent with the targeted text, such that the joint feature provides a coherent cross-modal supervision signal for guiding the update of adversarial perturbations on the source image.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 114.56,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1907,
+    "context_similarity": 0.9497,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

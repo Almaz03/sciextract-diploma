@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_06_izvlechenie-informatsii-s-ispolzovaniem-neyrosetevyh-modeley.pdf",
+    "title": "ВЕСТНИК ЮГОРСКОГО ГОСУДАРСТВЕННОГО УНИВЕРСИТЕТА",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "{'title': 'Challenges in Neural Network Models', 'description': 'The complexity of neural network models and the need for labeled data.', 'evidence': 'The document mentions the challenges faced by neural network models in extracting specific information types and the limitations of traditional methods when applied to neural networks.', 'section': 'Secondary', 'type': 'secondary'}",
+      "section": "full_document",
+      "id": 1,
+      "confidence": 0.6,
+      "evidence": "",
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 64.91,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3226,
+    "context_similarity": 0.3495,
+    "avg_confidence": 0.6,
+    "problem_count": 1
+  }
+}

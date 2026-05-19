@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_07_effektivnost-neyrosetevyh-algoritmov-v-avtomaticheskom-refer.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The research gap lies in the limitations of current evaluation metrics. Traditional metrics often focus only on superficial characteristics (like word overlap), which fails to accurately reflect the model's ability to understand or generate semantically and syntactically correct language. Furthermore, relying on standard datasets can introduce bias and limit the scope of evaluation.",
+      "evidence": "Традиционные метрики фокусируются на поверхностных характеристиках текста, таких как совпадение слов, которые могут не полностью отражать способность модели понимать или генерировать семантически и синтаксически корректный язык.",
+      "section": "Discussion/Limitations",
+      "type": "primary",
+      "marker": "may not fully reflect",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 65.34,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3668,
+    "context_similarity": 0.2588,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

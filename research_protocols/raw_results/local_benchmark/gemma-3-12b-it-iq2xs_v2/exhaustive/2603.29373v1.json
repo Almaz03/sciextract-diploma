@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29373v1.pdf",
+    "title": "Beyond Idealized Patients: Evaluating LLMs under Challenging Patient Behaviors in Medical Consultations",
+    "authors": [
+      "Yahan Li; Xinyi Jie; Wanjia Ruan; Xubei Zhang; Huaijie Zhu; Yicheng Gao; Chaohao Du; Ruishan Liu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop medical dialogue systems that can handle unclear, inconsistent, or misleading patient inputs.",
+      "evidence": "In this high-stakes setting, safety depends not only on medical knowledge, but also on how models respond when patient inputs are unclear, inconsistent, or misleading.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To investigate challenging patient behaviors that commonly arise in real medical consultations and complicate safe clinical reasoning.",
+      "evidence": "We study challenging patient behaviors that commonly arise in real medical consultations and complicate safe clinical reasoning.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To define four clinically grounded categories of patient behaviors.",
+      "evidence": "We define four clinically grounded categories of such behaviors: information contradiction, factual inaccuracy, self-diagnosis, and care resistance.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To identify failure patterns in LLMs when handling contradictory or medically implausible patient information.",
+      "evidence": "We also study four intervention strategies and find that they yield inconsistent improvements and can introduce unnecessary corrections.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To address the gap in visibility into LLMs’ performance given imperfect patient inputs that arise in real medical conversations.",
+      "evidence": "We study this gap through the notion of challenging patient behaviors.",
+      "section": "Related Work",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 55.68,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0359,
+    "context_similarity": 0.83,
+    "avg_confidence": 0.73,
+    "problem_count": 5
+  }
+}

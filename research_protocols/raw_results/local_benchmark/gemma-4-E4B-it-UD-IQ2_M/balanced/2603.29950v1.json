@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29950v1.pdf",
+    "title": "Physiological and Semantic Patterns in Medical Teams Using an Intelligent Tutoring System",
+    "authors": [
+      "Xiaoshan Huang; Conrad Borchers; Jiayi Zhang; Susanne P. Lajoie"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Detecting when Socially Shared Regulation of Learning (SSRL) occurs remains a central challenge for AI in education (AIED), particularly in autonomous collaborative settings.",
+      "evidence": "However, detecting when SSRL occurs remains a central challenge for AI in education (AIED), particularly in autonomous collaborative settings.",
+      "section": "Paragraph 2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The study investigates how semantic shifts in dialogue relate to physiological synchrony and SSRL interactions.",
+      "evidence": "Specifically, we address: RQ1. How semantic shifts in dialogue relate to physiological synchrony and SSRL interactions;",
+      "section": "Paragraph 3",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper addresses the need to integrate physiological measures with semantic analysis to examine how meaning-making and embodied coordination unfold together during collaboration.",
+      "evidence": "Yet, despite their promise, semantic models have rarely been integrated with physiological measures to examine how meaning-making and embodied coordination unfold together during collaboration.",
+      "section": "Paragraph 3",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 87.84,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2134,
+    "context_similarity": 0.9081,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

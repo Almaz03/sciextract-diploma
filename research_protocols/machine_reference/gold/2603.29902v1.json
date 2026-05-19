@@ -1,0 +1,108 @@
+{
+  "problems": [
+    {
+      "problem": "Существующие парадигмы интерлизованной генерации (генерация изображений и retrieval-дополнение) рассматриваются как взаимоисключающие пути и не объединяют фактуальность с креативностью в едином ответе",
+      "evidence": "Current paradigms rely on either image generation or retrieval augmentation, yet they typically treat the two as mutually exclusive paths, failing to unify factuality with creativity.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие парадигмы и методологии для оценки агентного планирования инструментов (Agentic Tool Planning) в мультимодальных языковых моделях при интерлизованной генерации",
+      "evidence": "We argue that the next milestone in this field is Agentic Tool Planning, where the model serves as a central controller that autonomously determines when, where, and which tools to invoke to produce interleaved responses for visual-critical queries.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие бенчмарка, который совместно поддерживает гибридное получение изображений (ссылка + генерация) и два типа запросов (QA и VQA) с экспертной аннотацией",
+      "evidence": "Studying this paradigm requires a dedicated benchmark that jointly models both reference and generation. In contrast, existing benchmarks typically evaluate only one side in isolation.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Неспособность генеративных моделей обеспечить фактуальную точность и корректную работу со сложными диаграммами при интерлизованной генерации",
+      "evidence": "The first paradigm focuses on image generation via either unified models or diffusion-based pipelines, but it often lacks factual grounding and struggles with complex diagrams.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Ограниченность retrieval-дополненных подходов: невозможность модифицировать визуальный контент и поддерживать запрососпецифическую творческую генерацию",
+      "evidence": "The second paradigm adopts retrieval augmentation by retrieving and citing images from external corpora, but it is inherently limited in its ability to modify visuals and support query-specific creative generation.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Отсутствие адекватных метрик и систем оценки для измерения качества агентного планирования инструментов независимо от сквозного исполнения и изменяющихся бэкендов инструментов",
+      "evidence": "Evaluating model performance in our paradigm introduces challenges that conventional metrics cannot adequately address. First, the open-ended nature of the tasks means that ground truths function as high-quality references rather than definitive standards for every tool invocation. Second, we emphasize evaluating tool planning rather than end-to-end execution, thereby isolating the model's intrinsic planning ability from external API constraints.",
+      "section": "Section 4.3",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие валидных датасетов и бенчмарков для эффективной оценки способностей к планированию инструментов у инструментально-расширенных MLLM",
+      "evidence": "Although tool-augmented MLLMs have inspired new paradigms for interleaved generation, such as LLM-I (Guo et al., 2025), the lack of valid datasets and benchmarks still hinders effective evaluation of their tool planning abilities.",
+      "section": "Section 2 (Related Work)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Трудность современных MLLM в генерации когерентных интерлизованных планов вызовов инструментов, особенно в категориях с высокой интенсивностью визуального контента (Travel, Renovation)",
+      "evidence": "Our extensive experiments on 10 state-of-the-art MLLMs reveal that models struggle with coherent interleaved planning and exhibit significant variations in tool-use behavior, highlighting substantial room for improvement.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Проблема точного определения необходимости (necessity) визуального вмешательства и корректности параметров при вызове инструментов в моделях",
+      "evidence": "Overall, although top-tier models perform well in structural integrity (1c) and formatting (2c), the main challenges remain determining the Necessity of visual interleaving and ensuring precise Parameter specification.",
+      "section": "Appendix B.1",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Существенные различия в поведении моделей при использовании инструментов: разные модели демонстрируют принципиально разные стратегии по частоте и выбору инструментов",
+      "evidence": "Models exhibit distinct behavioral tendencies in terms of tool-call frequency and preference... Tool usage is highly sensitive to how the search and diffusion capability boundary is framed, suggesting that capability descriptions largely govern tool selection.",
+      "section": "Section 5.3 / Section 6",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Проблема неоднозначности в выборе инструментов в «размытой зоне» (fuzzy region), где одно и то же изображение может быть получено как через search, так и через diffusion",
+      "evidence": "We identify a fuzzy region where the same image can be generated via search or diffusion (e.g., 'La Tour Eiffel in rain'). To quantify how models resolve this ambiguity, we evaluate queries under three prompt variants: Original, Search Enhanced, and Diffusion Enhanced.",
+      "section": "Section 6",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Низкая эффективность open-source моделей в задачах планирования инструментов: систематические ошибки форматирования, галлюцинированные параметры, недостаточное обнаружение визуальных пробелов",
+      "evidence": "Open-source models underperform overall, with heterogeneous failure patterns. Qwen2.5-VL-72B performs well in knowledge-intensive categories such as Academic and Encyclopedia, but drops sharply in tool-heavy domains... InternVL3.5-14B shows fewer missed images than LLaMA-3.2-11B but an extremely low success rate, suggesting frequent invalid tool calls due to formatting issues.",
+      "section": "Section 5.3",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Необходимость многомерной оценки инструментального планирования: традиционные метрики не учитывают одновременно точность вызовов инструментов (precision), пропущенные возможности (recall) и общее качество ответа",
+      "evidence": "Third, evaluation must be multi-dimensional, assessing both the precision of tool calls, including their necessity, correctness, and placement, and the recall of missed visual elements when such support is required.",
+      "section": "Section 4.3",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Ограниченность существующих бенчмарков интерлизованной генерации: оценка генерации или retrieval изолированно с использованием сквозных метрик качества вывода, без учёта открытого планирования инструментов",
+      "evidence": "Overall, existing benchmarks largely evaluate generation or retrieval in isolation with end-to-end metrics, prioritizing output fidelity and alignment over open-ended tool planning.",
+      "section": "Section 2 (Related Work)",
+      "type": "secondary",
+      "confidence": 0.96
+    }
+  ],
+  "paper": "2603.29902v1",
+  "title": "ATP-Bench: Towards Agentic Tool Planning for MLLM Interleaved Generation",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 949.23,
+  "timestamp": "2026-04-12T01:37:28",
+  "authors": "Yinuo Liu, Zi Qian, Heng Zhou, Jiahao Zhang, Yajie Zhang, Zhihang Li, Mengyu Zhou, Erchao Zhao, Xiaoxi Jiang, Guanjun Jiang"
+}

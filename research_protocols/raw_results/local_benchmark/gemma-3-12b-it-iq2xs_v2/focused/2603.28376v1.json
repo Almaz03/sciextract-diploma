@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28376v1.pdf",
+    "title": "Marco DeepResearch: Unlocking Efficient Deep Research Agents via Verification-Centric Design",
+    "authors": [
+      "Bin Zhu; Qianghuai Jia; Tian Lan; Junyang Ren; Feng Gu; Feihu Jiang; Longyue Wang; Zhao Xu; Weihua Luo"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of ensuring reliable verification during both training and inference in deep research agents, aiming to overcome error propagation and under-utilized test-time computation.",
+      "evidence": "To address this, we present Marco DeepResearch, a deep research agent optimized with a verification-centric framework design at three levels...",
+      "section": "Introduction",
+      "id": 1,
+      "confidence": 0.9,
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 23.97,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.102,
+    "context_similarity": 0.7083,
+    "avg_confidence": 0.9,
+    "problem_count": 1
+  }
+}

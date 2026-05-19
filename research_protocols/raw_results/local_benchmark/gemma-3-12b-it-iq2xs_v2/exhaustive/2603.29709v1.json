@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29709v1.pdf",
+    "title": "Symphony for Medical Coding: A Next-Generation Agentic System for Scalable and Explainable Medical Coding",
+    "authors": [
+      "Joakim Edin; Andreas Motzfeldt; Simon Flachs; Lars Maaløe"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The need for automated medical coding systems that can adapt to new codes and coding systems without retraining.",
+      "evidence": "Existing automated approaches learn to predict a fixed set of codes from labeled data, thereby preventing adaptation to new codes or different coding systems without retraining on different data.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The lack of explanation for predictions in existing automated medical coding systems, limiting trust in safety-critical settings.",
+      "evidence": "They also provide no explanation for their predictions, limiting trust in safety-critical settings.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need for a system that approaches medical coding in a way that mirrors expert human coders, reasoning over the clinical narrative with direct access to coding guidelines.",
+      "evidence": "This design allows Symphony to operate across any coding system and to provide span-level evidence linking each predicted code to the text that supports it.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The need to advance both performance and deployment readiness in medical coding systems.",
+      "evidence": "We now present Symphony for Medical Coding, a next-generation medical coding system that advances both performance and deployment readiness.",
+      "section": "Contributions",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need for transparent and auditable decision support in medical coding.",
+      "evidence": "We provide span-level evidence attribution for each predicted code, enabling transparent and auditable decision support.",
+      "section": "Contributions",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 54.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0369,
+    "context_similarity": 0.7568,
+    "avg_confidence": 0.7,
+    "problem_count": 5
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29846v1.pdf",
+    "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+    "authors": [
+      "Adar Avsian; Larry Heck"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "In many of these settings, communication occurs under heterogeneous information states: different participants possess different knowledge, expertise, or access to underlying information. This creates a central challenge for language models: how to communicate information that is useful for an intended recipient while controlling how much of the underlying concept becomes identifiable more broadly.",
+      "evidence": "In many of these settings, communication occurs under heterogeneous information states: different participants possess different knowledge, expertise, or access to underlying information. This creates a central challenge for language models: how to communicate information that is useful for an intended recipient while controlling how much of the underlying concept becomes identifiable more broadly.",
+      "section": "background",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Most evaluations focus on whether models can produce correct outputs—measuring knowledge, reasoning, or instruction following. They do not test whether models can control how much information they reveal when communicating with other agents.",
+      "evidence": "Most evaluations focus on whether models can produce correct outputs—measuring knowledge, reasoning, or instruction following. They do not test whether models can control how much information they reveal when communicating with other agents.",
+      "section": "background",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "In such settings, an agent may need to signal information to collaborators while preventing an adversary from inferring sensitive details. However, existing LLM benchmarks primarily evaluate capabilities such as reasoning, factual knowledge, or instruction following, and do not directly measure strategic communication under asymmetric information. This suggests that strategic communication under asymmetric information remains a challenging capability for current systems.",
+      "evidence": "In such settings, an agent may need to signal information to collaborators while preventing an adversary from inferring sensitive details. However, existing LLM benchmarks primarily evaluate capabilities such as reasoning, factual knowledge, or instruction following, and do not directly measure strategic communication under asymmetric information. This suggests that strategic communication under asymmetric information remains a challenging capability for current systems.",
+      "section": "main",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "We introduced SNEAK, a benchmark for evaluating selective information sharing in LLMs. The benchmark measures whether models can generate messages that are informative to collaborators who share context while remaining ambiguous to observers who do not.",
+      "evidence": "We introduced SNEAK, a benchmark for evaluating selective information sharing in LLMs. The benchmark measures whether models can generate messages that are informative to collaborators who share context while remaining ambiguous to observers who do not.",
+      "section": "main",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 38.52,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0343,
+    "context_similarity": 1.0,
+    "avg_confidence": 0.6625,
+    "problem_count": 4
+  }
+}

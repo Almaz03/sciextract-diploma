@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29211v1.pdf",
+    "title": "Xuanwu: Evolving General Multimodal Models into an Industrial-Grade Foundation for Content Ecosystems",
+    "authors": [
+      "Zhiqian Zhang; Xu Zhao; Xiaoqing Xu; Guangdong Liang; Weijia Wang; Xiaolei Lv; Bo Li; Jun Gao"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research gap in this paper is the need for further improvement in robustness and generalization under adversarial content, particularly in scenarios with extremely low-resolution text, heavily distorted watermarks, and rapidly evolving AIGC-based adversarial samples. The paper highlights that mainstream models often fail to recover critical local features in such scenarios, leading to lower recall and unstable judgments.",
+      "evidence": "However, when confronted with extremely low-resolution text, heavily distorted watermarks, and rapidly evolving AIGC-based adversarial samples, models trained mainly on natural images and public datasets often fail to recover the critical local features, leading to lower recall and unstable judgments.",
+      "section": "4.2",
+      "type": "primary",
+      "marker": "However",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 32.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0884,
+    "context_similarity": 0.8975,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

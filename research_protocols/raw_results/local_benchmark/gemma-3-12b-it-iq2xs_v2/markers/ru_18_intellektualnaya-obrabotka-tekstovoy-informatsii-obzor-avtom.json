@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_18_intellektualnaya-obrabotka-tekstovoy-informatsii-obzor-avtom.pdf",
+    "title": "203",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a need for new technological approaches and digital tools to effectively process large amounts of unstructured information, particularly texts and documents, due to the challenges of information overload and the difficulty in identifying relevant research amidst noise.",
+      "evidence": "При этом важная и качественная информация часто теряется среди менее релевантных данных, что, как бы это ни было парадоксально, может приводить к изоляции от ключевых научных тенденций.",
+      "section": "Conclusion",
+      "type": "primary",
+      "marker": "как бы это ни было парадоксально",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 34.57,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1873,
+    "context_similarity": 0.3172,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

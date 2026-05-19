@@ -1,0 +1,87 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие низкозатратного механизма для априорной оценки необходимых вычислительных ресурсов при генерации объяснений XAI",
+      "evidence": "current XAI lacks a low-cost mechanism to decide how much computational effort to invest in an explanation before generating it.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Высокая вычислительная стоимость и ненадёжность post-hoc методов объяснений для чёрных ящиков",
+      "evidence": "'model-agnostic' explanations have proven flexible across a wide range of models, but this comes with substantial computational cost and unreliable outputs: explanations may inherit uncertainty from the model or arise from biases intrinsic to the explanation technique, often in an input-dependent manner.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Существующие критерии оценки качества объяснений (faithfulness и stability) применимы лишь ретроспективно и требуют высоких вычислительных затрат, что делает их непрактичными в режиме реального времени",
+      "evidence": "Existing evaluation criteria such as faithfulness and stability can detect unreliable explanations, but only retrospectively and at high computational cost, making them impractical at runtime.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие формализации задачи распределения ресурсов XAI под руководством неопределённости как задачи анализа затрат и выгод",
+      "evidence": "no prior work frames uncertainty-guided XAI resource allocation as a cost-benefit problem, where deferring explanations yields computational savings or prevents misleading attributions.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Неизученность систематической взаимосвязи между эпистемической неопределённостью и надёжностью объяснений (stability и faithfulness) на разных наборах данных, архитектурах и методах XAI",
+      "evidence": "In this paper, we systematically explore the relationship between epistemic uncertainty and explanation reliability across multiple datasets, architectures, and XAI methods.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Отсутствие эффективного легковесного прокси для оценки эпистемической неопределённости в моделях без встроенной нативной оценки неопределённости (например, GBDT)",
+      "evidence": "For models without low-cost native epistemic uncertainty estimation, lightweight surrogate models provide effective proxies... For LightGBM and CatBoost, native epistemic uncertainty is not reported due to architectural limitations; in subsequent experiments, epistemic uncertainty for these models is obtained via a Random Forest surrogate.",
+      "section": "Introduction / Section 5.1",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Нестабильность и неверность объяснений в областях пространства признаков с плохо определёнными границами решений",
+      "evidence": "We hypothesize that explanations are inherently unstable and unfaithful in high epistemic uncertainty regions, enabling two complementary use cases.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Неизвестность того, распространяется ли связь между эпистемической неопределённостью и качеством объяснений за пределы табличных данных на другие модальности (например, классификацию изображений)",
+      "evidence": "To assess whether this relationship generalizes beyond tabular settings, we performed a cross-domain validation.",
+      "section": "Section 5.6",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Ограниченная дискриминативная способность эпистемической неопределённости в наборах данных с низкой дисперсией неопределённости (низкий CVepi), обусловленная высоким уровнем алеаторного шума",
+      "evidence": "In datasets where epistemic uncertainty exhibits low dispersion, quantified by a low epistemic coefficient of variation, uncertainty only provides weak separation between stable and unstable XAI samples.",
+      "section": "Discussion and Conclusion",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Проблема неверности (unfaithfulness) объяснений XAI для образцов с высокой эпистемической неопределённостью: объяснения не идентифицируют признаки, реально влияющие на предсказание модели",
+      "evidence": "high-epistemic samples show minimal prediction shifts, indicating that their explanations do not reliably capture the important features... Together, the feature removal and noise attribution experiments demonstrate that epistemic uncertainty separates not only stable from unstable explanations, but also faithful from unfaithful ones.",
+      "section": "Section 5.5",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Отсутствие механизма управления компромиссом между охватом объяснений и их качеством при ограниченном вычислительном бюджете",
+      "evidence": "Filtering by epistemic uncertainty introduces a fundamental trade-off: higher deferral rate ν yields higher-quality explanations but fewer of them... The rejection rate is best treated as an engineering knob rather than a fixed threshold.",
+      "section": "Section 5.4 / Discussion and Conclusion",
+      "type": "secondary",
+      "confidence": 0.92
+    }
+  ],
+  "paper": "2603.29915v1",
+  "title": "Uncertainty Gating for Cost-Aware Explainable Artificial Intelligence",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 950.63,
+  "timestamp": "2026-04-12T01:37:30",
+  "authors": "Georgii Mikriukov, Grégoire Montavon, Marina M. -C. Höhne"
+}

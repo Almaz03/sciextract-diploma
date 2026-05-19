@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf",
+    "title": "Basic architecture, methods and algorithms of system for temporal information extraction from natural language texts",
+    "authors": [
+      "Yury Serdyuk"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is to develop a method for extracting temporal information from natural language texts, specifically identifying and ordering temporal elements (events and temporal references) within a text to establish temporal relationships.",
+      "evidence": "Соответственно, решение общей задачи извлечения темпоральной информации из ЕЯ-текста может быть разбито на три последовательных этапа: (1) извлечение информации о событиях и темпоральных ссылках, (2) установление зависимостей между темпоральными элементами, (3) упорядочение темпоральных элементов и получение новых отношений между ними с использованием логического вывода.",
+      "section": "Заключение",
+      "id": 1,
+      "confidence": 0.7,
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 36.25,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0465,
+    "context_similarity": 0.2548,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Неэффективность прямого добавления «сырой» истории покупок в промпт LLM для персонализированного ранжирования товаров",
+      "evidence": "simply appending purchase histories or multi-turn conversation transcripts to an LLM prompt often yields only marginal benefits and can even degrade performance",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Проблема шума и нерелевантности при наивном использовании длинной истории взаимодействий пользователя: насыщение контекстного окна и деградация качества ранжирования",
+      "evidence": "naively appending raw history to prompts is often ineffective due to noise, length, and relevance mismatch... naively injecting entire histories into the prompt introduces noise and quickly saturates the context window",
+      "section": "Abstract / Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие компактного и структурированного представления пользовательских предпочтений (preference memory), охватывающего паттерны покупок внутри категории и между категориями, пригодного для downstream-моделей ранжирования",
+      "evidence": "These motivate the need for preference memory: a compact and structured representation of user preferences that captures both within-category and cross-category shopping patterns and can be directly consumed by downstream ranking models",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие бенчмарка и протокола оценки, позволяющего одновременно измерять качество памяти предпочтений и её утилитарность для downstream-задачи персонализированного ранжирования товаров",
+      "evidence": "To study this problem, we build an end-to-end benchmark and evaluation framework centered on an LLM-based 1-in-5 selection task, which measures both memory quality and downstream reranking utility",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Проблема обучения экстрактора предпочтений без разметки «золотых» эталонных предпочтений пользователя, которая дорогостояща и труднодоступна в масштабе",
+      "evidence": "This training setup has two advantages. First, it avoids requiring gold preference-memory annotations, which are difficult and expensive to collect at scale",
+      "section": "Methodology / RL Training with GRPO",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Недостаточная эффективность готовых (off-the-shelf) систем памяти общего назначения (Mem0, MR.Rec) для задачи персонализированного ранжирования товаров в e-commerce",
+      "evidence": "Recent memory frameworks such as Mem0 (Chhikara et al., 2025) show that retrieving large chunks of raw history can introduce noise relative to compact, salient memory representations... Most of these systems aim to preserve coherence or support general reasoning. In contrast, we design a preference memory tailored to downstream product ranking",
+      "section": "Introduction / Related Works",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Нелинейное и непредсказуемое влияние длины истории покупок (внутри- и межкатегорийной) на качество персонализированного ранжирования: простое увеличение объёма контекста не гарантирует улучшения",
+      "evidence": "simply increasing the amount of raw purchase history does not always improve reranking performance... Another notable pattern is that the optimal purchase history length is not monotonic in either dimension",
+      "section": "Experimental Results / The Impact of Purchase History Length",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Влияние дизайна промпта для извлечения памяти предпочтений на качество downstream-ранжирования: поиск оптимального баланса между жёсткой фиксацией аспектов и полной свободой их открытия",
+      "evidence": "prompt design has a clear impact on downstream reranking. The fully fixed prompt (v1) is not consistently effective... Prompt v2, which gives the extractor greater freedom to discover aspects, performs better than v1 in some settings... Prompt v3 achieves the best overall performance... the most effective prompt is neither fully fixed nor fully unconstrained",
+      "section": "Experimental Results / The Impact of Different Memory Extraction Prompts",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Проблема генерации запросо-независимой (query-independent) памяти предпочтений, которую можно переиспользовать для разных поисковых сессий одного пользователя без необходимости повторного извлечения",
+      "evidence": "Based on these histories, our task is to generate query-independent shopping preference memory that can be reused across reranking instances... The summary must be independent of any specific search query, so it can be reused for future tasks for the same user",
+      "section": "Methodology / Dataset Construction / Appendix",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Ограниченная прозрачность и контролируемость классических рекомендательных систем: пользователи не имеют возможности проверить или скорректировать модель своих предпочтений",
+      "evidence": "Classical approaches, from collaborative filtering to deep neural models, learn from historical interactions to predict a user's preferences and rank candidates accordingly. While effective in specific contexts, they give users little way to inspect or correct what the system thinks they want",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Несогласованность обучения экстрактора памяти с целевой downstream-задачей ранжирования: необходимость выравнивания (alignment) экстрактора непосредственно на метрику ранжирования, а не на качество генерации текста",
+      "evidence": "the memory extractor is optimized not merely to generate fluent summaries, but to produce memories that are directly useful for personalized reranking... Second, it directly optimizes the extractor for its actual role in the pipeline: helping the reranker pick the correct product under personalized constraints",
+      "section": "Methodology / RL Training with GRPO",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Сложность совместного моделирования внутрикатегорийных и межкатегорийных покупательских предпочтений: кросс-категорийная история значительно длиннее, что требует раздельного представления двух типов паттернов",
+      "evidence": "Across nearly all categories, cross-category history is much longer than within-category history... Cross-category history is consistently much longer, motivating separate modeling of within-category and cross-category preference memory",
+      "section": "Methodology / Dataset Construction / Appendix",
+      "type": "secondary",
+      "confidence": 0.92
+    }
+  ],
+  "paper": "2603.29247v1",
+  "title": "MemRerank: Preference Memory for Personalized Product Reranking",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 384.57,
+  "timestamp": "2026-04-12T01:27:39",
+  "authors": "Zhiyuan Peng, Xuyang Wu, Huaixiao Tou, Yi Fang, Yi Gong"
+}

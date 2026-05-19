@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Отсутствие эмпирической оценки эффективности фреймворков семантического взаимодействия для нарративных карт",
+      "evidence": "While SI frameworks for narrative extraction have been proposed, empirical evaluations of their effectiveness remain limited. [...] empirical evaluations of their effectiveness in supporting real sensemaking tasks remain limited.",
+      "section": "Abstract / Introduction",
+      "type": "primary",
+      "confidence": 1.0
+    },
+    {
+      "problem": "Непонимание того, какие стратегии аналитики развивают при использовании семантического взаимодействия и приводит ли SI к лучшим аналитическим результатам",
+      "evidence": "Understanding how analysts actually use SI capabilities, what strategies they develop and whether SI leads to better analytical outcomes requires user studies.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие сравнительных эмпирических данных между интерактивными нарративными картами и базовыми подходами (временные шкалы) в реалистичных задачах осмысления",
+      "evidence": "empirical evaluations comparing interactive narrative map systems with baselines in realistic sensemaking scenarios remain limited.",
+      "section": "Related Work",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Недостаточная статистическая мощность исследования для обнаружения различий между условиями с SI и без SI (проблема недостаточного размера выборки)",
+      "evidence": "The lack of significant differences between IM and BM means we cannot conclusively attribute the IM advantage to SI specifically. However, all pairwise effect sizes were large (𝑑 > 0.8), indicating that non–significant comparisons between IM and BM reflect limited statistical power rather than small effects. A post-hoc power estimate suggests that approximately 20 participants per group would be needed to detect the observed IM–BM differences at conventional significance levels.",
+      "section": "Results (Section 5.1)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Низкий уровень доверия пользователей к SI-системам из-за неоднозначности интерпретации взаимодействий («With Respect to What» problem)",
+      "evidence": "We speculate that this pattern may relate to the 'With Respect to What' problem in SI [24]: user interactions can be ambiguous, and the system must choose how to interpret them across multiple underlying models. When these interpretations diverge from user intent, the resulting model updates may appear unpredictable, potentially undermining trust.",
+      "section": "Discussion (Section 6)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Неразработанность стандартизированных методик кодирования инсайтов в оценках систем визуальной аналитики и отсутствие единого определения понятия «инсайт»",
+      "evidence": "We did not perform formal inter-rater reliability assessment, which we acknowledge as a limitation. However, standardized practices for coding consistency in insight-based evaluations remain underdeveloped [20], in part because there is no unified definition of what constitutes an insight [21].",
+      "section": "User Study (Section 4)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Неясность механизма влияния семантического взаимодействия на поведение при исследовании параметров: является ли SI альтернативным путём уточнения модели или повышает когнитивную нагрузку",
+      "evidence": "This pattern admits two competing explanations. First, SI may provide an alternative refinement pathway—a different mechanism for model refinement that reduces the need for parameter exploration while achieving similar exploration breadth. Second, the additional complexity of the SI capabilities may have increased cognitive load, reducing the participants' capacity for parameter exploration. [...] However, fully distinguishing between these explanations would require direct measures of cognitive load, which we did not collect.",
+      "section": "Results (Section 5.4)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Проблема масштабируемости системы нарративной экстракции на большие корпуса документов (тысячи документов)",
+      "evidence": "Regarding scalability, the current narrative extraction pipeline involves a linear programming optimization whose complexity grows with the number of documents, and UMAP/HDBSCAN projections that may become less interpretable for very large collections. [...] scaling to corpora of thousands of documents would likely require hierarchical extraction strategies [26] or sampling-based approaches.",
+      "section": "Discussion (Section 6)",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Компромисс между функциональностью и сложностью использования в SI-системах (trade-off между полезностью и простотой освоения)",
+      "evidence": "The usability results reveal a trade-off between capability and complexity. The IM prototype scored highest on Usefulness and Reuse but lowest on Ease of Use, indicating that SI capabilities require additional learning effort. [...] increased analytical power often comes at the cost of initial learnability, which is a dynamic well-established in the Technology Acceptance Model.",
+      "section": "Discussion (Section 6)",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Отсутствие механизмов объяснимости (explainability) в SI-системах для верификации интерпретаций взаимодействий пользователем",
+      "evidence": "This suggests that SI systems could benefit from explainability mechanisms that surface how the system interpreted each interaction, allowing users to verify and correct misalignments. Confirming this hypothesis requires larger samples and direct measures of perceived interaction-interpretation alignment.",
+      "section": "Discussion (Section 6)",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Технические трудности совмещения дискретных графовых структур с непрерывными пространствами эмбеддингов в рамках SI для нарративных карт",
+      "evidence": "Keith et al. [4] proposed a mixed multi-model SI framework specifically for narrative maps, addressing challenges of combining discrete graph structures with continuous embedding spaces.",
+      "section": "Related Work (Section 2)",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Несправедливость межусловного сравнения инсайтов при включении неявных (interaction-inferred) инсайтов, которые непропорционально выгодны условию с SI",
+      "evidence": "because the IM condition affords richer interactions than BM or TL, implicit insights may disproportionately favor the IM condition. [...] we recommend that future insight-based evaluations of interactive systems explicitly separate interaction-inferred insights from spoken and written insights to enable fair cross-condition comparison.",
+      "section": "User Study (Section 4)",
+      "type": "secondary",
+      "confidence": 0.89
+    }
+  ],
+  "paper": "2603.29651v1",
+  "title": "Semantic Interaction for Narrative Map Sensemaking: An Insight-based Evaluation",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 771.52,
+  "timestamp": "2026-04-12T01:34:22",
+  "authors": "Brian Felipe Keith-Norambuena, Fausto German, Eric Krokos, Sarah Joseph, Chris North"
+}

@@ -1,0 +1,96 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29570v1.pdf",
+    "title": "Generating Key Postures of Bharatanatyam Adavus with Pose Estimation",
+    "authors": [
+      "Jagadish Kashinath Kamble; Jayanta Mukhopadhyay; Debaditya Roy; Partha Pratim Das"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Preserving intangible cultural dances, particularly Bharatanatyam, presents unique challenges in the digital era due to their strict structural and symbolic rules.",
+      "evidence": "Preserving intangible cultural dances—rooted in centuries of tradition and governed by strict structural and symbolic rules—presents unique challenges in the digital era. Among these, Bharatanatyam, a classical Indian dance form, stands out for its emphasis on codified adavus and precise key postures.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Accurately generating Bharatanatyam key postures is crucial for maintaining the dance's anatomical and stylistic integrity and enabling its effective documentation.",
+      "evidence": "Accurately generating these postures is crucial not only for maintaining the dance’s anatomical and stylistic integrity, but also for enabling its effective documentation,",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Mastering Bharatanatyam and other classical dance forms requires years of guided training, which is often not feasible due to geographical, socioeconomic, or non-traditional settings.",
+      "evidence": "mastering these dance forms often requires years of guided training under expert supervision—something that is not always feasible for learners from different geographies, socioeconomic backgrounds, or non-traditional settings.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The symbolic and structural intricacy of Bharatanatyam poses significant barriers to access, especially in the absence of personalized guidance.",
+      "evidence": "The symbolic and structural intricacy of these dances presents significant barriers to access, especially in the absence of personalized guidance.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Synthesizing Bharatanatyam key postures is central to generating Adavu sequences, requiring nuanced body alignment, rhythm synchronization, and symbolic expression.",
+      "evidence": "Synthesizing Bharatanatyam key postures is therefore central to generating Adavu sequences.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Textual explanations of Bharatanatyam postures are challenging due to their structural richness, interdependency among body parts, symbolic, geometric, and rhythmic complexity.",
+      "evidence": "textual explanations of individual postures remain challenging due to the structural richness, interdependency among body parts that define each pose, symbolic, geometric, and rhythmic complexity inherent in Bharatanatyam.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Classical dance key postures demand precise spatial relationships between body parts to maintain anatomical symmetry and cultural authenticity.",
+      "evidence": "Classical dance key postures demand precise spatial relationships between body parts to maintain anatomical symmetry and cultural authenticity.",
+      "section": "1.1 Challenges",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a scarcity of high-quality datasets specifically curated for classical dance postures, lacking the annotated precision and cultural granularity needed for Bharatanatyam.",
+      "evidence": "A key bottleneck is the absence of high-quality datasets specifically curated for classical dance postures. While many pose datasets focus on contemporary actions or dance genres (e.g., AIST++ or NTU RGB+D) [31, 48], they lack the annotated precision and cultural granularity needed for Bharatanatyam.",
+      "section": "1.1 Challenges",
+      "type": "primary",
+      "id": 8,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Models struggle with replicating facial expressions essential to Bharatanatyam’s abhinaya, as they struggle with nuanced emotions and eye movements.",
+      "evidence": "Despite these hurdles, the integration of AI-driven models in Bharatanatyam has the potential to revolutionize the preservation and dissemination of this cultural heritage, ensuring its relevance and appreciation in the digital and global era.",
+      "section": "Conclusion",
+      "type": "background",
+      "id": 9,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 124.32,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0184,
+    "context_similarity": 0.8616,
+    "avg_confidence": 0.7222,
+    "problem_count": 9
+  }
+}

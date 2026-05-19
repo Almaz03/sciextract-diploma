@@ -1,0 +1,55 @@
+{
+  "paper_id": "2603.29346v1",
+  "language": "en",
+  "title": "L-ReLF: A Framework for Lexical Dataset Creation",
+  "authors": "IEEE",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "low-resource languages не имеют стандартизированных структурированных lexical resources, что мешает NLP и knowledge equity.",
+      "problem_type": "domain_gap",
+      "evidence": "The selected books, while authoritative, used different linguistic methodologies and internal structures. Some sources provided long descriptive text for word explanations, while others offered only simple translations or tables. Key lexical fields, such as etymology and grammatical gender, were an integral part of some sources, but completely absent in others. This required a unified consolidation approach and a consequent work of manual input, a critical challenge when comprehensive source material and time are scarce.",
+      "section": "III. METHODOLOGY — B",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "цифровое доминирование high-resource languages усиливает языковое неравенство.",
+      "problem_type": "domain_gap",
+      "evidence": "The digital age has amplified the academic and technological dominance of high-resource languages, notably English, creating a significant linguistic disparity that hinders global knowledge equity [1, 2]. This challenge is particularly acute for underrepresented, unstandardized languages, which often lack the formal, structured lexical resources necessary to articulate modern scientific and technical concepts [3].",
+      "section": "I. INTRODUCTION",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "редакторы Wikipedia используют ad-hoc терминологию, что ведёт к inconsistency и edit conflicts.",
+      "problem_type": "method_limitation",
+      "merged_from": "P4, P5",
+      "evidence": "Editors working in languages such as Moroccan Darija—our paper's case study—are forced to rely on ad-hoc methods for terminology creation, leading to widespread inconsistencies, frustrating edit conflicts, and ultimately, hampering the development of comprehensive and trustworthy knowledge bases. An additional complexity comes from the fact that most editors are volunteer non-subject matter experts, who do not have the necessary tools in terms of linguistics to conduct such complex tasks.",
+      "section": "I. INTRODUCTION",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29535v1.pdf",
+    "title": "Quantization with Unified Adaptive Distillation to enable multi-LoRA based one-for-all Generative Vision Models on edge",
+    "authors": [
+      "Sowmya Vajrala; Aakash Parmar; Prasanna R; Sravanth Kodavanti; Manjunath Arveti; Srinivas Soumitri Miriyala; Ashok Senapati"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a gap in the deployment of Large Vision Models (LVMs) on mobile devices, specifically the challenge of efficiently supporting multiple task-specific adaptations (LoRAs) due to quantization incompatibility. Existing approaches require multiple task-specific binaries and graphs, leading to increased memory overhead and runtime complexity. The objective is to bridge this gap by designing a unified deployment framework that enables shared quantization parameters across multiple LoRAs, supports dynamic runtime injection of LoRA parameters, and preserves generative quality under low-bit inference.",
+      "evidence": "This formulation aims to bridge the gap between parameter-efficient adaptation and practical on-device deployment of multi-use-case generative models.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "gap",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 35.46,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0509,
+    "context_similarity": 0.7652,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

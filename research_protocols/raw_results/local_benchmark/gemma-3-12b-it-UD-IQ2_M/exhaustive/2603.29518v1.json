@@ -1,0 +1,96 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29518v1.pdf",
+    "title": "Impact of enriched meaning representations for language generation in dialogue tasks: A comprehensive exploration of the relevance of tasks, corpora and metrics",
+    "authors": [
+      "Alain Vázquez; Maria Inés Torres"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To analyse whether providing a task demonstrator to the generator enhances the generations of a fine-tuned model.",
+      "evidence": "This demonstrator is an MR–sentence pair extracted from the original dataset that enriches the input at training and inference time. The analysis involves five metrics... that focus on different linguistic aspects...",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To investigate the impact of different meaning representations on the performance of fine-tuned NLG models across multiple dialogue datasets.",
+      "evidence": "In this work, we have carried out a comprehensive analysis of the impact of different meaning representations on the performance of fine-tuned NLG models across multiple dialogue datasets.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To understand the interactions between representation, dataset and metric features in language generation.",
+      "evidence": "To validate our approach, we assess them across four different datasets using five distinct metrics, offering a detailed analysis of the interactions between representation, dataset and metric features.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To determine when enriched inputs are effective for complex tasks and small datasets with high variability in MRs and sentences.",
+      "evidence": "Our study shows that the proposed representations of meaning are especially effective for small datasets for complex tasks and high-output variability.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To understand why enriched representations sometimes lead to short generations with omissions.",
+      "evidence": "Conversely, in other datasets, the models perform better when they are fine-tuned with the original MRs... the extra information of the task demonstrator might produce a forgetting effect in the models that leads to short generations with omission.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To explore the effectiveness of enriched inputs in zero-shot settings.",
+      "evidence": "Moreover, the analysis of the metrics shows that the semantic metrics capture the generation quality more accurately than lexical metrics.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To compare the effectiveness of specific versus generic demonstrators.",
+      "evidence": "Finally, the comparison between prompt representations proves that more specific demonstrators in the input are more beneficial for the models, while the more generic ones may act as distractors, making the learning process for the models more difficult.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To assess the adequacy of lexical metrics for evaluating output quality.",
+      "evidence": "First, metrics that evaluate lexical aspects based on n-gram overlapping do not seem adequate to assess output quality.",
+      "section": "Results",
+      "type": "background",
+      "id": 8,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To determine whether metrics trained with human ratings can detect omissions and semantic nuances.",
+      "evidence": "In a novel comparison of semantic metrics, we have observed that those metrics trained with human ratings detect omissions and semantic nuances not appreciable by others based on sentence embeddings.",
+      "section": "Results",
+      "type": "background",
+      "id": 9,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 101.01,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0216,
+    "context_similarity": 0.757,
+    "avg_confidence": 0.6889,
+    "problem_count": 9
+  }
+}

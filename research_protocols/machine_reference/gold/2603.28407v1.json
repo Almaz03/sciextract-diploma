@@ -1,0 +1,122 @@
+{
+  "problems": [
+    {
+      "problem": "Существующие бенчмарки для систем глубокого исследования оценивают только итоговый отчёт, не анализируя лежащий в его основе исследовательский процесс",
+      "evidence": "the majority of existing benchmarks evaluate only the final report, without assessing the underlying research process that produced it",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Недостаточное мультимодальное покрытие в существующих бенчмарках: мультимодальная оценка редко выходит за пределы формата коротких ответов (short-form QA)",
+      "evidence": "Multimodal evaluation is rarely supported beyond short-form QA, despite the prevalence of multimodal queries in real-world usage",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Бенчмарки строятся на синтетических или академических задачах, которые не отражают сложность реальных пользовательских запросов",
+      "evidence": "Task construction often relies on synthetic or academic queries that do not fully capture the complexity of authentic user needs",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Статичные бенчмарки устаревают по мере эволюции информационного ландшафта и не поддерживают периодическое обновление",
+      "evidence": "static benchmarks risk becoming stale as the information landscape evolves",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Фиксированные критерии оценки (рубрики) не способны адекватно отражать качество синтеза в задачах, существенно различающихся по домену, целям и модальности входных данных",
+      "evidence": "Since such tasks vary substantially in domain, objectives, and input modality, fixed evaluation dimension and criteria cannot adequately capture synthesis quality.",
+      "section": "Section 3.1 — Comprehensive Adaptive Synthesis Quality Evaluation",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Традиционные методы проверки достоверности фактов (бинарная верификация) недостаточны для сценариев, где доказательства поступают из разнородных источников и могут противоречить друг другу",
+      "evidence": "Unlike conventional fact-checking settings that assume a single evidence source, real-world research tasks may involve heterogeneous evidence originating from both external web resources and task-provided attachments. These sources may even provide conflicting conclusions, making traditional binary fact-checking insufficient.",
+      "section": "Section 3.2 — Agentic Factuality Evaluation",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Системы глубокого исследования демонстрируют значительный разрыв прослеживаемости (traceability gap): существенная часть содержимого итогового отчёта не может быть соотнесена с задокументированным исследовательским процессом",
+      "evidence": "Systems routinely introduce claims, interpretations, or synthesized content that do not originate from their documented search and analysis steps. Whether this reflects implicit reasoning, hallucination, or unlogged intermediate steps, the practical implication is the same: current deep research systems exhibit a significant traceability gap that undermines the auditability of their outputs.",
+      "section": "Section 4.4 — Process-Level Analysis",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Системы глубокого исследования ищут широко, но не способны проводить глубокий анализ: аналитическая глубина (Analytical Depth) является системным узким местом",
+      "evidence": "The Intrinsic sub-metrics reveal a consistent structural imbalance: most systems achieve reasonable Search Breadth but substantially lower Analytical Depth... This makes Depth the single most discriminative Intrinsic metric... the ability to go beyond surface-level retrieval and conduct deeper, multi-step analysis is what separates strong research processes from weak ones.",
+      "section": "Section 4.4 — Process-Level Analysis",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Текущие исследовательские процессы систем содержат значительную избыточность (повторяющиеся запросы, циклические пути исследования, неиспользуемая информация), что указывает на низкую эффективность",
+      "evidence": "Efficiency is a universal weakness: even the best system on this metric, MiroThinker-H1 at 68.1, scores well below its performance on other Intrinsic dimensions, and most systems fall in the 53 to 64 range. This indicates that current research processes contain substantial redundancy, including repeated queries, circular exploration paths, and retrieved information that is never utilized.",
+      "section": "Section 4.4 — Process-Level Analysis",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Между качеством синтеза и фактической точностью нет прямой корреляции: высокое качество отчёта не гарантирует фактической обоснованности, и наоборот — что нельзя выявить, оценивая только одно из двух измерений",
+      "evidence": "a polished report does not guarantee factual grounding, nor does a factually disciplined system necessarily produce well-structured output... Kimi's reports are analytically rich but insufficiently grounded: it generates insightful interpretations that are not always backed by verifiable evidence. Manus appears to prioritize factual caution over analytical depth.",
+      "section": "Section 4.3 — Outcome-Level Analysis",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Мультимодальные задачи существенно труднее для систем глубокого исследования, чем текстовые — большинство систем теряют 3–10 баллов, особенно в части специфичности и покрытия визуального контента",
+      "evidence": "multimodal tasks pose substantially greater challenges, with most systems declining by 3 to 10 points... the multimodal bottleneck lies in report generation (particularly specificity and coverage of visual content) and research process quality (particularly analytical depth), not in factual verification.",
+      "section": "Section 4.2 / Section 4.5",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Специфичность (детализированность, гранулярность) является универсальным узким местом в качестве синтеза: системы способны идентифицировать релевантные темы, но не обеспечивают детального обоснования выводов",
+      "evidence": "Specificity emerges as the universal bottleneck. It is the lowest-scoring sub-metric for nearly every system, trailing Coverage by 10 to 14 points... This consistent shortfall indicates that current systems can identify relevant topics with reasonable breadth, but struggle to provide the granular, evidence-grounded details that distinguish thorough research from surface-level summaries.",
+      "section": "Section 4.3 — Outcome-Level Analysis",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Существует фундаментальное противоречие между объёмом генерируемых утверждений и их точностью (precision–volume trade-off) в фактической верификации отчётов",
+      "evidence": "The Factuality sub-metrics reveal a fundamental tension between how many claims a system generates and how often those claims are correct... These profiles reflect fundamentally different generation strategies: broad claim coverage at the cost of precision versus selective generation with strict factual discipline.",
+      "section": "Section 4.3 — Outcome-Level Analysis",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Автоматически сгенерированные запросы систематически проще, чем запросы, основанные на реальных пользовательских нуждах, что ограничивает репрезентативность полностью автоматических бенчмарков",
+      "evidence": "Auto-generated queries are consistently easier: nearly all systems with complete data score higher on the auto-generated subset... This gap likely reflects the greater complexity and ambiguity inherent in queries inspired by real user needs, which often involve underspecified goals, domain-specific jargon, and multi-faceted information requirements that are difficult to replicate through automated generation.",
+      "section": "Section 4.5 — Further Analysis",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Оценка процесса исследования ограничена применимостью только к системам, предоставляющим промежуточные трассы рассуждений; полностью закрытые системы не могут быть проверены по этому измерению",
+      "evidence": "Our process evaluation relies on systems exposing their intermediate reasoning traces, which limits applicability to fully closed-source systems that do not provide such access.",
+      "section": "Section 6 — Conclusion / Limitations and Future Work",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Верификация фактов выявляет межисточниковые конфликты, но не разрешает их: метка CONFLICT фиксирует противоречие, не определяя, какой источник является верным",
+      "evidence": "the factuality evaluation currently identifies cross-source conflicts (e.g., between web evidence and user-provided attachments) but does not yet resolve them: the CONFLICT label flags disagreements without determining which source is correct, an important direction for future work.",
+      "section": "Section 6 — Conclusion / Limitations and Future Work",
+      "type": "secondary",
+      "confidence": 0.9
+    }
+  ],
+  "paper": "2603.28407v1",
+  "title": "MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 181.47,
+  "timestamp": "2026-04-12T01:24:07",
+  "authors": "Fangda Ye, Yuxin Hu, Pengxiang Zhu, Yibo Li, Ziqi Jin, Yao Xiao, Yibo Wang, Lei Wang, Zhen Zhang, Lu Wang, Yue Deng, Bin Wang, Yifan Zhang, Liangcai Su, Xinyu Wang, He Zhao, Chen Wei, Qiang Ren, Bryan Hooi, An Bo, Shuicheng Yan, Lidong Bing"
+}

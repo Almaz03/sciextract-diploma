@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+    "title": "3509",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "{'problem': 'What role do the attention mechanisms and transformer architecture play in determining semantic similarity in the BERT model?', 'evidence': 'The attention mechanism allows BERT to capture dependencies between words, while the transformer architecture enables efficient processing of sequences and context.', 'section': '2', 'type': 'secondary'}",
+      "section": "full_document",
+      "id": 1,
+      "confidence": 0.55,
+      "evidence": "",
+      "type": "primary"
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 58.34,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2915,
+    "context_similarity": 0.7169,
+    "avg_confidence": 0.55,
+    "problem_count": 1
+  }
+}

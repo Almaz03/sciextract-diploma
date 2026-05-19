@@ -1,0 +1,84 @@
+{
+  "problems": [
+    {
+      "problem": "Ненадёжность LLM-оценщиков: невозможность заранее определить, когда автоматическая оценка является корректной",
+      "evidence": "Large Language Models (LLMs) are increasingly used for automated grading, but their reliability remains questionable. Studies have found that GPT-4 produces scores that differ from human evaluators and makes common arithmetic errors that reduce accuracy to 20% on complex problems. These limitations raise a fundamental question: when can we trust an LLM's grading decision?",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Плохая откалиброванность современных нейросетей и LLM: систематическая самоуверенность (overconfidence), при которой заявленная уверенность не соответствует реальной точности",
+      "evidence": "Unfortunately, modern neural networks tend to be poorly calibrated, often exhibiting systematic overconfidence, and this problem persists in LLMs. The key to effective selective automation is confidence calibration: a confidence score of 0.8 should correspond to 80% accuracy among predictions at that confidence level.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Высокая вычислительная стоимость метода self-consistency при неясном соотношении цены и качества калибровки",
+      "evidence": "Surprisingly, self-consistency remains 38% worse despite requiring 5× the inference cost.",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Влияние масштаба модели на точность и качество калибровки: неясно, улучшает ли увеличение числа параметров калибровку соразмерно улучшению точности",
+      "evidence": "Model scale boosts accuracy more than calibration. Larger models are consistently more accurate across all three datasets, while calibration gains are mixed and depend on the method.",
+      "section": "Introduction / Results",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Эффект «нижнего порога уверенности» (confidence floor): концентрация оценок уверенности в верхнем диапазоне создаёт практические трудности при выборе пороговых значений для селективной автоматизации",
+      "evidence": "Confidence is strongly top-skewed across methods, creating a 'confidence floor' that practitioners must account for when setting thresholds. Pooling self-reported and token-probability outputs, 86% of predictions exceed 0.8; only 0.62% fall below 0.2.",
+      "section": "Introduction / Results",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Деградация качества LLM-оценивания для слабых студенческих работ и недостаточное согласование с оценками человека по ряду критериев",
+      "evidence": "While LLMs can match human agreement on some dimensions, they achieve only fair agreement on others, and performance degrades substantially for low-quality student work.",
+      "section": "Introduction",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Недостаточное практическое покрытие при строгих требованиях к надёжности: селективная автоматизация охватывает лишь скромную долю предсказаний даже при лучших конфигурациях",
+      "evidence": "This also sets a practical limitation: even at 5% risk, only about 11%–20% of predictions qualify in our best-performing runs, so selective automation covers a modest share under strict reliability targets.",
+      "section": "Practical Implications",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Компромисс между точностью и калибровкой при использовании расширенного рассуждения (thinking mode) в современных LLM: режим «мышления» может улучшать точность, но ухудшать калибровку уверенности",
+      "evidence": "Comparing Qwen3-80B-Thinking with Qwen3-80B-Instruct reveals a clear tradeoff between accuracy and calibration... the thinking variant achieves substantially higher accuracy (77.5% vs 71.7%) with better calibration... In contrast, on the short-answer datasets the thinking variant's calibration is weaker... which might come occasional overconfidence when longer reasoning paths miss simpler cues.",
+      "section": "Per-Model Analysis",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Отсутствие универсального подхода к порогу принятия решений: необходимость калибровки порогов относительно наблюдаемого распределения уверенности конкретной модели, а не интуитивной середины шкалы",
+      "evidence": "These distributions create practical confidence floors, so thresholds should be set relative to each model/method's observed scores rather than an intuitive midpoint.",
+      "section": "Results / Conclusion",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Дискретность оценок уверенности при методе self-consistency снижает гранулярность сигнала по сравнению с непрерывными методами",
+      "evidence": "The discrete nature of vote counts (e.g., 3/5 vs 4/5 agreement) provides coarser confidence granularity than continuous self-reported scores. Self-consistency is discrete by construction: 89.5% of outputs are 5/5 (1.0), 6.1% are 4/5 (0.8), and 4.5% are 3/5 (0.6).",
+      "section": "Results",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Зависимость качества калибровки от предметной области и длины ответа: методы и модели демонстрируют различные характеристики на длинных (RiceChem) и коротких ответах (SciEntsBank, Beetle)",
+      "evidence": "At the dataset level, SciEntsBank shows the largest gain (ECE 0.208→0.121; Brier 0.255→0.183), Beetle sees moderate gain (ECE 0.221→0.156; Brier 0.271→0.213), and RiceChem barely moves (ECE 0.162→0.150; Brier 0.229→0.209). Counterexamples arise for token probability: ECE worsens with scale in RiceChem (0.212→0.250) and Beetle (0.251→0.262).",
+      "section": "Results",
+      "type": "secondary",
+      "confidence": 0.92
+    }
+  ],
+  "paper": "2603.29559v1",
+  "authors": "Robinson Ferrer, Damla Turgut, Zhongzhou Chen, Shashank Sonkar",
+  "title": "When Can We Trust LLM Graders? Calibrating Confidence for Automated Assessment"
+}

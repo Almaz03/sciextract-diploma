@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30014v1.pdf",
+    "title": "Scalable AI-assisted Workflow Management for Detector Design Optimization Using Distributed Computing",
+    "authors": [
+      "Derek Anderson; Amit Bashyal; Markus Diefenthaler; Cristiano Fanelli; Wen Guan; Tanja Horn; Alex Jentsch Meifeng Lin; Tadashi Maeno; Kei Nagai; Hemalata Nayak; Connor Pecar; Karthik Suresh; Fang-Ying Tsai; Anselm Vossen; Tianle Wang; Torre Wenaus"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The AI-assisted framework for detector design optimization needs to be generalized to broader applications and integrated with different computing environments such as SLURM-based runners to enable AI-assisted optimization across other detectors and experiments.",
+      "evidence": "Furthermore, ongoing developments aim to generalize the approach for broader applications and to extend to the scheduling to SLURM based runners, enabling AI-assisted optimization across other detectors and experiments.",
+      "section": "section name",
+      "type": "primary",
+      "marker": "generalization and integration",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 34.27,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3399,
+    "context_similarity": 0.8329,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

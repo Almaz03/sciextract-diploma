@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29493v1.pdf",
+    "title": "MemFactory: Unified Inference & Training Framework for Agent Memory",
+    "authors": [
+      "Ziliang Guo; Ziheng Li; Zhiyu Li"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the lack of a unified infrastructure for integrating, training, and evaluating memory operations in memory-augmented Large Language Models (LLMs). Existing implementations are fragmented, task-specific, and difficult to reproduce or combine.",
+      "evidence": "To address this gap, we present MemFactory, the first unified, highly modular training and inference...",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.9
+    },
+    {
+      "problem": "A secondary problem is the need for a simplified and accessible foundation for designing, training, and innovating memory architectures, specifically addressing the complexity of memory-augmented agents.",
+      "evidence": "In this paper, we present MemFactory, a modular framework for memory-augmented agents. By abstracting the memory lifecycle into standardized operations across four core layers...",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.85
+    },
+    {
+      "problem": "Another secondary problem is the need to improve training efficiency in memory-augmented agents, acknowledging current limitations in the framework's coverage of paradigms.",
+      "evidence": "While the current version still covers only a limited set of representative paradigms and leaves room for further improvement in training efficiency...",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 44.34,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0588,
+    "context_similarity": 0.8019,
+    "avg_confidence": 0.85,
+    "problem_count": 3
+  }
+}

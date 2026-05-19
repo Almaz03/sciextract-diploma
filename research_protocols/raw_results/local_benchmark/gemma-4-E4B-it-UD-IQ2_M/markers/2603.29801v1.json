@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29801v1.pdf",
+    "title": "ENEIDE: A High Quality Silver Standard Dataset for Named Entity Recognition and Linking in Historical Italian",
+    "authors": [
+      "Cristian Santini; Sebastian Barzaghi; Paolo Sernani; Emanuele Frontoni; Laura Melosi; Mehwish Alam"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research gap is the lack of robust, standardized, and sufficient annotated corpora for historical texts. This scarcity and lack of community standards limit the development of effective NERL systems for historical documents, leading to significant performance degradation when applying current NLP methods to these specialized texts.",
+      "evidence": "First, the field lacks widely adopted community standards for annotation schemas and guidelines, limiting interoperability and reusability across projects (Ehrmann et al., 2023).",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "marker": "lacks widely adopted community standards",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 74.03,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2553,
+    "context_similarity": 0.7633,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

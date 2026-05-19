@@ -1,0 +1,55 @@
+{
+  "paper_id": "2603.29399v1",
+  "language": "en",
+  "title": "ELT-Bench-Verified: Benchmark Quality Issues Underestimate AI Agent Capabilities",
+  "authors": "Christopher Zanoli, Andrea Giovannini, Tengjun Jin, Ana Klimovic, Yotam Perlitz",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "ошибки в benchmark'е существенно недооценивают возможности AI agents.",
+      "problem_type": "benchmark_gap",
+      "evidence": "We revisit these results and identify two factors that led to a substantial underestimation of agent capabilities. First, re-evaluating ELT-Bench with the same agent framework but upgrading only the underlying large language model reveals that the extraction and loading stage is largely solved, while transformation performance improves dramatically. Second, we develop an Auditor-Corrector methodology... to systematically audit benchmark quality.",
+      "section": "Abstract",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "устаревшая LLM в исходной оценке привела к преждевременным выводам о непригодности агентов.",
+      "problem_type": "benchmark_gap",
+      "evidence": "Yet, the initial baseline results were stark: SWE-Agent with Claude Sonnet 3.5 achieved only a 37% success rate on data extraction and loading and a mere 1% on data transformation. These figures suggested that current AI agents are far from practical utility in real-world data engineering tasks.",
+      "section": "Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "annotation errors в data-engineering benchmarks системно искажают оценку прогресса.",
+      "problem_type": "benchmark_gap",
+      "merged_from": "P4, P5",
+      "evidence": "More broadly, our findings echo recent observations of pervasive annotation errors in text-to-SQL benchmarks, suggesting that benchmark quality issues are a systemic problem across data engineering evaluation. Systematic quality auditing should become standard practice, especially for benchmarks that evaluate complex, multi-step agentic tasks.",
+      "section": "Abstract",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

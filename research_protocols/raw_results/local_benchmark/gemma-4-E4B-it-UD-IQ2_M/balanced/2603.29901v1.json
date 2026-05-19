@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29901v1.pdf",
+    "title": "Less Is More? Selective Visual Attention to High-Importance Regions for Multimodal Radiology Summarization",
+    "authors": [
+      "Mst. Fahmida Sultana Naznin; Adnan Ibney Faruq; Mushfiqur Rahman; Niloy Kumar Mondal; Md. Mehedi Hasan Shawon; Md Rakibul Hasan"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is the failure of existing multimodal models to meaningfully improve over strong text-only baselines in the FINDINGS →IMPRESSION transformation, specifically due to visual noise and limited cross-modal alignment.",
+      "evidence": "existing multimodal models often struggle with visual noise and fail to meaningfully improve over strong text-only baselines in the FINDINGS →IMPRESSION transformation.",
+      "section": "Automated radiology report summarization",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is the prevailing assumption that increasing the amount of visual input (e.g., full images or multiple views) always leads to better summarization performance.",
+      "evidence": "many works implicitly follow a “the more, the better” heuristic: the more visual input provided to the model (full images, multiple views, higher resolution)",
+      "section": "Automated radiology report summarization",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Another secondary problem is the limited value multimodal models add when transforming richly detailed FINDINGS sections (already written by radiologists with comprehensive image interpretation), limiting their ability to learn meaningful cross-modal interactions.",
+      "evidence": "several studies argue that multimodal models add limited value when transforming richly detailed FINDINGS sections (already written by radiologists with comprehensive image interpretation)",
+      "section": "Automated radiology report summarization",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 78.58,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1969,
+    "context_similarity": 0.8488,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

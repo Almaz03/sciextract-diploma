@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf",
+    "title": "Microsoft Word - Будыльский_Подвесовский",
+    "authors": [
+      "Артур"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Как нейросетевые модели, включая LSTM, могут эффективно решать задачу аспектного анализа тональности текстовых данных на русском языке, особенно при наличии нефиксированного размера входных данных и большого количества уникальных токенов в тестовой выборке?",
+      "evidence": "Вестник Брянского государственного технического университета. 2015. № 3(47) 125 Вестник Брянского государственного технического университета. 2015. № 3(47) 126",
+      "section": "abstract",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 38.57,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.09,
+    "context_similarity": 0.8463,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

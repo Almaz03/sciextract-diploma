@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_08_analiz-tonalnosti-teksta-metodami-mashinnogo-obucheniya.pdf",
+    "title": "Самигулин Т.Р., Джурабаев А.Э.У. Анализ тональности текста методами",
+    "authors": [
+      "Светлана"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper highlights the limitations of traditional machine learning methods in text tonality analysis, such as poor scalability and the need for domain-specific adjustments.",
+      "evidence": "However, while traditional machine learning methods have been widely adopted for analyzing text tonality, they remain limited by their poor scalability, inability to handle large-scale data, and the need for domain-specific preparation.",
+      "section": "Contrast and Limitation Markers",
+      "type": "primary",
+      "marker": "However",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 37.39,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3377,
+    "context_similarity": 0.903,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

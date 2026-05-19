@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28596v1.pdf",
+    "title": "Moving Beyond Review: Applying Language Models to Planning and Translation in Reflection",
+    "authors": [
+      "Seyed Parsa Neshaei; Richard Lee Davis; Tanja Käser"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Learners often struggle with deep reflection, limiting learning gains, and existing tools have not effectively supported reflection during planning and translation stages.",
+      "evidence": "students’ metacognitive skills, yet learners often struggle to engage in deep reflection, limiting learning gains. Although large language models have been shown to improve writing skills, their use as conversational agents for reflective writing has produced mixed results and has largely focused on providing feedback on reflective texts, rather than support during planning and organizing.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "There is a need to isolate the effects of AI support in the planning and translation steps of CPT, as previous tools have not effectively done so.",
+      "evidence": "We did not isolate the added value of AI support in the planning and translation steps of CPT. In the CG version, the CA in the planning step of CPT is replaced with static text boxes, asking the same reflection questions that the agent asks in the AI-based version, in the same order. For the translation step, we directly show the full question and answers of students to the questions.",
+      "section": "Experimental User Study",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 33.46,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0505,
+    "context_similarity": 0.7878,
+    "avg_confidence": 0.725,
+    "problem_count": 2
+  }
+}

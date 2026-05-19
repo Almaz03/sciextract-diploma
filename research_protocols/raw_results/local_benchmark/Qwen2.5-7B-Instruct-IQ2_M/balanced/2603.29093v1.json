@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29093v1.pdf",
+    "title": "APEX-EM: Non-Parametric Online Learning for Autonomous Agents via Structured Procedural-Episodic Experience Replay",
+    "authors": [
+      "Pratyay Banerjee; Masud Moshtaghi; Ankit Chadha"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "LLM-based agents lack a mechanism for accumulating and reusing structured procedural experience, leading to redundant task invocations even for structurally identical tasks.",
+      "evidence": "LLM-based autonomous agents are fundamentally stateless at the procedural level: they rederive solutions from scratch for every task, even when structurally identical tasks have been solved before.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing memory mechanisms for LLM agents do not effectively store procedural structure or dual-outcome learning.",
+      "evidence": "They store either unstructured natural language reflections, domain-specific code fragments, or narrative observations—and retrieve them via passive semantic similarity, treating all retrieved content as equally useful regardless of its actual effectiveness in prior executions.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 27.81,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0619,
+    "context_similarity": 0.7623,
+    "avg_confidence": 0.65,
+    "problem_count": 2
+  }
+}

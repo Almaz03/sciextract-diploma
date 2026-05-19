@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30025v1.pdf",
+    "title": "ContextClaim: A Context-Driven Paradigm for Verifiable Claim Detection",
+    "authors": [
+      "Yufeng Li; Rrubaa Panchendrarajan; Arkaitz Zubiaga"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop a new paradigm for verifiable claim detection that incorporates retrieved background context.",
+      "evidence": "We propose Context-Driven Claim Detection (ContextClaim), a paradigm that augments verifiable claim detection with retrieved background context.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To determine whether and under what conditions context augmentation improves verifiable claim detection.",
+      "evidence": "A central question guiding our analysis is whether and under what conditions such context augmentation improves verifiable claim detection, as its effectiveness may vary depending on factors such as domain characteristics, model architecture, and the quality of retrieved information.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To identify factors that influence the effectiveness of context augmentation.",
+      "evidence": "We identify the conditions under which context augmentation improves verifiable claim detection, and characterize the factors that influence its effectiveness, including domain, model type, and learning setting.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 47.26,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0385,
+    "context_similarity": 0.8322,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

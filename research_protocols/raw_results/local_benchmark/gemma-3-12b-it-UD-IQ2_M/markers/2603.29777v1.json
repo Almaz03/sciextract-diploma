@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29777v1.pdf",
+    "title": "Microsoft Word - IEEEAccessSethupathyDumkaSchagen_final_arXiv.docx",
+    "authors": [
+      "SETHUPATHY Ganen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a gap in the public safety video analysis domain: the lack of open-source, edge-deployable approaches that systematically compare motion-based skeleton analysis and semantic vision-language models and integrate them within a controlled, agent-based workflow. Furthermore, real-world testing of such systems is limited due to regulatory and ethical constraints.",
+      "evidence": "However, there is still a lack of open-source, edge-deployable approaches that systematically compare motion-based skeleton analysis and semantic vision-language models 2 and integrate both within a controlled, agent-based workflow for public safety applications.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "lack of",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 32.78,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0568,
+    "context_similarity": 0.8902,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29520v1.pdf",
+    "title": "TrafficMoE: Heterogeneity-aware Mixture of Experts for Encrypted Traffic Classification",
+    "authors": [
+      "Qing He; Xiaowei Fu; Lei Zhang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of encrypted traffic classification, where standard modeling approaches struggle due to the occlusion of payload semantics by encryption and the use of static, homogeneous pipelines that apply uniform parameter sharing and static fusion strategies.",
+      "evidence": "Most existing frameworks rely on static and homogeneous pipelines that apply uniform parameter sharing and static fusion strategies across all inputs. This “one-size-fits-all” static design is inherently flawed...",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "The paper aims to overcome the limitations of existing frameworks by proposing a new framework, TrafficMoE, that explicitly disentangles headers and payloads, incorporates uncertainty-aware filtering, and performs conditional aggregation.",
+      "evidence": "To address this challenge, we propose TrafficMoE, a heterogeneity-aware framework designed to harmonize modeling architectures according to the heterogeneous properties of headers and encrypted payloads...",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.95
+    },
+    {
+      "problem": "The paper seeks to improve the performance of encrypted traffic classification by dynamically adapting feature integration based on sample-specific context, moving away from static modeling approaches.",
+      "evidence": "Through this paradigm, TrafficMoE shifts from the “one-size-fits-all” static modeling to heterogeneity-aware dynamic modeling...",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 54.26,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0497,
+    "context_similarity": 0.8184,
+    "avg_confidence": 0.85,
+    "problem_count": 3
+  }
+}

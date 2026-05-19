@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_03_generatsiya-teksta-s-pomoschyu-neyronnyh-setey.pdf",
+    "title": "Национальная ассоциация ученых (НАУ) # 90, 2023",
+    "authors": [
+      "Катя Басаранович"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of a strictly deterministic process for text analysis by machine algorithms.",
+      "evidence": "Поэтому строго детерминированный процесс анализа текста машиными алгоритмами отсутствует.",
+      "section": "...",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.6
+    },
+    {
+      "problem": "The limitation of template-based text generation methods, which require creating a large number of templates based on the input phrase.",
+      "evidence": "Недостатком способа является требование создать много трафаретов в зависимости от фразы, поданной на вход.",
+      "section": "...",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The computational and data constraints associated with training high-quality language models, which require immense computational power and large datasets, limiting their accessibility to smaller organizations.",
+      "evidence": "Обучение хороших языковых моделей требует невероятных мощностей и большого количества машинного времени. Всё это доступно только крупным компаниям. Также к недостаткам можно отнести требования больших массивов текста для обучения модели.",
+      "section": "...",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 96.87,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2388,
+    "context_similarity": 0.2846,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

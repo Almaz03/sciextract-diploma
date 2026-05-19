@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28351v1.pdf",
+    "title": "Not All Subjectivity Is the Same! Defining Desiderata for the Evaluation of Subjectivity in NLP",
+    "authors": [
+      "Urja Khurana; Michiel van der Meer; Enrico Liscio; Antske Fokkens; Pradeep K. Murukannaiah"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How to model and reflect the diversity of perspectives (subjectivity) in NLP tasks where the 'truth' is context-dependent or lacks a universally agreed-upon definition (e.g., determining if a comment is offensive).",
+      "evidence": "For some tasks, such as answering general knowledge questions, there is a factual or correct response that is generally accepted. However, for some tasks, the “truth” depends on the context or individual interpretation. Consider, for example, the task of determining whether an online comment is offensive. There is no universally agreed notion of offensiveness or hate speech.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "How to measure the accuracy of subjectivity prediction when disagreement is represented through soft labels, requiring the use of metrics like KL divergence or Jensen-Shannon Divergence.",
+      "evidence": "When disagreement is represented through soft labels, the distance between the original disagreement and softmax distribution of the model is measured. Widely used metrics are (variations of) KLdivergence, Jensen-Shannon Divergence, Mean Absolute Error, Wasserstein, or Total Variation Distance (Rizzi et al., 2024).",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 124.74,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1856,
+    "context_similarity": 0.6584,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

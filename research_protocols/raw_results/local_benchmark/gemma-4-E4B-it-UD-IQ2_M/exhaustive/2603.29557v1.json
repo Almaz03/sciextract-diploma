@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29557v1.pdf",
+    "title": "FlowPIE: Test-Time Scientific Idea Evolution with Flow-Guided Literature Exploration",
+    "authors": [
+      "Qiyao Wang; Hongbo Wang; Longze Chen; Zhihao Yang; Guhong Chen; Hamid Alinejad-Rokny; Hui Li; Yuan Lin; Min Yang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The static, decoupled retrieval-then-generation paradigm used in existing Scientific Idea Generation (SIG) methods leads to homogeneous and insufficiently divergent ideas, restricting the depth and breadth of knowledge.",
+      "evidence": "most existing methods mine novel ideas from literature databases using a decoupled two-stage framework: first retrieving relevant literature, and then generating ideas based on the retrieved literature. ... However, relying on this static manner as the sole source of the inspiration yields contexts that are merely topically similar, rather than genuinely conducive to innovation. Consequently, this restricts the depth and breadth of the provided knowledge, frequently leading to homogeneous ideas with limited divergence.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How to make literature retrieval a dynamic, adaptive component within the idea generation process, rather than treating it as a static stage.",
+      "evidence": "RQ1: How can literature retrieval be a dynamic, adaptive component within the idea generation, instead of a static stage?",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How to enable LLMs to leverage retrieved literature and their relationships to generate novel and divergent ideas and continuous refinement.",
+      "evidence": "RQ2: How can LLMs leverage retrieved literature and their relationships to generate novel and divergent ideas and continuous refinement?",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The risk of LLM-based generators being trapped within an information cocoon, bounded by their internal knowledge and static literature.",
+      "evidence": "However, such designs risk trapping LLMbased generators within an information cocoon, bounded by their internal knowledge and static literature.",
+      "section": "...",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 97.71,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1572,
+    "context_similarity": 0.8358,
+    "avg_confidence": 0.65,
+    "problem_count": 4
+  }
+}

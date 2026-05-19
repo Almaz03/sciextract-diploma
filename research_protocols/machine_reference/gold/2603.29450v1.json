@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "HTR-модели плохо справляются с рукописями авторов, чьи стили недостаточно представлены в обучающих данных, что снижает их применимость в реальных условиях",
+      "evidence": "Despite these advances, modern HTR models often struggle with rare or highly distinctive handwriting styles that are underrepresented in the training data. Some writers develop distinctive ways of shaping certain letters, sometimes in a completely unique manner that is absent from the training data, creating significant ambiguity and performance degradation in HTR systems.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие методы адаптации к почерку писателя требуют вычисления градиентов и обратного распространения ошибки, что увеличивает вычислительные затраты и требует тонкой настройки гиперпараметров",
+      "evidence": "Leading writer adaptation methods require either offline fine-tuning or parameter updates at inference time, both involving gradient computation and backpropagation, which increase computational costs and demand careful hyperparameter tuning.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Офлайн-дообучение требует достаточного количества размеченных данных целевого автора и приводит к переобучению на конкретном стиле, снижая способность модели к обобщению",
+      "evidence": "While effective, this specialization requires a sufficient amount of labeled data and introduces the risk of overfitting to a particular writing style, thereby reducing the model's ability to generalize to unseen styles.",
+      "section": "Introduction / Related Work (2.2)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Связь между реконструкцией изображений (MAE-цель) и распознаванием символов, специфичных для конкретного автора, является имплицитной и не позволяет напрямую устранять визуальные неоднозначности рукописного текста",
+      "evidence": "reconstructing a noised or masked image does not necessarily resolve the visual ambiguities inherent in a writer's style — a model can learn to accurately reconstruct handwritten text without ever learning to disambiguate characters that are systematically confused due to writer-specific morphological variations. In other words, reducing reconstruction error and reducing character-level ambiguity are fundamentally different objectives, and there is no guaranty that optimizing the former directly addresses the latter.",
+      "section": "Related Work (2.2)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "MAE-методы адаптации во время инференса требуют совместной тонкой настройки множества взаимозависимых гиперпараметров (коэффициент маскировки, веса потерь, скорость обучения), что делает их практически нетривиальными в применении",
+      "evidence": "creating a cascading effect where multiple interdependent hyperparameters — masking ratio, loss weighting, and learning rate — must be carefully co-tuned to avoid either trivial reconstruction that provides no useful adaptation signal or overly aggressive updates that destabilize the transcription objective.",
+      "section": "Related Work (2.2)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Модели мультимодального обучения в контексте (MICL) проявляют дисбаланс модальностей: чрезмерно полагаются на текстовые паттерны и недостаточно используют визуальную информацию, что критично для HTR",
+      "evidence": "recent studies have shown that MICL models often exhibit an imbalance in modality utilization, relying heavily on textual patterns while under-exploiting visual information. This limitation is particularly critical in handwritten text recognition, where accurate transcription relies on fine-grained visual features. As a result, the proper exploitation of both modalities remains an open challenge for deploying MICL methods in real-world HTR scenarios.",
+      "section": "Related Work (2.3)",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Применение MICL к распознаванию текста остаётся ограниченным, а существующие модели (Rosetta) проверялись только на чистых синтетических печатных данных с минимальными геометрическими вариациями, что создаёт значительный разрыв с реальным рукописным текстом",
+      "evidence": "While promising, Rosetta's prior evaluation was limited to clean synthetic printed data with minimal geometric variations, where character shapes are stable, with well-defined boundaries and separations between neighboring characters, highlighting a significant gap with handwritten text.",
+      "section": "Related Work (2.3)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Предыдущие MICL-модели для распознавания текста содержат чрезмерно большое количество параметров (более 100 млн), что несовместимо с требованиями реального развёртывания и значительно превосходит специализированные HTR-модели",
+      "evidence": "the context length was highly restricted, limited to a single line, and the model employed in their experiments contained 240 million parameters, substantially larger than contemporary specialized HTR models.",
+      "section": "Related Work (2.3)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Методы адаптации, не требующие обновления параметров, демонстрируют ограниченную эффективность на стандартных бенчмарках при использовании глобальных представлений стиля автора",
+      "evidence": "Parameter-free approaches condition the model on writer-specific representations extracted from unlabeled contextual examples, however, their effectiveness on standard benchmarks remains limited.",
+      "section": "Related Work (2.2)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "При малом количестве контекстных строк модель преимущественно предсказывает токен «вне контекста» ⟨ooc⟩ из-за недостаточного покрытия символов запроса, что ограничивает эффективность контекстно-управляемой адаптации",
+      "evidence": "To effectively apply this context-driven strategy, the context must provide sufficient coverage of the characters present in the query; otherwise, the model would predominantly predict ⟨ooc⟩ tokens.",
+      "section": "Experiments (4.2)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Стандартные OCR-модели используют фиксированные веса и не имеют механизмов адаптации к стилистическим вариациям конкретного автора, что приводит к деградации качества при нетипичных почерках",
+      "evidence": "HTR models operate with fixed weights and lack mechanisms to adapt to writer-specific variations, failing when confronted with highly distinctive styles that are underrepresented or absent in the training data — motivating the need for dedicated writer adaptation strategies.",
+      "section": "Related Work (2.1)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Синтетические данные на основе шрифтов страдают от устойчивого разрыва с реальными рукописными данными, а данные, генерируемые HTG-моделями, могут ухудшать качество HTR без тщательной фильтрации",
+      "evidence": "both directions face limitations: font-based synthetic data suffers from a persistent domain gap, while HTG-generated data can degrade HTR performance without careful filtering. Only a fraction of samples consistently improves recognition.",
+      "section": "Related Work (2.2)",
+      "type": "secondary",
+      "confidence": 0.91
+    }
+  ],
+  "paper": "2603.29450v1",
+  "title": "Few-shot Writer Adaptation via Multimodal In-Context Learning",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 578.93,
+  "timestamp": "2026-04-12T01:31:01",
+  "authors": "Tom Simon, Stephane Nicolas, Pierrick Tranouez, Clement Chatelain, Thierry Paquet"
+}

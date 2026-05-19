@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29791v1.pdf",
+    "title": "Reasoning-Driven Synthetic Data Generation and Evaluation",
+    "authors": [
+      "Tim R. Davidson; Benoit Seguin; Enrico Bacis; Cesar Ilharco; Hamza Harkous"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The problem of creating specialized datasets is often prohibitively expensive, time-consuming, and error-prone, motivating the use of synthetic data as a scalable alternative.",
+      "evidence": "Although many AI applications of interest require specialized multi-modal models, relevant data to train such models is inherently scarce or inaccessible.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of balancing the various desiderata of synthetic data generation at scale remains an open question.",
+      "evidence": "Nevertheless, how to best balance the various desiderata of synthetic data generation at scale remains an open question.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The problem of defining quality, diversity, and complexity in synthetic data generation faces challenges.",
+      "evidence": "Using synthetic data to solve the specialized data bottleneck faces three distinct challenges concerning (i) the definition of “good” synthetic data, (ii) designing a mechanism that meets realistic requirements, and (iii) conducting generalizable evaluations.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The problem of ensuring generated synthetic data is explainable and controllable at scale is a significant requirement.",
+      "evidence": "Our three-stage pipeline first maps the conceptual space of the target domain to ensure coverage, then uses iterative agentic refinements to populate it with diverse and complex examples, and finally uses a dual-critic filtering stage to enhance quality.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The problem of aligning mechanism design to practical requirements in synthetic data generation is a critical issue.",
+      "evidence": "With Simula, we provide a reasoning-first framework capable of generating explainable and controllable synthetic data at scale. Aided by this controllable framework, our in-depth experiments highlighted just how idiosyncratic the relation between “good” data and downstream performance is.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The problem of potential misuse of synthetic data generation capabilities by malicious actors is a dual-use concern.",
+      "evidence": "Simula is a general-purpose framework for generating synthetic datasets. By offering fine-grained control and steerability, Simula introduces a dual-use potential. While our work is motivated by a desire to overcome latent biases and increase explainability in data generation, we recognize that these same capabilities could be leveraged by malicious actors to produce nefarious content or reinforce existing biases.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 58.81,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0553,
+    "context_similarity": 0.8171,
+    "avg_confidence": 0.7333,
+    "problem_count": 6
+  }
+}

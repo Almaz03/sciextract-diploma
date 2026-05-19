@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_09_metody-raspoznavaniya-imenovannyh-suschnostey-v-russkom-yazy.pdf",
+    "title": "Шаблон оформления статьи для публикации в электронном научно-образовательном и прикладном журнале «Инженерный вестник Дона»",
+    "authors": [
+      "Инженерный вестник Дона"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is the development of bidirectional recurrent neural networks for tasks such as entity recognition in natural language processing.",
+      "evidence": "The paper focuses on bidirectional recurrent neural networks and their applications in natural language processing.",
+      "section": "Primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary research problem addressed in the paper is the fine-tuning of language models within bidirectional recurrent neural networks.",
+      "evidence": "The paper discusses the fine-tuning of language models and their integration into bidirectional recurrent neural networks.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Another secondary research problem addressed is the integration of conditional random fields into bidirectional recurrent neural networks.",
+      "evidence": "The paper presents a conditional random field scheme for the architecture of bidirectional recurrent neural networks.",
+      "section": "Secondary",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 45.84,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.256,
+    "context_similarity": 0.8996,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29661v1.pdf",
+    "title": "Agenda-based Narrative Extraction: Steering Pathfinding Algorithms with Large Language Models",
+    "authors": [
+      "Brian Felipe Keith-Norambuena; Carolina Inés Rojas-Córdova; Claudio Juvenal Meneses-Villegas; Elizabeth Johanna Lam-Esquenazi; Angélica María Flores-Bustos; Ignacio Alejandro Molina-Villablanca; Joshua Emanuel Leyton-Vallejos"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing narrative extraction methods face a trade-off between coherence, interactivity, and multi-storyline support.",
+      "evidence": "Existing narrative extraction methods face a trade-off between coherence, interactivity, and multi-storyline support.",
+      "section": "existing methods",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The method aims to integrate large language models into the pathfinding process to bridge the gap between interactivity and coherence.",
+      "evidence": "We introduced agenda-based narrative extraction, a method that bridges this gap by integrating large language models into the Narrative Trails pathfinding process to steer storyline construction toward user-specified perspectives.",
+      "section": "agenda-based narrative extraction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The approach needs to balance coherence with user guidance and multiple perspectives.",
+      "evidence": "By integrating LLMs into the maximum capacity pathfinding algorithm, our approach enables user-guided steering through natural language agendas while preserving the coherence properties of the underlying algorithm.",
+      "section": "LLM integration",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 20.4,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0602,
+    "context_similarity": 0.7015,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

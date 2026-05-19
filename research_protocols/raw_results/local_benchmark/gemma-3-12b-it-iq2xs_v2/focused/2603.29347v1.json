@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29347v1.pdf",
+    "title": "Developing a Guideline for the Labovian-Structural Analysis of Oral Narratives in Japanese",
+    "authors": [
+      "Amane Watahiki; Tomoki Doi; Akari Kikuchi; Hiroshi Ohata; Yuki I. Nakata; Takuya Niikawa; Taiga Shinozaki; Hitomi Yanaka"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of applying the Labovian model for narrative analysis in Japanese, where existing datasets are limited to English and the process is labor-intensive. It aims to provide the first systematic guidelines for Labovian narrative analysis of Japanese data.",
+      "evidence": "To address this gap, we introduce the first systematic guidelines for Labovian narrative analysis of Japanese narrative data.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.9
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 21.81,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0858,
+    "context_similarity": 0.9348,
+    "avg_confidence": 0.9,
+    "problem_count": 1
+  }
+}

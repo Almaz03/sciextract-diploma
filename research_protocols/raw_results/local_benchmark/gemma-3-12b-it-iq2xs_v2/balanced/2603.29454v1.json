@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29454v1.pdf",
+    "title": "Authorship Impersonation via LLM Prompting does not Evade Authorship Verification Methods",
+    "authors": [
+      "Baoyi Zeng; Andrea Nini"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To determine whether prompted large language models (LLMs) can generate convincing authorial impersonations and whether such outputs can evade existing forensic authorship verification (AV) systems.",
+      "evidence": "This study investigates whether prompted LLMs can generate convincing authorial impersonations and whether such outputs can evade existing forensic AV systems.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To evaluate the effectiveness of different authorship verification (AV) systems, including both non-neural and neural approaches, in detecting authorial impersonations.",
+      "evidence": "We then evaluated these outputs against both non-neural AV methods (n-gram tracing, Ranking-Based Impostors Method, LambdaG) and neural approaches (AdHominem, LUAR, STAR) within a likelihood-ratio framework.",
+      "section": "Results",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To assess the impact of human judgment on authorship verification algorithms, and to explore the potential for human susceptibility to LLM-generated impersonations.",
+      "evidence": "While AV algorithms reliably rejected most LLM-generated impersonations, some passages may still appear convincing to human readers.",
+      "section": "Discussion",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 43.73,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0518,
+    "context_similarity": 0.7549,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

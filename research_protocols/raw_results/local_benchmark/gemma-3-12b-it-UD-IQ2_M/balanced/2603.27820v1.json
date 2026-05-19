@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27820v1.pdf",
+    "title": "Improving Clinical Diagnosis with Counterfactual Multi-Agent Reasoning",
+    "authors": [
+      "Zhiwen You; Xi Chen; Aniket Vashishtha; Simo Du; Gabriel Erion-Barner; Hongyuan Mei; Hao Peng; Yue Guo"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Develop a counterfactual multi-agent diagnostic framework to improve the transparency, reliability, and clinical trust of LLM-based diagnostic agents.",
+      "evidence": "However, most existing LLM-based diagnostic agents reason over fixed clinical evidence without explicitly testing how individual findings support or weaken competing diagnoses, limiting the transparency, reliability, and clinical trust of their outputs.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Address the limitations of existing LLM-based approaches to clinical diagnosis, including a lack of explicit counterfactual reasoning, inadequate verification of individual clinical findings, and reliance on proprietary LLMs.",
+      "evidence": "Existing LLM-based approaches to clinical diagnosis largely rely on standard prompting strategies...While these methods have improved diagnostic prediction, they exhibit several important limitations.",
+      "section": "Existing Work",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Enable explicit, evidence-grounded diagnostic reasoning aligned with how clinicians are trained to evaluate diagnoses.",
+      "evidence": "This gap highlights the need for LLM-based systems that support interpretable clinical decision support and second opinions by enabling explicit, evidence-grounded diagnostic reasoning aligned with how clinicians are trained to evaluate diagnoses.",
+      "section": "Existing Work",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 55.34,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0247,
+    "context_similarity": 0.7879,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

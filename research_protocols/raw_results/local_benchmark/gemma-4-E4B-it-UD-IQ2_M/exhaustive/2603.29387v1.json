@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29387v1.pdf",
+    "title": "Extend3D: Town-Scale 3D Generation",
+    "authors": [
+      "Seungwoo Yoon; Jinmo Kim; Jaesik Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The inability of existing object-centric models and fixed-size latent spaces to adequately represent and generate large-scale, complex 3D scenes.",
+      "evidence": "One of the main challenges is that most current 3D datasets consist of object-centric data, and lack cases with complex arrangements of multiple objects and a background. Moreover, existing latent generative models represent 3D data with a fixed latent size, thereby limiting the level of detail of generated results.",
+      "section": "Paragraph 2",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The sub-optimality of object-centric models for generating sub-scenes, which is a limitation addressed by optimizing the extended latent during denoising.",
+      "evidence": "Furthermore, to address the sub-optimality of object-centric models for subscene generation, we optimize the extended latent during denoising, ensuring that the denoising trajectories remain consistent with the sub-scene dynamics.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The difficulty of maintaining strict spatial alignment between image and latent patches when performing patch-wise 3D generation, requiring initialization from a point cloud prior and iterative refinement.",
+      "evidence": "Since patch-wise 3D generation with image conditioning requires strict spatial alignment between image and latent patches, we initialize the scene using a point cloud prior from a monocular depth estimator and iteratively refine occluded regions through SDEdit.",
+      "section": "Paragraph 1",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The incomplete completion of occluded regions, which is a limitation of the method, specifically citing that occluded region completion is sometimes incomplete.",
+      "evidence": "Firstly, occluded region completion is sometimes incomplete, for example, the one representing a room in Sec. A.7.",
+      "section": "Paragraph 4",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The high computational cost and memory requirement of SLAT optimization, especially when dealing with large scenes.",
+      "evidence": "Secondly, SLAT optimization requires considerable memory, especially for large scenes (computational cost analysis is provided in Sec. A.4).",
+      "section": "Paragraph 4",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 128.05,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1359,
+    "context_similarity": 0.8191,
+    "avg_confidence": 0.69,
+    "problem_count": 5
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29777v1.pdf",
+    "title": "Microsoft Word - IEEEAccessSethupathyDumkaSchagen_final_arXiv.docx",
+    "authors": [
+      "SETHUPATHY Ganen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper highlights the need for a more balanced system design that addresses the limitations of both skeleton-based action detection and vision-language models under real-time edge constraints, particularly in terms of latency, resource usage, and operational complexity.",
+      "evidence": "However, skeleton-based detection is limited by its lack of contextual awareness, whereas vision-language models introduce higher computational cost and operational complexity. Combining both enables a more balanced system design that better addresses the challenges of real-world public environments.",
+      "section": "Latent and operational complexity",
+      "type": "primary",
+      "marker": "lack of contextual awareness",
+      "id": 1,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 15.18,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0843,
+    "context_similarity": 0.9049,
+    "avg_confidence": 0.8,
+    "problem_count": 1
+  }
+}

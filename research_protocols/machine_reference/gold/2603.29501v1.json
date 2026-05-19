@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Фундаментальный компромисс между стабильностью и актуальностью (stability-recency tradeoff) в обучении с подкреплением, обусловленный механизмом целевых сетей",
+      "evidence": "this mechanism introduces a fundamental stability-recency tradeoff: slower target updates improve stability but reduce the recency of learning signals, hindering convergence speed",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Устаревание оценок целевой сети: запаздывающие копии онлайн-сети отражают устаревшие предсказания значений, не соответствующие текущей политике",
+      "evidence": "The lag can cause target estimates to become stale, reflecting outdated value predictions that no longer align with the current policy or representation (Vincent et al., 2025). In essence, it creates a dynamic analogous to aiming at a moving target using delayed coordinates: if the value function changes direction, the lagged target steers the update astray.",
+      "section": "1. Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Нестабильность обучения при использовании онлайн-сети для генерации целевых значений без отдельной целевой сети",
+      "evidence": "naïvely using the online network to produce target values can destabilize learning",
+      "section": "1. Introduction",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Текущие методы рассматривают компромисс стабильность–актуальность как игру с нулевой суммой, лишь регулируя параметры τ и K без возможности одновременно максимизировать оба свойства",
+      "evidence": "Current methods therefore essentially treat this tradeoff as a zero-sum game, merely adjusting the slider between stability (low τ or high K) and recency (high τ or low K).",
+      "section": "1. Introduction / Background",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие метрики для количественной оценки согласованности (alignment) между оценками онлайн- и офлайн-сетей на уровне отдельных переходов",
+      "evidence": "we introduce a novel offline-online target alignment metric that quantifies agreement between the online and target network value estimates",
+      "section": "1. Introduction / Contribution",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Нет механизма фильтрации обновлений, направление которых устарело: обновления на основе рассогласованных целей вызывают осциллирующее поведение и впустую расходуют вычислительные ресурсы",
+      "evidence": "updates based on the current offline target that are misaligned with the current online view are likely to be reverted once the target network updates. As such, Q-value updates based on misaligned targets induce oscillatory behavior and are potentially wasteful.",
+      "section": "3.1. Intuition / Observation 3.1.3",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Высокая неопределённость (дисперсия) целевых значений при низкой согласованности между онлайн- и офлайн-сетями, снижающая эффективность обучения",
+      "evidence": "The online and offline networks provide complementary estimates of the same value function. While they are temporally reliant, they function as a temporal ensemble. Lower agreement between them may indicate higher epistemic target value uncertainty. Prioritizing alignment then acts as a variance reduction mechanism, filtering updates where the target signal is noisy.",
+      "section": "3.1. Intuition / Observation 3.1.2",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Невозможность наблюдать будущее состояние целевой сети в момент обучения, что затрудняет оценку истинной согласованности обновлений",
+      "evidence": "While the previous analysis relied on comparing current and future updates, the future target at step k + K is not observable at step k+i, where 0 < i < K. We thus provide a formal argument that we may obtain an informative proxy for future consistency using online information.",
+      "section": "4.3. Latent Alignment via Online Approximation",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Онлайн-сеть традиционно считается слишком нестабильной для полезного использования, и её потенциал как источника информации о направлении обновлений остаётся нереализованным",
+      "evidence": "our work highlights that the online network–despite being too unstable to serve reliable target values–holds valuable information for directional update validation",
+      "section": "7. Conclusion",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Неэффективность использования обучающих переходов: стандартные алгоритмы обучаются на всех переходах подряд, не различая информативные и потенциально вредные обновления",
+      "evidence": "we posit that we do not need to make the target network fresher (and more unstable) to improve learning; we only need to filter out updates where the target network's staleness leads to incorrect update directions",
+      "section": "1. Introduction",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Нарушение i.i.d.-предположения при приоритизированном воспроизведении опыта: существующие схемы приоритизации могут нарушать независимость выборки переходов",
+      "evidence": "in contrast to other prioritization schemes, which can violate the i.i.d. assumption, alignment-based prioritization can naturally counteract this phenomenon",
+      "section": "3.3. Alignment-based oversampling",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Вычислительная неприменимость полного перерасчёта метрик приоритизации по всему буферу воспроизведения, так как метрика согласованности зависит от постоянно изменяющихся оценок онлайн-сети",
+      "evidence": "Replay transitions could be sampled based on alignment, favoring well-aligned updates. However, this would require computing alignment for the full buffer, which is computationally prohibitive. Approximate solutions... are likely not applicable, as the alignment metric relies on frequently changing online estimates.",
+      "section": "Appendix A. Alternative approaches",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Отсутствие формального теоретического обоснования того, что фильтрация по согласованности ускоряет сходимость в глубоком обучении с подкреплением",
+      "evidence": "we provide a formal theoretical analysis demonstrating that learning on aligned transitions accelerates learning efficiency by acting as a variance reduction mechanism",
+      "section": "1. Introduction / Contribution",
+      "type": "secondary",
+      "confidence": 0.93
+    }
+  ],
+  "paper": "2603.29501v1",
+  "title": "Target-Aligned Reinforcement Learning",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 652.43,
+  "timestamp": "2026-04-12T01:32:16",
+  "authors": "Leonard S. Pleiss, James Harrison, Maximilian Schiffer"
+}

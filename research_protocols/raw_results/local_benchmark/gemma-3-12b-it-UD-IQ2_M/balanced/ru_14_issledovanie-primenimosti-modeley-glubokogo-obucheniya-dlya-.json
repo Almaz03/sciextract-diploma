@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf",
+    "title": "Microsoft Word - Будыльский_Подвесовский",
+    "authors": [
+      "Артур"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central problem is determining the feasibility of using recurrent neural networks (RNNs), GRU, LSTM, and convolutional neural networks (CNNs) to solve the task of sentiment analysis of textual data in Russian, specifically focusing on aspect-based sentiment analysis of restaurant reviews.",
+      "evidence": "Четыре описанные модели (простая рекуррентная нейронная сеть, GRU, LSTM, сверточная нейронная сеть) необходимо проверить на практике, оценив их возможность решать задачу аспектного анализа тональности текстовых данных на русском языке.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is identifying and adapting the hyperparameters (learning rate, L2 regularization, vector representation dimension, and number of neurons) for these neural networks to optimize their performance in this specific task.",
+      "evidence": "Несмотря на ряд концептуальных отличий в моделях, основные гиперпараметры всех нейросетей являются общими, а именно: α – коэффициент обучения (learning rate); λ – коэффициент L2-регуляризации; w – размер векторного представления текстового токена; с – количество нейронов промежуточного слоя.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 75.59,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0479,
+    "context_similarity": 0.4161,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

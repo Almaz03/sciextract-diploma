@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30032v1.pdf",
+    "title": "Covertly improving intelligibility with data-driven adaptations of speech timing",
+    "authors": [
+      "Paige Tuttösí; Angelica Lim; H. Henny Yeung; Yue Wang; Jean-Julien Aucouturier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Whether adjusting the rate of speech can make speech more intelligible, especially for listeners with language comprehension challenges.",
+      "evidence": "Despite a wealth of laboratory studies, the causal influence of speech rate effects in the comprehension of ecological speech (i.e., speech with diverse lexical content and in varied listening conditions) has been difficult to establish, and may be less significant than estimated in the lab.",
+      "section": "primary",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "How to generalize findings from short phrases to real-world speech beyond laboratory settings.",
+      "evidence": "Most studies attempting to reproduce context effects in more ecological settings, such as in background noise with reverberation or with additional speaker variability, have generally found smaller effects than estimated in clearer conditions.",
+      "section": "secondary",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "How to determine the temporal mechanisms by which speech rate influences subsequent phoneme discrimination in arbitrary sentences.",
+      "evidence": "Depending on the type of laboratory task and/or stimuli, the observed influence of speech rate on subsequent phoneme distinction has either been shown to accumulate over several sentences or to be limited to a temporal window of one or two adjacent phonemes.",
+      "section": "secondary",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 51.96,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2252,
+    "context_similarity": 0.7087,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

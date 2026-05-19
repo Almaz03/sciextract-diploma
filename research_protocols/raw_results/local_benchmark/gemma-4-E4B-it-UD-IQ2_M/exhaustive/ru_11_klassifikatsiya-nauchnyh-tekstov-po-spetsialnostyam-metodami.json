@@ -1,0 +1,46 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_11_klassifikatsiya-nauchnyh-tekstov-po-spetsialnostyam-metodami.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is to solve the experimental problem of classifying scientific textual materials based on Machine Learning and Deep Learning methods.",
+      "evidence": "Данная статья исследует экспериментальную задачу проблемы классификации научных текстовых материалов на основе методов машинного и глубокого обучения (Machine Learning & Deep Learning).",
+      "section": "Introduction/Abstract",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The secondary goal is to improve the accuracy and speed of text classification by applying ML algorithms, considering the specific characteristics and preprocessing of scientific texts.",
+      "evidence": "Для решения задачи предложен метод классификации текстов, учитывающий предобработку и специфику научных текстовых материалов, позволяющий при использовании алгоритмов ML, повысить точность и быстродействие классификации текстов.",
+      "section": "Introduction/Abstract",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The core objective is to increase the objectivity of assessing the affiliation of a scientific work to a specific specialization.",
+      "evidence": "Основной целью которой является повышение объективности оценки принадлежности научной работы к определенной специальности.",
+      "section": "Introduction/Abstract",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 100.89,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1855,
+    "context_similarity": 0.555,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

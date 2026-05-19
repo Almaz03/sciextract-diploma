@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27820v1.pdf",
+    "title": "Improving Clinical Diagnosis with Counterfactual Multi-Agent Reasoning",
+    "authors": [
+      "Zhiwen You; Xi Chen; Aniket Vashishtha; Simo Du; Gabriel Erion-Barner; Hongyuan Mei; Hao Peng; Yue Guo"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Ensuring the interpretability of LLM-based diagnostic recommendations is critical as these systems are increasingly used for diagnostic support.",
+      "evidence": "However, most existing LLM-based diagnostic agents reason over fixed clinical evidence without explicitly testing how individual findings support or weaken competing diagnoses, limiting the transparency, reliability, and clinical trust of their outputs.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Diagnostic errors remain a major source of patient harm due to anchoring bias and insufficient hypothesis revision.",
+      "evidence": "Despite extensive medical training, diagnostic errors remain a major source of patient harm, leading to delayed treatment, inappropriate interventions, and, in severe cases, preventable morbidity and mortality [1, 2, 3]. A key contributor is anchoring bias, where clinicians over-rely on initial impressions and insufficiently revise their hypotheses in light of new evidence [3, 4, 5, 6].",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "LLM-based systems need to support interpretable clinical decision support and second opinions by enabling explicit, evidence-grounded diagnostic reasoning aligned with how clinicians are trained to evaluate diagnoses.",
+      "evidence": "This gap highlights the need for LLM-based systems that support interpretable clinical decision support and second opinions by enabling explicit, evidence-grounded diagnostic reasoning aligned with how clinicians are trained to evaluate diagnoses.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Existing LLM-based approaches to clinical diagnosis rely on standard prompting strategies or multi-agent frameworks that do not explicitly test whether a diagnosis remains valid under alternative assumptions.",
+      "evidence": "Existing LLM-based approaches to clinical diagnosis largely rely on standard prompting strategies (e.g., zero-shot, few-shot, and chain-of-thought (CoT) prompting [14]) or on multi-agent frameworks that simulate multidisciplinary discussion [7, 15, 16, 17]. While these methods have improved diagnostic prediction, they exhibit several important limitations. First, most approaches reason over fixed clinical evidence without explicitly testing whether a diagnosis remains valid under alternative assumptions.",
+      "section": "Background",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Multi-agent frameworks, while introducing structured discussion, typically rely on fixed interaction protocols and do not explicitly verify how individual clinical findings contribute to diagnostic decisions.",
+      "evidence": "Second, although multi-agent frameworks introduce structured discussion[7, 16], they typically rely on fixed interaction protocols and do not explicitly verify how individual clinical findings contribute to diagnostic decisions[15, 16, 17].",
+      "section": "Background",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Many existing approaches depend mainly on proprietary LLMs, limiting their applicability in clinical settings where local deployment, data privacy, and interpretability are essential.",
+      "evidence": "Third, many existing approaches depend mainly on proprietary LLMs, limiting their applicability in clinical settings where local deployment, data privacy, and interpretability are essential [7, 16, 15].",
+      "section": "Background",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 107.86,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.009,
+    "context_similarity": 0.9069,
+    "avg_confidence": 0.7167,
+    "problem_count": 6
+  }
+}

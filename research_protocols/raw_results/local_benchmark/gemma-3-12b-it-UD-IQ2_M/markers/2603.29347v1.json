@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29347v1.pdf",
+    "title": "Developing a Guideline for the Labovian-Structural Analysis of Oral Narratives in Japanese",
+    "authors": [
+      "Amane Watahiki; Tomoki Doi; Akari Kikuchi; Hiroshi Ohata; Yuki I. Nakata; Takuya Niikawa; Taiga Shinozaki; Hitomi Yanaka"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Structural analysis, particularly the Labovian model, lacks adequate annotation tools and support for automation, hindering its efficient application. This contrasts with thematic analysis, which benefits from qualitative data analysis (QDA) software, making Labovian analysis labor-intensive and difficult to scale.",
+      "evidence": "Despite their significance, structural analysis and the Labovian approach lack adequate annotation tools and support for (semi-)automation.",
+      "section": "1",
+      "type": "primary",
+      "marker": "lack adequate",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 31.53,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0788,
+    "context_similarity": 0.6932,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

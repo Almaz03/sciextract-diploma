@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se.pdf",
+    "title": "№6(9) 2017",
+    "authors": [
+      "пользователь Microsoft Office"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The task of text classification, specifically determining the category of text in the context of increasing information volume, is an актуальной задача (an актуальная task).",
+      "evidence": "На сегодняшний день классификация текста, т. е. определение принадлежности текста к какой-либо категории (классу) в условиях постоянно возрастающего объема информации является актуальной задачей.",
+      "section": "...",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need to build a classifier using convolutional neural networks to determine the type of new messages sent to a chatbot.",
+      "evidence": "Цель данной работы ― построить модель (классификатор) с помощью сверточных нейронных сетей для определения типа новых сообщений, которые пользователь посылает чатботу.",
+      "section": "...",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to improve the performance of text classification using convolutional neural networks compared to traditional methods.",
+      "evidence": "Это привело к множественным попыткам использования этой модели в других областях с целью улучшить результаты в сравнении с традиционными методами.",
+      "section": "...",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to implement and test a classifier in the form of program code.",
+      "evidence": "Реализация классификатора в виде программного кода;",
+      "section": "...",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.6
+    },
+    {
+      "problem": "The need to verify the model's performance.",
+      "evidence": "Верификация модели.",
+      "section": "...",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.5
+    },
+    {
+      "problem": "The need to improve the classifier's performance through parameter optimization, symbolic preprocessing of data, and increasing the size of the initial text corpus.",
+      "evidence": "Улучшение параметров модели, посимвольная предподготовка данных [8], а также увеличение размера исходного корпуса текстов позволит значительно повысить характеристики классификатора.",
+      "section": "...",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 75.8,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0421,
+    "context_similarity": 0.3723,
+    "avg_confidence": 0.625,
+    "problem_count": 6
+  }
+}

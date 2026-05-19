@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29535v1.pdf",
+    "title": "Quantization with Unified Adaptive Distillation to enable multi-LoRA based one-for-all Generative Vision Models on edge",
+    "authors": [
+      "Sowmya Vajrala; Aakash Parmar; Prasanna R; Sravanth Kodavanti; Manjunath Arveti; Srinivas Soumitri Miriyala; Ashok Senapati"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Deploying Large Vision Models (LVMs) for GenAI tasks on resource-constrained devices remains challenging due to their high memory and compute requirements.",
+      "evidence": "However, deploying Large Vision Models (LVMs) for such tasks on resource-constrained devices remains challenging due to their high memory and compute requirements.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing Mobile deployment pipelines typically compile separate model binaries for each LoRA + a copy of the foundation model, resulting in redundant storage and increased runtime overhead.",
+      "evidence": "While Low-Rank Adapters (LoRAs) enable parameter-efficient task adaptation, existing Mobile deployment pipelines typically compile separate model binaries for each LoRA + a copy of the foundation model, resulting in redundant storage and increased runtime overhead.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "When each LoRA adapter is quantized independently, the resulting adapters often require different quantization parameters, making them incompatible with a single static inference graph.",
+      "evidence": "In particular, when each LoRA adapter is quantized independently, the resulting adapters often require different quantization parameters (e.g., scale and zero-point), making them incompatible with a single static inference graph.",
+      "section": "Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need for multiple task-specific binaries and graphs prevents efficient runtime switching between tasks, increases memory overhead due to multiple calibration states, and complicates deployment on NPUs where fixed quantization parameters are typically required.",
+      "evidence": "This prevents efficient runtime switching between tasks, increases memory overhead due to multiple calibration states, and complicates deployment on NPUs where fixed quantization parameters are typically required.",
+      "section": "Background",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The objective is to design a unified deployment framework that (i) enables shared quantization parameters across multiple LoRAs, (ii) supports dynamic runtime injection of LoRA parameters, and (iii) preserves generative quality under low-bit inference on edge accelerators.",
+      "evidence": "Given a pretrained diffusion backbone and a set of task-specific LoRA adapters, our objective is to design a unified deployment framework that (i) enables shared quantiarXiv:2603.29535v1 [cs.CV] 31 Mar 2026 Figure 1. Schematic for a simplified version of compilation and deployment of LVM and depicting the problem definition",
+      "section": "Objective",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "To enable multi-task GenAI inference on edge devices using a single shared model, treating LoRA weights as runtime inputs rather than embedding them into the compiled model graph.",
+      "evidence": "Our key idea is to treat LoRA weights as runtime inputs rather than embedding them into the compiled model graph, allowing dynamic task switching at runtime without recompilation.",
+      "section": "Key Idea",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "To support efficient on-device execution, introduce QUAD (Quantization with Unified Adaptive Distillation), a quantizationaware training strategy that aligns multiple LoRA adapters under a shared quantization profile.",
+      "evidence": "Then, to support efficient on-device execution, we introduce QUAD (Quantization with Unified Adaptive Distillation), a quantizationaware training strategy that aligns multiple LoRA adapters under a shared quantization profile.",
+      "section": "QUAD Framework",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 107.2,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0119,
+    "context_similarity": 0.8853,
+    "avg_confidence": 0.6857,
+    "problem_count": 7
+  }
+}

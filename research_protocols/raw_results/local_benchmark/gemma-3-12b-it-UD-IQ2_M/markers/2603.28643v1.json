@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28643v1.pdf",
+    "title": "The Ultimate Tutorial for AI-driven Scale Development in Generative Psychometrics: Releasing AIGENIE from its Bottle",
+    "authors": [
+      "Lara Russell-Lasalandra; Hudson Golino; Luis Eduardo Garrido; Alexander P. Christensen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies a gap in the integration of large language models (LLMs) with network psychometric methods for automating early stages of scale development. While LLMs are valuable for scale development, there is a need to streamline the process, which is traditionally time-consuming and costly, by effectively integrating LLMs with network psychometric methods.",
+      "evidence": "Text generation, however, is only one piece of the puzzle. Given the considerable cost of traditional scale development ... researchers have begun leveraging LLMs to streamline this process.",
+      "section": "2.",
+      "type": "primary",
+      "marker": "however",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 36.29,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1204,
+    "context_similarity": 0.7046,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

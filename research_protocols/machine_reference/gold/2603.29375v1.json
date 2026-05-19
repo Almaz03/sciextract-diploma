@@ -1,0 +1,115 @@
+{
+  "problems": [
+    {
+      "problem": "Невозможность прямого развёртывания сложных моделей обнаружения аномалий на бортовом оборудовании космических аппаратов из-за жёстких аппаратных ограничений",
+      "evidence": "deploying sophisticated anomaly detection systems on spacecraft presents significant challenges due to the severe computational constraints of space-grade hardware. Space-qualified computing systems typically offer just a fraction of the processing power, memory, and storage available in terrestrial environments. These constraints preclude the direct deployment of state-of-the-art anomaly detection models developed for ground-based applications, necessitating specialized approaches for edge implementation.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Критические задержки при наземной обработке телеметрии, способные поставить под угрозу безопасность миссии",
+      "evidence": "Traditional ground-based anomaly detection approaches process telemetry data after transmission to Earth, introducing potentially critical delays ranging from seconds for low-Earth orbit missions to hours for deep space missions. These delays can be substantially longer if there are significant periods when the spacecraft is outside of ground-station visibility, potentially compromising mission safety when immediate intervention is required.",
+      "section": "I. INTRODUCTION",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Невозможность ручного мониторинга огромных объёмов телеметрических данных, генерируемых современными космическими аппаратами",
+      "evidence": "Modern spacecraft generate vast amounts of telemetry data—thousands of parameters sampled at frequencies ranging from seconds to minutes—creating an overwhelming volume of information that cannot be manually monitored.",
+      "section": "I. INTRODUCTION",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Ограничения пропускной способности канала связи, вынуждающие прореживать телеметрические данные и тем самым скрывать тонкие аномалии",
+      "evidence": "bandwidth limitations often necessitate downsampling or selective transmission of telemetry data, potentially obscuring subtle anomalies.",
+      "section": "I. INTRODUCTION",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Крайняя редкость аномалий в телеметрических данных, приводящая к сильной несбалансированности датасетов",
+      "evidence": "This challenge is compounded by the extreme rarity of actual anomalies, with a comprehensive study of seven spacecraft over a decade identifying fewer than 200 critical anomalies. Spacecraft are designed to be robust and fault-tolerant, with extensive testing to minimize anomalies, resulting in extremely imbalanced datasets where anomalous events are scarce.",
+      "section": "I. INTRODUCTION / II.C",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Дефицит публично доступных наборов данных для бенчмаркинга методов обнаружения аномалий в телеметрии космических аппаратов",
+      "evidence": "A significant obstacle in spacecraft anomaly detection research has been the scarcity of publicly available datasets. The SMAP/MSL dataset from [2] has become a common benchmark... However, this dataset has recognized limitations, including anonymized channel identifiers and normalized values.",
+      "section": "II.C Spacecraft Telemetry Data",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Ограниченная применимость большинства существующих моделей обнаружения аномалий во временных рядах: они разработаны для одномерных данных, тогда как телеметрия космических аппаратов является многомерной",
+      "evidence": "While over 158 time series anomaly detection models existed as of 2022, many are designed for univariate data, limiting their applicability to the multivariate context of spacecraft telemetry.",
+      "section": "II.A.1 Forecasting & Threshold",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Несовместимость стандартного преобразования Gramian Angular Field с многомерной природой телеметрии космических аппаратов",
+      "evidence": "The standard GAF transformation is designed for univariate (single parameter) time series data, presenting a challenge for spacecraft telemetry which is inherently multivariate with multiple interconnected parameters. To address this limitation while preserving the critical contextual relationships between parameters, we implemented a multi-channel approach.",
+      "section": "III.C Image Classification",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Необходимость балансировки точности обнаружения аномалий и вычислительной эффективности при оптимизации моделей для развёртывания на бортовых устройствах с ограниченными ресурсами",
+      "evidence": "The core challenge of deploying deep learning models on spacecraft hardware lies in balancing detection accuracy against severe computational constraints. To systematically explore this tradeoff, we applied multi-objective optimization using the Pareto-optimal approach, which identifies solutions where one objective cannot be improved without degrading another.",
+      "section": "IV.B.1 Pareto-Optimal Architecture Selection",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Зависимость метода прогнозирования и пороговой обработки от сложного нелинейного динамического механизма порогообразования, создающего дополнительные вычислительные затраты сверх самой модели",
+      "evidence": "its accuracy depends heavily on a sophisticated non-parametric dynamic thresholding mechanism that operates on batches of data, introducing computational overhead beyond the model itself.",
+      "section": "V.A Conclusion",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Низкая полнота (recall) метода прямой классификации: модель пропускает значительную долю реальных аномалий из-за неспособности использовать временной контекст за пределами фиксированного окна",
+      "evidence": "Direct classification achieved high precision (95.3%) but struggled with recall (36.9%), suggesting that while it rarely generates false alarms, it misses a significant portion of actual anomalies. This limitation likely stems from the approach's inability to leverage temporal context beyond its fixed window size, making subtle deviations difficult to detect.",
+      "section": "IV.A Results",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Потеря информации при преобразовании GAF, приводящая к низкой точности базовой модели классификации изображений при обнаружении аномалий в телеметрии",
+      "evidence": "The image classification approach, despite its theoretical advantages in spatial pattern recognition, performed surprisingly poorly with baseline models, showing the lowest CEF0.5 (48.6%) and precision (50.2%). This underperformance may be attributed to information loss during the GAF transformation process, where temporal relationships are encoded into spatial patterns that may not be effectively interpreted by the model without extensive training data.",
+      "section": "IV.A Results",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Неточность метрики MACs как суррогатного показателя производительности на реальном бортовом оборудовании при аппаратно-ориентированном поиске архитектур",
+      "evidence": "While some researchers have criticized MACs as potentially inaccurate, more precise alternatives typically require physical access to target hardware and introduce substantial evaluation overhead, making them impractical for our optimization process. Direct measurements on target devices would significantly slow the optimization cycle.",
+      "section": "III.F Optimization for Edge Devices",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Отсутствие стандартизированной операционно-релевантной метрики оценки качества обнаружения аномалий, учитывающей событийную природу аномалий в телеметрии и высокую цену ложных тревог",
+      "evidence": "Unlike conventional F1 scores that treat each data point independently, the CEF0.5 operates at the event level, addressing the temporal structure of spacecraft anomalies... The CEF0.5 variant weights precision higher than recall (by a factor of 2), reflecting the operational reality that false alarms are particularly costly in spacecraft operations, where they may trigger unnecessary interventions that consume limited resources.",
+      "section": "III.E Evaluation Metrics",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Отсутствие комплексного сравнительного исследования подходов глубокого обучения к обнаружению аномалий в телеметрии на реальных операционных данных ESA с одновременной оценкой пригодности для бортового развёртывания",
+      "evidence": "a comprehensive comparison of deep learning approaches for spacecraft telemetry anomaly detection using real operational data; a systematic methodology for optimizing these models for deployment on space-grade edge devices; and empirical evidence demonstrating that sophisticated anomaly detection can be achieved within the stringent computational constraints of spacecraft hardware.",
+      "section": "I. INTRODUCTION (Contributions)",
+      "type": "primary",
+      "confidence": 0.97
+    }
+  ],
+  "paper": "2603.29375v1",
+  "title": "Deep Learning-Based Anomaly Detection in Spacecraft Telemetry on Edge Devices",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 508.24,
+  "timestamp": "2026-04-12T01:29:47",
+  "authors": "Christopher Goetze, Tim Schlippe, Daniel Lakey"
+}

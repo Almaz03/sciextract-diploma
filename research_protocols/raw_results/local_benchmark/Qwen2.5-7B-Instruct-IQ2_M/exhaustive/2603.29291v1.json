@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29291v1.pdf",
+    "title": "MELT: Improve Composed Image Retrieval via the Modification Frequentation-Rarity Balance Network",
+    "authors": [
+      "Guozhi Qiu; Zhiwei Chen; Zixu Li; Qinlei Huang; Zhiheng Fu; Xuemeng Song; Yupeng Hu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing CIR methods face limitations in handling rare modification semantics and similarity scores prone to interference from hard negative samples and noise.",
+      "evidence": "However, existing CIR methods face two limitations: (1) frequency bias leading to “Rare Sample Neglect”, and (2) susceptibility of similarity scores to interference from hard negative samples and noise.",
+      "section": "Composed Image Retrieval (CIR) limitations",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The challenge of asymmetric rare semantic localization in CIR queries, where not all words in text or regions in image correlate with modification requirements.",
+      "evidence": "Crucially, rare semantics affecting high-precision regions often reside in minimal image areas that easily overwhelmed by high-frequency backgrounds. The primary challenge is to precisely localize and amplify these infrequent yet critical image tokens during cross-modal interaction.",
+      "section": "Challenges in CIR",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Robust similarity estimation under hard negative samples in CIR, which poses difficulties requiring sequential denoising mechanisms.",
+      "evidence": "Estimating cross-modal similarity robustly amidst hard negative samples poses difficulties, demanding sequential denoising mechanisms that iteratively refine the initial similarity matrix toward progressive convergence, thus achieving robust composed matching.",
+      "section": "Challenges in CIR",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to confront the limitations of existing CIR methods by proposing a novel CIR model that addresses the challenges of rare semantic localization and robust similarity estimation.",
+      "evidence": "To address these challenges, we proposed a novel CIR model, Modification frEquentation-rarity baLance neTwork, which allocates more attention to rare modification semantics in multimodal semantics and performs diffusion denoising on hard negative samples with high similarity, thereby facilitating multimodal composition and matching processes.",
+      "section": "Introduction of MELT",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.8
+    },
+    {
+      "problem": "The need to balance the rarity of modification semantics with the robustness of similarity estimation in CIR.",
+      "evidence": "MELT consists of two modules: (a) Rarity-Aware Token Refinement locates image regions with maximal text attention, calculates modification rarity under text guidance, and reconstructs image semantics to output composed features. (b) Diffusion-Based Similarity Denoising employs a lightweight denoising network to perform multi-step refinement on the similarity matrix, achieving precise semantic matching.",
+      "section": "MELT architecture",
+      "type": "secondary",
+      "id": 5,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 45.1,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0485,
+    "context_similarity": 0.7162,
+    "avg_confidence": 0.7,
+    "problem_count": 5
+  }
+}

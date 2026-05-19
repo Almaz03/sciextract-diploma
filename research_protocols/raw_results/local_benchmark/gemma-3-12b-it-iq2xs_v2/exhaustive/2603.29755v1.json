@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29755v1.pdf",
+    "title": "CausalPulse: An Industrial-Grade Neurosymbolic Multi-Agent Copilot for Causal Diagnostics in Smart Manufacturing",
+    "authors": [
+      "Chathurangi Shyalika; Utkarshani Jaimini; Cory Henson; Amit Sheth"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To sustain productivity and quality in modern manufacturing environments, we need real-time, trustworthy, and interpretable root-cause insights.",
+      "evidence": "Modern manufacturing environments demand real-time, trustworthy, and interpretable root-cause insights to sustain productivity and quality.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Traditional analytics pipelines often treat anomaly detection, causal inference, and root-cause analysis as isolated stages, limiting scalability and explainability.",
+      "evidence": "Traditional analytics pipelines often treat anomaly detection, causal inference, and root-cause analysis as isolated stages, limiting scalability and explainability.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Reliable root cause analysis (RCA) remains difficult due to multimodal and incomplete production data, partially known and context-dependent causal relationships, and the need for explainable, auditable, operator-in-the-loop systems that ensure safety and accountability.",
+      "evidence": "Reliable root cause analysis (RCA) remains difficult due to multimodal and incomplete production data (Kuo et al. 2021; Pietsch et al. 2024), partially known and context-dependent causal relationships (Ko et al. 2023; Pearl 2019), and the need for explainable, auditable, operator-in-the-loop systems that ensure safety and accountability (Sofianidis et al. 2021; Trivedi et al. 2024).",
+      "section": "Background",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Large-scale deployment requires modular, interoperable, and composable architectures to support robust integration in industrial pipelines.",
+      "evidence": "Large-scale deployment requires modular, interoperable, and composable architectures to support robust integration in industrial pipelines (Ribeiro and Gomes 2021).",
+      "section": "Background",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 70.1,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0122,
+    "context_similarity": 0.9578,
+    "avg_confidence": 0.7,
+    "problem_count": 4
+  }
+}

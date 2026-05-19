@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29407v1.pdf",
+    "title": "Hybrid Quantum-Classical Spatiotemporal Forecasting for 3D Cloud Fields",
+    "authors": [
+      "Fu Wang; Qifeng Lu; Xinyu Long; Meng Zhang; Xiaofei Yang; Weijia Cao; Xiaowen Chu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary challenge is accurately forecasting 3D cloud fields because cloud evolution involves complex, nonlocal dependencies, and multiscale spatiotemporal dynamics.",
+      "evidence": "cloud evolution involves cross-layer interactions, nonlocal dependencies, and multiscale spatiotemporal dynamics.",
+      "section": "forecasting of three-dimensional (3D) cloud fields is important for atmospheric analysis and short-range numerical weather prediction, yet it remains challenging because cloud evolution involves cross-layer interactions, nonlocal dependencies, and multiscale spatiotemporal dynamics.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary challenge is that existing spatiotemporal prediction models, which rely on locality-biased representations, struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "evidence": "Existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "section": "Existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary challenge is that classical latent representations often fail to capture highly coupled nonlinear interactions inherent in multiscale cloud dynamics.",
+      "evidence": "multiscale cloud dynamics involve highly coupled nonlinear interactions, which are not always well preserved by purely classical latent representations.",
+      "section": "Second, multiscale cloud dynamics involve highly coupled nonlinear interactions, which are not always well preserved by purely classical latent representations.",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The background problem is that cloud fields exhibit significantly greater structural complexity compared to lower-dimensional atmospheric variables, making accurate forecasting substantially more difficult.",
+      "evidence": "cloud fields exhibit stronger structural complexity because their evolution is governed by multiscale transport, cross-layer coupling, and nonlinear physical processes. ... cloud morphology remains substantially more difficult than forecasting lower-dimensional atmospheric variables.",
+      "section": "Compared with scalar meteorological variables, cloud fields exhibit stronger structural complexity because their evolution is governed by multiscale transport, cross-layer coupling, and nonlinear physical processes. ... cloud morphology remains substantially more difficult than forecasting lower-dimensional atmospheric variables.",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 130.27,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1259,
+    "context_similarity": 0.8945,
+    "avg_confidence": 0.7,
+    "problem_count": 4
+  }
+}

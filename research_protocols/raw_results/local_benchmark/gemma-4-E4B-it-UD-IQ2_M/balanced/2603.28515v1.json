@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28515v1.pdf",
+    "title": "EarlySciRev: A Dataset of Early-Stage Scientific Revisions Extracted from LaTeX Writing Traces",
+    "authors": [
+      "Léane Jourdan; Julien Aubert-Béduchaud; Yannis Chupin; Marah Baccari; Florian Boudin"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The lack of accessible, authentic early-stage writing traces limits the ability to study authentic writing dynamics and evaluate the impact of LLMs in scientific writing.",
+      "evidence": "The lack of access to early-stage revisions limits our ability to study authentic writing dynamics, measure quality improvements, train models that support in-depth revision, and evaluate the role of LLMs in scientific writing.",
+      "section": "1.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing research predominantly relies on late-stage revisions or synthetic rewrites, neglecting the substantial conceptual and structural changes that occur during early drafting stages.",
+      "evidence": "As a result, existing research on revision modelling predominantly relies on latestage revisions (e.g., between submission versions) or synthetic rewrites. Early drafting stages, where substantial conceptual and structural changes occur, remain underexposed.",
+      "section": "1.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "There is a need for a systematic, human-annotated benchmark to enable the evaluation of LLMs on the task of revision detection.",
+      "evidence": "We release a human-annotated benchmark for revision detection in scientific text, enabling systematic evaluation of both LLMs and future revision models.",
+      "section": "1.",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 106.72,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2037,
+    "context_similarity": 0.8732,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

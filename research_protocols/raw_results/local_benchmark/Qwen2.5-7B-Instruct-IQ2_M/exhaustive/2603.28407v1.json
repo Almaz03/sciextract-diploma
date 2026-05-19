@@ -1,0 +1,80 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28407v1.pdf",
+    "title": "MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome",
+    "authors": [
+      "Fangda Ye; Yuxin Hu; Pengxiang Zhu; Yibo Li; Ziqi Jin; Yao Xiao; Yibo Wang; Lei Wang; Zhen Zhang; Lu Wang; Yue Deng; Bin Wang; Yifan Zhang; Liangcai Su; Xinyu Wang; He Zhao; Chen Wei; Qiang Ren; Bryan Hooi; An Bo; Shuicheng Yan; Lidong Bing"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing benchmarks evaluate only the final report, without assessing the underlying research process that produced it.",
+      "evidence": "In particular, the majority of existing benchmarks evaluate only the final report, without assessing the underlying research process that produced it [14, 16, 17].",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Multimodal evaluation is rarely supported beyond short-form QA, despite the prevalence of multimodal queries in real-world usage.",
+      "evidence": "Multimodal evaluation is rarely supported beyond short-form QA, despite the prevalence of multimodal queries in real-world usage [18–21].",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Task construction often relies on synthetic or academic queries that do not fully capture the complexity of authentic user needs.",
+      "evidence": "Task construction often relies on synthetic or academic queries that do not fully capture the complexity of authentic user needs [17, 22, 23].",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Static benchmarks risk becoming stale as the information landscape evolves.",
+      "evidence": "Static benchmarks risk becoming stale as the information landscape evolves [24, 25].",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The evaluation framework needs to be robust and reliable.",
+      "evidence": "MiroEval provides a holistic diagnostic tool for the next generation of deep research agents.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Process quality reliably predicts overall outcome while revealing weaknesses invisible to output-level metrics.",
+      "evidence": "Agentic Factuality: MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 6,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Leveraging the refreshable dual-path construction pipeline to periodically update the benchmark with new queries reflecting evolving user needs and the latest web trends.",
+      "evidence": "Looking ahead, we plan to leverage the refreshable dual-path construction pipeline to periodically update the benchmark with new queries reflecting evolving user needs and the latest web trends, ensuring that MiroEval remains temporally relevant as a live benchmark.",
+      "section": "Conclusion",
+      "type": "secondary",
+      "id": 7,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 44.89,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0289,
+    "context_similarity": 0.8586,
+    "avg_confidence": 0.7214,
+    "problem_count": 7
+  }
+}

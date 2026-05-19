@@ -1,0 +1,152 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_12_intellektualnyy-analiz-teksta.pdf",
+    "title": "476",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigating the foundations, methods, and use cases of text analysis.",
+      "evidence": "Необходимо исследовать основы, методы и варианты использования интеллектуального анализа текста.",
+      "section": "full_document",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Exploring prospective directions for research in text analysis.",
+      "evidence": "Рассмотреть перспективные направления исследований в направлении анализа текста.",
+      "section": "full_document",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.6
+    },
+    {
+      "problem": "Comparing text analysis and data analysis.",
+      "evidence": "Сравнить текстовый анализ и анализ данных.",
+      "section": "full_document",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.5
+    },
+    {
+      "problem": "The difficulty for humans to perceive information from the worldwide web.",
+      "evidence": "Поток информации из всемирной паутины труден для восприятия людьми, принимающими решения.",
+      "section": "full_document",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.6
+    },
+    {
+      "problem": "The need for filters to identify relevant information and make it accessible.",
+      "evidence": "В компаниях становится все более привлекательным использование различных фильтров, которые определяют релевантную информацию и делают ее доступной.",
+      "section": "full_document",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Methods of text analysis can be used individually or collectively to process unstructured text data.",
+      "evidence": "Методы интеллектуального анализа текста могут использоваться индивидуально или коллективно для обработки неструктурированных текстовых данных.",
+      "section": "full_document",
+      "type": "background",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to extract new information from text and text data.",
+      "evidence": "Интеллектуальный анализ текста описывает методы получения новой информации из потока текста и текстовых данных, которые появляются каждый день.",
+      "section": "full_document",
+      "type": "background",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to compile, organize, and analyze large collections of documents to extract necessary information and discover previously unknown connections between texts.",
+      "evidence": "В частности, он включает в себя процессы компиляции, организации и анализа больших коллекций документов с целью извлечения необходимой информации и обнаружения ранее неизвестных связей между текстами.",
+      "section": "full_document",
+      "type": "background",
+      "id": 8,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Manual text analysis is a labor-intensive process exceeding human capacity to read, mark, or sort terabytes of text data.",
+      "evidence": "Ручной анализ текста это трудоемкий процесс, который превышает человеческую способность читать, маркировать или сортировать терабайты текстовых данных по различным критериям.",
+      "section": "full_document",
+      "type": "background",
+      "id": 9,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The challenge of analyzing texts programmatically, requiring a combination of computational linguistics and statistical methods.",
+      "evidence": "В отличие от компьютеров, людям довольно легко читать и понимать тексты. С другой стороны, если тексты должны анализироваться программным обеспечением, это является сложной задачей, которая требует сочетания компьютерно-лингвистических и статистических методов.",
+      "section": "full_document",
+      "type": "background",
+      "id": 10,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The need for automated analytical processes to extract new and potentially useful knowledge from text documents.",
+      "evidence": "Интеллектуальный анализ текста относится к автоматизированному аналитическому процессу извлечения новых и потенциально полезных знаний из текстовых документов.",
+      "section": "full_document",
+      "type": "background",
+      "id": 11,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to use methods such as natural language processing (NLP), information retrieval, and artificial intelligence for text analysis.",
+      "evidence": "Для этой цели используются методы: обработки естественного языка (NLP), поиска и извлечения информации, а также искусственного интеллекта.",
+      "section": "full_document",
+      "type": "background",
+      "id": 12,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The potential for text analysis in customer relationship management and competitive intelligence.",
+      "evidence": "Перспективный прикладной потенциал интеллектуального анализа текста можно найти в области управления взаимоотношениями с клиентами и конкурентной разведки.",
+      "section": "full_document",
+      "type": "background",
+      "id": 13,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to extract implicit knowledge from large volumes of text data, visualize patterns and information, evaluate text data that humans cannot read due to its volume, and structure and analyze scientific publications and patents.",
+      "evidence": "Возможные задачи интеллектуального анализа текста разнообразны. Они включают, например, извлечение неявных знаний из больших объемов текстовых данных, визуализация закономерностей и информации, представленной в текстах, оценка текстовых данных, которые не могут быть прочитаны людьми из-за их объема, структурирование и анализ научных публикаций и патентов.",
+      "section": "full_document",
+      "type": "background",
+      "id": 14,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The difference between data analysis and text analysis lies in the type of data being processed.",
+      "evidence": "Главная разница между анализом данных и анализом текста - тип обрабатываемых данных.",
+      "section": "full_document",
+      "type": "background",
+      "id": 15,
+      "confidence": 0.6
+    },
+    {
+      "problem": "The need to organize and structure unstructured text data before applying any data modeling functions or pattern recognition.",
+      "evidence": "Это требует сложных статистических и лингвистических методов, чтобы иметь возможность анализировать широкий спектр неструктурированных текстовых форматов данных и обогащать каждый документ метаданными, такими как автор, дата, краткое содержание и так далее.",
+      "section": "full_document",
+      "type": "background",
+      "id": 16,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 192.19,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0193,
+    "context_similarity": 0.2228,
+    "avg_confidence": 0.6312,
+    "problem_count": 16
+  }
+}

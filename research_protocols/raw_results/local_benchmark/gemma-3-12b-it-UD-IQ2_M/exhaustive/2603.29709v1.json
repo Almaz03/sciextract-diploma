@@ -1,0 +1,120 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29709v1.pdf",
+    "title": "Symphony for Medical Coding: A Next-Generation Agentic System for Scalable and Explainable Medical Coding",
+    "authors": [
+      "Joakim Edin; Andreas Motzfeldt; Simon Flachs; Lars Maaløe"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Medical coding remains largely manual, slow, and error-prone.",
+      "evidence": "yet remains largely manual, slow, and error-prone.",
+      "section": "1",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.5
+    },
+    {
+      "problem": "Existing automated approaches cannot adapt to new codes or different coding systems without retraining.",
+      "evidence": "Existing automated approaches learn to predict a fixed set of codes from labeled data, thereby preventing adaptation to new codes or different coding systems without retraining on different data.",
+      "section": "1",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Existing automated approaches provide no explanation for their predictions, limiting trust in safety-critical settings.",
+      "evidence": "They also provide no explanation for their predictions, limiting trust in safety-critical settings.",
+      "section": "1",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.6
+    },
+    {
+      "problem": "The need for a system that approaches medical coding like expert human coders, reasoning over the clinical narrative with direct access to coding guidelines.",
+      "evidence": "We introduce Symphony for Medical Coding, a system that approaches the task the way expert human coders do: by reasoning over the clinical narrative with direct access to the coding guidelines.",
+      "section": "1",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to achieve state-of-the-art results across various settings (inpatient, outpatient, emergency, and subspecialty) in medical coding.",
+      "evidence": "We evaluate on two public benchmarks and three real-world datasets spanning inpatient, outpatient, emergency, and subspecialty settings across the United States and the United Kingdom.",
+      "section": "1",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to demonstrate state-of-the-art performance on major public medical coding benchmarks, outperforming leading foundation models and healthcare software providers.",
+      "evidence": "We demonstrate state-of-the-art results on major public medical coding benchmarks, outperforming leading foundation models and healthcare software providers.",
+      "section": "2",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to validate performance on production data from a large U.S. and U.K. provider system, highlighting robustness beyond curated benchmark datasets.",
+      "evidence": "We report superior performance on production data from a large U.S. and U.K. provider system, highlighting robustness beyond curated benchmark datasets.",
+      "section": "2",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to show that Symphony can be systematically adapted to subspecialty-specific contexts, yielding further performance improvements without retraining.",
+      "evidence": "We show that Symphony can be systematically adapted to subspecialty-specific contexts, yielding further performance improvements without retraining.",
+      "section": "2",
+      "type": "primary",
+      "id": 8,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to maintain state-of-the-art precision, a critical requirement in safety-sensitive environments.",
+      "evidence": "We demonstrate that the system maintains state-of-the-art precision, a critical requirement in safety-sensitive environments.",
+      "section": "2",
+      "type": "primary",
+      "id": 9,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to provide span-level evidence attribution for each predicted code, enabling transparent and auditable decision support.",
+      "evidence": "We provide span-level evidence attribution for each predicted code, enabling transparent and auditable decision support.",
+      "section": "2",
+      "type": "primary",
+      "id": 10,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to illustrate how Symphony functions as a modular component within larger multi-agent systems, supporting long-running and autonomous clinical workflows.",
+      "evidence": "We illustrate how Symphony functions as a modular component within larger multi-agent systems, supporting long-running and autonomous clinical workflows.",
+      "section": "2",
+      "type": "primary",
+      "id": 11,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The need to demonstrate rapid onboarding of new coding systems and seamless adaptation to updates without retraining, enabling continuous alignment with evolving medical standards.",
+      "evidence": "We demonstrate rapid onboarding of new coding systems and seamless adaptation to updates without retraining, enabling continuous alignment with evolving medical standards.",
+      "section": "2",
+      "type": "primary",
+      "id": 12,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 130.48,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0114,
+    "context_similarity": 0.882,
+    "avg_confidence": 0.6333,
+    "problem_count": 12
+  }
+}

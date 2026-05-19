@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29828v1.pdf",
+    "title": "Owl-AuraID 1.0: An Intelligent System for Autonomous Scientific Instrumentation and Scientific Data Analysis",
+    "authors": [
+      "Han Deng; Anqi Zou; Hanling Zhang; Ben Fei; Chengyu Zhang; Haobo Wang; Xinru Guo; Zhenyu Li; Xuzhu Wang; Peng Yang; Fujian Zhang; Weiyu Guo; Xiaohong Shao; Zhaoyang Liu; Shixiang Tang; Zhihui Wang; Wanli Ouyang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The core challenge is the difficulty of achieving practical laboratory autonomy because high-precision characterization remains one of the most difficult barriers to automation due to the heterogeneity and closed-source nature of scientific instruments.",
+      "evidence": "High-precision characterization is essential for connecting experimental outcomes to material structures, chemical states, and functional properties, but it remains one of the least standardized stages of laboratory automation [4]. Compared with robotic synthesis and reaction optimization [5, 6], characterization is substantially harder to automate in real laboratories because it depends on heterogeneous instruments, vendor-specific software, and expert-driven interpretation.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "A secondary problem is the limitation of current automation approaches, which rely on pre-integrated device APIs or tightly engineered stacks, making them unsuitable for real-world laboratories populated by heterogeneous, vendor-specific instruments.",
+      "evidence": "Most current approaches still rely on pre-integrated device APIs, custom middleware, or tightly engineered hardware-software stacks, a pattern also reflected in programmatic scientific agents [13, 14]. Such designs are effective in purpose-built automation settings, but are considerably harder to deploy in real-world laboratories populated by heterogeneous, vendor-specific, and often closed-source instruments that lack programmable interfaces.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "A secondary problem is the difficulty of modeling expert-driven, visual interaction patterns, as many key decisions are made through visual interaction with spectra, microscopy images, and real-time instrument feedback, making GUI-native interaction a natural foundation for practical characterization.",
+      "evidence": "For characterization in particular, many key decisions are made through visual interaction with spectra, microscopy images, parameter panels, and real-time instrument feedback. These properties make GUI-native interaction a more natural foundation than API-only abstraction for practical characterization automation.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 99.15,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2388,
+    "context_similarity": 0.8347,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

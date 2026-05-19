@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28924v1.pdf",
+    "title": "CrossTrace: A Cross-Domain Dataset of Grounded Scientific Reasoning Traces for Hypothesis Generation",
+    "authors": [
+      "Andrew Bouras; OMS-II Research Fellow"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The field needs high-quality reasoning trace datasets to improve hypothesis generation, but existing resources are limited.",
+      "evidence": "However, the quality of hypothesis generation depends critically on training data. Models trained on structured reasoning traces (explicit step-by-step chains connecting prior knowledge to novel contributions) significantly outperform those trained on input-output pairs alone [Li et al., 2025].",
+      "section": "Recent work has demonstrated that large language models (LLMs) can generate scientific hypotheses when given appropriate context, but the quality of hypothesis generation depends critically on training data.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Current datasets for hypothesis generation are limited by domain restriction, missing reasoning chains, and lack of grounding.",
+      "evidence": "Current datasets for hypothesis generation suffer from three key limitations. First, domain restriction: HypoGen [Li et al., 2025], the largest open dataset with reasoning traces, contains 5,500 records drawn exclusively from NeurIPS and ICLR computer science papers. Second, missing reasoning chains: datasets like IdeaBench [Pu et al., 2025] and ResearchBench [Liu et al., 2025] provide paper-level metadata but do not capture the step-by-step reasoning process that connects prior knowledge to a new hypothesis. Third, lack of grounding: even where reasoning chains exist, individual steps are rarely linked back to source text, making it impossible to verify whether the chain reflects the paper’s actual argument or is a plausible fabrication.",
+      "section": "Recent work has demonstrated that large language models (LLMs) can generate scientific hypotheses when given appropriate context.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 38.73,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0259,
+    "context_similarity": 0.8448,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

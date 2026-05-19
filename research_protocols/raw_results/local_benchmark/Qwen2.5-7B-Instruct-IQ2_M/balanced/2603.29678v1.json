@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29678v1.pdf",
+    "title": "View-oriented Conversation Compiler for Agent Trace Analysis",
+    "authors": [
+      "Lvmin Zhang; Maneesh Agrawala"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The research addresses the format of agent traces presented to LLMs for analysis, suggesting that the current treatment of this aspect as a trivial engineering detail may not be appropriate.",
+      "evidence": "The format of the messages themselves—how an agent trace is represented and presented to an LLM for analysis—has largely been treated as a trivial engineering detail, with plain text, JSON, YAML, and grep serving as default conventions.",
+      "section": "full_document",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The study aims to demonstrate that the format of agent traces significantly impacts pass rates, token consumption, and learned memory, particularly in complex scenarios like those involving coding agents.",
+      "evidence": "Replacing only the reflector’s input format—from raw JSONL to VCC-compiled views—yields higher pass rates, lower token consumption, and more concise learned memory across three model configurations on AppWorld.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The research seeks to extend the evaluation of the impact of trace format on context learning to other benchmarks and trajectory-learning methods.",
+      "evidence": "Extending to other agent benchmarks—SWE-bench [17], TAU-bench [53], WebArena [61], AgentBench [25]—and to additional trajectory-learning methods remains an open direction.",
+      "section": "full_document",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 27.04,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0947,
+    "context_similarity": 0.6494,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

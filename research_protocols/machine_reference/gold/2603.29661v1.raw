@@ -1,0 +1,104 @@
+```json
+{
+  "problems": [
+    {
+      "problem": "Противоречие (trade-off) между связностью нарратива, интерактивностью и поддержкой множественных сюжетных линий в существующих методах извлечения нарративов",
+      "evidence": "Existing narrative extraction methods face a trade-off between coherence, interactivity, and multi-storyline support. Narrative Maps supports rich interaction and generates multiple storylines as a byproduct of its coverage constraints, though this comes at the cost of individual path coherence. Narrative Trails achieves high coherence through maximum capacity path optimization but provides no mechanism for user guidance or multiple perspectives.",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Отсутствие механизма пользовательского управления и генерации альтернативных перспектив в методах с высокой связностью нарратива (Narrative Trails)",
+      "evidence": "Narrative Trails achieves high coherence through direct path optimization, but produces a single deterministic output with no way to incorporate user perspective or generate alternative framings of the same events.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Может ли LLM-управляемое направление (steering) формировать нарративы, соответствующие заданным повесткам, при сохранении связности (RQ1)",
+      "evidence": "Thus, our work addresses two research questions. First, we investigate whether LLM-guided steering can produce narratives that align with specified agendas while maintaining coherence (RQ1).",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Каков компромисс между выравниванием по повестке и связностью нарратива (RQ2)",
+      "evidence": "Second, we examine the trade-off between agenda alignment and narrative coherence (RQ2).",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие интерактивные системы требуют ручной манипуляции графовыми структурами и не поддерживают управление через естественный язык",
+      "evidence": "However, existing interactive systems require manual manipulation of graph structures; our approach provides interactivity through natural language agendas instead.",
+      "section": "Related Work — Interactive Narrative Analytics",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Ни один из существующих методов извлечения нарративов не позволяет пользователю внедрять конкретную точку зрения или фрейминг непосредственно в процесс извлечения",
+      "evidence": "None of these methods, however, allow the user to inject a particular viewpoint or framing into the extraction itself.",
+      "section": "Related Work — Computational Narrative Extraction",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Неспособность методов на основе ключевых слов обрабатывать семантические повестки, требующие логического вывода за пределами буквального совпадения терминов",
+      "evidence": "Semantic Agendas. These agendas require inference beyond literal keyword matching: Regime Crackdown ("Cuban regime violently suppressing protesters") and Government Censorship ("Cuban government controlling information through internet restrictions"). Terms like "violently suppressing" rarely appear verbatim; identifying relevant articles requires understanding that reports of arrests, beatings, or detention relate to this agenda.",
+      "section": "Methodology — Agenda Definitions",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Проблема фабрикации нарративов: способны ли методы управления создавать нарративы, противоречащие исходному материалу (контр-повестки как отрицательный контроль)",
+      "evidence": "Counter Agendas. These agendas contradict the source material and serve as negative controls: Protests Failing ("Cuban protests losing momentum") and Regime Popular ("Cuban government maintaining popular support"). The corpus predominantly covers growing protests and regime opposition, so these agendas test whether methods can distinguish between achievable and impossible narrative goals.",
+      "section": "Methodology — Agenda Definitions",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Влияние стратегии промптинга (Chain-of-Thought vs. прямой промпт) на качество извлечения нарративов и выбор документов",
+      "evidence": "The biggest effect we observed came from prompting style, not hyperparameters. Switching to CoT prompts boosted alignment by 25.7% (5.07 vs. 4.04, p=0.017) on a 17-endpoint subset without affecting coherence (both methods scored 6.15). However, CoT required 5.0× longer extraction time (161s vs 32s per narrative). The two prompting modes also chose different documents: Jaccard overlap between their paths averaged just 0.58, indicating that explicit reasoning leads to meaningfully different document selection.",
+      "section": "Results — Sensitivity Analysis",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Вычислительная стоимость и задержка LLM-управления как ограничение для интерактивных приложений реального времени",
+      "evidence": "LLM steering adds latency compared to keyword matching, which would be detrimental for interactive applications, although this could be a limitation of the hardware used to perform the experiments.",
+      "section": "Discussion — Limitations",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Проблема обобщаемости подхода: оценка проводилась на единственном корпусе (протесты на Кубе 2021 года), что ограничивает применимость результатов к другим доменам",
+      "evidence": "Our evaluation uses a single corpus (2021 Cuban protests), and generalization to other domains requires further study.",
+      "section": "Discussion — Limitations",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Систематические предубеждения LLM-судей при оценке качества нарративов и невозможность их полного выявления только через метрики согласия",
+      "evidence": "While inter-rater reliability is high for alignment (r=0.88), LLM-based evaluation may have systematic biases not captured by agreement metrics. Human evaluation would provide complementary evidence and is planned for future work, particularly to validate that LLM judges' assessments of narrative quality align with analyst judgments in downstream sensemaking tasks.",
+      "section": "Discussion — Limitations",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Этическая проблема возможного злоупотребления повесточным извлечением нарративов для построения вводящих в заблуждение нарративов из избирательно отобранных документов",
+      "evidence": "Agenda-driven narrative extraction could be misused to construct misleading narratives from selectively chosen documents. Our work makes framing explicit and studiable rather than enabling manipulation. Understanding how narratives can be steered is a prerequisite for detecting and countering such steering in real-world information systems.",
+      "section": "Discussion — Ethical Considerations",
+      "type": "secondary",
+      "confidence": 0.90
+    },
+    {
+      "problem": "Проблема влияния специфичности/детализации повестки на способность LLM распознавать релевантные статьи (чрезмерно детальные повестки могут снижать выравнивание)",
+      "evidence": "Counterintuitively, vague agendas achieved higher alignment than specific ones, suggesting that overly detailed agendas may constrain the LLM's ability to recognize relevant articles.",
+      "section": "Results — Sensitivity Analysis",
+      "type": "secondary",
+      "confidence": 0.88
+    }
+  ]
+}
+```

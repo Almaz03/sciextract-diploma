@@ -1,0 +1,64 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.27844v1.pdf",
+    "title": "Model Capability Dominates: Inference-Time Optimization Lessons from AIMO 3",
+    "authors": [
+      "Natapong Nitarach"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Majority voting over multiple LLM attempts improves mathematical reasoning, but correlated errors limit the effective sample size.",
+      "evidence": "Majority voting over multiple LLM attempts improves mathematical reasoning, but correlated errors limit the effective sample size.",
+      "section": "Majority voting over multiple LLM attempts improves mathematical reasoning, but correlated errors limit the effective sample size.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Assigning structurally different reasoning strategies to different voters could decorrelate errors.",
+      "evidence": "The natural fix: assign different reasoning strategies to different voters to decorrelate errors. We call this Diverse Prompt Mixer.",
+      "section": "Majority voting over multiple LLM attempts improves mathematical reasoning, but correlated errors limit the effective sample size.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Errors in majority voting are correlated, reducing the effective sample size.",
+      "evidence": "In practice, errors are correlated. The effective sample size becomes Neff = N / (1 + (N −1)ρ) where ρ is the mean pairwise error correlation.",
+      "section": "Majority voting over multiple LLM attempts improves mathematical reasoning, but correlated errors limit the effective sample size.",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "High-temperature sampling already provides sufficient diversity, making structured prompt diversity redundant or harmful.",
+      "evidence": "High-temperature sampling already provides sufficient diversity; weaker prompt strategies reduce per-attempt accuracy more than they reduce correlation.",
+      "section": "Majority voting over multiple LLM attempts improves mathematical reasoning, but correlated errors limit the effective sample size.",
+      "type": "secondary",
+      "id": 4,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Model capability dominates all inference-time optimizations by an order of magnitude.",
+      "evidence": "Across a 17-point model capability gap and every inference-time optimization we tried, model capability dominates by an order of magnitude.",
+      "section": "Majority voting over multiple LLM attempts improves mathematical reasoning, but correlated errors limit the effective sample size.",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 37.53,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0302,
+    "context_similarity": 0.9099,
+    "avg_confidence": 0.66,
+    "problem_count": 5
+  }
+}

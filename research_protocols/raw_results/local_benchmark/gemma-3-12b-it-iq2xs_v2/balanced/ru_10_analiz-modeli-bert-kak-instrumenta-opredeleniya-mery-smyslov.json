@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_10_analiz-modeli-bert-kak-instrumenta-opredeleniya-mery-smyslov.pdf",
+    "title": "3509",
+    "authors": [
+      "Евгения Удалова"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is determining the measure of semantic similarity of natural language sentences, particularly using the BERT model.",
+      "evidence": "Annotation: The article analyzes the BERT model as a tool for determining the measure of semantic similarity of natural language sentences.",
+      "section": "Annotation",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Analyzing the BERT model's capabilities and limitations in representing natural language sentences.",
+      "evidence": "Ключевой особенностью BERT является возможность рассмотрения в ходе обучения отдельного слова в контексте слов, окружающих его.",
+      "section": "Annotation",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 41.84,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0701,
+    "context_similarity": 0.8313,
+    "avg_confidence": 0.7,
+    "problem_count": 2
+  }
+}

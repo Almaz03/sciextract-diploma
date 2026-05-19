@@ -1,0 +1,88 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29407v1.pdf",
+    "title": "Hybrid Quantum-Classical Spatiotemporal Forecasting for 3D Cloud Fields",
+    "authors": [
+      "Fu Wang; Qifeng Lu; Xinyu Long; Meng Zhang; Xiaofei Yang; Weijia Cao; Xiaowen Chu"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "forecasting three-dimensional (3D) cloud fields remains challenging due to cross-layer interactions, nonlocal dependencies, and multiscale spatiotemporal dynamics.",
+      "evidence": "forecasting of three-dimensional (3D) cloud fields is important for atmospheric analysis and short-range numerical weather prediction, yet it remains challenging because cloud evolution involves cross-layer interactions, nonlocal dependencies, and multiscale spatiotemporal dynamics.",
+      "section": "forecasting",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "evidence": "Existing spatiotemporal prediction models based on convolutions, recurrence, or attention often rely on locality-biased representations and therefore struggle to preserve fine cloud structures in volumetric forecasting tasks.",
+      "section": "forecasting",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "accurate forecasting of cloud morphology remains substantially more difficult than forecasting lower-dimensional atmospheric variables.",
+      "evidence": "Three-dimensional (3D) cloud structure plays a fundamental role in atmospheric analysis, numerical weather prediction, and downstream precipitation forecasting. Compared with scalar meteorological variables, cloud fields exhibit stronger structural complexity because their evolution is governed by multiscale transport, cross-layer coupling, and nonlinear physical processes. As a result, accurate forecasting of cloud morphology remains substantially more difficult than forecasting lower-dimensional atmospheric variables.",
+      "section": "forecasting",
+      "type": "primary",
+      "id": 3,
+      "confidence": 0.65
+    },
+    {
+      "problem": "deep spatiotemporal forecasting models face limitations in capturing long-range dependencies and cross-layer interactions in volumetric cloud fields.",
+      "evidence": "Deep spatiotemporal forecasting models, including recurrent, convolutional, and attention-based architectures, have shown strong capability in video prediction and environmental forecasting. However, when applied to 3D cloud fields, these models face two limitations. First, most of them are dominated by local receptive fields or locality-constrained attention mechanisms, which makes it difficult to capture long-range dependencies across distant cloud regions and vertical layers. Second, multiscale cloud dynamics involve highly coupled nonlinear interactions, which are not always well preserved by purely classical latent representations. These limitations often lead to blurred boundaries, weakened structural consistency, and loss of fine-scale cloud morphology in future predictions.",
+      "section": "forecasting",
+      "type": "primary",
+      "id": 4,
+      "confidence": 0.7
+    },
+    {
+      "problem": "quantum-inspired latent transformations can provide a compact mechanism for modeling nonlocal correlations and cross-layer interactions in volumetric cloud fields.",
+      "evidence": "Motivated by these observations, we explore a hybrid quantum-classical strategy for 3D cloud forecasting. Our objective is not to claim practical quantum advantage, but to investigate whether shallow quantum-inspired latent transformations can provide a compact mechanism for modeling nonlocal correlations and cross-layer interactions in volumetric cloud fields. Based on this idea, we develop QENO, a topology-aware hybrid forecasting framework that couples a classical spatiotemporal encoder-decoder backbone with a quantum enhancement module and a dynamic temporal fusion mechanism.",
+      "section": "forecasting",
+      "type": "primary",
+      "id": 5,
+      "confidence": 0.7
+    },
+    {
+      "problem": "quantum-enhanced components substantially elevate forecast accuracy, particularly under complex, multiscale cloud evolution scenarios.",
+      "evidence": "Experimental evaluations on operational 3D cloud datasets demonstrate that the quantum-enhanced components substantially elevate forecast accuracy—particularly under complex, multiscale cloud evolution scenarios—outperforming leading time-series architectures such as ConvLSTM and SimVP.",
+      "section": "forecasting",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.65
+    },
+    {
+      "problem": "quantum-enhanced components can model cross-layer and long-range spatiotemporal correlations in cloud fields.",
+      "evidence": "QENO’s superior ability to model cross-layer and long-range spatiotemporal correlations marks a significant advance in high-fidelity cloud prediction.",
+      "section": "forecasting",
+      "type": "primary",
+      "id": 7,
+      "confidence": 0.65
+    },
+    {
+      "problem": "reducing the computational overhead of quantum modules is necessary for practical deployment of quantum computing in Earth system modeling.",
+      "evidence": "Future work will focus on reducing the computational overhead of quantum modules and extending the methodology to additional meteorological forecasting tasks, thereby charting new pathways for the practical deployment of quantum computing in Earth system modeling.",
+      "section": "forecasting",
+      "type": "primary",
+      "id": 8,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 78.35,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0217,
+    "context_similarity": 0.8599,
+    "avg_confidence": 0.6625,
+    "problem_count": 8
+  }
+}

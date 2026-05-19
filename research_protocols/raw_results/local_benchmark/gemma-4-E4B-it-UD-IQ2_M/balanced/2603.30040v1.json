@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.30040v1.pdf",
+    "title": "Automatic Identification of Parallelizable Loops Using Transformer-Based Source Code Representations",
+    "authors": [
+      "Izavan dos S. Correia; Henrique C. T. Santos; Tiago A. E. Ferreira"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Automatic parallelization remains a challenging problem in software engineering, specifically identifying code regions where loops can be safely executed in parallel on modern multi-core architectures.",
+      "evidence": "Automatic parallelization remains a challenging problem in software engineering, particularly in identifying code regions where loops can be safely executed in parallel on modern multi-core architectures.",
+      "section": "Automatic parallelization remains challenging in software engineering, particularly in identifying code regions where loops can be safely executed in parallel on modern multi-core architectures.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Traditional static analysis techniques struggle with irregular or dynamically structured code, leading to difficulty in classifying the parallelization potential of source code.",
+      "evidence": "Traditional static analysis techniques, such as dependence analysis and polyhedral models, often struggle with irregular or dynamically structured code.",
+      "section": "Traditional static analysis techniques, such as dependence analysis and polyhedral models, often struggle with irregular or dynamically structured code.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The core task is to distinguish between independent (parallelizable) loops and undefined loop structures within the source code.",
+      "evidence": "In this work, we propose a Transformer-based approach to classify the parallelization potential of source code, focusing on distinguishing independent (parallelizable) loops from undefined ones.",
+      "section": "In this work, we propose a Transformer-based approach to classify the parallelization potential of source code, focusing on distinguishing independent (parallelizable) loops from undefined ones.",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 90.11,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2128,
+    "context_similarity": 0.8398,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

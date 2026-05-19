@@ -1,0 +1,55 @@
+{
+  "paper_id": "2603.29244v1",
+  "language": "en",
+  "title": "The Thiomi Dataset: A Large-Scale Multimodal Corpus for Low-Resource African Languages",
+  "authors": "Hillary Mutisya, John Mugane, Gavin Nyamboga, Brian Chege, Maryruth Gathoni",
+  "source": "arXiv",
+  "annotator": "manual_author",
+  "status": "manual_validation_draft",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "критически мало NLP-ресурсов для африканских языков при большом числе носителей.",
+      "problem_type": "domain_gap",
+      "evidence": "Of the world's approximately 7,000 languages, fewer than 100 have substantial NLP resources: labeled corpora, pre-trained models, benchmark evaluation sets, and deployed applications. African languages — spoken by over 1.4 billion people across more than 2,000 distinct languages — are dramatically underrepresented.",
+      "section": "1. Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "носители этих языков исключаются из преимуществ ASR, MT, TTS и других NLP-технологий.",
+      "problem_type": "domain_gap",
+      "evidence": "Automated speech recognition, machine translation, and text-to-speech systems are deployed at scale for European and Asian languages, but speakers of African languages are largely excluded from the benefits of modern NLP.",
+      "section": "1. Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "evaluation benchmarks растут быстрее, чем реальные training data.",
+      "problem_type": "data_gap",
+      "merged_from": "P4, P5",
+      "evidence": "Recent efforts including FLORES-200, FLEURS, MasakhaNER, and AfricaNLP workshops have begun addressing this gap, but progress is uneven. Evaluation benchmarks have grown faster than training data, and many existing datasets cover only text modalities or focus on languages already well-served by international NLP programs.",
+      "section": "1. Introduction",
+      "evidence_page_start": "",
+      "evidence_page_end": "",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    }
+  ],
+  "validation_notes": []
+}

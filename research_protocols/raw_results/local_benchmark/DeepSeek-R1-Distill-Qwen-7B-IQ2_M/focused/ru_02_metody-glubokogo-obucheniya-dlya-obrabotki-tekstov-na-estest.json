@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_02_metody-glubokogo-obucheniya-dlya-obrabotki-tekstov-na-estest.pdf",
+    "title": "Секция систем автоматического управления",
+    "authors": [
+      "Алексей-Наталия"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Identifying how deep learning, particularly using convolutional and recurrent neural networks, can be effectively applied to solve complex natural language processing tasks, addressing the challenges posed by the vanishing gradient problem.",
+      "evidence": "The authors propose using deep learning to solve various NLP tasks such as question answering, text categorization, and machine translation. They mention the challenges posed by the vanishing gradient problem and propose solutions such as using efficient architectures like convolutional neural networks (CNNs) and recurrent neural networks (RNNs). The problem is central to the paper and addresses a gap in the application of deep learning to NLP tasks.",
+      "section": "ИЗМЕРЕНИЕ ТЕСТ-OТВЕТА, САВОРИТЕ, ИЗМЕНИЕНИЕ НАСТРОЕНИЯ НАСТРОЕНИЕ НАСТРОЕНИЕ",
+      "type": "primary",
+      "time": "2022-02-19",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "DeepSeek-R1-Distill-Qwen-7B-IQ2_M",
+    "processing_time_sec": 73.63,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.3052,
+    "context_similarity": 0.8366,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

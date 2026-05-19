@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29801v1.pdf",
+    "title": "ENEIDE: A High Quality Silver Standard Dataset for Named Entity Recognition and Linking in Historical Italian",
+    "authors": [
+      "Cristian Santini; Sebastian Barzaghi; Paolo Sernani; Emanuele Frontoni; Laura Melosi; Mehwish Alam"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To develop robust Named Entity Recognition and Linking (NERL) systems for historical Italian texts, a need exists for annotated corpora for training and evaluation.",
+      "evidence": "This paper addresses a critical gap in language resources for historical Italian NLP.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To create a reusable dataset from Scholarly Digital Editions (SDEs), a methodology for systematic extraction and transformation of SDE annotations is needed.",
+      "evidence": "This paper addresses this gap by presenting ENEIDE...",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.8
+    },
+    {
+      "problem": "To evaluate the quality of NERL systems applied to historical Italian texts, a need exists to identify the gap between zero-shot approaches and fine-tuned models.",
+      "evidence": "Baseline experiments using state-of-the-art models demonstrate the dataset’s challenge for NERL and the gap between zero-shot approaches and fine-tuned models.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 44.41,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0904,
+    "context_similarity": 0.7774,
+    "avg_confidence": 0.8167,
+    "problem_count": 3
+  }
+}

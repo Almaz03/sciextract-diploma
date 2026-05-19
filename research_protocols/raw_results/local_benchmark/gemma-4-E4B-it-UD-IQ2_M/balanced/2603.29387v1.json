@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29387v1.pdf",
+    "title": "Extend3D: Town-Scale 3D Generation",
+    "authors": [
+      "Seungwoo Yoon; Jinmo Kim; Jaesik Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Generating large-scale, detailed 3D scenes remains challenging because current datasets are object-centric and lack complex arrangements of multiple objects and background, leading to insufficient general scene generation.",
+      "evidence": "One of the main challenges is that most current 3D datasets [3, 4, 8] consist of object-centric data, and lack cases with complex arrangements of multiple objects and a background. Consequently, previous data-centric approaches were unable to generate large general scenes.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Object-centric models are sub-optimal for generating sub-scenes, requiring methods to optimize the extended latent space during denoising to ensure consistency with sub-scene dynamics.",
+      "evidence": "Furthermore, to address the sub-optimality of object-centric models for subscene generation, we optimize the extended latent during denoising, ensuring that the denoising trajectories remain consistent with the sub-scene dynamics.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The incompleteness of 3D structure (e.g., occluded regions) must be addressed during 3D refinement, enabling 3D completion via a concept termed under-noising.",
+      "evidence": "We discovered that treating the incompleteness of 3D structure as noise during 3D refinement enables 3D completion via a concept, which we term under-noising.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 169.68,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1366,
+    "context_similarity": 0.8348,
+    "avg_confidence": 0.7,
+    "problem_count": 3
+  }
+}

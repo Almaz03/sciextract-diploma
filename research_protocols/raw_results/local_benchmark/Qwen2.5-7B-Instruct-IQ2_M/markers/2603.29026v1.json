@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29026v1.pdf",
+    "title": "On the limited utility of parallel data for learning shared multilingual representations",
+    "authors": [
+      "Julius Leino; Jörg Tiedemann"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The study finds that parallel data, i.e., translated sentences, have only a minimal effect on cross-lingual alignment in multilingual language models, and that this effect is limited to potentially accelerating representation sharing during the early phases of pretraining and decreasing the number of language-specific neurons. However, it remains unclear to what extent parallel data actually helps in representation sharing, as the effect is limited and the cross-lingual alignment seems to emerge even without the explicit signal from parallel data.",
+      "evidence": "However, intuitively attractive, it is still unclear to what extent parallel data actually helps in representation sharing.",
+      "section": "Introduction",
+      "type": "primary",
+      "marker": "unclear",
+      "id": 1,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 19.92,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1034,
+    "context_similarity": 0.8743,
+    "avg_confidence": 0.75,
+    "problem_count": 1
+  }
+}

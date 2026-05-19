@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29466v1.pdf",
+    "title": "An Isotropic Approach to Efficient Uncertainty Quantification with Gradient Norms",
+    "authors": [
+      "Nils Grünefeld; Jes Frellsen; Christian Hardmeier"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing methods for quantifying predictive uncertainty in neural networks are either computationally intractable or require access to training data that is typically unavailable.",
+      "evidence": "Existing methods for quantifying predictive uncertainty in neural networks are either computationally intractable for large language models or require access to training data that is typically unavailable.",
+      "section": "Existing methods for quantifying predictive uncertainty in neural networks are either computationally intractable for large language models or require access to training data that is typically unavailable.",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Distinguishing between aleatoric and epistemic uncertainty is essential for understanding the nature of the model's uncertainty.",
+      "evidence": "Distinguishing between aleatoric and epistemic uncertainty is essential: the former signals an irreducibly hard problem, while the latter flags a prediction that should not be trusted.",
+      "section": "Unreliable predictions can arise for two fundamentally different reasons: aleatoric and epistemic uncertainty.",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Ensuring the trustworthiness of large language models in consequential applications requires quantifying both sources of uncertainty.",
+      "evidence": "Ensuring the trustworthiness of large language models in consequential applications—from medical diagnosis assistance to legal document analysis and financial advisory services—becomes paramount, and a fundamental requirement is the ability to assess when a model’s predictions may be unreliable.",
+      "section": "Existing methods for quantifying predictive uncertainty in neural networks are either computationally intractable for large language models or require access to training data that is typically unavailable.",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "Qwen2.5-7B-Instruct-IQ2_M",
+    "processing_time_sec": 32.67,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0412,
+    "context_similarity": 0.8525,
+    "avg_confidence": 0.6667,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28643v1.pdf",
+    "title": "The Ultimate Tutorial for AI-driven Scale Development in Generative Psychometrics: Releasing AIGENIE from its Bottle",
+    "authors": [
+      "Lara Russell-Lasalandra; Hudson Golino; Luis Eduardo Garrido; Alexander P. Christensen"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the need to streamline and accelerate scale development, which has traditionally been a resource-intensive and time-consuming process.",
+      "evidence": "Given the considerable cost of traditional scale development… researchers have begun leveraging LLMs to streamline this process.",
+      "section": "2",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    },
+    {
+      "problem": "The paper aims to demonstrate how the AIGENIE package can be used to validate scales in silico, comparing the structural validity of LLM-generated items with that recovered from human response data.",
+      "evidence": "That is, in silico structural validity can be equivalent to the structural validity recovered from human response data.",
+      "section": "3",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 41.54,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0487,
+    "context_similarity": 0.7551,
+    "avg_confidence": 0.675,
+    "problem_count": 2
+  }
+}

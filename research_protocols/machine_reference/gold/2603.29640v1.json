@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Может ли ИИ ускорить собственное развитие? Существующие агентные системы не способны эффективно работать в длинных, дорогостоящих и слабо контролируемых исследовательских циклах, характерных для реального прогресса в области ИИ.",
+      "evidence": "it remains unclear whether they can tackle the costly, long-horizon, and weakly supervised research loops that drive real AI progress",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Многомерные человеческие узкие места в исследовательских циклах ИИ: ограниченное параллельное исследование гипотез, высокие ручные затраты на эксперименты и невозможность систематической передачи знаний между итерациями.",
+      "evidence": "these cycles are constrained by multidimensional human bottlenecks: the hypothesis space humans can explore in parallel is severely limited, experimental workflows demand substantial manual effort and frequent intervention, and the accumulation of insights across iterations often depends on individual experience and intuition, making knowledge difficult to systematically preserve and transfer",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие единого фреймворка, демонстрирующего автономное AI-driven открытие сразу по трём фундаментальным компонентам разработки ИИ: данным, архитектурам и алгоритмам обучения.",
+      "evidence": "Existing frameworks have not yet demonstrated that AI can operate effectively in this regime in a unified way, nor that it can generate meaningful advances across the three foundational pillars of AI development rather than within a single narrowly scoped setting",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Проблема «холодного старта» в эволюционном поиске: исследование с нуля без предварительных знаний предметной области требует значительных ресурсов и времени, ведя к повторному открытию уже задокументированных провалов.",
+      "evidence": "For long-horizon research tasks, exploration from scratch offers a larger hypothesis space but incurs substantial resource and time cost... the system cannot afford to explore blindly. Prior domain knowledge must therefore be incorporated from the outset to steer exploration toward promising directions",
+      "section": "ASI-Evolve / Cognition (Section 3.4)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Сложность интерпретации многомерных экспериментальных результатов: сырые сигналы по множеству бенчмарков, динамике потерь и трассам эффективности слишком объёмны, чтобы напрямую направлять следующие итерации поиска.",
+      "evidence": "the primary feedback used for selection is a scalar score produced by a task-specific evaluation, but the same run also yields rich auxiliary signals—multiple metrics, feature importances, training logs, and execution traces—that are useful for diagnosis yet too verbose to feed directly into subsequent rounds",
+      "section": "ASI-Evolve / Analyzer (Section 3.3)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Проектирование эффективных нейросетевых архитектур для обработки последовательностей: улучшение эффективности при сохранении ёмкости моделирования остаётся сложной задачей, а пространство дизайна линейного внимания остаётся обширным и недостаточно исследованным.",
+      "evidence": "Despite this progress, improving efficiency while preserving modeling capacity remains challenging, and the design space remains vast and under-explored",
+      "section": "Main Tasks / Scenario 1: Model Architecture Design (Section 4.1)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Автоматизация разработки категориально-специфичных стратегий курирования обучающих данных: пространство стратегий обширно и дискретно, масштабирование с гетерогенностью корпуса требует независимого проектирования для сотен категорий с высокими затратами экспертов.",
+      "evidence": "Strategy design is inherently difficult: the strategy space is vast and discrete, encompassing choices of which operations to apply, how to specify decision criteria, and which quality issues to prioritize, with no clear mapping from design choices to effectiveness... This challenge scales with corpus heterogeneity: modern pretraining corpora comprise hundreds of categories spanning domains, content types and quality levels, each demanding independent strategy design",
+      "section": "Main Tasks / Scenario 2: Pretraining Data Curation (Section 4.2)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Автоматизированное проектирование новых алгоритмов обучения с подкреплением для LLM: система должна понимать математические основы RL, интерпретировать разнообразные метрики обучения и отличать стохастическую нестабильность от реальных алгоритмических улучшений.",
+      "evidence": "To succeed, the system was required to comprehend the mathematical foundations of RL, interpret diverse training metrics, and distinguish between stochastic training instability and genuine algorithmic improvements",
+      "section": "Main Tasks / Scenario 3: Reinforcement Learning Algorithm Design (Section 4.3)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Перенос AI-оптимизированных решений за пределы стека разработки ИИ: открытым остаётся вопрос, являются ли компоненты, созданные ИИ для задач ИИ, реально полезными при развёртывании в реальных задачах из других областей.",
+      "evidence": "Yet a legitimate concern persists: even if AI can effectively optimize AI systems, whether the resulting solutions are genuinely useful when deployed in the real world",
+      "section": "Empirical Analysis / Section 5.4",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Проблема вычислительной эффективности автоматически открытых архитектур: поскольку система работает на уровне проектирования механизма внимания, а не низкоуровневой реализации ядра, она не может напрямую производить аппаратно-оптимизированные CUDA-ядра.",
+      "evidence": "One notable limitation concerns computational efficiency: because the system operates at the level of attention mechanism design rather than low-level kernel implementation, it cannot directly produce hardware-optimized CUDA kernels. Although LLM-as-a-Judge scores penalize computationally expensive designs, this qualitative signal cannot guarantee that discovered architectures will match the wall-clock efficiency of top human-engineered implementations after full optimization",
+      "section": "Main Tasks / Scenario 1: Model Architecture Design — Analysis",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Обобщение моделей взаимодействия лекарство–мишень на холодный старт: предсказание взаимодействий для полностью новых (невидимых) лекарств или белков требует извлечения переносимых паттернов из молекулярных структур, а не запоминания конкретных пар.",
+      "evidence": "These settings are particularly challenging as they require the model to extract transferable patterns from molecular structures rather than memorizing specific drug-target pairs",
+      "section": "Section 5.4 / Generalization Analysis",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Баланс между исследованием (exploration) и эксплуатацией (exploitation) в эволюционном поиске: выбор стратегии выборки из базы данных прямо влияет на скорость и качество эволюции, и оптимальная стратегия меняется в зависимости от наличия когнитивных априорных знаний.",
+      "evidence": "The database sampling algorithm determines how parent nodes are selected each round, directly shaping the balance between exploration and exploitation... These results indicate that, in the presence of cognition, the system can relax its dependence on diversity-preserving samplers and thereby achieve faster convergence",
+      "section": "Empirical Analysis / Section 5.2.3",
+      "type": "secondary",
+      "confidence": 0.92
+    },
+    {
+      "problem": "Систематическое позиционирование задач научной автоматизации: отсутствует единый аналитический фреймворк для характеристики сложности автономных научных задач по осям стоимости выполнения, сложности пространства поиска и сложности обратной связи.",
+      "evidence": "To systematically position existing work relative to ASI-EVOLVE, we introduce Scientific Task Length (Ltask) as an analytical framework characterizing the intrinsic challenge of autonomous scientific research tasks along three dimensions: (1) Execution Cost (Cexec)... (2) Search Space Complexity (Sspace)... (3) Feedback Complexity (Dfeedback)",
+      "section": "Preliminary (Section 2)",
+      "type": "secondary",
+      "confidence": 0.9
+    }
+  ],
+  "paper": "2603.29640v1",
+  "title": "ASI-Evolve: AI Accelerates AI",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 757.08,
+  "timestamp": "2026-04-12T01:34:07",
+  "authors": "Weixian Xu, Tiantian Mi, Yixiu Liu, Yang Nan, Zhimeng Zhou, Lyumanshan Ye, Lin Zhang, Yu Qiao, Pengfei Liu"
+}

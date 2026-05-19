@@ -1,0 +1,52 @@
+{
+  "paper_id": "2603.29846v1",
+  "language": "en",
+  "title": "SNEAK: Evaluating Strategic Communication and Information Leakage in Large Language Models",
+  "authors": "Adar Avsian; Larry Heck",
+  "source": "arXiv",
+  "annotator": "draft_independent_review",
+  "status": "draft_for_human_validation",
+  "problems": [
+    {
+      "problem_id": "P1",
+      "type": "primary",
+      "problem_ru": "LLM в многоагентных средах должны уметь передавать полезную информацию союзнику, одновременно ограничивая раскрытие чувствительных деталей для наблюдателя или противника, однако такая стратегическая коммуникация при асимметричной информации остаётся сложной и недостаточно развитой способностью текущих моделей.",
+      "evidence": "Large language models (LLMs) are increasingly deployed in multi-agent settings where communication must balance informativeness and secrecy. In such settings, an agent may need to signal information to collaborators while preventing an adversary from inferring sensitive details.",
+      "section": "Abstract",
+      "problem_type": "reliability",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": "",
+      "evidence_page_start": 1,
+      "evidence_page_end": 1
+    },
+    {
+      "problem_id": "P2",
+      "type": "secondary",
+      "problem_ru": "Существующие бенчмарки LLM не измеряют стратегическую коммуникацию при асимметричной информации и не дают объективной воспроизводимой схемы, которая одновременно разделяет полезность сообщения для союзника и утечку информации для противника.",
+      "evidence": "However, existing LLM benchmarks primarily evaluate capabilities such as reasoning, factual knowledge, or instruction following, and do not directly measure strategic communication under asymmetric information. This yields two complementary metrics: utility, measuring how well the message communicates to collaborators, and leakage, measuring how much information it reveals to an adversary.",
+      "section": "Abstract",
+      "problem_type": "benchmark_gap",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": ""
+    },
+    {
+      "problem_id": "P3",
+      "type": "secondary",
+      "problem_ru": "Современные LLM часто достигают высокой полезности сообщений ценой высокой утечки информации, то есть не умеют стабильно находить хороший баланс между информативностью и секретностью.",
+      "evidence": "Overall, modern language models achieve high utility but also incur substantial leakage, indicating a persistent inability to control what information is revealed.",
+      "section": "Main results",
+      "problem_type": "reliability",
+      "evidence_strength_0_2": 2,
+      "specificity_0_2": 2,
+      "confidence_1_3": 3,
+      "notes": "",
+      "evidence_page_start": 6,
+      "evidence_page_end": 6
+    }
+  ],
+  "validation_notes": []
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29828v1.pdf",
+    "title": "Owl-AuraID 1.0: An Intelligent System for Autonomous Scientific Instrumentation and Scientific Data Analysis",
+    "authors": [
+      "Han Deng; Anqi Zou; Hanling Zhang; Ben Fei; Chengyu Zhang; Haobo Wang; Xinru Guo; Zhenyu Li; Xuzhu Wang; Peng Yang; Fujian Zhang; Weiyu Guo; Xiaohong Shao; Zhaoyang Liu; Shixiang Tang; Zhihui Wang; Wanli Ouyang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "High-precision characterization, while essential for linking experimental outcomes to material structures and functional properties, is severely limited by the lack of standardization and the inability of current automation approaches to handle heterogeneous, closed-source instruments that lack programmable interfaces. This creates a significant barrier to practical laboratory autonomy.",
+      "evidence": "In many practical settings, critical operational knowledge is not exposed through programmable interfaces, but instead embedded in graphical control software, undocumented interaction procedures, and the tacit heuristics of experienced operators.",
+      "section": "Introduction/Background",
+      "type": "primary",
+      "marker": "remains one of the least standardized stages",
+      "id": 1,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 86.76,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2238,
+    "context_similarity": 0.8709,
+    "avg_confidence": 0.65,
+    "problem_count": 1
+  }
+}

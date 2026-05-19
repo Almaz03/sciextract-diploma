@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29418v1.pdf",
+    "title": "Adversarial Prompt Injection Attack on Multimodal Large Language Models",
+    "authors": [
+      "Meiwen Ding; Song Xia; Chenqi Kong; Xudong Jiang"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigate the vulnerability of multimodal large language models (MLLMs) to prompt injection attacks, where adversarial instructions are hidden in the visual modality.",
+      "evidence": "Specifically, our work studies imperceptible visual prompt injection against powerful closed-source MLLMs, where adversarial instructions are hidden in the visual modality.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Develop a novel targeted attack method named Covert Triggered dual-Target Attack (CoTTA) to induce specified malicious sentences from closed-source MLLMs.",
+      "evidence": "We introduce CoTTA, a novel adversarial prompt injection framework that reliably induces targeted malicious outputs from closed-source MLLMs under a strict perturbation budget.",
+      "section": "Contributions",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "Design an adaptive target image scheme that is iteratively updated to bridge cross-modal representations.",
+      "evidence": "To address this challenge, we propose a dynamic targeted image scheme that initializes a base image and iteratively refines it throughout the attack to improve the effectiveness.",
+      "section": "Methods",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.75
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 46.08,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0322,
+    "context_similarity": 0.8231,
+    "avg_confidence": 0.7333,
+    "problem_count": 3
+  }
+}

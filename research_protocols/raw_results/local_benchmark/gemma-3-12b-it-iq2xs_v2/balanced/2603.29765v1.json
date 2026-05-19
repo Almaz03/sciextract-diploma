@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29765v1.pdf",
+    "title": "Training-Free Dynamic Upcycling of Expert Language Models",
+    "authors": [
+      "Eros Fanì; Oğuzhan Ersoy"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "How can multiple specialized language models be combined into a single, effective model for diverse tasks?",
+      "evidence": "We propose DUME, an embarrassingly parallel method that aggregates existing dense experts into a single, multi-domain MoE model, requiring no further training.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can we avoid destructive interference when merging models trained on different domains?",
+      "evidence": "naïve aggregation can lead to destructive interference (Yadav et al., 2023), as experts trained on different domains may correspond to distinct loss landscapes",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "How can we initialize the routing mechanism in a Mixture of Experts model without requiring further training?",
+      "evidence": "We propose Dynamic Upcycling MoE (DUME). ... DUME initializes the gating networks of the MoE blocks using the closed-form solution of the ridge regression problem.",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 39.54,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0457,
+    "context_similarity": 0.7092,
+    "avg_confidence": 0.7667,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29501v1.pdf",
+    "title": "Target-Aligned Reinforcement Learning",
+    "authors": [
+      "Leonard S. Pleiss; James Harrison; Maximilian Schiffer"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Existing reinforcement learning algorithms rely on target networks, but these networks inherently suffer from a critical limitation: their estimates become lagged and stale. This lag causes target estimates to reflect outdated value predictions that no longer align with the current policy, leading to a fundamental stability-recency tradeoff.",
+      "evidence": "Despite their massive success, target networks introduce a critical limitation: by construction, their estimates are lagged relative to the online network. The lag can cause target estimates to become stale, reflecting outdated value predictions that no longer align with the current policy or representation (Vincent et al., 2025).",
+      "section": "Introduction/Background",
+      "type": "primary",
+      "marker": "limitation",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 71.48,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1707,
+    "context_similarity": 0.7982,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

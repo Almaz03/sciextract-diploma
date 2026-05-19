@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.28407v1.pdf",
+    "title": "MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome",
+    "authors": [
+      "Fangda Ye; Yuxin Hu; Pengxiang Zhu; Yibo Li; Ziqi Jin; Yao Xiao; Yibo Wang; Lei Wang; Zhen Zhang; Lu Wang; Yue Deng; Bin Wang; Yifan Zhang; Liangcai Su; Xinyu Wang; He Zhao; Chen Wei; Qiang Ren; Bryan Hooi; An Bo; Shuicheng Yan; Lidong Bing"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "To evaluate deep research systems, a need exists to assess not just the final report, but also the underlying research process, including the steps taken to gather evidence and synthesize information.",
+      "evidence": "Deep research systems [8–12] operationalize this paradigm by integrating planning, tool use, heterogeneous source interaction, and long-form report generation into a unified workflow.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The evaluation of deep research systems needs to move beyond fixed criteria to capture domain-specific nuances, requiring dynamic generation of task-specific rubrics and importance weights.",
+      "evidence": "Comprehensive Adaptive Synthesis Quality Evaluation (§3.1) dynamically generates task-specific rubrics and importance weights to assess the final report",
+      "section": "Introduction",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "There is a need to evaluate the factuality of the research process, rather than just the final output, and to resolve conflicts between different sources.",
+      "evidence": "the factuality evaluation currently identifies cross-source conflicts (e.g., between web evidence and user-provided attachments) but does not yet resolve them",
+      "section": "Limitations and Future Work",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 46.6,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.094,
+    "context_similarity": 0.7362,
+    "avg_confidence": 0.7167,
+    "problem_count": 3
+  }
+}

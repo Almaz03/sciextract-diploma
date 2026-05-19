@@ -1,0 +1,30 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_11_klassifikatsiya-nauchnyh-tekstov-po-spetsialnostyam-metodami.pdf",
+    "title": "ISSN 1818-7900 (Print). ISSN 2410-0420 (Online)",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The primary research problem is to develop and evaluate Machine Learning (ML) methods for the automatic classification of scientific texts (such as dissertations) into specific subject areas, thereby improving the objectivity and accuracy of classifying scientific works.",
+      "evidence": "В данной статье в качестве обучающей и тестовой выборки текстов были отобраны документы: авторефераты и диссертации, которые относятся к определенным предметным областям и специальностям, чтобы автоматически классифицировать подобные документы на соответствующие группы.",
+      "section": "Introduction/Main Body",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 55.57,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.2344,
+    "context_similarity": 0.6412,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

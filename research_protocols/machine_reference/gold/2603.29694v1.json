@@ -1,0 +1,94 @@
+{
+  "problems": [
+    {
+      "problem": "Влияние тона кожи на точность сегментации кожных поражений остаётся количественно неизмеренным",
+      "evidence": "the influence of skin tone on the segmentation stage remains under-quantified and is frequently assessed using coarse, discrete skin-tone categories",
+      "section": "Abstract",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Существующие методы оценки тона кожи используют грубые дискретные категории, не позволяющие уловить пиксельные градации пигментации",
+      "evidence": "the methods used in traditional skin classification studies, which divide skin color into a few categories for comparison, are unable to fully capture its impact. Hence, this research investigates the influence of skin tone using metrics that preserve individual skin tone nuances and unevenness, rather than relying on broad skin color groups in the analysis",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Предвзятость ИИ-систем дерматологии на стадии сегментации относительно тона кожи пациента остаётся неразрешённой",
+      "evidence": "Despite segmentation's intuitive benefits for fairness, the impact of skin color on the segmentation stage remains unresolved. When segmentation algorithms become more challenging for specific skin tones (e.g., very dark or very light skin), bias may arise in earlier stages of the diagnostic process",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Нехватка комплексных исследований предвзятости тона кожи в моделях сегментации кожных поражений",
+      "evidence": "research addressing skin tone bias in dermatological lesion segmentation remains limited... Despite the fact that further research is required on skin color bias in segmentation models, there is little comprehensive research",
+      "section": "Related Work (Section II)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Недопредставленность тёмных тонов кожи в дерматологических датасетах, ограничивающая оценку предвзятости",
+      "evidence": "It is widely recognized that skin tone diversity is insufficiently represented in dermatological lesion datasets. This issue has been highlighted in literature reviews by [22] and [23], as well as in dataset studies by [24]",
+      "section": "Related Work (Section II-B)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Предыдущие методы снижения предвзятости в классификации кожных поражений не учитывают, что сама модель сегментации может содержать предвзятость",
+      "evidence": "[33] proposed a method to reduce skin color effects through segmentation. However, it did not address the possibility that the segmentation model itself might contain bias. Current bias reduction techniques demonstrate some effectiveness, yet they do not fundamentally resolve the bias issue",
+      "section": "Related Work (Section II-B)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Существующее единственное исследование предвзятости сегментации кожных поражений ограничено только UNET-архитектурами и дискретными категориями тона",
+      "evidence": "the study only used UNET-based models and did not investigate models based on different architectures, such as DeepLabV3 and Vision Transformer-based DINOv2. Therefore, it is unclear whether their results would hold for models other than UNET",
+      "section": "Related Work (Section II-B)",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Низкий контраст между пигментацией поражения и окружающей кожи как ключевой фактор, приводящий к ошибкам сегментации и граничной неоднозначности",
+      "evidence": "low lesion–skin contrast is consistently associated with larger segmentation errors in models, indicating that boundary ambiguity and low contrast are key drivers of failure",
+      "section": "Abstract",
+      "type": "secondary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Отсутствие количественной операционализации контраста поражение–кожа как непрерывной внутриизображенческой переменной для систематического аудита моделей",
+      "evidence": "While previous work has noted contrast as a plausible contributor (often via visual inspection), few studies have operationalized contrast as a continuous, within-image variable suitable for systematic auditing",
+      "section": "Discussion (Section VI-A)",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Артефакты волос в дерматоскопических изображениях искажают измерение истинного тона кожи",
+      "evidence": "Some dermoscopic images contain artifacts, such as hair, that can interfere with accurately capturing the true skin color",
+      "section": "Experimental Setup (Section IV-B)",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Ограниченная статистическая мощность дискретных категорий Fitzpatrick для выявления различий производительности сегментации между тёмными тонами кожи",
+      "evidence": "Because most samples fall into Fitzpatrick types I–II, the statistical power to evaluate performance differences across darker skin tones is limited. Therefore, any conclusions regarding tone-dependent behaviour must be interpreted cautiously",
+      "section": "Results (Section V-A)",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Ошибки сегментации низкоконтрастных поражений могут распространяться на последующие этапы диагностики (классификацию, триаж), создавая угрозу безопасности пациента",
+      "evidence": "From a patient-safety perspective, low-contrast cases are more likely to yield boundary ambiguity and under-segmentation, which can propagate downstream to classification and triage errors",
+      "section": "Conclusion (Section VII)",
+      "type": "secondary",
+      "confidence": 0.94
+    }
+  ],
+  "paper": "2603.29694v1",
+  "title": "Exploring the Impact of Skin Color on Skin Lesion Segmentation",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 825.11,
+  "timestamp": "2026-04-12T01:35:20",
+  "authors": "Kuniko Paxton, Medina Kapo, Amila Akagić, Koorosh Aslansefat, Dhavalkumar Thakker, Yiannis Papadopoulos"
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_04_klassifikatsiya-tekstov-s-pomoschyu-svertochnyh-neyronnyh-se.pdf",
+    "title": "№6(9) 2017",
+    "authors": [
+      "пользователь Microsoft Office"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The classification of text, meaning determining the category (class) of text, is an urgent task due to the constantly increasing volume of information.",
+      "evidence": "На сегодняшний день классификация текста, т. е. определение принадлежности текста к какой-либо категории (класса) в условиях постоянно возрастающего объема информации является актуальной задачей.",
+      "section": "...",
+      "type": "background",
+      "id": 1,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The primary goal of this work is to build a model (classifier) using convolutional neural networks to determine the type of new messages sent by the user to the chatbot.",
+      "evidence": "Цель данной работы ― построить модель (классификатор) с помощью сверточных нейронных сетей для определения типа новых сообщений, которые пользователь посылает чатботу.",
+      "section": "...",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The classifier's characteristics can be significantly improved by optimizing model parameters, performing character-by-character pre-processing, and increasing the size of the initial text corpus.",
+      "evidence": "Улучшение параметров модели, посимвольная предподготовка данных [8], а также увеличение размера исходного корпуса текстов позволит значительно повысить характеристики классификатора.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-4-E4B-it-UD-IQ2_M",
+    "processing_time_sec": 100.15,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.1691,
+    "context_similarity": 0.395,
+    "avg_confidence": 0.65,
+    "problem_count": 3
+  }
+}

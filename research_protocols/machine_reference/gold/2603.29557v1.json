@@ -1,0 +1,101 @@
+{
+  "problems": [
+    {
+      "problem": "Статичная парадигма «сначала поиск — затем генерация» в автоматической генерации научных идей ограничивает глубину и разнообразие результатов, порождая однородные идеи с низкой дивергентностью",
+      "evidence": "most existing methods mine novel ideas from literature databases using a decoupled two-stage framework: first retrieving relevant literature, and then generating ideas based on the retrieved literature. This pipeline typically relies on a single retrieval step driven by keyword matching and semantic relevance to a specific topic. However, relying on this static manner as the sole source of the inspiration yields contexts that are merely topically similar, rather than genuinely conducive to innovation. Consequently, this restricts the depth and breadth of the provided knowledge, frequently leading to homogeneous ideas with limited divergence.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Проблема «информационного кокона»: LLM-генераторы идей оказываются ограничены собственными параметрическими знаниями и статично извлечёнными источниками, что сужает пространство генерируемых идей",
+      "evidence": "These approaches attempt to exploit the parametric knowledge encoded in LLMs together with information from static retrieval literature. However, such designs risk trapping LLM-based generators within an information cocoon, bounded by their internal knowledge and static external sources.",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.98
+    },
+    {
+      "problem": "Поиск литературы является статичным одноразовым этапом, а не динамическим адаптивным компонентом, интегрированным в процесс генерации идей (RQ1)",
+      "evidence": "RQ1: How can literature retrieval be a dynamic, adaptive component within the idea generation, instead of a static stage?",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "LLM-модели не умеют использовать извлечённую литературу и её внутренние связи для генерации новых дивергентных идей с непрерывным уточнением (RQ2)",
+      "evidence": "RQ2: How can LLMs leverage retrieved literature and their relationships to generate novel and divergent ideas and continuous refinement?",
+      "section": "Introduction",
+      "type": "primary",
+      "confidence": 0.99
+    },
+    {
+      "problem": "Стандартный UCB-алгоритм в MCTS концентрирует вероятностную массу на единственной доминирующей траектории, что неприемлемо для задачи генерации множества разнообразных высококачественных идей",
+      "evidence": "while effective for optimization problems, this mechanism typically concentrates probability mass onto a single dominant trajectory. However, scientific idea generation requires discovering multiple high-quality solutions rather than a single optimum.",
+      "section": "Appendix C (Methodology Details / Flow-Guided Exploration Formulation)",
+      "type": "secondary",
+      "confidence": 0.97
+    },
+    {
+      "problem": "Начальная популяция идей в LLM-усиленных эволюционных алгоритмах формируется из результатов zero-shot инференса или сторонних методов без целенаправленной оптимизации её качества, что ограничивает эффективность последующей эволюции",
+      "evidence": "Prior LLM-enhanced EAs typically use zero-shot prompting or other methods' solutions as their initial population, but do not focus on optimizing the quality of their owns. For example, EvoAgent initializes its agent population using MetaGPT. Our flow-guided MCTS dynamically explores the literature, filtering low-quality entries and weak ideas to build a high-quality population for subsequent evolution.",
+      "section": "Experiments / Ablation Study",
+      "type": "secondary",
+      "confidence": 0.96
+    },
+    {
+      "problem": "Начальная популяция идей, сформированная без непрерывного уточнения, достигает «наградного потолка» (reward bottleneck) — увеличение числа шагов разведки лишь маргинально улучшает качество идей",
+      "evidence": "The initial idea population within the flow-guided MCTS primarily serves as an intermediate signal for broad and deep literature exploration, but lacks sufficient continuous refinement to enhance novelty and feasibility, resulting in the reward bottleneck shown in Figure 2. [...] Figure 2 shows that increasing the number of exploration steps, corresponding to greater breadth and depth in graph, leads to marginal gains, with the rewards of the initial ideas approaching a plateau.",
+      "section": "Methodology / Test-Time Idea Evolution; Experiments / Ablation Study",
+      "type": "secondary",
+      "confidence": 0.95
+    },
+    {
+      "problem": "Простое увеличение количества генерируемых идей при тест-тайм масштабировании приводит к появлению дублирующихся идей, а не к реальному росту разнообразия",
+      "evidence": "Si et al. [2025] investigates idea diversity scaling with the increasing number of ideas at test-time, and find that simply increasing the quantity leading to repeating duplicate ideas.",
+      "section": "Experiments / Analysis / Idea Diversity Analysis (RQ2)",
+      "type": "secondary",
+      "confidence": 0.94
+    },
+    {
+      "problem": "Процесс эволюции идей склонен застревать в локальных оптимумах из-за чрезмерной опоры на топологически близкую литературу, что снижает разнообразие финальных идей",
+      "evidence": "To prevent idea evolution from being trapped in local optima while maintaining diversity, we introduce a mutation operator governed by a mutation rate ρ. [...] Instead of retrieving literature only from the current local neighborhoods, we sample an auxiliary set Q_iso from topologically distant subgraphs disconnected from the current neighborhood.",
+      "section": "Methodology / Test-Time Idea Evolution / Mutation Operator with Isolation Island",
+      "type": "secondary",
+      "confidence": 0.93
+    },
+    {
+      "problem": "Отсутствие единого стандартизированного формата идей и унифицированных метрик оценки в существующих бенчмарках генерации научных идей приводит к нестабильным и несопоставимым результатам",
+      "evidence": "Additionally, the idea formats in prior works vary significantly. For example, Chain-of-Ideas structures ideas with a title, motivation, method, and experimental plan, whereas SCIPIP includes only problem and method sections. [...] These different idea formats also cause the evaluation to be unstable. We believe that unifying the idea format and constructing standard evaluation metrics for these idea generation benchmarks is very important.",
+      "section": "Appendix A / More Related Work Discussion / Scientific Idea Generation Evaluation and Benchmarks",
+      "type": "secondary",
+      "confidence": 0.91
+    },
+    {
+      "problem": "Качество извлекаемых идей ограничено качеством доступных источников: существующие подходы не обеспечивают механизма фильтрации и ранжирования литературы по релевантности для инновации",
+      "evidence": "We concur with these literature-based methods that new ideas arise from prior art rather than in a vacuum, and further argue that the quality of generated ideas is constrained by the quality of the relevant prior works.",
+      "section": "Related Work / Scientific Idea Generation",
+      "type": "secondary",
+      "confidence": 0.9
+    },
+    {
+      "problem": "Использование научных статей как основного источника литературы порождает неоднозначность в научных формулировках; существующие методы не исследуют альтернативные структурированные корпусы (например, патентные базы данных)",
+      "evidence": "Most prior works leverage papers as the literature source. In contrast, we use patents accessing from the USPTO, whose clearly defined, precisely scoped and easily extracted structural claims reduce ambiguity in scientific statements, thereby enabling more stable and reliable generation.",
+      "section": "Methodology / Initial Idea Population Construction / Patent Literature Graph Construction",
+      "type": "secondary",
+      "confidence": 0.88
+    },
+    {
+      "problem": "Существующие методы поиска литературы строят статичные графы знаний на основе только прямых цитирований или семантической близости, не интегрируя качество генерируемых идей в качестве обратной связи для навигации по графу",
+      "evidence": "Most prior works recognize the importance of retrieved literature for ideation. They adopt keyword–semantic hybrid retrieval strategies or construct entity-centric citation graphs to equip the framework with more relevant scientific knowledge. However, these methods primarily enrich the literature in a one-shot, static manner by retrieving a fixed number of papers.",
+      "section": "Experiments / Analysis / Literature Exploration Analysis (RQ1)",
+      "type": "secondary",
+      "confidence": 0.92
+    }
+  ],
+  "paper": "2603.29557v1",
+  "title": "FlowPIE: Test-Time Scientific Idea Evolution with Flow-Guided Literature Exploration",
+  "model": "claude-sonnet-4-6",
+  "processing_time_sec": 728.09,
+  "timestamp": "2026-04-12T01:33:35",
+  "authors": "Qiyao Wang, Hongbo Wang, Longze Chen, Zhihao Yang, Guhong Chen, Hamid Alinejad-Rokny, Hui Li, Yuan Lin, Min Yang"
+}

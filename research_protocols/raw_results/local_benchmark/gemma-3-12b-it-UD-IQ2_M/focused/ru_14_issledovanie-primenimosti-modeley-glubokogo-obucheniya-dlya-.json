@@ -1,0 +1,32 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_14_issledovanie-primenimosti-modeley-glubokogo-obucheniya-dlya-.pdf",
+    "title": "Microsoft Word - Будыльский_Подвесовский",
+    "authors": [
+      "Артур"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the challenge of analyzing sentiment related to specific aspects (e.g., food, interior, service) within Russian restaurant reviews, where the input data has a non-fixed dimensionality.",
+      "evidence": "Пусть w ∈ ℝ – размерность векторного представления текстового токена [14], тогда текстовый фрагмент длиной n токенов представляет собой матрицу ℝn×w. Так как n различно для каждого из примеров обучающей выборки, то ряд моделей машинного обучения, для которых фиксированное количество входных признаков является критически важным, попросту неприменимы к подобной задаче.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 52.24,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.024,
+    "context_similarity": 0.2788,
+    "avg_confidence": 0.85,
+    "problem_count": 1
+  }
+}

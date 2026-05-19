@@ -1,0 +1,31 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper identifies that while deep neural networks have achieved high accuracy in NLP, classical algorithms remain valuable as baselines, in hybrid solutions, and when speed and simplicity are critical. However, the paper lacks exploration into the specific reasons why these classical algorithms are still valuable in these contexts, and it does not investigate how to best integrate them with modern approaches.",
+      "evidence": "Несмотря на успехи нейросетей, классические алгоритмы не теряют актуальности: они часто служат базовыми линиями (baseline) для сравнения, входят в состав гибридных решений и применяются там, где критичны быстрота и простота модели.",
+      "section": "Представление текстовых данных и дисбаланс классов",
+      "type": "primary",
+      "marker": "Несмотря на",
+      "id": 1,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 47.16,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0975,
+    "context_similarity": 0.3071,
+    "avg_confidence": 0.7,
+    "problem_count": 1
+  }
+}

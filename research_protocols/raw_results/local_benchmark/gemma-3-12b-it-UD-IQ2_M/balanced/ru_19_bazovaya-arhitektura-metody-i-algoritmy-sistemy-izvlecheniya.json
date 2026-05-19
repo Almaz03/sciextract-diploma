@@ -1,0 +1,48 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_19_bazovaya-arhitektura-metody-i-algoritmy-sistemy-izvlecheniya.pdf",
+    "title": "Basic architecture, methods and algorithms of system for temporal information extraction from natural language texts",
+    "authors": [
+      "Yury Serdyuk"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "The central research problem is the development of an architecture for extracting temporal information from natural language texts, specifically addressing the challenges of identifying temporal elements (events and temporal references) and establishing temporal order between them.",
+      "evidence": "Задача извлечения информации из неструктурированных источников, включая тексты естественном языке (ЕЯ), решается исследователями уже на протяжении более двух десятков лет...Ключевые слова и фразы: Извлечение информации, темпоральные элементы, машинное обучение.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.85
+    },
+    {
+      "problem": "A secondary problem involves establishing dependencies between temporal elements, specifically the relationship (temporal) order 𝑡(𝑒1) ⩽𝑡(𝑒2), where 𝑡(𝑒𝑖) is the start or end time of a temporal element.",
+      "evidence": "Установление таких зависимостей обычно происходит за два шага: вначале выделяются синтаксические зависимости между отдельными словами предложения, которые определяют некоторое упорядочение темпоральных ссылок на временной оси; затем эти синтаксические зависимости между словами преобразуются в отношения (темпорального) порядка между темпоральными элементами, в состав которых входят эти слова.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.7
+    },
+    {
+      "problem": "Another secondary problem focuses on the final stage of the architecture: global logical inference on a set of temporal elements to order them on a timeline, utilizing probabilistic formalisms like Markov Logic Networks.",
+      "evidence": "Заключительным этапом работы системы извлечения темпоральной информации является этап глобального логического вывода на множестве концевых точек (точек начала и окончания) темпоральных элементов.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.7
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 67.26,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0396,
+    "context_similarity": 0.2242,
+    "avg_confidence": 0.75,
+    "problem_count": 3
+  }
+}

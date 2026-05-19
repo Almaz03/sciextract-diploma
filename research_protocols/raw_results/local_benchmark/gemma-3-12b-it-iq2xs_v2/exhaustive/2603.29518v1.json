@@ -1,0 +1,56 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2603.29518v1.pdf",
+    "title": "Impact of enriched meaning representations for language generation in dialogue tasks: A comprehensive exploration of the relevance of tasks, corpora and metrics",
+    "authors": [
+      "Alain Vázquez; Maria Inés Torres"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "Investigating the impact of providing a task demonstrator (MR–sentence pair) on the generation quality of fine-tuned Natural Language Generation (NLG) models.",
+      "evidence": "Our objective is to analyse whether providing a task demonstrator to the generator enhances the generations of a fine-tuned model.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Comparing the impact of Meaning Representations (MRs) on generation quality across different domains, corpora characteristics, and evaluation metrics.",
+      "evidence": "To the best of our knowledge, this is the first study on dialogue NLG, implementing a comparative analysis of the impact of MRs on the generation quality across domains, corpora characteristics and the metrics used to evaluate these generations.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Understanding the effect of enriched meaning representations on the performance of fine-tuned NLG models.",
+      "evidence": "In this work, we have carried out a comprehensive analysis of the impact of different meaning representations on the performance of fine-tuned NLG models across multiple dialogue datasets.",
+      "section": "Abstract",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.8
+    },
+    {
+      "problem": "Determining whether semantic metrics are more accurate than lexical metrics in assessing generation quality.",
+      "evidence": "Moreover, the analysis of the metrics shows that the semantic metrics capture the generation quality more accurately than lexical metrics.",
+      "section": "Results",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-iq2xs_v2",
+    "processing_time_sec": 52.23,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0371,
+    "context_similarity": 0.7972,
+    "avg_confidence": 0.7375,
+    "problem_count": 4
+  }
+}

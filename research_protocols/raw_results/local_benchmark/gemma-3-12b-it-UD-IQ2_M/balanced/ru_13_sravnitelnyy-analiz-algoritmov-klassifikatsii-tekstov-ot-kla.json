@@ -1,0 +1,46 @@
+{
+  "source": {
+    "filename": "data/papers_ru/ru_13_sravnitelnyy-analiz-algoritmov-klassifikatsii-tekstov-ot-kla.pdf",
+    "title": "УДК 004.85",
+    "authors": []
+  },
+  "problems": [
+    {
+      "problem": "The paper addresses the evolution of machine learning methods for text document classification, from traditional algorithms to modern transformer models, and aims to evaluate their performance and suitability for different scenarios.",
+      "evidence": "Классификация текстовых документов – ключевая задача обработки естественного языка (NLP) и машинного обучения, имеющая множество приложений: фильтрация спама, тематическая сортировка новостей, анализ тональности отзывов, категоризация научных статей и др.",
+      "section": "...",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "The paper investigates the impact of data representation methods (Bag-of-Words, TF-IDF) and class imbalance on the performance of text classification algorithms.",
+      "evidence": "Представление текстовых данных и дисбаланс классов.",
+      "section": "...",
+      "type": "secondary",
+      "id": 2,
+      "confidence": 0.65
+    },
+    {
+      "problem": "The paper compares the performance of different machine learning algorithms (Naive Bayes, SVM, Random Forest, Transformers) for text classification, highlighting their strengths and weaknesses.",
+      "evidence": "В данной работе проведен обзор эволюции методов машинного обучения для классификации текстовых документов – от простых вероятностных моделей до современных трансформеров.",
+      "section": "...",
+      "type": "secondary",
+      "id": 3,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 58.07,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0402,
+    "context_similarity": 0.3379,
+    "avg_confidence": 0.6833,
+    "problem_count": 3
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "source": {
+    "filename": "/Users/a.akbaralyev/PycharmProjects/diploma/data/papers/2604.02194v1.pdf",
+    "title": "Neuro-RIT: Neuron-Guided Instruction Tuning for Robust Retrieval-Augmented Language Model",
+    "authors": [
+      "Jaemin Kim; Jae O Lee; Sumyeong Ahn; Seo Yeon Park"
+    ]
+  },
+  "problems": [
+    {
+      "problem": "RALMs are vulnerable to performance degradation when presented with irrelevant or noisy retrieved contexts.",
+      "evidence": "Retrieval-Augmented Language Models (RALMs) have demonstrated significant potential in knowledge-intensive tasks; however, they remain vulnerable to performance degradation when presented with irrelevant or noisy retrieved contexts.",
+      "section": "Introduction",
+      "type": "primary",
+      "id": 1,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Existing approaches to enhance robustness typically operate via coarse-grained parameter updates at the layer or module level, often overlooking the inherent neuron-level sparsity of Large Language Models (LLMs).",
+      "evidence": "Existing approaches to enhance robustness typically operate via coarse-grained parameter updates at the layer or module level, often overlooking the inherent neuron-level sparsity of Large Language Models (LLMs).",
+      "section": "Introduction",
+      "type": "background",
+      "id": 2,
+      "confidence": 0.75
+    },
+    {
+      "problem": "LLMs are not explicitly trained to be robust against noisy or irrelevant contexts, and thus they may be distracted by such misinformation.",
+      "evidence": "LLMs are not explicitly trained to be robust against noisy or irrelevant contexts, and thus they may be distracted by such misinformation.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 3,
+      "confidence": 0.75
+    },
+    {
+      "problem": "Prior work has mainly focused on refining retrieved context, while a more direct and increasingly promising direction is to enhance the robustness of the generator LLM itself.",
+      "evidence": "While prior work has mainly focused on refining retrieved context...a more direct and increasingly promising direction is to enhance the robustness of the generator LLM itself.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 4,
+      "confidence": 0.75
+    },
+    {
+      "problem": "These methods might inadvertently affect unrelated parameters, which is suboptimal for enhancing the robustness of RALM.",
+      "evidence": "Consequently, these methods might inadvertently affect unrelated parameters, which is suboptimal for enhancing the robustness of RALM.",
+      "section": "Introduction",
+      "type": "background",
+      "id": 5,
+      "confidence": 0.75
+    },
+    {
+      "problem": "To this end, we propose Neuro-RIT (Neuron-guided Robust Instruction Tuning) where we aim to specify neurons that significantly contribute to processing relevant and irrelevant contexts separately, and then perform parameter updates based on these identified neurons to improve the robustness of RALM.",
+      "evidence": "To this end, we propose Neuro-RIT (Neuron-guided Robust Instruction Tuning) where we aim to specify neurons that significantly contribute to processing relevant and irrelevant contexts separately, and then perform parameter updates based on these identified neurons to improve the robustness of RALM.",
+      "section": "Proposed Method",
+      "type": "primary",
+      "id": 6,
+      "confidence": 0.65
+    }
+  ],
+  "metadata": {
+    "model": "gemma-3-12b-it-UD-IQ2_M",
+    "processing_time_sec": 85.39,
+    "tokens_input": 0,
+    "tokens_output": 0,
+    "chunks_processed": 1
+  },
+  "metrics": {
+    "perplexity": 1.0105,
+    "context_similarity": 0.9575,
+    "avg_confidence": 0.7333,
+    "problem_count": 6
+  }
+}
